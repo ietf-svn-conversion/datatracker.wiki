@@ -19,5 +19,6 @@ Also, anything that's too complex for the database table can be handled by a cus
 ## Alternative possibility
 
 Another possibility, if the cgi parameters don't need too much mangling, is to
-do this with Apache's RedirectMatch or mod_rewrite rules.
+do this with Apache's 
+[RedirectMatch](http://httpd.apache.org/docs/2.2/mod/mod_alias.html#redirectmatch) or mod_rewrite rules.
 
