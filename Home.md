@@ -13,6 +13,7 @@ Replace all no-authentication-required tools.  This is the set of tools in the P
  * [IPRTool](https://github.com/ietf-svn-conversion/datatracker/wiki/IPRTool#)
  * [IESGAnnouncements](https://github.com/ietf-svn-conversion/datatracker/wiki/IESGAnnouncements#)
  * [MailingListManagement](https://github.com/ietf-svn-conversion/datatracker/wiki/MailingListManagement)
+ * [Redirects](https://github.com/ietf-svn-conversion/datatracker/wiki/Redirects#)
 
 ### Sending Email
 
