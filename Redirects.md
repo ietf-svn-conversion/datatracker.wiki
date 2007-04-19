@@ -15,3 +15,9 @@ xample of default command: redirecting /public/pidtracker.cgi to /idtracker/%{dT
 (note: don't know how to handle rfc_flag requiring a different new url - is it enough to have two new urls and a field that says what to use to decide which to use, or does it just get to code at that point?)
 
 Also, anything that's too complex for the database table can be handled by a custom view and an entry in urls.
+
+## Alternative possibility
+
+Another possibility, if the cgi parameters doesn't need too much mangling, is to
+do this with Apache's RedirectMatch or mod_rewrite rules.
+
