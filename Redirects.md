@@ -18,6 +18,6 @@ Also, anything that's too complex for the database table can be handled by a cus
 
 ## Alternative possibility
 
-Another possibility, if the cgi parameters doesn't need too much mangling, is to
+Another possibility, if the cgi parameters don't need too much mangling, is to
 do this with Apache's RedirectMatch or mod_rewrite rules.
 
