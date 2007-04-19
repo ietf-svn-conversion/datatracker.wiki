@@ -14,13 +14,25 @@ Replace all no-authentication-required tools.  This is the set of tools in the P
  * [IESGAnnouncements](https://github.com/ietf-svn-conversion/datatracker/wiki/IESGAnnouncements#)
  * [MailingListManagement](https://github.com/ietf-svn-conversion/datatracker/wiki/MailingListManagement)
 
+### Sending Email
+
+ * need a way to send email to test-place when it's in testing/development and real-place when it's real
+
+Public tools that send email:
+
+ * ipr.cgi:  send_mail("ipr.cgi","IPR USER",$TO,$FROM,$SUBJECT,$email_body2,$CC);  #DEPLOY - UNcomment
+ * ipr_generic.cgi:  send_mail("ipr_generic.cgi","IPR USER",$TO,$FROM,$SUBJECT,$email_body2,$CC);  #DEPLOY - UNcomment
+ * ipr_notify.cgi:  send_mail("ipr_notify.cgi","IPR USER",$TO,$FROM,$SUBJECT,$email_body2,$CC);  #DEPLOY - UNcomment
+ * nwg_list_submit.cgi:  send_mail($program_name,$s_name,$email_to,$email_from,$email_subject,$email_txt);
+ * request_approve_mail.cgi:  send_mail ("request_approve_mail.cgi",$ad_name,$to, $from, $subject, $mailbody, $cc);
+ * request_approve_mail.cgi:  send_mail("request_approve_mail.cgi",$ad_name,$to,$from,$subject,$mailbody);
+ * request_mail.cgi:  send_mail ("request_mail.cgi",$requestor,$to, "IETF Secretariat <ietf-secretariat-reply\@ietf.org>", $subject, $mailbody_ad, $cc) unless ($error_occur);
+
 ## Phase 2
 
 Replace authentication-required tools.  This means building an authentication system, hooking into django's authentication framework either with the existing apache authentication or with other.  Note that datatracker.ietf.org uses basic authentication, so if django supports old-style DES passwords one option would just be to import the htpasswd file.
 
  * forward-looking: want people to be able to register accounts for themselves, so that e.g. wg secretaries can add comments to documents
-
- * need a way to send email to test-place when it's in testing/development and real-place when it's real
 
 ## Applications
 
