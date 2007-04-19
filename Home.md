@@ -30,7 +30,7 @@ Public tools that send email:
 
 ## Phase 2
 
-Replace authentication-required tools.  This means building an authentication system, hooking into django's authentication framework either with the existing apache authentication or with other.  Note that datatracker.ietf.org uses basic authentication, so if django supports old-style DES passwords one option would just be to import the htpasswd file.
+Replace authentication-required tools.  This means building an authentication system, hooking into django's authentication framework either with the existing apache authentication or with other.  Note that datatracker.ietf.org uses basic authentication, but django doesn't support old-style DES passwords.  (Perhaps we can supply our own auth class with its own check_password function - this is to look into)
 
  * forward-looking: want people to be able to register accounts for themselves, so that e.g. wg secretaries can add comments to documents
 
