@@ -4,6 +4,16 @@
 
 Replace all no-authentication-required tools.  This is the set of tools in the PublicWebTools subdirectory of the scripts dump.
 
+ * [InternetDraftDabase](https://github.com/ietf-svn-conversion/datatracker/wiki/InternetDraftDabase)
+ * [PublicDraftTracker](https://github.com/ietf-svn-conversion/datatracker/wiki/PublicDraftTracker)
+ * [LiaisonTool](https://github.com/ietf-svn-conversion/datatracker/wiki/LiaisonTool)
+ * [PublicMisc](https://github.com/ietf-svn-conversion/datatracker/wiki/PublicMisc)
+ * [MeetingAgenda](https://github.com/ietf-svn-conversion/datatracker/wiki/MeetingAgenda)
+ * Proceedings
+ * IPRTool
+ * IESGAnnouncements
+ * [MailingListManagement](https://github.com/ietf-svn-conversion/datatracker/wiki/MailingListManagement)
+
 ## Phase 2
 
 Replace authentication-required tools.  This means building an authentication system, hooking into django's authentication framework either with the existing apache authentication or with other.  Note that datatracker.ietf.org uses basic authentication, so if django supports old-style DES passwords one option would just be to import the htpasswd file.
@@ -11,6 +21,12 @@ Replace authentication-required tools.  This means building an authentication sy
  * forward-looking: want people to be able to register accounts for themselves, so that e.g. wg secretaries can add comments to documents
 
  * need a way to send email to test-place when it's in testing/development and real-place when it's real
+
+## Applications
+
+django divides a project into "applications".  In general, an application has a model, some URLs, views to go with the URLs, and templates to go with the views.
+
+One challenge is to divide the database model up into applications.  It's not crucial to get this right since applications can import models from each other using the normal python "import" syntax.
 
 ## Steps for each project
 
