@@ -22,3 +22,5 @@ Another possibility, if the cgi parameters don't need too much mangling, is to
 do this with Apache's 
 [RedirectMatch](http://httpd.apache.org/docs/2.2/mod/mod_alias.html#redirectmatch) or mod_rewrite rules.
 
+ * Full compatability with certain scripts will requre cgi parameter mangling.  While I think mod_rewrite can do this (since I think mod_rewrite is probably turing-complete), it's probably easier to write this fairly simple bit.  Remember that we don't have to write any code to get a database administration front end for the table.
+
