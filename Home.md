@@ -1,40 +1,37 @@
-# Welcome to Trac 0.10.3
+# Replacing IETF web pages with django
 
-Trac is a **minimalistic** approach to **web-based** management of
-**software projects**. Its goal is to simplify effective tracking and handling of software issues, enhancements and overall progress.
+## Phase 1
 
-All aspects of Trac have been designed with the single goal to 
-**help developers write great software** while **staying out of the way**
-and imposing as little as possible on a team's established process and
-culture.
+Replace all no-authentication-required tools.  This is the set of tools in the PublicWebTools subdirectory of the scripts dump.
 
-As all Wiki pages, this page is editable, this means that you can
-modify the contents of this page simply by using your
-web-browser. Simply click on the "Edit this page" link at the bottom
-of the page. [WikiFormatting](https://github.com/ietf-svn-conversion/datatracker/wiki/WikiFormatting) will give you a detailed description of
-available Wiki formatting commands.
+## Phase 2
 
-"[trac-admin](https://github.com/ietf-svn-conversion/datatracker/wiki/TracAdmin#) *yourenvdir* initenv" created
-a new Trac environment, containing a default set of wiki pages and some sample
-data. This newly created environment also contains 
-[documentation](https://github.com/ietf-svn-conversion/datatracker/wiki/TracGuide#) to help you get started with your project.
+Replace authentication-required tools.  This means building an authentication system, hooking into django's authentication framework either with the existing apache authentication or with other.  Note that datatracker.ietf.org uses basic authentication, so if django supports old-style DES passwords one option would just be to import the htpasswd file.
 
-You can use [trac-admin](https://github.com/ietf-svn-conversion/datatracker/wiki/TracAdmin#) to configure
-[Trac](http://trac.edgewall.org/) to better fit your project, especially in
-regard to *components*, *versions* and *milestones*. 
+ * forward-looking: want people to be able to register accounts for themselves, so that e.g. wg secretaries can add comments to documents
 
+ * need a way to send email to test-place when it's in testing/development and real-place when it's real
 
-[TracGuide](https://github.com/ietf-svn-conversion/datatracker/wiki/TracGuide) is a good place to start.
+## Steps for each project
 
-Enjoy! 
+ * Model
 
-*The Trac Team*
+  This is the database model, and is the key to making the views and templates easy.  It is written in Python, but requires some amount of understanding of the underlying database.
 
-## Starting Points
+ * View
 
- * [TracGuide](https://github.com/ietf-svn-conversion/datatracker/wiki/TracGuide) --  Built-in Documentation
- * [The Trac project](http://trac.edgewall.org/) -- Trac Open Source Project
- * [Trac FAQ](http://trac.edgewall.org/wiki/TracFaq) -- Frequently Asked Questions
- * [TracSupport](https://github.com/ietf-svn-conversion/datatracker/wiki/TracSupport) --  Trac Support
+  This is the code that does the work that a web request asks for.  It can look things up in the Models, save updates, etc.  It's code written in Python, leveraging the Model definitions.
 
-For a complete list of local wiki pages, see [TitleIndex](https://github.com/ietf-svn-conversion/datatracker/wiki/TitleIndex).
+ * Template
+
+  This is generally instantiated by a view to respond to a request.  The template language is very simple, so any real work goes in the View.  With properly written Models and Views, the actual "code" here is minimal; it's more about formatting than anything.
+
+## Avoiding Second System Syndrome
+
+As tempting as it is to do otherwise, this system should strive to replicate the original view as much as possible.
+A second pass to update the look-and-feel across the board can be done later.
+
+## django links
+
+ * [Documentation](http://www.djangoproject.com/documentation/)
+ * [Django Snippets](http://www.djangosnippets.org/)
