@@ -1,5 +1,13 @@
 # Replacing IETF web pages with django
 
+## Running django from the source tree
+
+ * Check out source
+ * cd to ietf directory
+ * Create settings_local.py - it needs at least a SECRET_KEY= setting (run "django-admin.py startproject foo" and take it from foo/settings.py if you don't have another way)
+ * run "python manage.py runserver"; it will default to binding to localhost only, if you want to bind to a public address try "python manage.py runserver 0.0.0.0:9876"
+   * alternately, could configure a real server to talk to fastcgi, etc.
+
 ## Phase 1
 
 Replace all no-authentication-required tools.  This is the set of tools in the PublicWebTools subdirectory of the scripts dump.
