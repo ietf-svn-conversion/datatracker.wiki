@@ -29,3 +29,4 @@ fastcgi (or mod_python, for that matter -- I haven't checked if that's an
 option and whether it buys anything over fastcgi) than if this was to be done
 by regular cgi scripts.
 
+ * mod_python is the preferred method, apparently; I was planning on fastcgi for my server so that I didn't have to load Yet Another Module.
