@@ -24,3 +24,8 @@ do this with Apache's
 
  * Full compatability with certain scripts will requre cgi parameter mangling.  While I think mod_rewrite can do this (since I think mod_rewrite is probably turing-complete), it's probably easier to write this fairly simple bit.  Remember that we don't have to write any code to get a database administration front end for the table.
 
+Ok.  I was thinking a bit of the overhead, but this is much less an issue with
+fastcgi (or mod_python, for that matter -- I haven't checked if that's an
+option and whether it buys anything over fastcgi) than if this was to be done
+by regular cgi scripts.
+
