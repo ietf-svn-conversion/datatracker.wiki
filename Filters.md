@@ -1,0 +1,11 @@
+# Filters
+
+django templates use filters to convert data from database format to presentation format.
+
+Here are the filters and tools that need them:
+
+ * higlight email (GEN_UTIL.pm/parse_email_list() + optionally make_one_per_line())
+  * liaisondetail_detail.html
+ * wrap text intelligently (GEN_UTIL.pm/format_comment_text() )
+  * liaisondetail_detail.html
+
