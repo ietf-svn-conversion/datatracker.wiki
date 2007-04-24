@@ -12,3 +12,5 @@ Here are the filters and tools that need them:
 Documentation on writing filters:
 
  * http://www.djangoproject.com/documentation/templates_python/#writing-custom-template-filters
+
+Some initial filter code is in ietf/idtracker/templatetags/ietf_filter.py
