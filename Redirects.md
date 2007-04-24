@@ -12,6 +12,8 @@ table contents:
 
 xample of default command: redirecting /public/pidtracker.cgi to /idtracker/%{dTag}/%{command}/ but remove view_id/ from the url because that's the default action.
 
+ * This is now implemented and partly tested.  I suspect it can handle everything but idtracker, and idtracker could be handled by some different code.
+
 (note: don't know how to handle rfc_flag requiring a different new url - is it enough to have two new urls and a field that says what to use to decide which to use, or does it just get to code at that point?)
 
 Also, anything that's too complex for the database table can be handled by a custom view and an entry in urls.
