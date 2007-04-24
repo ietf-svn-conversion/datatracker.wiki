@@ -26,6 +26,8 @@ Replace all no-authentication-required tools.  This is the set of tools in the P
 django infrastructure:
  * [Filters](https://github.com/ietf-svn-conversion/datatracker/wiki/Filters#)
 
+python infrastructure:
+ * [Logging](https://github.com/ietf-svn-conversion/datatracker/wiki/Logging#)
 ### Sending Email
 
  * need a way to send email to test-place when it's in testing/development and real-place when it's real
