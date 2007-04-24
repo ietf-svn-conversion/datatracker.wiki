@@ -9,3 +9,6 @@ Here are the filters and tools that need them:
  * wrap text intelligently (GEN_UTIL.pm/format_comment_text() )
   * liaisondetail_detail.html
 
+Documentation on writing filters:
+
+ * http://www.djangoproject.com/documentation/templates_python/#writing-custom-template-filters
