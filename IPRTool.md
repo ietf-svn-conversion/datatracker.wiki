@@ -2,7 +2,7 @@
     - [ ] ipr.cgi
     - [ ] ipr_detail.cgi
     - [ ] ipr_detail_show.cgi
-    - [ ] ipr_disclosure.cgi
+    - [x] ipr_disclosure.cgi
     - [ ] ipr_generic.cgi
     - [ ] ipr_list.cgi
     - [ ] ipr_notify.cgi
