@@ -12,11 +12,19 @@ table contents:
 
 xample of default command: redirecting /public/pidtracker.cgi to /idtracker/%{dTag}/%{command}/ but remove view_id/ from the url because that's the default action.
 
- * This is now implemented and partly tested.  I suspect it can handle everything but idtracker, and idtracker could be handled by some different code.
+ * This is now implemented and partly tested.  It was somewhat naive.  Different commands will require different new url formats; this may work as 2 tables, one being the cgi script name and the command parameter name, and the other having command values and new urls.
+
+ * Really, there are 3 things here:
+   * CGI script
+   * New URL suffix (e.g., %(dTag)s/%(command)s/) and piece to remove
+   * Set of command values for each URL suffix (e.g., everything that takes a dTag can point to the same URL suffix)
+
 
 (note: don't know how to handle rfc_flag requiring a different new url - is it enough to have two new urls and a field that says what to use to decide which to use, or does it just get to code at that point?)
 
 Also, anything that's too complex for the database table can be handled by a custom view and an entry in urls.
+
+
 
 ## Alternative possibility
 
