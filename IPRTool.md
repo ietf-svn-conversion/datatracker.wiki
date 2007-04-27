@@ -7,4 +7,4 @@
     - [ ] ipr_list.cgi
     - [ ] ipr_notify.cgi
     - [ ] ipr_search.cgi
-    - [ ] ipr_update_list.cgi
+    - [x] ipr_update_list.cgi
