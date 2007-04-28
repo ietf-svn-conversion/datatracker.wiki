@@ -12,7 +12,7 @@
 
 Replace all no-authentication-required tools.  This is the set of tools in the PublicWebTools subdirectory of the scripts dump.
 
- * [InternetDraftDabase](https://github.com/ietf-svn-conversion/datatracker/wiki/InternetDraftDabase)
+ * [InternetDraftDatabase](https://github.com/ietf-svn-conversion/datatracker/wiki/InternetDraftDatabase)
  * [PublicDraftTracker](https://github.com/ietf-svn-conversion/datatracker/wiki/PublicDraftTracker)
  * [LiaisonTool](https://github.com/ietf-svn-conversion/datatracker/wiki/LiaisonTool)
  * [PublicMisc](https://github.com/ietf-svn-conversion/datatracker/wiki/PublicMisc)
