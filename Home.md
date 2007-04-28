@@ -12,15 +12,15 @@
 
 Replace all no-authentication-required tools.  This is the set of tools in the PublicWebTools subdirectory of the scripts dump.
 
- * [InternetDraftDatabase](https://github.com/ietf-svn-conversion/datatracker/wiki/InternetDraftDatabase)
- * [PublicDraftTracker](https://github.com/ietf-svn-conversion/datatracker/wiki/PublicDraftTracker)
- * [LiaisonTool](https://github.com/ietf-svn-conversion/datatracker/wiki/LiaisonTool)
- * [PublicMisc](https://github.com/ietf-svn-conversion/datatracker/wiki/PublicMisc)
- * [MeetingAgenda](https://github.com/ietf-svn-conversion/datatracker/wiki/MeetingAgenda)
- * [PublicProceedings](https://github.com/ietf-svn-conversion/datatracker/wiki/PublicProceedings)
- * [IPRTool](https://github.com/ietf-svn-conversion/datatracker/wiki/IPRTool#)
- * [IESGAnnouncements](https://github.com/ietf-svn-conversion/datatracker/wiki/IESGAnnouncements#)
- * [MailingListManagement](https://github.com/ietf-svn-conversion/datatracker/wiki/MailingListManagement)
+ * [milestone:InternetDraftDatabase]
+ * [milestone:PublicDraftTracker]
+ * [milestone:LiaisonTool]
+ * [milestone:PublicMisc]
+ * [milestone:MeetingAgenda]
+ * [milestone:PublicProceedings]
+ * [milestone:IPRTool]
+ * [milestone:IESGAnnouncements]
+ * [milestone:MailingListManagement]
  * [Redirects](https://github.com/ietf-svn-conversion/datatracker/wiki/Redirects#)
 
 django infrastructure:
