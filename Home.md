@@ -25,6 +25,7 @@ Replace all no-authentication-required tools.  This is the set of tools in the P
 
 django infrastructure:
  * [Filters](https://github.com/ietf-svn-conversion/datatracker/wiki/Filters#)
+ * [Model](https://github.com/ietf-svn-conversion/datatracker/wiki/Model#)
 
 python infrastructure:
  * [Logging](https://github.com/ietf-svn-conversion/datatracker/wiki/Logging#)
