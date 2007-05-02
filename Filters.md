@@ -8,6 +8,8 @@ Here are the filters and tools that need them:
   * liaisondetail_detail.html
  * wrap text intelligently (GEN_UTIL.pm/format_comment_text() )
   * liaisondetail_detail.html
+ * add <br> and <p> tags to plain text to render in html
+  * this is the text_to_html in GEN_UTIL.pm and can be done with |escape|linebreaks
 
 Documentation on writing filters:
 
