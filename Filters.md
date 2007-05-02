@@ -15,4 +15,8 @@ Documentation on writing filters:
 
  * http://www.djangoproject.com/documentation/templates_python/#writing-custom-template-filters
 
+Documentation on existing filters, since Bill has already duplicated some effort:
+
+ * http://www.djangoproject.com/documentation/templates/#built-in-filter-reference
+
 Some initial filter code is in ietf/idtracker/templatetags/ietf_filter.py
