@@ -28,6 +28,13 @@ django infrastructure:
 
 python infrastructure:
  * [Logging](https://github.com/ietf-svn-conversion/datatracker/wiki/Logging#)
+
+### Live Development Sites
+
+Bill's Server: 
+
+Henrik's Server: [merlot](http://merlot.tools.ietf.org:31415/ipr/)
+
 ### Sending Email
 
  * need a way to send email to test-place when it's in testing/development and real-place when it's real
