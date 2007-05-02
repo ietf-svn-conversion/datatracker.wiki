@@ -31,7 +31,7 @@ python infrastructure:
 
 ### Live Development Sites
 
-Bill's Server: 
+Bill's Server: [compost](http://compost.research.att.com:9876/)
 
 Henrik's Server: [merlot](http://merlot.tools.ietf.org:31415/ipr/)
 
