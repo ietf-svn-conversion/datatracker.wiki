@@ -32,7 +32,7 @@ python infrastructure:
 
 ### Live Development Sites
 
-Bill's Server: [compost](http://compost.research.att.com:9876/)
+Bill's Server: [compost (dev server)](http://compost.research.att.com:9876/) [compost (fastcgi server)](http://dtracker.dyndns.org/)
 
 Henrik's Server: [merlot](http://merlot.tools.ietf.org:31415/ipr/)
 
