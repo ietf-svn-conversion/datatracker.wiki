@@ -30,7 +30,7 @@ a unique and easily guessable URL, but actually even have a unique **URN** in
 the IETF universe.  That means that in analogy with drafts being uniquely
 identified as `draft-` *unique-name*, and RFCs being uniquely identifiable
 as `RFC`*unique-rfc-number*, we probably should think about referring to IPR
-statements as `IPR-` *unique-ipr-number*, IESG minutes as maybe
+statements as `ipr-` *unique-ipr-number*, IESG minutes as maybe
 `iesg-minutes-` *unique-iesg-minute-number* or 
 
 `minutes-`iesg-*unique-iesg-minute-number* (which can be extended to
