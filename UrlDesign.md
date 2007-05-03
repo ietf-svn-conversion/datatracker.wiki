@@ -13,6 +13,8 @@ Please read (or re-read) at least
 ["Cool URIs don't change"](http://www.w3.org/Provider/Style/URI),
 and comment on the ideas below in the view of that.
 
+## Hackable URLs
+
 I'd like our URLs to be 'hackable' - which means that you should be able to
 make a good guess at how to modify the URL you're at, in order to get to where
 you want to be, without necessarily having to navigate there.
