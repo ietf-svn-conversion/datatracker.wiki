@@ -51,6 +51,11 @@ ALTER TABLE  `phone_numbers` ADD  `id` INT NOT NULL AUTO_INCREMENT
  PRIMARY KEY FIRST ;
 ```
 
+ * django prefers FK lookup tables to be complete
+   (you can use null=True, and it won't look up the
+   related object automatically, but that doesn't really
+   apply to all situations)
+
 ## Missing FK lookup values
 
 ```
