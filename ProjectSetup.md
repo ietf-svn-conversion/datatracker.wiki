@@ -64,7 +64,7 @@ ticket system of this Trac instance, and each group of scripts which together
 make up an application has been collected into a Milestone.  You can see an
 overview of the status of all milestones by going to the 
 [/tools/ietfdb/roadmap Roadmap] (see the Roadmap link in the menu above) or
-by looking at a report: {3} (see the View_Tickets link in the menu above).
+by looking at a report: {6} (see the View_Tickets link in the menu above).
 
 To start working on a rewrite, pick a task from one of the milestones which
 has status *new*, and assign it to yourself.  That will prevent two people
