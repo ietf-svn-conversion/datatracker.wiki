@@ -77,7 +77,7 @@ project.  Jabber addresses:
 
    Henrik: henrik@levkowetz.com or levkowetz@gmail.com
 
-   Michael:
+   Michael: homin1972@gmail.com
 
    Vid: vidluther@gmail.com
 
