@@ -59,9 +59,10 @@ ALTER TABLE  `phone_numbers` ADD  `id` INT NOT NULL AUTO_INCREMENT
 ## Missing FK lookup values
 
 ```
-INSERT INTO announced_from values (98, 'Unknown')
+INSERT INTO announced_from VALUES (98, 'Unknown')
+INSERT INTO area_status VALUES (3, 'Unknown');
 ```
-(Reading the code, this is intentional, to allow access control of who is permitted to use this value.)
+(Reading the code, the announced_from one is intentional, to allow access control of who is permitted to use this value.)
 
 ## Schema Limitations
 
