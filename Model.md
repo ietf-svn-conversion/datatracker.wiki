@@ -1,6 +1,58 @@
 The model was partially generated from "python manage.py inspectdb", and then tweaked to add in relationships and appropriate helper functions.
 
 A visualization of the model as of 2007-05-02 14:00PM Pacific is attached to this page and will [hopefully] be periodically regenerated.
+
+# Changes from existing database
+
+Main changes needed are because:
+
+ * django supports exactl one column for primary keys
+
+Tables with multiple-column primary keys:
+
+CREATE TABLE `ballots` (
+  PRIMARY KEY  (`ballot_id`,`ad_id`)
+CREATE TABLE `ballots_comment` (
+  PRIMARY KEY  (`ballot_id`,`ad_id`)
+CREATE TABLE `ballots_discuss` (
+  PRIMARY KEY  (`ballot_id`,`ad_id`)
+CREATE TABLE `iesg_history` (
+  PRIMARY KEY  (`meeting_num`,`area_acronym_id`,`person_or_org_tag`)
+CREATE TABLE `roll_call` (
+  PRIMARY KEY  (`telechat_id`,`person_or_org_tag`)
+
+Tables with no primary key:
+
+CREATE TABLE `email_addresses` (
+CREATE TABLE `id_submission_env` (
+CREATE TABLE `meeting_agenda_count` (
+CREATE TABLE `not_meeting_groups` (
+CREATE TABLE `phone_numbers` (
+CREATE TABLE `postal_addresses` (
+CREATE TABLE `telechat_dates` (
+CREATE TABLE `temp_admins` (
+
+These can be handled with sql like
+
+```
+ALTER TABLE  `email_addresses` ADD  `id` INT NOT NULL AUTO_INCREMENT
+ PRIMARY KEY FIRST ;
+ALTER TABLE  `postal_addresses` ADD  `id` INT NOT NULL AUTO_INCREMENT
+ PRIMARY KEY FIRST ;
+ALTER TABLE  `phone_numbers` ADD  `id` INT NOT NULL AUTO_INCREMENT
+ PRIMARY KEY FIRST ;
+```
+
+# Missing FK lookup values
+
+```
+INSERT INTO announced_from values (98, 'Unknown')
+```
+(Reading the code, this is intentional, to allow access control of who is permitted to use this value.)
+
+# Schema Limitations
+
+announcements table loses who the announcement was sent to if announced_to_id = 99
 # Attachments
 
 - [models.pdf](https://raw.githubusercontent.com/ietf-tools/svntrac-converted-attachments/main/datatracker/attachments/wiki/68c/68c2cc7f0ceaa3e499ecb4db331feb4debbbcc23/96272cf52834b1fb60bdb3c268a96e7135fd87ff.pdf)
