@@ -21,7 +21,7 @@ you want to be, without necessarily having to navigate there by clicking links.
 
 Making the URLs short and memorable also helps hackability.  Short and
 memorable is also good -- eh, for memorability :-).  Short is also good
-to avoid being broken across lines in emails or documents.
+to avoid links being broken across lines in emails or documents.
 
 ## Unique Document Tags
 
