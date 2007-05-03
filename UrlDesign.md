@@ -11,7 +11,7 @@ of writings about this.
 
 Please read (or re-read) at least
 ["Cool URIs don't change"](http://www.w3.org/Provider/Style/URI),
-and comment on the ideas below in the view of that.
+and comment on the ideas below with the points made there in mind.
 
 ## Hackable URLs
 
