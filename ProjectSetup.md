@@ -79,5 +79,5 @@ project.  Jabber addresses:
 
    Michael:
 
-   Vid:
+   Vid: vidluther@gmail.com
 
