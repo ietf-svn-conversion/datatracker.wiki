@@ -75,7 +75,7 @@ hack the URLs...
     * These, however, probably will be interpreted correctly by most: 
       11/may/2002, 2002-may-11, may.11.2002, 2002/may/11.
  
-* Don't mix dash and underscore -- and since we already have dashes
+ * Don't mix dash and underscore -- and since we already have dashes
    in for instance the draft names, don't use underscores at all in
    new URLs.
  
