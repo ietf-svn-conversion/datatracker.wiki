@@ -6,7 +6,7 @@ Good URLs have a number of qualities.  The basic reference for this is Tim
 Berners-Lee's ["Cool URIs don't change"](http://www.w3.org/Provider/Style/URI),
 but there are plenty of others who have written well about this, as well as
 collected
-[lists](http://highstick.blogspot.com/2003_10_01_highstick_archive.html#106607897123832531)
+[lists](http://www.pixelcharmer.com/fieldnotes/2003/cool-uris/index.html)
 of writings about this.
 
 Please read (or re-read) at least
