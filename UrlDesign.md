@@ -17,7 +17,7 @@ and comment on the ideas below with the points made there in mind.
 
 I'd like our URLs to be 'hackable' - which means that you should be able to
 make a good guess at how to modify the URL you're at, in order to get to where
-you want to be, without necessarily having to navigate there.
+you want to be, without necessarily having to navigate there by clicking links.
 
 Making the URLs short and memorable also helps hackability.  Short and
 memorable is also good -- eh, for memorability :-).  Short is also good
