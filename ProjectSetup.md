@@ -46,6 +46,9 @@ svn add FILENAME
 svn commit OPTIONAL-FILENAMES
 ```
 
+You can browse the code in the repository, checkins, diffs etc. by following
+the Browse_Source link in the menu above.
+
 ## Running django from the source tree
 
  * Check out source
