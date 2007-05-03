@@ -4,7 +4,7 @@
 
 The model was partially generated from "python manage.py inspectdb", and then tweaked to add in relationships and appropriate helper functions.
 
-A visualization of the model as of 2007-05-02 14:00PM Pacific is attached to this page and will [hopefully] be periodically regenerated.
+A visualization of the model as of 2007-05-02 14:00PM Pacific is attached to this page and will [hopefully] be periodically regenerated: [models.pdf](http://www3.tools.ietf.org/tools/ietfdb/attachment/wiki/Model/models.pdf?format=raw)
 
 ## Changes from existing database
 
