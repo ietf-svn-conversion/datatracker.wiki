@@ -1,6 +1,6 @@
 [[PageOutline(2)]]
 
-# [ProjectSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/ProjectSetup)
+# Project Setup
 
 ## Access Control
 
@@ -9,7 +9,7 @@ access control.  Of course, if you read this, you probably already have
 gotten yourself a login and password for the tools servers by using
 the [/newlogin Password Manager] ,;-)
 
-## Checking out source
+## Checking out the Source Code
 
 We assume you've installed [Django](http://www.djangoproject.org/).
 
@@ -54,5 +54,27 @@ svn commit OPTIONAL-FILENAMES
  * run "python manage.py runserver"; it will default to binding to localhost only, if you want to bind to a public address try "python manage.py runserver 0.0.0.0:9876"
    * alternately, configure a real server to talk to fastcgi, etc. or use mod_python
 
+## Work Status
 
+Each cgi script which needs to be converted has been added as a task to the
+ticket system of this Trac instance, and each group of scripts which together
+make up an application has been collected into a Milestone.  You can see an
+overview of the status of all milestones by going to the 
+[/tools/ietfdb/roadmap Roadmap] (see the Roadmap link in the menu above) or
+by looking at a report: {3} (see the View_Tickets link in the menu above).
+
+To start working on a rewrite, pick a task from one of the milestones which
+has status *new*, and assign it to yourself.  That will prevent two people
+from working on the same thing.
+
+Use email and jabber liberally to communicate with the other people in the
+project.  Jabber addresses:
+
+   Bill:   fenner@gmail.com
+
+   Henrik: henrik@levkowetz.com or levkowetz@gmail.com
+
+   Michael:
+
+   Vid:
 
