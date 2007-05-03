@@ -1,3 +1,5 @@
+[[PageOutline(2)]]
+
 # Replacing IETF web pages with django
 
 ## Running django from the source tree
@@ -81,7 +83,7 @@ One challenge is to divide the database model up into applications.  It's not cr
 As tempting as it is to do otherwise, this system should strive to replicate the original view as much as possible.
 A second pass to update the look-and-feel across the board can be done later.
 
-## django links
+## Django Links
 
  * [Documentation](http://www.djangoproject.com/documentation/)
  * [Django Snippets](http://www.djangosnippets.org/)
