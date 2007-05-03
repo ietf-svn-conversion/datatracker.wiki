@@ -59,6 +59,27 @@ Every parent path to a meaningful URL should have meaningful content - there
 should be no "you're not permitted to view this page" messages if you try to
 hack the URLs...
 
+## URL Components
+
+ * Only lowercase letters
+ * Numbers
+ * Years are 4 digits.  Months are 3 letters.  Days are 2-digits.  (Please don't
+   use numbers for month, or only 2 digits for the year.  Here is the same date
+   in a few different common notations.  Can you be sure what the actual date is?
+   For more, see http://en.wikipedia.org/wiki/Calendar_date.
+    * 020511 (Sweden, 1970-2000 especially, but still in use)
+    * 11/05/02 (100+ countries, world-wide)
+    * 05/11/02 (5 countries)
+    * The following format is an ISO standard, but still won't communicate
+      in an obvious manner to everybody: 2002-05-11.
+    * These, however, probably will be interpreted correctly by most: 
+      11/may/2002, 2002-may-11, may.11.2002, 2002/may/11.
+ 
+* Don't mix dash and underscore -- and since we already have dashes
+   in for instance the draft names, don't use underscores at all in
+   new URLs.
+ 
+
 
 
 
