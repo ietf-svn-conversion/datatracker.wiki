@@ -1,3 +1,5 @@
+[[PageOutline(2)]]
+
 # URL Design
 
 Good URLs have a number of qualities.  The basic reference for this is Tim
@@ -15,6 +17,8 @@ I'd like our URLs to be 'hackable' - which means that you should be able to
 make a good guess at how to modify the URL you're at, in order to get to where
 you want to be, without necessarily having to navigate there.
 
+## Unique Document Tags
+
 I'd like access of each identifiable document (in a broad sense) to have not only
 a unique and easily guessable URL, but actually even have a unique **URN** in
 the IETF universe.  That means that in analogy with drafts being uniquely
@@ -25,6 +29,36 @@ statements as `IPR-` *unique-ipr-number*, IESG minutes as maybe
 
 `minutes-`iesg-*unique-iesg-minute-number* (which can be extended to
 working group minutes also).  And so on.
+
+Here's a document I started to write some time ago about unique document tags:
+[attachment:draft-ietf-tools-document-tags-00.b.txt], for more on this topic.
+
+A bit of this philosophy has been used on http://tools.ietf.org/, where it's
+possible to go to http://tools.ietf.org/html/ *document-name* and get a HTML
+version of the draft, RFC, STD, ion etc., while if you go to
+http://tools.ietf.org/pdf/ *document-name* you'll get a PDF version of the
+same document.  This is easy to do because each of the documents handled there
+already has a unique tags.
+
+## Index Pages
+
+Let's assume that the path to view a particular IPR disclosure is simply
+something like `http://www.ietf.org/ipr/ipr-765`.  In that case, I'd like
+the parent URL to be an index page for all IPR disclosures; so you can
+easily type in just `http://www.ietf.org/ipr/` to get the list of them.
+
+In order to see IPR disclosures by year, you'd go to for instance
+`http://www.ietf.org/ipr/2005`, and so on.
+
+Additional information pages with static content would have URLs like
+for instance `http://www.ietf.org/ipr/about`
+
+Every parent path to a meaningful URL should have meaningful content - there
+should be no "you're not permitted to view this page" messages if you try to
+hack the URLs...
+
+
+
 
 # Attachments
 
