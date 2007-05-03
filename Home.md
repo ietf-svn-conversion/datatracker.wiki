@@ -60,7 +60,7 @@ django divides a project into "applications".  In general, an application has a 
 One challenge is to divide the database model up into applications.  It's not crucial to get this right since applications can import models from each other using the normal python "import" syntax.
 
 What we should try to get right from the beginning, is the URL design.  Even if we
-provide [Redirects] for the old URLs to the new ones, and can do that also for new
+provide [Redirects](https://github.com/ietf-svn-conversion/datatracker/wiki/Redirects#) for the old URLs to the new ones, and can do that also for new
 ones which we would like to change, it would be best if the new URLs are good and
 stable from the start.  More thoughts on URL design are collected on the [UrlDesign](https://github.com/ietf-svn-conversion/datatracker/wiki/UrlDesign)
 page.
