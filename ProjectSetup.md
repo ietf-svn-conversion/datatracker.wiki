@@ -19,7 +19,7 @@ repository on merlot.tools.ietf.org.
 You check out the code the first time by going to the directory where you
 want to place your project source directory, and do
 ```
-svn checkout http://merlot.tools.ietf.org/svn/tools/ietfdb ietfdb
+ svn co http://merlot.tools.ietf.org/svn/tools/ietfdb/trunk/ ietfdb
 ```
 
 You should be asked to provide username and password if this is the first
@@ -29,12 +29,6 @@ you use to access this Trac wiki and issue-tracker.
 That should give you a new directory 'ietfdb' with a subdirectory 'ietf'
 that holds the django project code.
 
-(If you don't want this double directory hierarchy, you can do for instance
-```
-svn checkout svn co http://merlot.tools.ietf.org/svn/tools/ietfdb/ietf ietfdb
-```
-instead, only checking out the ietf/ subdirectory, which currently holds
-everything, and naming the created directory 'ietfdb'.)
 
 Then cd into the directory that holds the code.  Further svn operations
 (updating your checkout with new stuff from the repository, or checking
@@ -50,7 +44,7 @@ You can browse the code in the repository, checkins, diffs etc. by following
 the Browse_Source link in the menu above.
 
 ## Running django from the source tree
-
+ * Make sure you have Python 2.4, the default 2.3 that ships with RHEL/CentOS and OS X will give you errors. 
  * Check out source
  * cd to the ietf directory
  * Create settings_local.py - it needs at least a SECRET_KEY= setting (run "django-admin.py startproject foo" and take it from foo/settings.py if you don't have another way)
