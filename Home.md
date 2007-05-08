@@ -50,10 +50,10 @@ Public tools that send email:
 ### Miscellaneous Note
 
 * IPR status values
-** 0: Submitted and Sitting in the queue waiting for an approval
-** 1: Approved and Posted
-** 2: Rejected by the Administrator
-** 3: Removed from the list by request
+ * 0: Submitted and Sitting in the queue waiting for an approval
+ * 1: Approved and Posted
+ * 2: Rejected by the Administrator
+ * 3: Removed from the list by request
 
 ## Phase 2
 
