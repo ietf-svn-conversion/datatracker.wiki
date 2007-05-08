@@ -47,6 +47,14 @@ Public tools that send email:
  * request_approve_mail.cgi:  send_mail("request_approve_mail.cgi",$ad_name,$to,$from,$subject,$mailbody);
  * request_mail.cgi:  send_mail ("request_mail.cgi",$requestor,$to, "IETF Secretariat <ietf-secretariat-reply\@ietf.org>", $subject, $mailbody_ad, $cc) unless ($error_occur);
 
+### Miscellaneous Note
+
+* IPR status values
+** 0: Submitted and Sitting in the queue waiting for an approval
+** 1: Approved and Posted
+** 2: Rejected by the Administrator
+** 3: Removed from the list by request
+
 ## Phase 2
 
 Replace authentication-required tools.  This means building an authentication system, hooking into django's authentication framework either with the existing apache authentication or with other.  Note that datatracker.ietf.org uses basic authentication, but django doesn't support old-style DES passwords.  (Perhaps we can supply our own auth class with its own check_password function - this is to look into)
