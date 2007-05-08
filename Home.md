@@ -9,16 +9,18 @@ keeping track of work status etc., see [ProjectSetup](https://github.com/ietf-sv
 
 Replace all no-authentication-required tools.  This is the set of tools in the PublicWebTools subdirectory of the scripts dump.
 
- * [milestone:InternetDraftDatabase]
- * [milestone:PublicDraftTracker]
- * [milestone:LiaisonTool]
- * [milestone:PublicMisc]
- * [milestone:MeetingAgenda]
- * [milestone:PublicProceedings]
- * [milestone:IPRTool]
- * [milestone:IESGAnnouncements]
- * [milestone:MailingListManagement]
- * [Redirects](https://github.com/ietf-svn-conversion/datatracker/wiki/Redirects#)
+   | **Wiki Page**          | **Milestone**                   |
+| --- | --- |
+   | [InternetDraftDatabase](https://github.com/ietf-svn-conversion/datatracker/wiki/InternetDraftDatabase)    | [milestone:InternetDraftDatabase] |
+   | [PublicDraftTracker](https://github.com/ietf-svn-conversion/datatracker/wiki/PublicDraftTracker)       | [milestone:PublicDraftTracker]    |
+   | [LiaisonTool](https://github.com/ietf-svn-conversion/datatracker/wiki/LiaisonTool)              | [milestone:LiaisonTool]           |
+   | [PublicMisc](https://github.com/ietf-svn-conversion/datatracker/wiki/PublicMisc)               | [milestone:PublicMisc]            |
+   | [MeetingAgenda](https://github.com/ietf-svn-conversion/datatracker/wiki/MeetingAgenda)            | [milestone:MeetingAgenda]         |
+   | [PublicProceedings](https://github.com/ietf-svn-conversion/datatracker/wiki/PublicProceedings)        | [milestone:PublicProceedings]     |
+   | [IPRTool](https://github.com/ietf-svn-conversion/datatracker/wiki/IPRTool#)           | [milestone:IPRTool]               |
+   | [IESGAnnouncements](https://github.com/ietf-svn-conversion/datatracker/wiki/IESGAnnouncements#) | [milestone:IESGAnnouncements]     |
+   | [MailingListManagement](https://github.com/ietf-svn-conversion/datatracker/wiki/MailingListManagement)    | [milestone:MailingListManagement] |
+   | [Redirects](https://github.com/ietf-svn-conversion/datatracker/wiki/Redirects#)         | [Redirects](https://github.com/ietf-svn-conversion/datatracker/wiki/Redirects#)                  |
 
 django infrastructure:
  * [Filters](https://github.com/ietf-svn-conversion/datatracker/wiki/Filters#)
