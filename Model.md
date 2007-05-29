@@ -43,12 +43,20 @@ CREATE TABLE `temp_admins` (
 These can be handled with sql like
 
 ```
-ALTER TABLE  `email_addresses` ADD  `id` INT NOT NULL AUTO_INCREMENT
- PRIMARY KEY FIRST ;
-ALTER TABLE  `postal_addresses` ADD  `id` INT NOT NULL AUTO_INCREMENT
- PRIMARY KEY FIRST ;
-ALTER TABLE  `phone_numbers` ADD  `id` INT NOT NULL AUTO_INCREMENT
- PRIMARY KEY FIRST ;
+ALTER TABLE  `ballots` DROP PRIMARY KEY;
+ALTER TABLE  `ballots` ADD  `id` INT NOT NULL AUTO_INCREMENT
+ PRIMARY KEY FIRST;
+ALTER TABLE  `ballots` ADD UNIQUE (`ballot_id` , `ad_id`);
+
+ALTER TABLE  `ballots_comment` DROP PRIMARY KEY;
+ALTER TABLE  `ballots_comment` ADD  `id` INT NOT NULL AUTO_INCREMENT
+ PRIMARY KEY FIRST;
+ALTER TABLE  `ballots_comment` ADD UNIQUE (`ballot_id` , `ad_id`);
+
+ALTER TABLE  `ballots_discuss` DROP PRIMARY KEY;
+ALTER TABLE  `ballots_discuss` ADD  `id` INT NOT NULL AUTO_INCREMENT
+ PRIMARY KEY FIRST;
+ALTER TABLE  `ballots_discuss` ADD UNIQUE (`ballot_id` , `ad_id`);
 ```
 
  * django prefers FK lookup tables to be complete
