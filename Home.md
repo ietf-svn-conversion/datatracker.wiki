@@ -35,6 +35,8 @@ Bill's Server: [compost (dev server)](http://compost.research.att.com:9876/) [co
 
 Henrik's Server: [merlot](http://merlot.tools.ietf.org:31415/)
 
+NeuStar Server: [natasha](http://natasha.neustarlab.biz/)
+
 ### Sending Email
 
  * need a way to send email to test-place when it's in testing/development and real-place when it's real
