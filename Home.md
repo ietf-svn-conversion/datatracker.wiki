@@ -35,7 +35,7 @@ Bill's Server: [compost (dev server)](http://compost.research.att.com:9876/) [co
 
 Henrik's Server: [merlot](http://merlot.tools.ietf.org:31415/)
 
-NeuStar Server: [natasha](http://natasha.neustarlab.biz/)
+NeuStar Server: [natasha](http://ietfdev.neustarlab.biz/)
 
 ### Sending Email
 
