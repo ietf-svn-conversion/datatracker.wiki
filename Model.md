@@ -67,7 +67,8 @@ ALTER TABLE  `ballots_discuss` ADD UNIQUE (`ballot_id` , `ad_id`);
 ## Missing FK lookup values
 
 ```
-INSERT INTO announced_from VALUES (98, 'Unknown')
+INSERT INTO announced_from VALUES (98, 'IETF Executive Director <exec-director@ietf.org>', NULL);
+INSERT INTO announced_to VALUES (9, 'Unknown', NULL);
 INSERT INTO area_status VALUES (3, 'Unknown');
 ```
 (Reading the code, the announced_from one is intentional, to allow access control of who is permitted to use this value.)
