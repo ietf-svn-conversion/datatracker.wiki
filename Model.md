@@ -57,14 +57,18 @@ ALTER TABLE  `ballots_discuss` DROP PRIMARY KEY;
 ALTER TABLE  `ballots_discuss` ADD  `id` INT NOT NULL AUTO_INCREMENT
  PRIMARY KEY FIRST;
 ALTER TABLE  `ballots_discuss` ADD UNIQUE (`ballot_id` , `ad_id`);
+
+ALTER TABLE  `iesg_history` DROP PRIMARY KEY;
+ALTER TABLE  `iesg_history` ADD  `id` INT NOT NULL AUTO_INCREMENT
+ PRIMARY KEY FIRST;
 ```
+
+## Missing FK lookup values
 
  * django prefers FK lookup tables to be complete
    (you can use null=True, and it won't look up the
    related object automatically, but that doesn't really
    apply to all situations)
-
-## Missing FK lookup values
 
 ```
 INSERT INTO announced_from VALUES (98, 'IETF Executive Director <exec-director@ietf.org>', NULL);
