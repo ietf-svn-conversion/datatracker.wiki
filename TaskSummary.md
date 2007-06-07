@@ -8,6 +8,10 @@
 
 [[MilestoneTickets(type:task;status:assigned)]]
 
+## Assigned Tasks
+
+[[MilestoneTickets(type:task;status:reopened)]]
+
 ## All Tasks
 
 [[MilestoneTickets(type:task)]]
