@@ -29,6 +29,10 @@ django infrastructure:
 python infrastructure:
  * [Logging](https://github.com/ietf-svn-conversion/datatracker/wiki/Logging#)
 
+testing infrastructure:
+ * [BuildBot](https://github.com/ietf-svn-conversion/datatracker/wiki/BuildBot)
+ * [UrlTest](https://github.com/ietf-svn-conversion/datatracker/wiki/UrlTest)
+
 ### Live Development Sites
 
 Bill's Server: [compost (dev server)](http://compost.research.att.com:9876/) [compost (fastcgi server)](http://dtracker.dyndns.org/)
