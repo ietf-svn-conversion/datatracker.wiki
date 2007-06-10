@@ -77,6 +77,8 @@ INSERT INTO area_status VALUES (3, 'Unknown');
 ```
 (Reading the code, the announced_from one is intentional, to allow access control of who is permitted to use this value.)
 
+ * The database has many groups with area_director_id that point to a row in area_directors that has been deleted.
+
 ## Schema Limitations
 
 announcements table loses who the announcement was sent to if announced_to_id = 99
