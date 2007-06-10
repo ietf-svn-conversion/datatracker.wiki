@@ -20,7 +20,8 @@ The package provides changes the output from the buildbot so that
 it gives links to the Trac changesets and repository, and it provides
 a menu-entry, template and stylesheet for the Trac integration.
 
-The egg is available here: [attachment:TracBuildBotView-0.21-py2.4.egg?format=raw]
+The egg is available for download here: 
+[attachment:TracBuildBotView-0.21-py2.4.egg?format=raw TracBuildBotView-0.21-py2.4.egg]
 and these are the installation instructions:
 
  * run easy_install on the egg:
