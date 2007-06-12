@@ -76,6 +76,26 @@ A redirect has 4 parts:
 
 It can also have zero or more Commands associated with it.  The two simple cases at the top are handled with no related commands, but commands are needed if a given script serves lots of options based on the command= string.  When adding a command, the rest and remove arguments are taken from the Suffixes table, which is presented as a pulldown box at the end of the Command row.  Click the green "+" to the right of the pulldown to add a suffix if the one you need isn't there.
 
+## Updating the Table
+
+The data for the redirects table is supplied in the fixture `redirects/fixtures/initial_data.xml`.  It is in the format outputted by `manage.py dumpdata`, except that the xml is pretty-printed to make it easier to store/diff in SVN.
+
+There is a script, `bin/redirect-dump`, which will output the contents of the redirect app's tables in the desired format.  Run it in the same directory as `manage.py`:
+
+```
+bin/redirect-dump > redirects/fixtures/initial_data.xml
+```
+
+In order to avoid conflicts, the best way to edit this data is:
+
+ 1. `svn update` (to make sure that you have the current fixture)
+ 2. `python manage.py syncdb` (to make sure that the fixture data is installed)
+ 3. Edit the redirects table in the admin interface
+ 4. `bin/redirect-dump > redirects/fixtures/initial_data.xml`
+ 5. `svn commit`
+
+If you get conflicts, please **don't** try to resolve them.  Simply `svn revert initial_data.xml` and start these steps over.  If you do the update, syncdb, edit, dump, commit quickly, that should minimize the likelyhood of conflicts.
+
 
 # Old Content To Be Ignored
 
