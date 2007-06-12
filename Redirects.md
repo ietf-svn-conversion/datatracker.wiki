@@ -1,5 +1,86 @@
 # Redirects
 
+## How They Work
+
+A redirect is processed as follows:
+
+ 1. The CGI script is looked up in the Redirects table.  This gets a start of a URL, and a default '`rest`' and '`remove`' string.
+ 2. If there are related rows in the Commands table, and the URL has a command= argument, the Command row's URL is appended and the '`rest`' and '`remove`' strings are used from the related Suffixes row instead.
+ 3. The '`rest`' string is formatted with the GET arguments.  If this succeeds, it is appended to the URL.
+ 4. The '`remove`' string is removed from the end of the URL, if it's present.
+ 5. The result is returned as a redirect.
+
+### A simple example
+
+Incoming URL: `/public/liaisons.cgi`
+
+Redirects table content:
+ * CGI: `public/liaisons.cgi`
+ * URL: `liaisons`
+ * Rest: *empty*
+ * Remove: *empty*
+
+This results in a simple redirect to `/liaisons/`.  Why bother with this complicated syntax, then?
+
+### A more complex example
+
+Incoming URL: `/public/liaison_detal.cgi?detail_id=27`
+
+Redirects table content:
+ * CGI: `public/liaison_detail.cgi`
+ * URL: `liaisons`
+ * Rest: `%(detail_id)s`
+ * Remove: *empty*
+
+This results in a redirect to `/liaisons/27/`.  A request for `/public/liaison_detail.cgi` with no *detail_id* would redirect to `/liaisons/`.
+
+### A complete example
+
+There's an even more complex example, when a given script serves several different purposes.  This is embodied by the idindex example:
+
+Redirects table content:
+ * CGI: `public/idindex.cgi`
+ * URL: `idindex`
+ * Rest: `%(id)s/%(command)s`
+ * Remove: `id_detail`
+
+Commands table content:
+|Command: `show_ind_id`|URL: `inddocs`|Suffix: `%(fl)s`|
+| --- | --- | --- |
+|Command: `show_wg`|URL: `wglist`|Suffix: `%(fl)s`|
+|Command: `show_list`|URL: `showdocs`|Suffix: `%(cat)s/%(sort)s`|
+
+Some sample URLs and their rewritten results:
+|`/public/idindex.cgi`|`/idindex/`|(using redirects row)|
+| --- | --- | --- |
+|`/public/idindex.cgi?command=id_detail?id=2468`|`/idindex/2468/`|((using redirects row))|
+|`/public/idindex.cgi?command=view_related_docs?id=2468`|`/idindex/2468/view_related_docs`|(using redirects row)|
+|`/public/idindex.cgi?command=show_ind_id?fl=f`|`/idindex/inddocs/f/`|(using command row)|
+|`/public/idindex.cgi?command=show_list?sort=date&cat=dead`|`/idindex/showdocs/dead/date/`|(using command row)|
+
+Yet to be implemented:
+|`/public/idindex.cgi?command=search&filename=fenner`|`/idindex/?filename=fenner`|
+| --- | --- |
+
+
+## Table Structure
+
+The Redirects application has 3 tables: Redirects, Commands and Suffixes.  They are all edited via the redirects table in the admin interface: /admin/redirects/redirect/ .
+
+A redirect has 4 parts:
+
+ * CGI: This is the cgi script being replaced, including path (but not leading /), e.g., `public/idindex.cgi`
+ * URL: The django URL to the tool that replaces it, excluding leading slash (current entries have it, so need to fix this inconsistency), e.g., `/idindex`
+ * Rest: A sprintf-like format string to format the query arguments.
+ * Remove: A string to remove from the end of the string if it is present after "rest" has been added, e.g., `main_menu`
+
+It can also have zero or more Commands associated with it.  The two simple cases at the top are handled with no related commands, but commands are needed if a given script serves lots of options based on the command= string.  When adding a command, the rest and remove arguments are taken from the Suffixes table, which is presented as a pulldown box at the end of the Command row.  Click the green "+" to the right of the pulldown to add a suffix if the one you need isn't there.
+
+
+# Old Content To Be Ignored
+
+# Redirects
+
 This will probably be its own django application, with a database table to track redirects.
 
 table contents:
