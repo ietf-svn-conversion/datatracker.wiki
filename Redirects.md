@@ -100,8 +100,9 @@ In order to avoid conflicts, the best way to edit this data is:
 
 If you get conflicts, please **don't** try to resolve them.  Simply `svn revert initial_data.xml` and start these steps over.  If you do the update, syncdb, edit, dump, commit quickly, that should minimize the likelyhood of conflicts.
 
+--------
 
-# Old Content To Be Ignored
+## *Old Wiki Page Content To Be Ignored:*
 
 # Redirects
 
