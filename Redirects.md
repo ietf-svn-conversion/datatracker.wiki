@@ -1,5 +1,5 @@
 # Redirects
-
+[[PageOutline]]                   
 ## How They Work
 
 A redirect is processed as follows:
@@ -57,11 +57,15 @@ Some sample URLs and their rewritten results:
 |`/public/idindex.cgi?command=view_related_docs?id=2468`|`/idindex/2468/view_related_docs`|(using redirects row)|
 |`/public/idindex.cgi?command=show_ind_id?fl=f`|`/idindex/inddocs/f/`|(using command row)|
 |`/public/idindex.cgi?command=show_list?sort=date&cat=dead`|`/idindex/showdocs/dead/date/`|(using command row)|
-
-Yet to be implemented:
 |`/public/idindex.cgi?command=search&filename=fenner`|`/idindex/?filename=fenner`|
-| --- | --- |
 
+### A Very Special Construct
+
+When the command begins with a caret (!^), its format becomes !^`flag_variable`[*!^`command`*].  With this syntax, the flag variable is checked for in the query arguments; if it is present and its value is 1, then the command is checked (if present).  If the command is absent, or if it is present and matches, then this command row is selected.
+
+This is used for some very special cases.  The main one is rfc_flag in I-D tracker.
+
+The table indexes are structured such that this comparison can occur quickly.
 
 ## Table Structure
 
