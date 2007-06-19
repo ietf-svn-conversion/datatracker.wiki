@@ -1,4 +1,4 @@
-[[PageOutline(3)]]
+[[PageOutline(2-3)]]
 
 # Replacing IETF web pages with django
 
