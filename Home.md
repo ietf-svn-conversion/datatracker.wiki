@@ -31,7 +31,9 @@ Python infrastructure:
 
 ### Testing
 
-See the [Testing](https://github.com/ietf-svn-conversion/datatracker/wiki/Testing#) page.
+Various testing support mechanisms are available, such as support for
+Python unit-tests, automatic [UrlTest](https://github.com/ietf-svn-conversion/datatracker/wiki/UrlTest) support, [BuildBot](https://github.com/ietf-svn-conversion/datatracker/wiki/BuildBot) support, and
+more.  See the [Testing](https://github.com/ietf-svn-conversion/datatracker/wiki/Testing#) page.
 
 ### Live Development Sites
 
