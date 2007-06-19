@@ -22,16 +22,17 @@ Replace all no-authentication-required tools.  This is the set of tools in the P
    | [MailingListManagement](https://github.com/ietf-svn-conversion/datatracker/wiki/MailingListManagement)    | [milestone:MailingListManagement] |
    | [Redirects](https://github.com/ietf-svn-conversion/datatracker/wiki/Redirects#)         | [Redirects](https://github.com/ietf-svn-conversion/datatracker/wiki/Redirects#)                  |
 
-django infrastructure:
+Django infrastructure:
  * [Filters](https://github.com/ietf-svn-conversion/datatracker/wiki/Filters#)
  * [Model](https://github.com/ietf-svn-conversion/datatracker/wiki/Model#)
 
-python infrastructure:
+Python infrastructure:
  * [Logging](https://github.com/ietf-svn-conversion/datatracker/wiki/Logging#)
 
-testing infrastructure:
+[Testing](https://github.com/ietf-svn-conversion/datatracker/wiki/Testing#) infrastructure:
  * [BuildBot](https://github.com/ietf-svn-conversion/datatracker/wiki/BuildBot)
  * [UrlTest](https://github.com/ietf-svn-conversion/datatracker/wiki/UrlTest)
+ * CommandLineTesting
 
 ### Live Development Sites
 
