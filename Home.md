@@ -29,10 +29,9 @@ Django infrastructure:
 Python infrastructure:
  * [Logging](https://github.com/ietf-svn-conversion/datatracker/wiki/Logging#)
 
-[Testing](https://github.com/ietf-svn-conversion/datatracker/wiki/Testing#) infrastructure:
- * [BuildBot](https://github.com/ietf-svn-conversion/datatracker/wiki/BuildBot)
- * [UrlTest](https://github.com/ietf-svn-conversion/datatracker/wiki/UrlTest)
- * CommandLineTesting
+### Testing
+
+See the [Testing](https://github.com/ietf-svn-conversion/datatracker/wiki/Testing#) page.
 
 ### Live Development Sites
 
