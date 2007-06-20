@@ -49,7 +49,9 @@ NeuStar Server: [natasha](http://ietfdev.neustarlab.biz/)
 
 ### Sending Email
 
- * need a way to send email to test-place when it's in testing/development and real-place when it's real
+ * The tool will send email to test-place when it's in testing/development and real-place when it's real
+
+See [Email](https://github.com/ietf-svn-conversion/datatracker/wiki/Email#).
 
 Public tools that send email:
 
