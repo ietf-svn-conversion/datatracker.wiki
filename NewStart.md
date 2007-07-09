@@ -19,11 +19,11 @@ discussions.
 
 Another pass to update the look-and-feel across the board can be done later.
 
-## Phase 1
+## Phase 1: Replace public pages
 
 Replace all no-authentication-required tools.
 
-## Phase 2
+## Phase 2: Replace restricted pages
 
 Replace authentication-required tools.
 
