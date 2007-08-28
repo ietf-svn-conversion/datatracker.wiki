@@ -10,6 +10,21 @@
 
 ## Details
 
+### Prerequisites
+
+ * A working knowledge of python and/or web design
+
+ * Learn the basic concepts of Django 0.96, e.g., work through [the excellent tutorial](http://www.djangoproject.com/documentation/0.96/tutorial01/)
+
+ * Bring a laptop with django and subversion installed, and be ready to check out a branch of the IETF web site.
+
+### What we're going to do
+
+ * Brainstorm about what projects to work on (most of this should happen before the event)
+
+ * Learn about the existing infrastructure (models, email sending, etc.) and the django way of writing code, with models, view and templates.  This will be a half hour presentation in the morning.
+
+ * Split into small groups and work on projects.  Henrik and Bill will be floating for assistance.
 # Attachments
 
 - [Sprint_Corporate_Assignment_11-29-07.pdf](https://raw.githubusercontent.com/ietf-tools/svntrac-converted-attachments/main/datatracker/attachments/wiki/665/665573b2612845a446f94a721ca15b73b07d1ddd/dc7a28bd672aee856af6005f979079329bd854f4.pdf)
