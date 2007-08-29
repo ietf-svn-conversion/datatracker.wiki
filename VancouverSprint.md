@@ -16,7 +16,7 @@
 
  * Learn the basic concepts of Django 0.96, e.g., work through [the excellent tutorial](http://www.djangoproject.com/documentation/0.96/tutorial01/)
 
- * Bring a laptop with django and subversion installed, and be ready to check out a branch of the IETF web site.
+ * Bring a laptop with django, subversion and mysql installed, and be ready to check out a branch of the IETF web site from the tools svn server.
 
 ### What we're going to do
 
