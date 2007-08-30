@@ -4,7 +4,7 @@
 
 **Where**: IETF Hotel in Vancouver
 
-**What**: A bunch of hackers get together to work on code for the IETF web site.  Some may be porting of existing functionality to the new framework; some may be exciting new functionality that you've always wished for!  See [VancouverSprintBrainstorm](https://github.com/ietf-svn-conversion/datatracker/wiki/VancouverSprintBrainstorm) for a list of possibilities.
+**What**: A bunch of hackers get together to work on code for the IETF web site.  Some may be porting of existing functionality to the new framework; some may be exciting new functionality that you've always wished for!  See [VancouverSprintBrainstorm](https://github.com/ietf-svn-conversion/datatracker/wiki/VancouverSprintBrainstorm) for a list of possibilities.  All code will become part of the open source IETF tools.
 
 **Who**: You, maybe?  See [VancouverSprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/VancouverSprintSignUp).
 
