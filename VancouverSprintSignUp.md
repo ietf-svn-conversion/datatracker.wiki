@@ -1,6 +1,6 @@
 # Vancouver Sprint Signup
 
-Please add yourself to this list if you will be coming to the Vancouver Code Sprint.
+Please add yourself to this list if you will be coming to the [Vancouver Code Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/VancouverSprint#).
 
 |**Name**|**Email Address**|**Bringing laptop?**|**Familiar with python?**|**Familiar with django?**|
 | --- | --- | --- | --- | --- |
