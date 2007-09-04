@@ -21,10 +21,22 @@ Another pass to update the look-and-feel across the board can be done later.
 
 ## Phase 1: Replace public pages
 
-Replace all no-authentication-required tools.
+Replace all no-authentication-required tools.  This was completed in mid-2007 and announced at the Chicago IETF meeting plenary.
 
 ## Phase 2: Replace restricted pages
 
 Replace authentication-required tools.
 
-This means building an authentication system, hooking into django's authentication framework either with the existing apache authentication or with other.  Note that datatracker.ietf.org uses basic authentication, but django doesn't support old-style DES passwords.  (Perhaps we can supply our own auth class with its own check_password function - this is to look into)
+We already have the infrastructure to allow semi-seamless login transition from the Apache access control to django users:
+
+ * A custom authentication class allows authentication via DES password hash and using the email address as username
+    * DES hashes are upgraded to SHA1 at first login
+ * A script to import htpasswd file, creating users as needed
+ * An account-creation / password-recovery system is in progress.
+
+Authorization tools:
+
+ * django permissions
+ * django groups
+ * role-based permissions (e.g., "IETF Chair has these permissions", "foowg WG Chair has these permissions")
+   * These require extensions to django's permission model
