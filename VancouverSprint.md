@@ -20,7 +20,9 @@
 
 ### What we're going to do
 
- * Brainstorm about what projects to work on (most of this should happen before the event)
+ * Brainstorm about what projects to work on (most of this should happen before the event).
+   The brainstorming discussions should take place on the [mailto:tools-discuss@ietf.org]
+   mailing list -- feel free to open discussion items at any time between now and Vancouver.
 
  * Learn about the existing infrastructure (models, email sending, etc.) and the django way of writing code, with models, view and templates.  This will be a half hour presentation in the morning.
 
