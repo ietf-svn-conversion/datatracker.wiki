@@ -16,13 +16,14 @@
 
  * Learn the basic concepts of Django 0.96, e.g., work through [the excellent tutorial](http://www.djangoproject.com/documentation/0.96/tutorial01/)
 
- * Bring a laptop with django, subversion and mysql installed, and be ready to check out a branch of the IETF web site from the tools svn server.
+ * Bring a laptop with python (2.4 or 2.5), django 0.96, subversion and mysql (4.x is ok, 5.x is better) installed, and be ready to check out a branch of the IETF web site from the tools svn server.
 
 ### What we're going to do
 
  * Brainstorm about what projects to work on (most of this should happen before the event).
    The brainstorming discussions should take place on the [mailto:tools-discuss@ietf.org]
    mailing list -- feel free to open discussion items at any time between now and Vancouver.
+   The [VancouverSprintBrainstorm](https://github.com/ietf-svn-conversion/datatracker/wiki/VancouverSprintBrainstorm) wiki page is also available for editing.
 
  * Learn about the existing infrastructure (models, email sending, etc.) and the django way of writing code, with models, view and templates.  This will be a half hour presentation in the morning.
 
