@@ -8,6 +8,6 @@ We're using django's authentication system, with a custom backend that allows us
 
 # Authorization
 
-django permissions allow some authorization info, but we need more flexible things like "wg chair or wg secretary can ___".  One thought is to have a generic relation to these common tables (e.g., a permission assigned to "wg chair" by content type is one of the current user's permissions if the current user is the wg chair of the appropriate wg - thus permissions are a little bit more dynamic than the current django infrastructure envisions.)
+django permissions allow some authorization info, but we need more flexible things like "wg chair or wg secretary can _".  One thought is to have a generic relation to these common tables (e.g., a permission assigned to "wg chair" by content type is one of the current user's permissions if the current user is the wg chair of the appropriate wg - thus permissions are a little bit more dynamic than the current django infrastructure envisions.)
 
-We should also be able to assign permissions to roles, e.g., "IETF chair can ___", "NOMCOM chair can ___", "IAD can ___".  What about "the wg's AD can ___"?
+We should also be able to assign permissions to roles, e.g., "IETF chair can _", "NOMCOM chair can _", "IAD can _".  What about "the wg's AD can _"?
