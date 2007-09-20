@@ -28,6 +28,10 @@
  * Learn about the existing infrastructure (models, email sending, etc.) and the django way of writing code, with models, view and templates.  This will be a half hour presentation in the morning.
 
  * Split into small groups and work on projects.  Henrik and Bill will be floating for assistance.
+
+### Licensing
+
+The copyright to the current set of tools is owned by the IETF Trust, and they are licensed under the Non-Profit OSL 3.0.  Code produced by participants in this sprint is expected to be licensed in a compatible fashion.  The easiest option is to assign the copyright to the IETF Trust, so that it can license under the same license.  More information about compatible licensing will be forthcoming.
 # Attachments
 
 - [Sprint_Corporate_Assignment_11-29-07.pdf](https://raw.githubusercontent.com/ietf-tools/svntrac-converted-attachments/main/datatracker/attachments/wiki/665/665573b2612845a446f94a721ca15b73b07d1ddd/dc7a28bd672aee856af6005f979079329bd854f4.pdf)
