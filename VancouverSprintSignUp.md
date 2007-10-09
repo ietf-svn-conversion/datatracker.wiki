@@ -8,3 +8,4 @@ Please add yourself to this list if you will be coming to the [Vancouver Code Sp
 |Henrik Levkowetz|[mailto:henrik@levkowetz.com]|Yes|Yes|Yes|
 |Cullen Jennings|[mailto:fluffy@cisco.com]|Yes|Little|No|
 |Jari Arkko|[mailto:jari.arkko@piuha.net]|Am I traveling with my right arm?|No|No|
+|Vidyut Luther|[mailto:vidyut.luther@neustar.biz]|Yes|Little|Little|
