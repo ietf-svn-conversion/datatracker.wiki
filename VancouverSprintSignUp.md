@@ -12,3 +12,4 @@ Please add yourself to this list if you will be coming to the [Vancouver Code Sp
 |Jari Arkko|[mailto:jari.arkko@piuha.net]|Am I traveling with my right arm?|No|No|
 |Vidyut Luther|[mailto:vidyut.luther@neustar.biz]|Yes|Medium|Medium|
 |Michael Lee|[mailto:michael.lee@neustar.biz]|Yes|Yes|Yes|
+|Pasi Eronen|at nokia dot com|Yes|Yes|No|
