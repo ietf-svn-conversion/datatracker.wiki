@@ -13,3 +13,4 @@ Please add yourself to this list if you will be coming to the [Vancouver Code Sp
 |Vidyut Luther|[mailto:vidyut.luther@neustar.biz]|Yes|Medium|Medium|
 |Michael Lee|[mailto:michael.lee@neustar.biz]|Yes|Yes|Yes|
 |Pasi Eronen|at nokia dot com|Yes|Yes|No|
+|Lars Eggert|lars.eggert@nokia.com|Yes|Little|No|
