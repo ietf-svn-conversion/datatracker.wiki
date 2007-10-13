@@ -12,7 +12,7 @@ The public-facing tools were all converted to django, but the password-protected
 
  * WG Schedule Requester
 
- * WG Proceeding Manager
+ * WG Proceedings Manager
 
  * Non-WG Mailing List Approval
 
@@ -32,3 +32,18 @@ django makes atom feeds easy - so what feeds should we create?
 
 This is open for brainstorming.
 
+  * Addition to the WG status page that indicates whether an IPR disclosure has been filed on a draft -- Lars
+
+  * Addition to the WG status page that ties a draft to its milestones and flags missed ones -- Lars
+
+  * Addition to the WG status page that logs recent activity, or activity over time -- Lars
+
+  * Addition to the WG status page that lets users expand and collapse the various document categories (active/expired/iesg/published/dead/etc.) -- Lars
+
+   * Addition to the draft history page that follows the "replaced by" information such that versions of a draft that have had different names can be accessed and diff'ed -- Lars
+
+   * HTMLify the output of idnits (just run through rfcmarkup may?) -- Lars
+
+   * include SVG version of Bill's draft dependency graphs in the draft history page (and think about if there is a more intuitively understandable presentation) -- Lars
+
+  * draft history pages for non-WG drafts -- Lars
