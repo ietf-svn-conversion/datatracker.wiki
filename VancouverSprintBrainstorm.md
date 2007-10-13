@@ -47,3 +47,9 @@ This is open for brainstorming.
    * include SVG version of Bill's draft dependency graphs in the draft history page (and think about if there is a more intuitively understandable presentation) -- Lars
 
   * draft history pages for non-WG drafts -- Lars
+
+  * Addition to the WG status page that shows the RFC Editor state for a draft instead of the generic "RFC Ed Queue" -- Lars
+
+  * Addition to the WG status page that shows the area the WG belongs to -- Lars
+
+
