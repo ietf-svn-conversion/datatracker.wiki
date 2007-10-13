@@ -42,7 +42,7 @@ This is open for brainstorming.
 
    * Addition to the draft history page that follows the "replaced by" information such that versions of a draft that have had different names can be accessed and diff'ed -- Lars
 
-   * HTMLify the output of idnits (just run through rfcmarkup may?) -- Lars
+   * HTMLify the output of idnits (just run through rfcmarkup?) -- Lars
 
    * include SVG version of Bill's draft dependency graphs in the draft history page (and think about if there is a more intuitively understandable presentation) -- Lars
 
