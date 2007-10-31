@@ -14,3 +14,4 @@ Please add yourself to this list if you will be coming to the [Vancouver Code Sp
 |Michael Lee|[mailto:michael.lee@neustar.biz]|Yes|Yes|Yes|
 |Pasi Eronen|at nokia dot com|Yes|Yes|No|
 |Lars Eggert|[mailto:lars.eggert@nokia.com]|Yes|Little|No|
+|Robert Sparks|[mailto:RjS@nostrum.com]|Yes|Yes|No (will have basic familiarity before mtg)|
