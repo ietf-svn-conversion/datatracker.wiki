@@ -28,6 +28,20 @@ This is open for brainstorming.
 
 django makes atom feeds easy - so what feeds should we create?
 
+### Draft close to expiration notification
+
+From Paul Hoffman:
+
+  ''Hi again. You already have all the data for this one. It would be 
+  grand if a tool told me a week before my draft was going to expire 
+  that, well, it was going to expire. You could probably just pore 
+  through the drafts database each night looking for "expiration_date 
+  == today + 7" and send mail to all the authors. The message should 
+  say something like "we know you might want to let this draft expire, 
+  and we're not encouraging you to renew it unless you want, but in 
+  case you wanted to keep it alive, here's a chance before it expires".''
+
+
 ## Updates to existing tools
 
 This is open for brainstorming.
