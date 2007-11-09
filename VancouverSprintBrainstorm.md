@@ -10,7 +10,7 @@ The public-facing tools were all converted to django, but the password-protected
 
  * Liaison Manager
 
- * WG Schedule Requester
+ * WG Schedule Requester (Neustar is delivering this 11/28/2007)
 
  * WG Proceedings Manager
 
@@ -23,6 +23,20 @@ The public-facing tools were all converted to django, but the password-protected
 ## New Tools
 
 This is open for brainstorming.
+
+ * Email Address Changing Tool
+
+ * BOF Session Requiest Tool
+
+ * I-D Management Tool (request to publish as RFC, withdraw, replace, resurrect)
+
+ * WG Charter Management (phase 1 and phase 2)
+
+## Revisions of Existing Tools
+
+This is open for brainstorming.
+
+ * Liaison Management Tool Update
 
 ### New Atom Feeds
 
