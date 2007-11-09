@@ -32,12 +32,6 @@ This is open for brainstorming.
 
  * WG Charter Management (phase 1 and phase 2)
 
-## Revisions of Existing Tools
-
-This is open for brainstorming.
-
- * Liaison Management Tool Update
-
 ### New Atom Feeds
 
 django makes atom feeds easy - so what feeds should we create?
@@ -59,6 +53,8 @@ From Paul Hoffman:
 ## Updates to existing tools
 
 This is open for brainstorming.
+
+ * Liaison Management Tool Update
 
   * Addition to the WG status page that indicates whether an IPR disclosure has been filed on a draft -- Lars
 
