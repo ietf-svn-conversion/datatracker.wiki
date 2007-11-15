@@ -15,3 +15,4 @@ Please add yourself to this list if you will be coming to the [Vancouver Code Sp
 |Robert Sparks|[mailto:RjS@nostrum.com]|Yes|Yes|No (will have basic familiarity before mtg)|
 |Aki Niemi|[mailto:aki.niemi@nokia.com]|Yes|Yes|Not yet|
 |Rémi Denis-Courmont|[mailto:remi.denis-courmont@nokia.com]|Sure|Little|No|
+|Eric Rescorla|[mailto:ekr@networkresonance.com]|Yes|Little|No|
