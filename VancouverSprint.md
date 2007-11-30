@@ -1,8 +1,8 @@
 # Vancouver IETF Code Sprint
 
-**When**: December 1, 2007
+**When**: December 1, 2007 - Saturday 0930-1930 (or later)
 
-**Where**: IETF Hotel in Vancouver
+**Where**: IETF Hotel in Vancouver - Marine room at the Westin Hotel
 
 **What**: A bunch of hackers get together to work on code for the IETF web site.  Some may be porting of existing functionality to the new framework; some may be exciting new functionality that you've always wished for!  See [VancouverSprintBrainstorm](https://github.com/ietf-svn-conversion/datatracker/wiki/VancouverSprintBrainstorm) for a list of possibilities.  All code will become part of the open source IETF tools (see [#Licensing licensing], below).
 
