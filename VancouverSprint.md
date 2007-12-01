@@ -33,6 +33,12 @@
 
 The copyright to the current set of tools is owned by the IETF Trust, and they are licensed under the Non-Profit OSL 3.0, an OSI-approved Open Source License. Code produced by participants in this sprint is expected to be licensed in a compatible fashion.  This can be done by assign the copyright to the IETF Trust using one of the assignments in the attachments section below.
 
+### SVN Repository Checkout
+
+During the sprint, work on the datatracker Django framework will be done on the
+sprint-2007-vancouver SVN branch.  Checkout instructions are available on the
+[VancouverSprintSvnCheckout](https://github.com/ietf-svn-conversion/datatracker/wiki/VancouverSprintSvnCheckout) page.
+
 ### Proposed and rejected licensing documents
 
 The attachments below was a first cut at what people should sign for this sprint.  They are wildly too complicated, and involves granting licenses to run code, which we don't want to get into as it might also mean granting patent rights to the Trust, which we definitely don't want to get into.
