@@ -32,6 +32,10 @@
 ### Licensing
 
 The copyright to the current set of tools is owned by the IETF Trust, and they are licensed under the Non-Profit OSL 3.0, an OSI-approved Open Source License. Code produced by participants in this sprint is expected to be licensed in a compatible fashion.  This can be done by assign the copyright to the IETF Trust using one of the assignments in the attachments section below.
+
+### Proposed and rejected licensing documents
+
+The attachments below was a first cut at what people should sign for this sprint.  They are wildly too complicated, and involves granting licenses to run code, which we don't want to get into as it might also mean granting patent rights to the Trust, which we definitely don't want to get into.
 # Attachments
 
 - [Sprint_Corporate_Assignment_11-29-07.pdf](https://raw.githubusercontent.com/ietf-tools/svntrac-converted-attachments/main/datatracker/attachments/wiki/665/665573b2612845a446f94a721ca15b73b07d1ddd/dc7a28bd672aee856af6005f979079329bd854f4.pdf)
