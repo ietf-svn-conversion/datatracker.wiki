@@ -76,4 +76,7 @@ This is open for brainstorming.
 
   * Addition to the WG status page that shows the area the WG belongs to -- Lars
 
+  * Combining Bill's and Jari's IESG statistics on one set of common pages -- Jari
+
+  * Separating the reliable and unreliable data in Jari's IESG statistics (substates are not used by all ADs, for instance, while publication requests and approvals can be tracked fairly reliably) -- Jari
 
