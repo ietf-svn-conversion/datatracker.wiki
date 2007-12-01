@@ -12,7 +12,7 @@ Please add yourself to this list if you will be coming to the [Vancouver Code Sp
 |Jari Arkko|[mailto:jari.arkko@piuha.net]|Am I traveling with my right arm?|No|No|
 |Pasi Eronen|at nokia dot com|Yes|Yes|No|
 |Lars Eggert|[mailto:lars.eggert@nokia.com]|Yes|Little|No|
-|Robert Sparks|[mailto:RjS@nostrum.com]|Yes|Yes|No (will have basic familiarity before mtg)|
+|Robert Sparks|[mailto:RjS@nostrum.com]|Yes|Yes|Have completed the tutorial|
 |Aki Niemi|[mailto:aki.niemi@nokia.com]|Yes|Yes|Not yet|
 |Rémi Denis-Courmont|[mailto:remi.denis-courmont@nokia.com]|Sure|Little|No|
 |Eric Rescorla|[mailto:ekr@networkresonance.com]|Yes|Little|No|
