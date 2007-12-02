@@ -49,11 +49,11 @@ The attachments below was a first cut at what people should sign for this sprint
 The sprint produced the following results:
 
    * TBD ... (fill in here)
-   * A [[wiki page][http://merlot.tools.ietf.org/group/tools/trac/wiki/AtomFeeds](http://merlot.tools.ietf.org/group/tools/trac/wiki/AtomFeeds)] listing various RSS and ATOM feeds available from the IETF
-   * A [[wiki page][http://merlot.tools.ietf.org/group/tools/trac/wiki/DataSources](http://merlot.tools.ietf.org/group/tools/trac/wiki/DataSources)] listing various machine readable data sources for future tool developers
-   * Minor bug fixes and improvements in Jari Arkko's [[statistics tools] http://www.arkko.com/tools/stats.html]]
+   * A [wiki page](http://merlot.tools.ietf.org/group/tools/trac/wiki/AtomFeeds) listing various RSS and ATOM feeds available from the IETF
+   * A [wiki page](http://merlot.tools.ietf.org/group/tools/trac/wiki/DataSources) listing various machine readable data sources for future tool developers
+   * Minor bug fixes and improvements in Jari Arkko's [statistics tools](http://www.arkko.com/tools/stats.html)
 
-Pictures from the sprint are available [[here][http://www.arkko.com/temp/sprint](http://www.arkko.com/temp/sprint)]
+Pictures from the sprint are available [http://www.arkko.com/temp/sprint](http://www.arkko.com/temp/sprint)
 # Attachments
 
 - [Sprint_Corporate_Assignment_11-29-07.pdf](https://raw.githubusercontent.com/ietf-tools/svntrac-converted-attachments/main/datatracker/attachments/wiki/665/665573b2612845a446f94a721ca15b73b07d1ddd/dc7a28bd672aee856af6005f979079329bd854f4.pdf)
