@@ -49,6 +49,8 @@ The attachments below was a first cut at what people should sign for this sprint
 The sprint produced the following results:
 
    * TBD ... (fill in here)
+   * Added date range searches (both submitted and expire dates) to the id-search (RjS)
+   * Created a script that can mail authors and chairs of drafts that are soon to expire (RjS)
    * Beginning conversion of the web page templates to XHTML and CSS
    * A [wiki page](http://merlot.tools.ietf.org/group/tools/trac/wiki/AtomFeeds) listing various RSS and ATOM feeds available from the IETF (Pasi, Bill)
    * A [wiki page](http://merlot.tools.ietf.org/group/tools/trac/wiki/DataSources) listing various machine readable data sources for future tool developers (Jari, Pasi)
