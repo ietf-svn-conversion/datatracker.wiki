@@ -50,9 +50,13 @@ The sprint produced the following results:
 
    * TBD ... (fill in here)
    * Beginning conversion of the web page templates to XHTML and CSS
-   * A [wiki page](http://merlot.tools.ietf.org/group/tools/trac/wiki/AtomFeeds) listing various RSS and ATOM feeds available from the IETF
-   * A [wiki page](http://merlot.tools.ietf.org/group/tools/trac/wiki/DataSources) listing various machine readable data sources for future tool developers
-   * Minor bug fixes and improvements in Jari Arkko's [statistics tools](http://www.arkko.com/tools/stats.html)
+   * A [wiki page](http://merlot.tools.ietf.org/group/tools/trac/wiki/AtomFeeds) listing various RSS and ATOM feeds available from the IETF (Pasi, Bill)
+   * A [wiki page](http://merlot.tools.ietf.org/group/tools/trac/wiki/DataSources) listing various machine readable data sources for future tool developers (Jari, Pasi)
+   * Atom feed for meeting material uploads (Pasi) 
+   * Minor bug fixes and improvements in Jari Arkko's [statistics tools](http://www.arkko.com/tools/stats.html) (Jari)
+   * Minor bug fixes and improvements in Daily Dose (Pasi)
+   * Minor improvements to rfcdiff (Pasi, Henrik)
+   * Beginning autocompletion support for draft names (Pasi)
 
 Pictures from the sprint are available [http://www.arkko.com/temp/sprint](http://www.arkko.com/temp/sprint)
 # Attachments
