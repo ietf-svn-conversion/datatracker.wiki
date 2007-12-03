@@ -49,6 +49,7 @@ The attachments below was a first cut at what people should sign for this sprint
 The sprint produced the following results:
 
    * TBD ... (fill in here)
+   * Beginning conversion of the web page templates to XHTML and CSS
    * A [wiki page](http://merlot.tools.ietf.org/group/tools/trac/wiki/AtomFeeds) listing various RSS and ATOM feeds available from the IETF
    * A [wiki page](http://merlot.tools.ietf.org/group/tools/trac/wiki/DataSources) listing various machine readable data sources for future tool developers
    * Minor bug fixes and improvements in Jari Arkko's [statistics tools](http://www.arkko.com/tools/stats.html)
