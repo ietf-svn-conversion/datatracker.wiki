@@ -59,7 +59,8 @@ The sprint produced the following results:
    * TBD ... (fill in here)
    * Added date range searches (both submitted and expire dates) to the id-search (RjS)
    * Created a script that can mail authors and chairs of drafts that are soon to expire (RjS)
-   * Beginning conversion of the web page templates to XHTML and CSS
+   * Beginning conversion of the web page templates to XHTML and CSS (Lars, Henrik)
+   * Added a lefthand navigation bar, similar to the tools team design from 2006: http://tools.ietf.org/demo/www.ietf.org/ (Henrik, Lars)
    * A [wiki page](http://merlot.tools.ietf.org/group/tools/trac/wiki/AtomFeeds) listing various RSS and ATOM feeds available from the IETF (Pasi, Bill)
    * A [wiki page](http://merlot.tools.ietf.org/group/tools/trac/wiki/DataSources) listing various machine readable data sources for future tool developers (Jari, Pasi)
    * Atom feed for meeting material uploads (Pasi) 
@@ -67,6 +68,7 @@ The sprint produced the following results:
    * Minor bug fixes and improvements in Daily Dose (Pasi)
    * Minor improvements to rfcdiff (Pasi, Henrik)
    * Beginning autocompletion support for draft names (Pasi)
+   * Added direct access to agenda and meeting materials pages through 'datatracker.ietf.org/meeting/agenda' and 'datatracker.ietf.org/meeting/materials' URLs, for easier access and linking (Henrik)
 
 Pictures from the sprint are available [http://www.arkko.com/temp/sprint](http://www.arkko.com/temp/sprint)
 # Attachments
