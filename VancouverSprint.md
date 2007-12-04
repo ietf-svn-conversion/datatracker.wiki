@@ -8,6 +8,14 @@
 
 **Who**: You, maybe?  See [VancouverSprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/VancouverSprintSignUp).
 
+## Projects started
+
+### Tool to manage updates to WG Charters
+
+Status: Started, more work needed 
+
+Notes: Cullen Jennings and Eric Rescorla worked on this. 
+
 ## Details
 
 ### Prerequisites
