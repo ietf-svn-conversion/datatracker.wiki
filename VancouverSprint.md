@@ -70,7 +70,7 @@ The sprint produced the following results:
    * Beginning autocompletion support for draft names (Pasi)
    * Added direct access to agenda and meeting materials pages through 'datatracker.ietf.org/meeting/agenda' and 'datatracker.ietf.org/meeting/materials' URLs, for easier access and linking (Henrik)
 
-Pictures from the sprint are available [http://www.arkko.com/temp/sprint](http://www.arkko.com/temp/sprint)
+Pictures from the sprint are available [http://www.arkko.com/temp/sprint](http://www.arkko.com/temp/sprint) and [http://picasaweb.google.com/EronenP/IETF70CodeSprint?authkey=aQkEcprOeVo](http://picasaweb.google.com/EronenP/IETF70CodeSprint?authkey=aQkEcprOeVo)
 # Attachments
 
 - [Sprint_Corporate_Assignment_11-29-07.pdf](https://raw.githubusercontent.com/ietf-tools/svntrac-converted-attachments/main/datatracker/attachments/wiki/665/665573b2612845a446f94a721ca15b73b07d1ddd/dc7a28bd672aee856af6005f979079329bd854f4.pdf)
