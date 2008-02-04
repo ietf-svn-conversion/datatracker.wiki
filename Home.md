@@ -10,8 +10,9 @@ to separate the html presentation details from the content generation.
 The [django](http://djangoproject.org) framework has been chosen as a good base
 for the project.
 
-''Upcoming event (Vancouver, Dec. 1, 2007): If you want to contribute with new functionality for the
-IETF Data Tracker, check out the [VancouverSprint](https://github.com/ietf-svn-conversion/datatracker/wiki/VancouverSprint)''.
+The code is available through an SVN repository which you can browse using the
+'Browse Source' menu entry above.  Code checkout instructions are available
+on the CodeCheckout page.
 
 ## Avoiding Second System Syndrome
 
