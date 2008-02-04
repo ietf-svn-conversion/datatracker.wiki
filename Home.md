@@ -12,7 +12,7 @@ for the project.
 
 The code is available through an SVN repository which you can browse using the
 'Browse Source' menu entry above.  Code checkout instructions are available
-on the CodeCheckout page.
+on the [CodeRepository](https://github.com/ietf-svn-conversion/datatracker/wiki/CodeRepository) page.
 
 ## Avoiding Second System Syndrome
 
