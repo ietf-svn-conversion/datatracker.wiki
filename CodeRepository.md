@@ -1,4 +1,4 @@
-## Code Repository
+# Code Repository
 
 The code repository (which you can browse using the 'Browse Source' menu entry
 above) is available through SVN.  Anybody can check out the code, but only
