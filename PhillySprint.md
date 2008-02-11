@@ -1,5 +1,8 @@
 # Philadelphia IETF Code Sprint
 
+We'll have a code sprint in Philadelphia, in connexsion with IETF 71, too.
+Here's Russ' announcement:
+
 ```
 Subject: Philadelphia IETF Code Sprint
 Date: Fri, 11 Jan 2008 10:23:51 -0500
@@ -30,3 +33,13 @@ with brainstorming about which things to work on during this event.
 Please support the tools development effort,
    Russ
 ```
+
+You can sign up on the [PhillySprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/PhillySprintSignUp) page.
+
+## Sprint Project Proposals
+
+ * Refined IETF Search:  Replace the search done from the search form at the top of
+   http://www.ietf.org with a more refined version: [RefinedIetfSearch](https://github.com/ietf-svn-conversion/datatracker/wiki/RefinedIetfSearch)
+
+
+
