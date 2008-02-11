@@ -8,6 +8,8 @@
 
 **Who**: You, maybe?  See [VancouverSprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/VancouverSprintSignUp).
 
+See also [PhillySprint](https://github.com/ietf-svn-conversion/datatracker/wiki/PhillySprint), the event we will organize for the Philadelphia IETF.
+
 ## Projects started
 
 ### Tool to manage updates to WG Charters
