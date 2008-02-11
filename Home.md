@@ -15,8 +15,8 @@ The code is available through an SVN repository which you can browse using the
 on the [CodeRepository](https://github.com/ietf-svn-conversion/datatracker/wiki/CodeRepository) page.
 
 The conversion of the public part of the datatracker is complete; the first release,
-of version 2.00, was made on 28 June 2007, with follow-up releases fixing minor
-stuff -- bugs, tweaks and minor functionality -- terminating with the 2.04 release
+of [log:tags/2.00 version 2.00], was made on 28 June 2007, with [../roadmap?show=all follow-up releases] fixing minor
+stuff -- bugs, tweaks and minor functionality -- terminating with the [milestone:2.04 2.04 release]
 on 16 July 2007.
 
 This still leaves conversion of the IESG support functionality, and conversion of
