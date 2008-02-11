@@ -1,0 +1,9 @@
+# Philadelphia Sprint Signup
+
+Please add yourself to this list if you will be coming to the [Philadelphia Code Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/PhillySprint#). 
+
+(You need to sign in first in order to edit this page, in case you don't see any *Edit* button below.)
+
+|**Name**|**Email Address**|**Bringing laptop?**|**Familiar with python?**|**Familiar with django?**|
+| --- | --- | --- | --- | --- |
+|Henrik Levkowetz|[mailto:henrik@levkowetz.com]|Yes|Yes|Yes|
