@@ -1,6 +1,6 @@
 [[PageOutline(2-3)]]
 
-# The Datatracker Script Conversion Project
+# The Datatracker Conversion Project
 
 These are the project pages for the project to convert the original Perl-based
 datatracker.ietf.org web-site to a design which uses a database abstraction layer
@@ -13,6 +13,32 @@ for the project.
 The code is available through an SVN repository which you can browse using the
 'Browse Source' menu entry above.  Code checkout instructions are available
 on the [CodeRepository](https://github.com/ietf-svn-conversion/datatracker/wiki/CodeRepository) page.
+
+The conversion of the public part of the datatracker is complete; the first release,
+of version 2.00, was made on 28 June 2007, with follow-up releases fixing minor
+stuff -- bugs, tweaks and minor functionality -- terminating with the 2.04 release
+on 16 July 2007.
+
+This still leaves conversion of the IESG support functionality, and conversion of
+other cgi scripts which aren't properly part of the datatracker, but still
+interfaces intimately with it, and would benefit from a re-write, like the draft
+submission tool.  Work is under way on these.
+
+Finally, there's all the desired enhancements to the system.  With the code openly
+available in an SVN repository, everybody in the community can contribute.  We
+plan on holding Code Sprints regularly, to make this even easier for people to
+participate in.
+
+ * The [VancouverSprint](https://github.com/ietf-svn-conversion/datatracker/wiki/VancouverSprint) was held on the Saturday before
+   [IETF 70](http://www.ietf.org/PASTMEETINGS/70b-IETF.html)
+
+ * On the Saturday before 
+   [IETF 71](http://www.ietf.org/meetings/71-IETF.html), we plan to hold the
+   [PhillySprint](https://github.com/ietf-svn-conversion/datatracker/wiki/PhillySprint).
+
+----
+
+**''Here follows some of the original initial wiki notes for the project:**'
 
 ## Avoiding Second System Syndrome
 
