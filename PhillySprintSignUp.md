@@ -7,3 +7,4 @@ Please add yourself to this list if you will be coming to the [Philadelphia Code
 |**Name**|**Email Address**|**Bringing laptop?**|**Familiar with python?**|**Familiar with django?**|
 | --- | --- | --- | --- | --- |
 |Henrik Levkowetz|[mailto:henrik@levkowetz.com]|Yes|Yes|Yes|
+|Jari Arkko|[mailto:jari.arkko@piuha.net]|Oh, please|Yes|Yes|
