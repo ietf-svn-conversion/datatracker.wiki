@@ -9,3 +9,5 @@ Please add yourself to this list if you will be coming to the [Philadelphia Code
 |Henrik Levkowetz|[mailto:henrik@levkowetz.com]|Yes|Yes|Yes|
 |Jari Arkko|[mailto:jari.arkko@piuha.net]|Oh, please|No|No, but would like to learn|
 |EKR|[mailto:ekr@rtfm.com]|Yes|Yes|Yes|
+|Cullen Jennings|[mailto:fluffy@cisco.com]|Yes|Yes|Yes|
+
