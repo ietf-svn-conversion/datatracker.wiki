@@ -56,6 +56,4 @@ You can sign up on the [PhillySprintSignUp](https://github.com/ietf-svn-conversi
    on top of the database, except maybe for the full-text fallback which could be
    handed out to google.
 
-
-
-
+For more ideas, see [VancouverSprintBrainstorm](https://github.com/ietf-svn-conversion/datatracker/wiki/VancouverSprintBrainstorm) and [VancouverSprint](https://github.com/ietf-svn-conversion/datatracker/wiki/VancouverSprint).
