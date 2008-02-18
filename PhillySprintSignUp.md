@@ -4,10 +4,12 @@ Please add yourself to this list if you will be coming to the [Philadelphia Code
 
 (You need to sign in first in order to edit this page, in case you don't see any *Edit* button below.)
 
-|**Name**|**Email Address**|**Bringing laptop?**|**Familiar with python?**|**Familiar with django?**|
-| --- | --- | --- | --- | --- |
+|**Name**|**Email Address**|**Bringing laptop?**|**Familiar with python?**|**Familiar with django?**|**Comment**|
+| --- | --- | --- | --- | --- | --- |
 |Henrik Levkowetz|[mailto:henrik@levkowetz.com]|Yes|Yes|Yes|
 |Jari Arkko|[mailto:jari.arkko@piuha.net]|Oh, please|No|No, but would like to learn|
 |EKR|[mailto:ekr@rtfm.com]|Yes|Yes|Yes|
 |Cullen Jennings|[mailto:fluffy@cisco.com]|Yes|Yes|Yes|
+|Robert Sparks|[[mailto:RjS@nostrum.com]]|Yes|Yes|Yes|Will arrive in early afternoon |
+
 
