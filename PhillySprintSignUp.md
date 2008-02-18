@@ -12,5 +12,5 @@ Please add yourself to this list if you will be coming to the [Philadelphia Code
 |Cullen Jennings|[mailto:fluffy@cisco.com]|Yes|Yes|Yes|
 |Robert Sparks|[[mailto:RjS@nostrum.com]]|Yes|Yes|Yes|Will arrive in early afternoon |
 |Tony Hansen|[[mailto:tony@att.com]]|Yes|it's been a while|No|Will arrive in early afternoon |
-
+|Carsten Bormann|[mailto:cabo@tzi.org]|MBP C2D|No|Rails guy, but willing to learn|Will arrive around noon |
 
