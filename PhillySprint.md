@@ -45,7 +45,7 @@ You can sign up on the [PhillySprintSignUp](https://github.com/ietf-svn-conversi
    (XML? JSON? AVPs?) format through a pub-sub interface such as for instance XMPP,
    for use by tool authors in general.
 
- * Continue the website re-design started in Vancouver
+ * Continue the website re-design started in Vancouver. *(I guess that means I'll do more XHTML/CSS -- Lars.)*
 
  * A common, simplified and capability-extended document search page.  This could mean
    such things as using one search entry field only, and doing the right thing based
