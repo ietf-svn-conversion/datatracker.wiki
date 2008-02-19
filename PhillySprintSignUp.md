@@ -15,4 +15,4 @@ Please add yourself to this list if you will be coming to the [Philadelphia Code
 |Carsten Bormann|[mailto:cabo@tzi.org]|✔|More familiar with Ruby|More familiar with Rails, but willing to learn|Will arrive around noon |
 |Lars Eggert|[mailto:lars.eggert@nokia.com]|Yes|about as much as with PROLOG|a tiny bit|coming in Friday, who's there for dinner?|
 |Matthijs Mekking|[mailto:matthijs@nlnetlabs.nl]|Yes|Just started|Just started||
-
+|Jelte Jansen|[mailto:jelte@NLnetLabs.nl]|Yes|Written a few personal tools|Just started||
