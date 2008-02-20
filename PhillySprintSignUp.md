@@ -16,3 +16,4 @@ Please add yourself to this list if you will be coming to the [Philadelphia Code
 |Lars Eggert|[mailto:lars.eggert@nokia.com]|Yes|about as much as with PROLOG|a tiny bit|coming in Friday, who's there for dinner?|
 |Matthijs Mekking|[mailto:matthijs@nlnetlabs.nl]|Yes|Just started|Just started||
 |Jelte Jansen|[mailto:jelte@NLnetLabs.nl]|Yes|Written a few personal tools|Just started||
+|Pasi Eronen|[mailto:pasi.eronen@nokia.com]|Yes|Yes|Yes|arriving Friday afternoon |
