@@ -17,3 +17,4 @@ Please add yourself to this list if you will be coming to the [Philadelphia Code
 |Matthijs Mekking|[mailto:matthijs@nlnetlabs.nl]|Yes|Just started|Just started||
 |Jelte Jansen|[mailto:jelte@NLnetLabs.nl]|Yes|Written a few personal tools|Just started||
 |Pasi Eronen|[mailto:pasi.eronen@nokia.com]|Yes|Yes|Yes|arriving Friday afternoon |
+|Chris Newman|[mailto:chris.newman@sun.com]|Yes|No, but would like to learn|No, but willing to learn|arriving Friday evening|
