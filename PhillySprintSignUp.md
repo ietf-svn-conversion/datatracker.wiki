@@ -12,7 +12,7 @@ for your code to be used as intended :-)
 
 |**Name**|**Email Address**|**Bringing laptop?**|**Familiar with python?**|**Familiar with django?**|**Comment**|
 | --- | --- | --- | --- | --- | --- |
-|Henrik Levkowetz|[mailto:henrik@levkowetz.com]|Yes|Yes|Yes|
+|Henrik Levkowetz|[mailto:henrik@levkowetz.com]|Yes|Yes|Yes|Dinner Friday sounds good|
 |Jari Arkko|[mailto:jari.arkko@piuha.net]|Oh, please|No|No, but would like to learn|
 |EKR|[mailto:ekr@rtfm.com]|Yes|Yes|Yes|
 |Cullen Jennings|[mailto:fluffy@cisco.com]|Yes|Yes|Yes|
