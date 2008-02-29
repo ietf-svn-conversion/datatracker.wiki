@@ -4,6 +4,12 @@ Please add yourself to this list if you will be coming to the [Philadelphia Code
 
 (You need to sign in first in order to edit this page, in case you don't see any *Edit* button below.)
 
+Before leaving home, please print out the 
+[attachment:IETF_71_Code_Assignment.pdf?format=raw Code Assignment Form]
+and have it signed by your employer (as necessary).  This assigns the code
+produced by you as part of the sprint to the IETF Trust, and makes it possible
+for your code to be used as intended :-)
+
 |**Name**|**Email Address**|**Bringing laptop?**|**Familiar with python?**|**Familiar with django?**|**Comment**|
 | --- | --- | --- | --- | --- | --- |
 |Henrik Levkowetz|[mailto:henrik@levkowetz.com]|Yes|Yes|Yes|
