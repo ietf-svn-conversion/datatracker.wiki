@@ -60,4 +60,6 @@ You can sign up on the [PhillySprintSignUp](https://github.com/ietf-svn-conversi
 
   * Additional work on IESG statistics -- Jari
 
+  * Refactoring some of the code in getauthors (which is a horrible hack) and testing to make sure it still works right. -- Jari (Done, testing in progress)
+
 For more ideas, see [VancouverSprintBrainstorm](https://github.com/ietf-svn-conversion/datatracker/wiki/VancouverSprintBrainstorm) and [VancouverSprint](https://github.com/ietf-svn-conversion/datatracker/wiki/VancouverSprint).
