@@ -37,6 +37,40 @@ To get the currently deployed release, get the latest tag (2.06 here as example)
 
 Contact Bill or Henrik about this.
 
+When committing code, you can refer to issues in the issue tracker by their
+number prefixed by a hash mark ('#').  If you use an issue number with one of
+a set of recognised key phrases, the issue will be updated with the text of
+your commit comment, and also closed if appropriate.  The phrases supported
+by the SVN post-commit-hook are:
+
+ **Updating issue and closing it:**
+
+ * Fix
+ * Fix For
+ * Fixes
+ * Closes
+
+Example:
+```
+   svn commit -m "Fixes #42, using the right fozboz function instead of frooboz"
+```
+
+ **Updating an issue:**
+
+ * Addresses
+ * References
+ * Refs
+ * Re
+ * Relates To
+ * Related To
+ * See
+
+Example:
+```
+   svn commit -m "Addresses issue #43, removing redundant code. Related to #44."
+```
+
+
 ## Repository backups
 
 The repository is backed up to two other locations every hour.
