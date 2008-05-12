@@ -33,8 +33,10 @@ participate in.
    [IETF 70](http://www.ietf.org/PASTMEETINGS/70b-IETF.html)
 
  * On the Saturday before 
-   [IETF 71](http://www.ietf.org/meetings/71-IETF.html), we plan to hold the
+   [IETF 71](http://www.ietf.org/meetings/71-IETF.html), we held the
    [PhillySprint](https://github.com/ietf-svn-conversion/datatracker/wiki/PhillySprint).
+
+The [SprintSummary](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintSummary) page shows the status after the sprints.  Please update as needed.
 
 ----
 
