@@ -2,7 +2,7 @@
 
 We'll have a code sprint in Minneapolis the Saturday before IETF 73
 
-You can sign up on the IETF73SprintSignUp page.
+You can sign up on the [IETF73SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF73SprintSignUp#) page.
 
 ## This sprint's plan
   * Integrate Bill Fenner's django-based password self-service system, test it, and stage it for deployment at some point after the meeting.
