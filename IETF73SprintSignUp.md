@@ -9,5 +9,5 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |**Name**|**Email Address**|**Familiar with python?**|**Familiar with django?**|**Comment**|
 | --- | --- | --- | --- | --- |
 |Robert Sparks|[mailto:RjS@nostrum.com]|Yes|Yes| |
-|Lars EGgert|[mailto:lars.eggert@nokia.com]|Sorta|A bit| |
+|Lars Eggert|[mailto:lars.eggert@nokia.com]|Sorta|A bit| |
 
