@@ -11,3 +11,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Robert Sparks|[mailto:RjS@nostrum.com]|Yes|Yes| |
 |Lars Eggert|[mailto:lars.eggert@nokia.com]|Sorta|A bit| |
 |Pasi Eronen|[mailto:pasi.eronen@nokia.com]|Yes|Yes| |
+|Henrik Levkowetz|[mailto:henrik@levkowetz.com]|Yes|Yes| |
