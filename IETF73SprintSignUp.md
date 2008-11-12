@@ -12,3 +12,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Lars Eggert|[mailto:lars.eggert@nokia.com]|Sorta|A bit| |
 |Pasi Eronen|[mailto:pasi.eronen@nokia.com]|Yes|Yes| |
 |Henrik Levkowetz|[mailto:henrik@levkowetz.com]|Yes|Yes| |
+|Magnus Westerlund|[mailto:magnus.westerlund@ericsson.com]|No|No| |
