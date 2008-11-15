@@ -119,6 +119,8 @@ After that it has list of valid active working group acronyms. For each of those
 ```
 
 ## update-web-pages-allid
+(RjS)
+
 ## update-web-pages-nomcom
 
 (taken by Alexey)
