@@ -569,6 +569,8 @@ Another addition is that rfc lists contain "obsoleted by RFC xxxx,...", "updates
 
 ## support/wg_dir_html.pl
 
+(Taken by kivinen)
+
 # Special cases found in scripts which are not documented above
 
 In some of the scripts there are some special cases hardcoded in the scripts. Those are not normally documented above, as we most likely need some proper way to make those. Here is list of that kind of special cases (not actual cases, but just generic description):
