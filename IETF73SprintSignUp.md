@@ -15,3 +15,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Magnus Westerlund|[mailto:magnus.westerlund@ericsson.com]|No|No| |
 |Jelte Jansen|[mailto:jelte@NLnetLabs.nl]|Yes|A bit| |
 |Chris Newman|[mailto:chris.newman@sun.com]|Some|A bit| |
+|Alexey Melnikov|[mailto:alexey.melnikov@isode.com]|No|No| |
