@@ -65,6 +65,8 @@ It might be easier to just find the list of areas first and sort them by name, a
 
 ## update-web-pages-wgwebmail
 
+### *Taken by: Chris*
+
 This script generates this page:
   http://www.ietf.org/WG-WEB-Mail.html
 which is a list of current and past WG web-based mailing list archives.
