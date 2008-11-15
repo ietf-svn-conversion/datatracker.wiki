@@ -569,7 +569,30 @@ Another addition is that rfc lists contain "obsoleted by RFC xxxx,...", "updates
 
 ## support/wg_dir_html.pl
 
-(Taken by kivinen)
+This script writes the /a/www/ietf/html.charters/wg-dir.html page.
+
+It fetches the area specific additional web urls from the /a/www/ietf/wg.www.pages. It first seaches the line with "Area Name" text and then skips one line, and then starts reading the lines in format **name_key|url_value|url_name**, until it finds "#" line ending the Area Name section.
+
+Then it generates html header for the page the body part and the bottom html footer. Header and bottom are mostly static text except about the current date and time.
+
+The body part first contains the table of contents listing all active working groups (i.e. find **name**, **acronum_id** from **acronym** and **areas** tables where **areas.status_id** = 1 ordered by **name**).
+
+Then for each area it will print out list of area directors and then all additional area specific urls (i.e. the ones having name_key matching the area name. After that it does some special casing for Applications Area, Internet Area and Transport Area, i.e. add some extra mailing list info for area. This is required as the wg.www.pages can only have ONE url for each area or wg. If there would be possible to have more URLs then all of this special casing would not be needed.
+
+Then it finds **acronum** and **name** of all working groups in the area (i.e. the ones whose **area.group.area_acronym_id** matches of current area, and whose **groups_ietf.status_id** ## 1 and groups_ietf.group_type_id 1):
+
+```
+  SQL SELECT a.acronym, a.name
+      FROM acronym a, area_group ag, groups_ietf g
+      WHERE ag.area_acronym_id = AREA_ACRONYM_ID
+        AND ag.group_acronym_id = g.group_acronym_id
+        AND g.status_id = 1
+        AND g.group_type_id = 1
+        AND g.group_acronym_id = a.acronym_id
+        ORDER by a.acronym;
+```
+
+and prints working group acronym (with link to working group page) and working group name for each working group. If there are no working groups in the area, it prints "TDB". 
 
 # Special cases found in scripts which are not documented above
 
@@ -577,3 +600,4 @@ In some of the scripts there are some special cases hardcoded in the scripts. Th
 
   * Acting working group chairs (i.e. add "Acting:" in front of the chair name, might be applicable for other roles too)
   * Roles for the advisors, i.e. add "(security)" or similar role name after the name
+  * Support for additional url only supports ONE url per WG or area, thus some special cases are included in the scripts to get past that.
