@@ -96,7 +96,125 @@ A few blobs of SQL are used to collect this information.
 ## update-web-pages-abstracts.orig
 ## update-web-pages-abstracts
 
-(being looked at by Jelte)
+This script generates a list of abstracts of current internet drafts (optionally for a specific area) in txt format.
+
+From script:
+
+There are five ways to call this script:
+
+```
+./update-web-pages-abstracts -mysql -area <acronym>
+./update-web-pages-abstracts -informix -area <acronym>
+./update-web-pages-abstracts -mysql -idindex
+./update-web-pages-abstracts -mysql -idindex -area <acronym>
+./update-web-pages-abstracts -informix -idindex -area <acronym>
+```
+
+Any other way should fail with a usage output (which is incorrect regarding to the possible inputs)
+
+In the code of this script, -mysql vs -informix is not used any more.
+
+The output is printed to stdout, which the caller is supposed to redirect to the correct .txt file.
+
+Script execution:
+
+First of all the group area id is looked up in the database by acronym ($acronym has been db_quoted):
+
+SQL statement:
+```
+select acronym_id from acronym where acronym = $area_acronym
+```
+
+First a header text is printed depending on whether or not idindex was specified.
+
+Without -idindex:
+
+```
+              Current Internet-Drafts
+
+     This summary sheet provides a short synopsis of each Internet-Draft
+     available within the "internet-drafts" directory at the shadow
+     sites directory.  These drafts are listed alphabetically by working
+     group acronym and start date.
+```
+
+With -idindex:
+
+```
+              Current Internet-Drafts
+    This summary sheet provides an index of each Internet-Draft.
+    These drafts are listed alphabetically by Working Group acronym and
+    initial post date.
+```
+
+
+Then the following SQL statement is called, if there was a specific area specified:
+
+```
+select group_acronym_idfrom area_group where area_acronym_id = $area_acronym_id
+```
+
+And the author name is looked up:
+
+```
+select
+    p.first_name,p.last_name from person_or_org_info p, id_authors i
+where
+    i.id_document_tag = $id_document_tag
+    AND i.person_or_org_tag = p.person_or_org_tag
+order
+    by author_order
+```
+
+The results of these are used in the final SQL statement:
+
+```
+select
+    a.name,a.acronym,i.id_document_name,i.id_document_tag,i.revision_date,
+    i.filename,i.file_type,i.abstract,i.start_date,i.revision
+from
+    acronym a, internet_drafts i
+where
+    a.acronym_id = i.group_acronym_id
+    AND i.status_id = 1
+    AND filename not like 'rfc%'
+    AND i.group_acronym_id IN
+        ( list from previous sql call )
+order by
+    a.acronym,i.start_date
+```
+
+From the results, the following is printed:
+
+```
+name (area acronym)
+"id_document_name", author_name, revision_date, <filename-revision.file_type>
+
+    indented abstract
+```
+
+If -idindex was specified, the abstract is not printed.
+
+The author_name is a comma-separated list of 'firstname lastname' from the earlier SQL query.
+
+The abstract has the following regex filters applied first:
+
+```
+s/ *\r\n */\n/g;	# get rid of DOS line endings
+s/ *\r */\n/g;	# get rid of MAC line endings
+s/(\n *){3,}/\n\n/g;	# get rid of excessive vertical whitespace
+s/\f[\n ]*[^\n]*\n//g; # get rid of page headers
+# Get rid of 'key words' boilerplate and anything which follows it:
+# (No way that is part of the abstract...)
+s/(Conventions [Uu]sed in this [Dd]ocument|Requirements [Ll]anguage)?[\n ]*The key words "MUST", "MUST NOT",.*$//s; 
+# wrap long lines without messing up formatting of Ok paragraphs:
+while ($abstract =~ m/([^\n]{72,}?) +/) {
+    $abstract =~ s/([^\n]{72,}?) +([^\n ]*)(\n|$)/$1\n$2 /g;
+}
+s/\n[ \t]*/\n    /g;	# indent 4 spaces
+s/^[\n ]*/\n    /;	# ensure one leading '\n    '
+s/[\n ]*$/\n/;	# ensure one trailing '\n'
+```
 
 ## update-web-pages-meetingagenda
 ## update-web-pages-soi
