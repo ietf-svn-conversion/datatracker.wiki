@@ -323,6 +323,9 @@ s/[\n ]*$/\n/;	# ensure one trailing '\n'
 ```
 
 ## update-web-pages-meetingagenda
+
+(Taken by kivinen)
+
 ## update-web-pages-soi
 ## update-web-pages-wginfo
 
