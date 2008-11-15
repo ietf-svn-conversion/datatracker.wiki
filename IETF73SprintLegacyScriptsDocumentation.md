@@ -95,6 +95,9 @@ A few blobs of SQL are used to collect this information.
 
 ## update-web-pages-abstracts.orig
 ## update-web-pages-abstracts
+
+(being looked at by Jelte)
+
 ## update-web-pages-meetingagenda
 ## update-web-pages-soi
 ## update-web-pages-wginfo
