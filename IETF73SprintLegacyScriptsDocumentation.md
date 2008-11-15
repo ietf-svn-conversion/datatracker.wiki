@@ -169,6 +169,8 @@ Then information about all Nomcom chairs after 2003 is extracted
 
 Information about announcements made by each Nomcom is then displayed.
 Each blocks starts with the name and email of the Nomcom chair for a particular period (start_year/end_year).
+
+
 Then it is followed by the list of annoncements (keyed by nomcom_chair_id):
 
  select announcement_id,announced_date,subject from announcements where nomcom=1 and nomcom_chair_id=$nomcom_chair_id order by announced_date, announced_time
@@ -178,7 +180,40 @@ The subject is a link <https://datatracker.ietf.org/public/show_nomcom_message.c
 
 ## update-web-pages-pwg
 
-(Jelte)
+This script creates the page www/ietf/IESG/internal/PWG.html
+
+The page shows a list of working group proposals under IESG review.
+
+It first prints a page description, and a table of category assignment descriptions.
+
+First it finds all categories
+
+```
+select id,pwg_status_val from pwg_cat order by id
+```
+
+The proposed working groups are printed per status category; for id between 10 and 20, that is Creation, for id between 20 and 30, it is Rechartering. (there are no other category ids than 11,12,13,21,22 and 23, I propose removing the id column and replacing it with a type column and a state column).
+
+Per category, the following data is printed:
+
+ * Area
+ * Status date
+ * Group acronym
+ * Link to proposed charter (/IESG/EVALUATIONS/<group-acronym>-charter.txt
+ * Group name
+ * Mailto link to Token name
+ * Optional note
+
+This data is fetched with these sql queries:
+
+```
+select group_acronym_id,note,token_name from group_internal where pwg_cat_id = $id
+select acronym from acronym where acronym_id = $group_acronym_id
+select last_modified_date from groups_ietf where group_acronym_id = $group_acronym_id
+select name from acronym where acronym_id = $group_acronym_id
+select person_or_org_tag from iesg_login where first_name = '$token_name'
+```
+
 
 ## update-web-pages-wgsummary
 
