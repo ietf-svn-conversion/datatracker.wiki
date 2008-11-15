@@ -549,4 +549,22 @@ Return to IETF home page.
 Identical copy of the update-web-pages-wginfo, see documentation of that.
 
 ## support/wginfotohtml.pl
+
+Same as update-web-pages-wginfo except it produces html output. In addition it supports adding additional urls for the group. Those additional urls are stored in the /a/www/ietf/wg.www.pages file after the "WG-Acronym" line. After "WG-Acronym" is found it skips 2 lines, and after that it splits each line with "|" character. The line format is **keyword_name|url_value|url_name**.
+
+This prints out the html working group header (same information than what is update-web-pages-wginfo text version), working group description, working group milestones, list of internet drafts and list of rfcs, and finally html footer. The only real difference between the text version and html version of the working group header is the section containing the additional web pages (in addition to the text vs html format of course). 
+
+This section is added before the Last Modified line if additional web pages with the keyword_name matching working group acronym exists:
+
+```
+  In addition to this official charter maintained by the IETF Secretariat, there is additional information about this working group on the Web at:<br><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="$url_value">$url_name</a><hr>
+```
+
+In addition to that section there is also link to the tools.ietf.org/wg/$group_acronym after Last Modified line. Also if the mailing list subscribe text has http text then no "mailto:" is added to it, and the mailing list archive is always made a link.
+
+Another addition is that rfc lists contain "obsoleted by RFC xxxx,...", "updates RFC xxxx,...", and "updated by RFC xxxx,..." texts which are not present in the text version.
+
+
 ## support/wg_dir_html.pl
