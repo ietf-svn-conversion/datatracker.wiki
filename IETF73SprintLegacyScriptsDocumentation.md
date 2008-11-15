@@ -10,10 +10,13 @@ The information is found from **telechat_minutes** table by searching all rows n
 
 
 ```
-SELECT id,telechat_date,telechat_minute FROM telechat_minutes WHERE exported=0 ORDER BY telechat_date;
-for each id 
-    write <telechat_minutes> to /a/www/ietf-ftp/iesg/iesg.telechat_data file
-    UPDATE telechat_minutes SET exported=1 WHERE id=<id>
+# Pseudo-code:
+  SQL SELECT id,telechat_date,telechat_minute 
+      FROM telechat_minutes
+      WHERE exported=0;
+  for each id:
+    write the telechat_minutes to /a/www/ietf-ftp/iesg/iesg.telechat_data file
+    SQL UPDATE telechat_minutes SET exported=1 WHERE id=<id>
 ```
 
 
