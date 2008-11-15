@@ -41,6 +41,8 @@ participate in.
 
 The [SprintSummary](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintSummary) page shows the status after the sprints.  Please update as needed.
 
+If you're new to code sprints on this tool, here's an attempt at a [GettingStarted](https://github.com/ietf-svn-conversion/datatracker/wiki/GettingStarted#) guide.
+
 ----
 
 **''Here follows some of the original initial wiki notes for the project:**'
