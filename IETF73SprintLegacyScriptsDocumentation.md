@@ -126,6 +126,9 @@ After that it has list of valid active working group acronyms. For each of those
 (taken by Alexey)
 
 ## update-web-pages-pwg
+
+(Jelte)
+
 ## update-web-pages-wgsummary
 
 This script is used to generate two pages:
