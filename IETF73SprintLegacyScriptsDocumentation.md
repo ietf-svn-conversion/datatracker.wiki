@@ -120,6 +120,31 @@ After that it has list of valid active working group acronyms. For each of those
 
 ## update-web-pages-allid
 (RjS)
+Run by update-web-pages thus
+```
+update-web-pages:/a/ietf/scripts/update-web-pages-allid -mysql > /a/www/ietf-ftp/internet-drafts/all_id.txt
+```
+
+This is exposed at http://www.ietf.org/internet-drafts/all_id.txt
+
+It claims to also be available at
+https://datatracker.ietf.org/public/idindex.cgi,
+but that's been redirected in django to point to the draft search tool instead.
+
+This tool pulls a list of not-RFCed (or some other states) drafts:
+```
+my @List # db_select_multiple("select id_document_tag from id_internal where rfc_flag 0 and cur_state not in (99,32,42)");
+```
+
+It then, for each track, lists drafts in grouped by various states.
+
+A typical row looks like
+```
+draft-arkko-arp-iana-rules-01   2008-10-24      In IESG processing - ID Tracker state <In Last Call>
+```
+
+The output is _not_ html.
+
 
 ## update-web-pages-nomcom
 
