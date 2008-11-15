@@ -272,7 +272,7 @@ s/[\n ]*$/\n/;	# ensure one trailing '\n'
 
 This script is used by **update-web-pages-wgdescriptions** script to generate the actual working group info page. It has following options: -id (show the current internet drafts) -rfc (show the RFCs produced by the group) -gm (show the current goals and milestones) -charter (Generate a text charter for the WG (includes -descdription and -gm) -description (show the working group description). The **update-web-pages-wgdescriptions** only uses -id and -description so only those are documented here, but the wginfo.pl (identical copy if this) is also called with -charter -id -rfc, so added documentation of -charter and -rfc here too.
 
-First it fetches the **acronym_id**, and **name** from the **acronym** table. Then it will print working group header and description (and then it prints the description second time just to make sure people read it (I guess that is bug)), and finally it prints out the id list (the -rfc -gm and -charter options are ignored in this description).
+First it fetches the **acronym_id**, and **name** from the **acronym** table. Then it will print working group header and description (and then it prints the description second time just to make sure people read it (I guess that is bug)), and finally it prints out the id list.
 
 For the working group header the script fetches following values:
 
@@ -287,7 +287,7 @@ From **acronym** table where **acronym** = WG_ACRONYM:
 
 From **group_ietf** table where **group_acronym_id** = WG_ACRONYM_ID:
 
-  * LAST_MODIIFED_DATE: **last_modified_date** from **group_ietf**
+  * LAST_MODIFIED_DATE: **last_modified_date** from **group_ietf**
 
   * STATUS_ID: **status_id** from **group_ietf**
 
