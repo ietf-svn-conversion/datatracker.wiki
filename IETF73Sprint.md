@@ -24,9 +24,9 @@ Schedule and location information will appear here soon.
 
 ### Reference information
 
-The repository branch for this sprint is at http://svn.tools.ietf.org/svn/tools/ietfdb/branch/sprint-ietf-73/. You'll do something like this to check it out:
+Each sprint participant gets his own branch to work in.  The branches are noted on the [IETF73SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF73SprintSignUp#) page.  You'll do something like this to check it out:
 
 ```
-svn co http://svn.tools.ietf.org/svn/tools/ietfdb/branch/sprint-ietf-73/
+svn co http://svn.tools.ietf.org/svn/tools/ietfdb/sprint/73/yourname
 ```
 
