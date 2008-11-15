@@ -65,7 +65,7 @@ It might be easier to just find the list of areas first and sort them by name, a
 
 ## update-web-pages-wgwebmail
 
-### *Taken by: Chris*
+### *Done in sprint-ietf-73 svn revision 1227 by Chris*
 
 This script generates this page:
   http://www.ietf.org/WG-WEB-Mail.html
@@ -78,6 +78,8 @@ which is a list of current and past WG web-based mailing list archives.
     (email_archive like 'www%' or email_archive like 'http%') and
     acronym <> '2000' and acronym <> '822ext' order by acronym
 ```
+
+Note: Replaced cron-generated page with Django generated page "list/wg".  The `'2000'` exception was not made in the replacement.  The archive for that is a broken link so when we have database update logs, it can be removed.  The `'822ext'` special case appears unnecessary as does the `'www%'` pattern.
 
 ## update-web-pages-charters
 
