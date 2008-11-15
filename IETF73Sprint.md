@@ -9,7 +9,7 @@ Schedule and location information will appear here soon.
 ## This sprint's plan
   * Integrate Bill Fenner's django-based password self-service system, test it, and stage it for deployment at some point after the meeting.
 
-  * Replace the perl/mysql using scripts run by cron with django based equivalents. Good places to start looking if you want to get familiar with the target early is source:branch/sprint-ietf-73/legacy/scripts/update-web-pages and source:branch/sprint-ietf-73/legacy/scripts/update-web-pages-charters.
+  * Replace the perl/mysql using scripts run by cron with django based equivalents. Good places to start looking if you want to get familiar with the target early is source:branch/sprint-ietf-73/legacy/scripts/update-web-pages and source:branch/sprint-ietf-73/legacy/scripts/update-web-pages-charters. Add documentation of the scripts first to [IETF73SprintLegacyScriptsDocumentation](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF73SprintLegacyScriptsDocumentation#).
 
   * Build/refine a list of the applications we are running (and what files support those apps), and clean away any scripts that are already converted (those that should be unreachable given the current http configs) to an attic.
 
