@@ -65,7 +65,7 @@ It might be easier to just find the list of areas first and sort them by name, a
 
 ## update-web-pages-wgwebmail
 
-### *Done in sprint-ietf-73 svn revision 1227 by Chris*
+### *Done in sprint-ietf-73 svn revision 1227 & 1228 by Chris*
 
 This script generates this page:
   http://www.ietf.org/WG-WEB-Mail.html
