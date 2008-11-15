@@ -22,6 +22,19 @@ The information is found from **telechat_minutes** table by searching all rows n
 
 ## update-web-pages-wgdescriptions
 ## update-web-pages-wgwebmail
+
+This script generates this page:
+  http://www.ietf.org/WG-WEB-Mail.html
+which is a list of current and past WG web-based mailing list archives.
+
+[{
+# db code from script:
+ select email_archive,acronym,name from groups_ietf, acronym where group_acronym_id=acronym_id
+    and email_archive is not null and email_archive <> '' and
+    (email_archive like 'www%' or email_archive like 'http%') and
+    acronym <> '2000' and acronym <> '822ext' order by acronym
+]
+
 ## update-web-pages-charters
 ## update-web-pages-allid
 ## update-web-pages-nomcom
