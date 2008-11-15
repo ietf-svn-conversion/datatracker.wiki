@@ -457,6 +457,38 @@ RFCxxxx YY DATE        RFC_NAME
 where xxxx is RFC number, YY is status (PS # Proposed, DS Draft, S # Full, H Historic, I # Informational, E Experimental), DATE is publication date.
 
 ## update-web-pages-abstracts-html
+
+The script, as it is now, takes the .txt output from update-web-pages-abstracts and creates an html file out of that (stored in .html)
+
+It would probably be better to generate them directly from the database. Or even better, make html an output option for update-web-pages-abstracts.
+
+The introduction is removed.
+
+Apart from the general headers and footers, the following is printed in html:
+
+```
+This list and the associated sub-lists were generated on <date>
+
+If you find errors, please notify The (mailto: link) I-D Administrator.
+
+Note that Internet-Drafts which are not associated with an
+IETF working group are collected into the "Individual Submissions"
+item at the bottom of the list.
+```
+
+For all entries, the same information as in -abstracts is printed, with links where possible (to area/draft file/etc.)
+
+At the end the following text is added:
+
+IETF Secretariat - Please send questions, comments, and/or 
+suggestions to (mailto:) ietf-web\@ietf.org.
+
+```
+(link) Return to Internet-Draft directory.
+
+Return to IETF home page.
+```
+
 ## update-web-pages-agenda-public
 ## update-web-pages-agenda
 
