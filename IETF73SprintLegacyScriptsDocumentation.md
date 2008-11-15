@@ -123,7 +123,38 @@ After that it has list of valid active working group acronyms. For each of those
 
 ## update-web-pages-nomcom
 
-(taken by Alexey)
+This script generates context of the main Nomcom page:
+<http://www.ietf.org/nomcom/index.html>
+
+First unique id of the current Nomcom chair is extracted:
+
+
+```
+ select person_or_org_tag from chairs_history where chair_type_id=3 and present_chair=1
+```
+
+Then the name name and email address of the current Nomcom chair is extracted
+using get_name($c_person_or_org_tag) and get_email($c_person_or_org_tag)
+
+Then information about all Nomcom chairs after 2003 is extracted
+(information for 2002-2003 and 2003-2004 is hardcoded):
+
+
+```
+ select id,person_or_org_tag,start_year,end_year from chairs_history where chair_type_id=3 and start_year > 2003 order by id desc
+```
+
+Information about announcements made by each Nomcom is then displayed.
+Each blocks starts with the name and email of the Nomcom chair for a particular period (start_year/end_year).
+Then it is followed by the list of annoncements (keyed by nomcom_chair_id):
+
+
+```
+ select announcement_id,announced_date,subject from announcements where nomcom=1 and nomcom_chair_id=$nomcom_chair_id order by announced_date, announced_time
+```
+
+Announcement subject is presented, followed by the announcement date.
+The subject is a link <https://datatracker.ietf.org/public/show_nomcom_message.cgi?id=$announcement_id>.
 
 ## update-web-pages-pwg
 
