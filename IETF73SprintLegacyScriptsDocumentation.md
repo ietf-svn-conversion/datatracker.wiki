@@ -324,7 +324,7 @@ s/[\n ]*$/\n/;	# ensure one trailing '\n'
 
 ## update-web-pages-meetingagenda
 
-(Taken by kivinen)
+Not documented here, as there exists already django version doing the same thing, and that should be fixed to work similarly than this perl version.
 
 ## update-web-pages-soi
 ## update-web-pages-wginfo
