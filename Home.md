@@ -37,7 +37,7 @@ participate in.
    [PhillySprint](https://github.com/ietf-svn-conversion/datatracker/wiki/PhillySprint).
 
  * The next sprint will be the Saturday before IETF73 in Minneapolis. See the
-   IETF73Sprint page for details
+   [IETF73Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF73Sprint#) page for details
 
 The [SprintSummary](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintSummary) page shows the status after the sprints.  Please update as needed.
 
