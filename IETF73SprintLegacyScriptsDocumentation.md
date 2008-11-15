@@ -102,9 +102,168 @@ A few blobs of SQL are used to collect this information.
 ## update-web-pages-soi
 ## update-web-pages-wginfo
 
-This script is used by **update-web-pages-wgdescriptions** script to generate the actual working group info page. It has following options: -id (show the current internet drafts) -rfc (show the RFCs produced by the group) -gm (show the current goals and milestones) -charter (Generate a text charter for the WG (includes -descdription and -gm) -description (show the working group description). The **update-web-pages-wgdescriptions** only uses -id and -description so only those are documented here. 
+This script is used by **update-web-pages-wgdescriptions** script to generate the actual working group info page. It has following options: -id (show the current internet drafts) -rfc (show the RFCs produced by the group) -gm (show the current goals and milestones) -charter (Generate a text charter for the WG (includes -descdription and -gm) -description (show the working group description). The **update-web-pages-wgdescriptions** only uses -id and -description so only those are documented here.
 
-XXX intermediate save, continuing shortly.
+First it fetches the **acronym_id**, and **name** from the **acronym** table. Then it will print working group header and description (and then it prints the description second time just to make sure people read it (I guess that is bug)), and finally it prints out the id list (the -rfc -gm and -charter options are ignored in this description).
+
+For the working group header the script fetches following values:
+
+From **acronym** table where **acronym** = WG_ACRONYM:
+
+  * WG_ACRONYM_ID: **acronym_id** from **acronym** table
+
+  * WG_NAME: **name** from **acronym** table
+
+  * WG_ACRONYM: received as argument to script
+
+
+From **group_ietf** table where **group_acronym_id** = WG_ACRONYM_ID:
+
+  * LAST_MODIIFED_DATE: **last_modified_date** from **group_ietf**
+
+  * STATUS_ID: **status_id** from **group_ietf**
+
+  * GROUP_TYPE_ID: **group_type_id** from **group_ietf**
+
+  * AREA_DIRECTOR_ID: **area_director_id** from **group_ietf**
+
+  * EMAIL_ADDRESS: **email_address** from **group_ietf**
+
+  * EMAIL_SUBSCRIBE: **email_subscribe** from **group_ietf**
+
+  * EMAIL_KEYWORD: **email_keyword** from **group_ietf**
+
+  * EMAIL_ARCHIVE: **email_archive** from **group_ietf**
+
+
+From **g_status** table where STATUS_ID = **status_id**:
+
+  * STATUS_VALUE: **status_value** from **g_status**
+
+
+From **g_type** table where GROUP_TYPE_ID = **group_type_id**
+
+  * GROUP_TYPE: **group_type** from **g_type**
+
+
+if GROUP_TYPE matches "WG" then STATUS_VALUE is append with string " Working Group", if GROUP_TYPE matches "PWG" then STATUS_VALUE is appended with string " Proposed Working Group", otherwise the GROUP_TYPE is appended to STATUS_VALUE.
+
+From **g_chairs** table where WG_ACRONYM_ID = **group_acronym_id**:
+
+  * CHAIR_PERSON_OR_ORG_TAG: **person_or_org_tag** from **g_chairs**
+
+
+From **acronym** and **area_group** tables where WG_ACRONYM_ID # **area_group.group_acronym_id** and where **area_group.area_acronym_id** **acronym.acronym_id**:
+
+  * AREA_ACRONYM_ID: **acronym_id** from **acronym**
+
+  * AREA_NAME: **name** from **acronym**
+
+
+If it didn't get AREA_ACRONYM_ID from **acronym** and **area_group** tables previously it fetches them from **acronym**, **area_directors** and **groups_ietf** tables where WG_ACRONYM_ID # **groups_ietf.group_acronym_id** and **groups_ietf.area_director_id** **area_directors.id** and **area_directors.area_acronym_id** = **acronym.acronym_id**, i.e. fetch the area director of the group, and fetch area information by looking at the area directors area.
+
+From **area_directors** table where AREA_ACRONYM_ID = **area_acronym_id**:
+
+  * AD_PERSON_OR_ORG_TAG: **person_or_org_tag** from **area_directors**
+
+
+From **area_directors** table where AREA_DIRECTOR_ID = **id**:
+
+  * ADVISOR_PERSON_OR_ORG_TAG: **person_or_org_tag** from **area_directors**
+
+
+From **g_tech_advisors** table where WG_ACRONYM_ID = **group_acronym_id**:
+
+  * TECH_ADVISOR_PERSON_OR_ORG_TAG: **person_or_org_tag** from **g_tech_advisors**
+
+
+From **g_editors** table where WG_ACRONYM_ID = **group_acronym_id**:
+
+  * EDITOR_PERSON_OR_ORG_TAG: **person_or_org_tag** from **g_editors**
+
+
+From **g_secretaries** table where WG_ACRONYM_ID = **group_acronym_id**:
+
+  * SECRETARY_PERSON_OR_ORG_TAG: **person_or_org_tag** from **g_secretaries**
+
+
+The working group header consist of following lines:
+
+```
+WG_NAME (WG_ACRONYM)
+-------------------- (just as long as the previous line)
+
+ Charter
+ Last Modified: LAST_MODIFIED_DATE
+
+  Current Status: STATUS_VALUE
+
+  Chair(s):
+    CHAIR_PERSON_OR_ORG_TAG <CHAIR_EMAIL_ADDRESS>
+    CHAIR_PERSON_OR_ORG_TAG <CHAIR_EMAIL_ADDRESS>
+    ...
+
+  AREA_NAME Director(s)
+    AD_PERSON_OR_ORG_TAG <AD_EMAIL_ADDRESS>
+    AD_PERSON_OR_ORG_TAG <AD_EMAIL_ADDRESS>
+    ...
+
+  AREA_NAME Advisor:
+    ADVISOR_PERSON_OR_ORG_TAG <ADVISOR_EMAIL_ADDRESS>
+
+  Technical Advisor(s): (this section is only here if group has it)
+    TECH_ADVISOR_PERSON_OR_ORG_TAG: <TECH_ADVISOR_EMAIL_ADDRESS>
+    ...
+
+  Editor(s): (this section is only here if group has it)
+    EDITOR_PERSON_OR_ORG_TAG: <EDITOR_EMAIL_ADDRESS>
+    ...
+
+  Secretary(ies): (this section is only here if group has it)
+    SECRETARY_PERSON_OR_ORG_TAG: <SECRETARY_EMAIL_ADDRESS>
+    ...
+
+  Mailing Lists:
+      General Discussion: EMAIL_ADDRESS
+      To Subscribe:       EMAIL_SUBSCRIBE
+      In Body:            EMAIL_KEYWORD (only if EMAIL_KEYWORD exists)
+      Archive:            EMAIL_ARCHIVE (only if EMAIL_ARCHIVE exists)
+```
+
+For the working group description the script simply opens /a/www/ietf/WG_DESCRIPTIONS/WG_ACRONYM.desc.txt, where the WG_ACRONYM is the groups acronym given to the script.
+
+For the internet drafts lists the script gets **id_document_name**,
+**filename**, **revision**, **start_date**, and
+**revision_date** from **internet_drafts** table where the WG_ACRONYM_ID # **group_acronym_id** and **status_id** 1 and where **filename** <> "rfc%" ordered by the **start_date**.
+
+For those it generates list of interdrafts having format:
+
+```
+ Internet-Drafts:
+
+Posted Revised         I-D Title   <Filename>
+------ ------- --------------------------------------------
+DATE   DATE    <FILENAME-REVISION.TXT>
+               ID_DOCUMENT_NAME
+...
+```
+
+```
+# Pseudo-code:
+  SQL SELECT id_document_name,filename,revision,start_date,revision_date
+      FROM internet_drafts
+      WHERE group_acronym_id = $group_acronym_id
+        AND status_id = 1
+        AND filename <> 'rfc%'
+      ORDER BY start_date;
+  if no documents
+    write " Internet-Drafts:\n\n  No Current Internet-Drafts."
+  else
+    write " Internet-Drafts:\n\nPosted Revised         I-D Title   <Filename>\n------ ------- --------------------------------------------"
+    for each draft:
+      write out the list of start_date, revision_date, filename-revision.txt, id_document_name
+```
+
 
 ## update-web-pages-abstracts-html
 ## update-web-pages-agenda-public
