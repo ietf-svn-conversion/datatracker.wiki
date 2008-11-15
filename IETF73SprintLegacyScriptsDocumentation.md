@@ -42,7 +42,8 @@ which is a list of current and past WG web-based mailing list archives.
 ## update-web-pages-wgsummary
 
 This script is used to generate two pages:
-  http://www.ietf.org/ietf/1wg-summary.txt
+  http://www.ietf.org/ietf/1wg-summary.txt 
+
   http://www.ietf.org/ietf/1wg-summary-by-acronym.txt
 
 This is a text summary list of WGs sorted either by area or acronym, including:
