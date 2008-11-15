@@ -56,7 +56,7 @@ def list_wgwebmail(request):
     wgs = IETFWG.objects.all();
     return render_to_response('mailinglists/wgwebmail_list.html', {'object_list': wgs})
 ```
-The selects the IETFWG objects from the database and renders the template with them in `object_list`.
+The selects the IETFWG objects from the database and renders the template with them in `object_list`.  The model you're using has to be explicitly imported at the top of `views.py` in the imports statement.
 
 Finally, add a URL to display the view to `urls.py`.  For this example, the reference to `list_wgwebmail` view is called:
 ```
