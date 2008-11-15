@@ -81,7 +81,42 @@ which is a list of current and past WG web-based mailing list archives.
 
 ## update-web-pages-charters
 
-(taken by kivinen) 
+This script generates the text and html charter texts. It calls the **wginfo.pl GROUP_ACRONYM -charter -id -rfc** (which is exactly same as update-web-pages-wginfo script) to do the actual charter text. The output is written to the ietf-ftp/ietf/GROUP_ACRONYM/GROUP_ACRONYM-charter.txt and ietf-ftp/ietf/GROUP_ACRONYM/GROUP_ACRONYM-charter.html.
+
+This is always called with -all option so usage without -all option is not documented here.
+
+First this searches all the active working groups:
+
+```
+# Pseudo-code
+  SQL SELECT a.acronym
+      FROM acronym a, groups_ietf g
+      WHERE g.group_acronym_id = a.acronym_id
+        AND a.acronym <> 'none'
+        AND g.status_id = 1
+        AND g.group_type_id = 1
+        AND g.start_date > $start_date;
+```
+
+The $start_date is 1/1/1980 converted to the format to fit into current database engine. I assume that check is there to get only those working groups which has some start date (i.e. not empty or 0/0/0.
+
+After that it has list of valid active working group acronyms. For each of those acronyms it does following code:
+
+```
+# Pseudo-code
+  for each acronym:
+    if ietf-ftp/ietf/acronym directory does not exists
+       mkdir ietf-ftp/ietf/acronym
+    generate new temporary charter text by calling wginfo.pl acronym -charter -id -rfc
+    if the generated temporary charter text is different than previous one (ignoring Last Modified line in checking)
+       archive old charter by renaming it to acronym.yyyy-mm-dd.h.txt
+       copy the new temporary charter to ietf-ftp/ietf/acronym/acronym.txt
+    generate new temporary html charter by calling wginfotohtml acronym
+    if the generated temporary html charter is different than previous one (ognoring Last Modified line in checking)
+       archive old html charter by renaming it to acronym.yyyy-mm-dd.h.html
+       copy the new temporary charter to ietf-ftp/ietf/acronym/acronym.html
+  run wg_dir_html.pl
+```
 
 ## update-web-pages-allid
 ## update-web-pages-nomcom
@@ -401,3 +436,10 @@ DATE   DATE    <FILENAME-REVISION.TXT>
 ## update-web-pages-abstracts-html
 ## update-web-pages-agenda-public
 ## update-web-pages-agenda
+
+## support/wginfo.pl
+
+Identical copy of the update-web-pages-wginfo, see documentation of that.
+
+## support/wginfotohtml.pl
+## support/wg_dir_html.pl
