@@ -96,6 +96,13 @@ WG title, WG acronym, WG area, WG chair(s), WG mail list, "To join" and "archive
 A few blobs of SQL are used to collect this information.
 
 ## update-web-pages-abstracts.orig
+
+Same as update-web-pages-abstracts (see below), with the following exceptions:
+
+The abstracts are not indented.
+
+The abstracts are nog 'sanitized' with the regular expressions at the end.
+
 ## update-web-pages-abstracts
 
 This script generates a list of abstracts of current internet drafts (optionally for a specific area) in txt format.
