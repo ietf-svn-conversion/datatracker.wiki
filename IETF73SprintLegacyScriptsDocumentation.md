@@ -324,7 +324,11 @@ s/[\n ]*$/\n/;	# ensure one trailing '\n'
 
 ## update-web-pages-meetingagenda
 
-Not documented here, as there exists already django version doing the same thing, and that should be fixed to work similarly than this perl version.
+This one generates the meeting agenda and stores it in two places /a/www/ietf/meetings/agenda_MEETING_NUM.txt and /a/www/ietf/meetings/agenda/agenda_MEETING_NUM.txt. It only writes the agenda out if the agenda is updated, i.e. if **val** in the **switches** table is non zero where **name** = "agenda_updated". From that same place it also gets the **updated_date** and **updated_time** giving the last modification time of the agenda.
+
+After that fetches the meeting number from the **meetings** table by looking max(**meeting_num**), and checks if the agenda already exists i.e. checks if the count(**session_id**) is zero in the **wg_meeting_sessions** table where MEETING_NUM = **meeting_num**; If the agenda does not exists, it exits and does not do anything.
+
+The rest is not documented here, as there exists already django version doing the same thing, and that should be fixed to work similarly than this perl version.
 
 ## update-web-pages-soi
 ## update-web-pages-wginfo
