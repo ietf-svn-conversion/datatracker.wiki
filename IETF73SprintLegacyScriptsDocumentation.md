@@ -270,7 +270,7 @@ s/[\n ]*$/\n/;	# ensure one trailing '\n'
 ## update-web-pages-soi
 ## update-web-pages-wginfo
 
-This script is used by **update-web-pages-wgdescriptions** script to generate the actual working group info page. It has following options: -id (show the current internet drafts) -rfc (show the RFCs produced by the group) -gm (show the current goals and milestones) -charter (Generate a text charter for the WG (includes -descdription and -gm) -description (show the working group description). The **update-web-pages-wgdescriptions** only uses -id and -description so only those are documented here.
+This script is used by **update-web-pages-wgdescriptions** script to generate the actual working group info page. It has following options: -id (show the current internet drafts) -rfc (show the RFCs produced by the group) -gm (show the current goals and milestones) -charter (Generate a text charter for the WG (includes -descdription and -gm) -description (show the working group description). The **update-web-pages-wgdescriptions** only uses -id and -description so only those are documented here, but the wginfo.pl (identical copy if this) is also called with -charter -id -rfc, so added documentation of -charter and -rfc here too.
 
 First it fetches the **acronym_id**, and **name** from the **acronym** table. Then it will print working group header and description (and then it prints the description second time just to make sure people read it (I guess that is bug)), and finally it prints out the id list (the -rfc -gm and -charter options are ignored in this description).
 
@@ -398,7 +398,16 @@ WG_NAME (WG_ACRONYM)
       Archive:            EMAIL_ARCHIVE (only if EMAIL_ARCHIVE exists)
 ```
 
-For the working group description the script simply opens /a/www/ietf/WG_DESCRIPTIONS/WG_ACRONYM.desc.txt, where the WG_ACRONYM is the groups acronym given to the script.
+For the working group description the script simply opens /a/www/ietf/WG_DESCRIPTIONS/WG_ACRONYM.desc.txt, where the WG_ACRONYM is the groups acronym given to the script. This is printed out also if -charter option is given.
+
+-charter option also enables printing milestones for the group. They are printed following format:
+
+```
+ Goals and Milestones
+   Done               DESCRIPTION
+   EXPECTED_DUE_DATE  DESCRIPTION
+   ...
+```
 
 For the internet drafts lists the script gets **id_document_name**,
 **filename**, **revision**, **start_date**, and
@@ -432,6 +441,18 @@ DATE   DATE    <FILENAME-REVISION.TXT>
       write out the list of start_date, revision_date, filename-revision.txt, id_document_name
 ```
 
+-rfc option enables printing the list of RFCs published. This code is about same as printing internet drafts execpt the data is fetched from the **rfcs** table and is printed in bit different format:
+
+```
+ Request For Comments:
+
+  RFC   Stat Published     Title
+------- -- ----------- ------------------------------------
+RFCxxxx YY DATE        RFC_NAME
+...
+```
+
+where xxxx is RFC number, YY is status (PS # Proposed, DS Draft, S # Full, H Historic, I # Informational, E Experimental), DATE is publication date.
 
 ## update-web-pages-abstracts-html
 ## update-web-pages-agenda-public
