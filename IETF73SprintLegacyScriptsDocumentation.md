@@ -43,7 +43,7 @@ To get the active working groups in the acronym order is quite simple, get all g
 ```
 
 
-To get the active working groups in the area name, group name order is bit more complicated, becase you need to find the group name from the same **acronym** table but this time matching the **acronym_id** in the **acronym** table to the **area_acronym_id** in the **area_group** table, and in addition you need to match **group_acronym_id** if the **area_group** with the **group_acronym_id** in the **group_table**, and then you need to sort the result by sorting first the **name** field of the **acronym** table with matching **area_acronym_id** in the *area_groups** table (i.e. the area name), and secondly sort it with the **name** field in the **acronym** table matching the **acronym_id** of the **group_acronym_id** in the **groups_ietf*' table.
+To get the active working groups in the area name, group name order is bit more complicated, becase you need to find the group name from the same **acronym** table but this time matching the **acronym_id** in the **acronym** table to the **area_acronym_id** in the **area_group** table, and in addition you need to match **group_acronym_id** if the **area_group** with the **group_acronym_id** in the **group_table**, and then you need to sort the result by sorting first the **name** field of the **acronym** table with matching **area_acronym_id** in the **area_groups** table (i.e. the area name), and secondly sort it with the **name** field in the **acronym** table matching the **acronym_id** of the **group_acronym_id** in the **groups_ietf** table.
 
 It might be easier to just find the list of areas first and sort them by name, and then for each area find the group acronyms sorted by group name.
 
