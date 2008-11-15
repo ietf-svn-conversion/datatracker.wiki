@@ -4,7 +4,7 @@ Legacy scripts in size order, starting from the smallest to the largest.
 
 ## update-web-pages-export-minutes
 
-This script takes items not yet exported from the minutes and saves telechat minutes to /a/www/ietf-ftp/iesg/iesg.<telechat_date>.
+This script takes items not yet exported from the minutes and saves telechat minutes to iesg.<telechat_date> (for example: http://www.ietf.org/iesg/iesg.2008-10-09)
 
 The information is found from **telechat_minutes** table by searching all rows not having **exported** == 0, and getting **id**, **telechat_data**, and **telechat_minute**. After that it updates **exported** of those **id**s it processed to 1.
 
@@ -15,12 +15,54 @@ The information is found from **telechat_minutes** table by searching all rows n
       FROM telechat_minutes
       WHERE exported=0;
   for each id:
-    write the telechat_minutes to /a/www/ietf-ftp/iesg/iesg.telechat_data file
+    write the telechat_minutes to ietf-ftp/iesg/iesg.telechat_data file
     SQL UPDATE telechat_minutes SET exported=1 WHERE id=<id>
 ```
 
 
 ## update-web-pages-wgdescriptions
+
+This script generates list of working group names, either in by acronym (if -byacronym option is given to script) order, or in the area name, working group name order. After it has generated the list of working groups, it calls **update-web-pages-wginfo** with the group acronym and with **-description -id** options to get the group description.
+
+The output file is either ietf-ftp/ietf/1wg-charters.txt (http://www.ietf.org/ietf/1wg-charters.txt) or ietf-ftp/ietf/1wg-charters-by-acronym.txt (http://www.ietf.org/ietf/1wg-charters-by-acronym.txt) depeding whether the groups were printed in the acronym order or in name order.
+
+To get the active working groups in the acronym order is quite simple, get all groups from **groups_ietf** which have **group_type_id** ## 1 and **status_id** 1 and then find a matching entry from **acronym** table so that **group_acronym_id** from the **groups_ietf** matches the **acronym_id** in the **acronym** table.
+
+```
+# Pseudo-code:
+  SQL SELECT a.acronym
+      FROM acronym a, group_ietf g
+      WHERE g.group_acronym_id = a.acronym_id
+        AND g.group_type_id = 1
+        AND g.status_id = 1
+      ORDER BY a.acronum;
+  write acronym list out
+  for each acronym:
+    call update-web-pages-wginfo acronum -description -id and append
+    its output to the final output
+```
+
+
+To get the active working groups in the area name, group name order is bit more complicated, becase you need to find the group name from the same **acronym** table but this time matching the **acronym_id** in the **acronym** table to the **area_acronym_id** in the **area_group** table, and in addition you need to match **group_acronym_id** if the **area_group** with the **group_acronym_id** in the **group_table**, and then you need to sort the result by sorting first the **name** field of the **acronym** table with matching **area_acronym_id** in the *area_groups** table (i.e. the area name), and secondly sort it with the **name** field in the **acronym** table matching the **acronym_id** of the **group_acronym_id** in the **groups_ietf*' table.
+
+It might be easier to just find the list of areas first and sort them by name, and then for each area find the group acronyms sorted by group name.
+
+```
+# Pseudo-code:
+  SQL SELECT a.acronym
+      FROM acronym a, acronym a2, group_ietf g, area_group c
+      WHERE g.group_acronym_id = a.acronym_id
+        AND g.group_type_id = 1
+        AND g.status_id = 1
+        AND g.group_acronym_id = c.group_acronym_id
+        AND c.area_acronym_id = a2.acronym_id
+      ORDER BY a2.name, a.name;
+  write acronym list out
+  for each acronym:
+    call update-web-pages-wginfo acronum -description -id and append
+    its output to the final output
+```
+
 ## update-web-pages-wgwebmail
 
 This script generates this page:
