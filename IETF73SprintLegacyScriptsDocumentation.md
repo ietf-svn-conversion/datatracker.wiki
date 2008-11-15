@@ -80,6 +80,9 @@ which is a list of current and past WG web-based mailing list archives.
 ```
 
 ## update-web-pages-charters
+
+(taken by kivinen) 
+
 ## update-web-pages-allid
 ## update-web-pages-nomcom
 ## update-web-pages-pwg
