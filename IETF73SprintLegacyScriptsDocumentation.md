@@ -217,6 +217,10 @@ select person_or_org_tag from iesg_login where first_name = '$token_name'
 
 ## update-web-pages-wgsummary
 
+### *prototype for summary-by-acronym in sprint-ietf-73 svn revision 1251 by Chris*
+
+(Prototype not tested since sample db down at time.  Summary-by-area needs to be done.  Path to first page would be wginfo/wg-summary-acronym.txt.)
+
 This script is used to generate two pages:
   http://www.ietf.org/ietf/1wg-summary.txt 
 
