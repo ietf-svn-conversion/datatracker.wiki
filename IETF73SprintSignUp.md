@@ -17,3 +17,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Chris Newman|[mailto:chris.newman@sun.com]|Some|A bit|http://svn.tools.ietf.org/svn/tools/ietfdb/sprint/73/chris |
 |Alexey Melnikov|[mailto:alexey.melnikov@isode.com]|No|No|http://svn.tools.ietf.org/svn/tools/ietfdb/sprint/73/alexey |
 |Tero Kivinen|[mailto:kivinen@iki.fi]|No|No|http://svn.tools.ietf.org/svn/tools/ietfdb/sprint/73/kivinen |
+|Bill Fenner|[mailto:fenner@fenron.com]|Yes|Yes|http://svn.tools.ietf.org/svn/tools/ietfdb/sprint/73/fenner |
