@@ -217,9 +217,7 @@ select person_or_org_tag from iesg_login where first_name = '$token_name'
 
 ## update-web-pages-wgsummary
 
-### *prototype for summary-by-acronym in sprint-ietf-73 svn revision 1251 by Chris*
-
-(Prototype not tested since sample db down at time.  Summary-by-area needs to be done.  Path to first page would be wginfo/wg-summary-acronym.txt.)
+### *Usable replacement in sprint-ietf-73 svn revision 1251,1283 by Chris*
 
 This script is used to generate two pages:
   http://www.ietf.org/ietf/1wg-summary.txt 
@@ -230,6 +228,19 @@ This is a text summary list of WGs sorted either by area or acronym, including:
 WG title, WG acronym, WG area, WG chair(s), WG mail list, "To join" and "archive"
 
 A few blobs of SQL are used to collect this information.
+
+The dynamically generate replacements are accessed by:
+    wginfo/summary-by-acronym.txt 
+
+    wginfo/summary-by-area.txt
+
+Issues:
+1. One of the chairs of the "btns" WG has non-ascii characters in his name which display incorrectly.  I'm assuming this is a database issue, but it needs to be diagnosed.
+2. The pages are a bit slow, particularly summary-by-area.txt.  It might be better to make this
+a cron script.
+3. The summary-by-area.txt script iterates over the area director list to find the appropriate
+area directors for each wg's area.  This is not elegant.  There doesn't appear to be a way in
+the data model to find the area's area directors from the WGINFO model.  It's possible there is a way and I just don't know it, but if there isn't a way, there probably should be.
 
 ## update-web-pages-abstracts.orig
 
