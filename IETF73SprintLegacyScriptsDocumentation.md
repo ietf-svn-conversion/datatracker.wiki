@@ -65,7 +65,7 @@ It might be easier to just find the list of areas first and sort them by name, a
     its output to the final output
 ```
 
-== update-web-pages-wgwebmail *Done*==
+## update-web-pages-wgwebmail *Done*
 
 ### *Done in sprint-ietf-73 svn revision 1227 & 1228 by Chris*
 
@@ -225,7 +225,7 @@ select person_or_org_tag from iesg_login where first_name = '$token_name'
 ```
 
 
-== update-web-pages-wgsummary *Done*==
+## update-web-pages-wgsummary *Done*
 
 ### *Usable replacement in sprint-ietf-73 svn revision 1251,1283 by Chris*
 
