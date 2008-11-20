@@ -571,8 +571,10 @@ DATE   DATE    <FILENAME-REVISION.TXT>
   if no documents
     write " Internet-Drafts:\n\n  No Current Internet-Drafts."
   else
-    write " Internet-Drafts:\n\nPosted Revised         \
-I-D Title   <Filename>\n------ ------- --------------------------------------------"
+    write " Internet-Drafts:\n\
+\n\
+Posted Revised         I-D Title   <Filename>\n\
+------ ------- --------------------------------------------"
     for each draft:
       write out the list of start_date, revision_date, \
         filename-revision.txt, id_document_name
