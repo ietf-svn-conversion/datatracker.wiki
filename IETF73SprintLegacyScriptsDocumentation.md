@@ -1,3 +1,5 @@
+[[PageOutline(2-3)]]  
+
 # Legacy Scripts Documentation
 
 Legacy scripts in size order, starting from the smallest to the largest. 
@@ -73,7 +75,8 @@ which is a list of current and past WG web-based mailing list archives.
 
 ```
 # db code from script:
- select email_archive,acronym,name from groups_ietf, acronym where group_acronym_id=acronym_id
+ select email_archive,acronym,name from groups_ietf, acronym
+    where group_acronym_id=acronym_id
     and email_archive is not null and email_archive <> '' and
     (email_archive like 'www%' or email_archive like 'http%') and
     acronym <> '2000' and acronym <> '822ext' order by acronym
@@ -107,16 +110,19 @@ After that it has list of valid active working group acronyms. For each of those
 ```
 # Pseudo-code
   for each acronym:
-    if ietf-ftp/ietf/acronym directory does not exists
-       mkdir ietf-ftp/ietf/acronym
-    generate new temporary charter text by calling wginfo.pl acronym -charter -id -rfc
-    if the generated temporary charter text is different than previous one (ignoring Last Modified line in checking)
-       archive old charter by renaming it to acronym.yyyy-mm-dd.h.txt
-       copy the new temporary charter to ietf-ftp/ietf/acronym/acronym.txt
+    if ietf-ftp/ietf/acronym directory does not exists:
+        mkdir ietf-ftp/ietf/acronym
+    generate new temporary charter text by calling \
+      'wginfo.pl acronym -charter -id -rfc
+    if the generated temporary charter text is different \
+      than previous one (ignoring Last Modified line in checking):
+        archive old charter by renaming it to acronym.yyyy-mm-dd.h.txt
+        copy the new temporary charter to ietf-ftp/ietf/acronym/acronym.txt
     generate new temporary html charter by calling wginfotohtml acronym
-    if the generated temporary html charter is different than previous one (ognoring Last Modified line in checking)
-       archive old html charter by renaming it to acronym.yyyy-mm-dd.h.html
-       copy the new temporary charter to ietf-ftp/ietf/acronym/acronym.html
+    if the generated temporary html charter is different \
+      than previous one (ognoring Last Modified line in checking):
+        archive old html charter by renaming it to acronym.yyyy-mm-dd.h.html
+        copy the new temporary charter to ietf-ftp/ietf/acronym/acronym.html
   run wg_dir_html.pl
 ```
 
@@ -124,7 +130,8 @@ After that it has list of valid active working group acronyms. For each of those
 (RjS)
 Run by update-web-pages thus
 ```
-update-web-pages:/a/ietf/scripts/update-web-pages-allid -mysql > /a/www/ietf-ftp/internet-drafts/all_id.txt
+update-web-pages:/a/ietf/scripts/update-web-pages-allid -mysql > \
+  /a/www/ietf-ftp/internet-drafts/all_id.txt
 ```
 
 This is exposed at http://www.ietf.org/internet-drafts/all_id.txt
@@ -135,14 +142,16 @@ but that's been redirected in django to point to the draft search tool instead.
 
 This tool pulls a list of not-RFCed (or some other states) drafts:
 ```
-my @List # db_select_multiple("select id_document_tag from id_internal where rfc_flag 0 and cur_state not in (99,32,42)");
+my @List = db_select_multiple("select id_document_tag from id_internal \
+  where rfc_flag = 0 and cur_state not in (99,32,42)");
 ```
 
 It then, for each track, lists drafts in grouped by various states.
 
 A typical row looks like
 ```
-draft-arkko-arp-iana-rules-01   2008-10-24      In IESG processing - ID Tracker state <In Last Call>
+draft-arkko-arp-iana-rules-01   2008-10-24      \
+  In IESG processing - ID Tracker state <In Last Call>
 ```
 
 The output is _not_ html.
@@ -169,6 +178,7 @@ Then information about all Nomcom chairs after 2003 is extracted
 
 Information about announcements made by each Nomcom is then displayed.
 Each blocks starts with the name and email of the Nomcom chair for a particular period (start_year/end_year).
+
 
 
 Then it is followed by the list of annoncements (keyed by nomcom_chair_id):
@@ -477,6 +487,7 @@ From **g_secretaries** table where WG_ACRONYM_ID = **group_acronym_id**:
 
 The working group header consist of following lines:
 
+
 ```
 WG_NAME (WG_ACRONYM)
 -------------------- (just as long as the previous line)
@@ -556,9 +567,11 @@ DATE   DATE    <FILENAME-REVISION.TXT>
   if no documents
     write " Internet-Drafts:\n\n  No Current Internet-Drafts."
   else
-    write " Internet-Drafts:\n\nPosted Revised         I-D Title   <Filename>\n------ ------- --------------------------------------------"
+    write " Internet-Drafts:\n\nPosted Revised         \
+I-D Title   <Filename>\n------ ------- --------------------------------------------"
     for each draft:
-      write out the list of start_date, revision_date, filename-revision.txt, id_document_name
+      write out the list of start_date, revision_date, \
+        filename-revision.txt, id_document_name
 ```
 
 -rfc option enables printing the list of RFCs published. This code is about same as printing internet drafts execpt the data is fetched from the **rfcs** table and is printed in bit different format:
@@ -628,7 +641,8 @@ This prints out the html working group header (same information than what is upd
 This section is added before the Last Modified line if additional web pages with the keyword_name matching working group acronym exists:
 
 ```
-  In addition to this official charter maintained by the IETF Secretariat, there is additional information about this working group on the Web at:<br><br>
+  In addition to this official charter maintained by the IETF Secretariat, \
+  there is additional information about this working group on the Web at:<br><br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="$url_value">$url_name</a><hr>
 ```
