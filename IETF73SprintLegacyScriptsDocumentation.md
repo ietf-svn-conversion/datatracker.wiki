@@ -217,11 +217,14 @@ Per category, the following data is printed:
 This data is fetched with these sql queries:
 
 ```
-select group_acronym_id,note,token_name from group_internal where pwg_cat_id = $id
+select group_acronym_id,note,token_name from group_internal \
+  where pwg_cat_id = $id
 select acronym from acronym where acronym_id = $group_acronym_id
-select last_modified_date from groups_ietf where group_acronym_id = $group_acronym_id
+select last_modified_date from groups_ietf \
+  where group_acronym_id = $group_acronym_id
 select name from acronym where acronym_id = $group_acronym_id
-select person_or_org_tag from iesg_login where first_name = '$token_name'
+select person_or_org_tag from iesg_login \
+  where first_name = '$token_name'
 ```
 
 
