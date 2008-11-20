@@ -242,9 +242,9 @@ Issues:
 
 2. The pages are a bit slow, particularly summary-by-area.  It might be better to make this a cron script.
 
-3. The summary-by-area.txt script iterates over the area director list to find the appropriate
+3. The summary-by-area.txt template iterates over the area director list to find the appropriate
 area directors for each wg's area.  This is not elegant.  There doesn't appear to be a way in
-the data model to find the area's area directors from the WGINFO model.  It's possible there is a way and I just don't know it, but if there isn't a way, there probably should be.
+the data model to find the area's area directors from the IETFWG model.  It's possible there is a way and I just don't know it, but if there isn't a way, there probably should be.
 
 ## update-web-pages-abstracts.orig
 
