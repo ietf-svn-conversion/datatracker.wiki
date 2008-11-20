@@ -376,7 +376,8 @@ s/(\n *){3,}/\n\n/g;	# get rid of excessive vertical whitespace
 s/\f[\n ]*[^\n]*\n//g; # get rid of page headers
 # Get rid of 'key words' boilerplate and anything which follows it:
 # (No way that is part of the abstract...)
-s/(Conventions [Uu]sed in this [Dd]ocument|Requirements [Ll]anguage)?[\n ]*The key words "MUST", "MUST NOT",.*$//s; 
+s/(Conventions [Uu]sed in this [Dd]ocument|Requirements [Ll]anguage)?[\n ]*\
+The key words "MUST", "MUST NOT",.*$//s; 
 # wrap long lines without messing up formatting of Ok paragraphs:
 while ($abstract =~ m/([^\n]{72,}?) +/) {
     $abstract =~ s/([^\n]{72,}?) +([^\n ]*)(\n|$)/$1\n$2 /g;
