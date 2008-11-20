@@ -324,7 +324,8 @@ With -idindex:
 Then the following SQL statement is called, if there was a specific area specified:
 
 ```
-select group_acronym_idfrom area_group where area_acronym_id = $area_acronym_id
+select group_acronym_idfrom area_group \
+  where area_acronym_id = $area_acronym_id
 ```
 
 And the author name is looked up:
@@ -647,10 +648,11 @@ This prints out the html working group header (same information than what is upd
 This section is added before the Last Modified line if additional web pages with the keyword_name matching working group acronym exists:
 
 ```
-  In addition to this official charter maintained by the IETF Secretariat, \
-  there is additional information about this working group on the Web at:<br><br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="$url_value">$url_name</a><hr>
+  In addition to this official charter maintained by the IETF
+  Secretariat, there is additional information about this working 
+  group on the Web at:<br><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="$url_value">$url_name</a>
+<hr>
 ```
 
 In addition to that section there is also link to the tools.ietf.org/wg/$group_acronym after Last Modified line. Also if the mailing list subscribe text has http text then no "mailto:" is added to it, and the mailing list archive is always made a link.
