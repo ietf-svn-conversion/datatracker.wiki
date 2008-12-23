@@ -1,0 +1,38 @@
+# IETF74 Code Sprint
+
+There will be a code sprint in San Francisco on March 21 (the Saturday before IETF 74).
+
+If you plan to participate, please sign up on the [IETF73SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF73SprintSignUp#) page.
+
+Schedule and location information will appear here soon.
+
+## This sprint's plan
+
+  * Finish testing and deployment of Bill Fenner's django-based password self-service system. (Subject to additional list discussion)
+
+  * Replace any remaining perl/mysql using scripts run by cron with django based equivalents. (See [IETF73SprintLegacyScriptsDocumentation](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF73SprintLegacyScriptsDocumentation#)).
+
+  * Begin the migration to from Django 0.96 to Django 1.0
+
+### Prerequisites
+
+ * A working knowledge of python and/or web design
+
+ * Learn the basic concepts of Django 0.96, e.g., work through [the excellent tutorial](http://www.djangoproject.com/documentation/0.96/tutorial01/).
+(You may choose to start with the 1.0 tutorial, but be sure to spend the time to learn
+the 0.96/1.0 differences - most of the code you will encounter at this sprint will still
+be based on 0.96).
+
+ * Review the porting guide at http://docs.djangoproject.com/en/dev/releases/1.0-porting-guide/
+
+ * Bring a laptop with python (2.4 or 2.5), django 0.96, subversion and mysql (4.x is ok, 5.x is better) installed, and be ready to check out a branch of the IETF web site from the tools svn server.
+
+
+### Reference information
+
+Each sprint participant will gets thier own branch to work in. You'll do something like this to check it out:
+
+```
+svn co http://svn.tools.ietf.org/svn/tools/ietfdb/sprint/74/yourname
+```
+
