@@ -18,10 +18,7 @@ Schedule and location information will appear here soon.
 
  * A working knowledge of python and/or web design
 
- * Learn the basic concepts of Django 0.96, e.g., work through [the excellent tutorial](http://www.djangoproject.com/documentation/0.96/tutorial01/).
-(You may choose to start with the 1.0 tutorial, but be sure to spend the time to learn
-the 0.96/1.0 differences - most of the code you will encounter at this sprint will still
-be based on 0.96).
+ * Learn the basic concepts of Django 0.96, e.g., work through [the excellent tutorial](http://www.djangoproject.com/documentation/0.96/tutorial01/). (You may choose to start with the 1.0 tutorial, but be sure to spend the time to learn the 0.96/1.0 differences - most of the code you will encounter at this sprint will still be based on 0.96).
 
  * Review the porting guide at http://docs.djangoproject.com/en/dev/releases/1.0-porting-guide/
 
