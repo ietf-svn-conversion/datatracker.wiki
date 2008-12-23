@@ -2,7 +2,7 @@
 
 There will be a code sprint in San Francisco on March 21 (the Saturday before IETF 74).
 
-If you plan to participate, please sign up on the [IETF73SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF73SprintSignUp#) page.
+If you plan to participate, please sign up on the [IETF74SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF74SprintSignUp#) page.
 
 Schedule and location information will appear here soon.
 
@@ -25,7 +25,7 @@ be based on 0.96).
 
  * Review the porting guide at http://docs.djangoproject.com/en/dev/releases/1.0-porting-guide/
 
- * Bring a laptop with python (2.4 or 2.5), django 0.96, subversion and mysql (4.x is ok, 5.x is better) installed, and be ready to check out a branch of the IETF web site from the tools svn server.
+ * Bring a laptop with python (2.4 or 2.5), django 0.96, subversion and mysql (4.x is ok, 5.x is better) installed, and be ready to check out a branch of the IETF web site from the tools svn server. (Watch for a list discussion on how to have Django 0.96 and 1.0 installed on the same machine).
 
 
 ### Reference information
