@@ -627,13 +627,20 @@ suggestions to (mailto:) ietf-web\@ietf.org.
 Return to IETF home page.
 ```
 
-## update-web-pages-agenda-public
+
+## update-web-pages-agenda-public *(Done)*
 
 This is left to Pasi, and is not documented here.
 
-## update-web-pages-agenda
+*Done and deployed in a1f58629f9e60114b4912a97763878297284e54e.*
+
+
+## update-web-pages-agenda *(Done)*
 
 This is left to Pasi, and is not documented here.
+
+*Done and deployed in a1f58629f9e60114b4912a97763878297284e54e*
+
 
 ## support/wginfo.pl
 
