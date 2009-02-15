@@ -9,3 +9,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |**Name**|**Email Address**|**Familiar with python?**|**Familiar with django?**|**Comments**|
 | --- | --- | --- | --- | --- |
 |Robert Sparks|[mailto:RjS@nostrum.com]|Yes|Yes|also bringing the mini|
+|Henrik Levkowetz|[mailto:henrik@levkowetz.com]|Yes|Yes| |
