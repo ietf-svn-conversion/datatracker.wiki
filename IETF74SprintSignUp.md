@@ -10,3 +10,5 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 | --- | --- | --- | --- | --- |
 |Robert Sparks|[mailto:RjS@nostrum.com]|Yes|Yes|also bringing the mini|
 |Henrik Levkowetz|[mailto:henrik@levkowetz.com]|Yes|Yes| |
+|Lars Eggert|[mailto:lars.eggert@nokia.com]|Sort of|In a love/hate relationship| Will do more CSS, or the WG tools page addition that flags if a draft has IPR |
+
