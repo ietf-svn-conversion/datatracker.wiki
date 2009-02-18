@@ -12,4 +12,5 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Henrik Levkowetz|[mailto:henrik@levkowetz.com]|Yes|Yes| |
 |Lars Eggert|[mailto:lars.eggert@nokia.com]|Sort of|In a love/hate relationship| Will do more CSS, or the WG tools page addition that flags if a draft has IPR |
 |Blessings Msowoya|[mailto:blessings@sdnp.org.mw]|Abit|Abit| |
+|Pasi Eronen|[mailto:pasi.eronen@nokia.com]|Yes|Yes|...at least if I have better luck with airlines than last time...|
 
