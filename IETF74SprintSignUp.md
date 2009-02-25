@@ -14,4 +14,5 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Blessings Msowoya|[mailto:blessings@sdnp.org.mw]|Abit|Abit| |
 |Pasi Eronen|[mailto:pasi.eronen@nokia.com]|Yes|Yes|...at least if I have better luck with airlines than last time...|
 |Adam Roach|[mailto:adam@nostrum.com]|Not yet|Not yet| Planning to run through Python tutorial before IETF |
+|Ben Campbell|[mailto:ben@nostrum.com]|Working on it|Working on it| Same as Adam|
 
