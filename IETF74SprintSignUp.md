@@ -16,4 +16,5 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Adam Roach|[mailto:adam@nostrum.com]|Not yet|Not yet| Planning to run through Python tutorial before IETF |
 |Ben Campbell|[mailto:ben@nostrum.com]|Working on it|Working on it| Same as Adam|
 |Arifumi Matsumoto|[mailto:arifumi@nttv6.net]|Not yet|Not yet|Same as Above :)|
+|Paul Hoffman|[mailto:paul.hoffman@vpnc.org]|Some|A little|Am happy to work as a newbie on Django stuff, would prefer to work on other tools in Python or Perl|
 
