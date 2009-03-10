@@ -18,3 +18,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Arifumi Matsumoto|[mailto:arifumi@nttv6.net]|Not yet|Not yet|Same as Above :)|
 |Paul Hoffman|[mailto:paul.hoffman@vpnc.org]|Some|A little|Am happy to work as a newbie on Django stuff, would prefer to work on other tools in Python or Perl|
 |Richard Barnes|[mailto:richard.barnes@gmail.com]|no|no|Mostly working on Geopriv stuff, might like to try to geo-enable some tools pages for the meeting|
+|Dean Willis|mailto:dean.willis@softarmor.com|Python?|Django?"|Still learning SVN, dudes. I'm hear to see how smart people work.|
