@@ -20,3 +20,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Richard Barnes|[mailto:richard.barnes@gmail.com]|no|no|Mostly working on Geopriv stuff, might like to try to geo-enable some tools pages for the meeting|
 |Dean Willis|mailto:dean.willis@softarmor.com|Python?|Django?"|Still learning SVN, dudes. I'm hear to see how smart people work.|
 |Jari Arkko|mailto:jari.arkko@piuha.net|No|No|I will be there at least for the morning (some meetings in the afternoon); will maintain stats tools|
+|Tero Kivinen|mailto:kivinen@iki.fi|Learning|Not yet|I will be there modifying the secdir-review tool to use the new database instead of mysql.|
