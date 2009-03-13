@@ -19,4 +19,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Paul Hoffman|[mailto:paul.hoffman@vpnc.org]|Some|A little|Am happy to work as a newbie on Django stuff, would prefer to work on other tools in Python or Perl|
 |Richard Barnes|[mailto:richard.barnes@gmail.com]|no|no|Mostly working on Geopriv stuff, might like to try to geo-enable some tools pages for the meeting|
 |Dean Willis|mailto:dean.willis@softarmor.com|Python?|Django?"|Still learning SVN, dudes. I'm hear to see how smart people work.|
-|Jari Arkko|mailto:jari.arkko@piuha.net|No|No|I really wanted to go skiing, but since other meetings had to be on this day, I might well join you and update some stats tools|
+|Jari Arkko|mailto:jari.arkko@piuha.net|No|No|I will be there at least for the morning (some meetings in the afternoon); will maintain stats tools|
