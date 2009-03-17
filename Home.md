@@ -31,15 +31,19 @@ participate in.
 
 ## Code Sprints
 
- * The [VancouverSprint](https://github.com/ietf-svn-conversion/datatracker/wiki/VancouverSprint) was held on the Saturday before
-   [IETF 70](http://www.ietf.org/PASTMEETINGS/70b-IETF.html)
+A series of code sprints have been held, and will continue to be held:
+
+ * The [IETF74Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF74Sprint#) will be held Saturday before IETF 74 in San Francisco.
+   Sign up now on the [IETF 74 Sprint Sign-Up Page](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF74SprintSignUp#).
+
+ * The [IETF73Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF73Sprint#) was held Saturday before IETF 73 in Minneapolis.
 
  * On the Saturday before 
    [IETF 71](http://www.ietf.org/meetings/71-IETF.html), we held the
    [PhillySprint](https://github.com/ietf-svn-conversion/datatracker/wiki/PhillySprint).
 
- * The next sprint will be the Saturday before IETF73 in Minneapolis. See the
-   [IETF73Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF73Sprint#) page for details
+ * The [VancouverSprint](https://github.com/ietf-svn-conversion/datatracker/wiki/VancouverSprint) was held on the Saturday before
+   [IETF 70](http://www.ietf.org/PASTMEETINGS/70b-IETF.html)
 
 The [SprintSummary](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintSummary) page shows the status after the sprints.  Please update as needed.
 
