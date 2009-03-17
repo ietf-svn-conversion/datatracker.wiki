@@ -29,6 +29,8 @@ available in an SVN repository, everybody in the community can contribute.  We
 plan on holding Code Sprints regularly, to make this even easier for people to
 participate in.
 
+## Code Sprints
+
  * The [VancouverSprint](https://github.com/ietf-svn-conversion/datatracker/wiki/VancouverSprint) was held on the Saturday before
    [IETF 70](http://www.ietf.org/PASTMEETINGS/70b-IETF.html)
 
