@@ -6,7 +6,7 @@ If you plan to participate, please sign up on the [IETF74SprintSignUp](https://g
 
 This sprint will be the California room at the Hilton from 9:30am to 5:00pm.
 
-We have the mailing list "codesprints@ietf.org" to help with coordination and for use during the event. Please make sure you're subscribed before the event starts.
+We have the mailing list "codesprints@ietf.org" to help with coordination and for use during the event. Please make sure you're subscribed before the event starts. More info on the list is available at [https://www.ietf.org/mailman/listinfo/codesprints](https://www.ietf.org/mailman/listinfo/codesprints).
 
 See you in San Francisco!
 
