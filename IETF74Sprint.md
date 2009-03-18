@@ -4,7 +4,12 @@ There will be a code sprint in San Francisco on March 21 (the Saturday before IE
 
 If you plan to participate, please sign up on the [IETF74SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF74SprintSignUp#) page.
 
-Schedule and location information will appear here soon.
+This sprint will be the California room at the Hilton from 9:30am to 5:00pm.
+
+We have the mailing list "codesprints@ietf.org" to help with coordination and for use during the event. Please make sure you're subscribed before the event starts.
+
+See you in San Francisco!
+
 
 ## This sprint's plan
 
