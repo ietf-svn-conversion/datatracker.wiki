@@ -22,3 +22,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Jari Arkko|mailto:jari.arkko@piuha.net|No|No|I will be there at least for the morning (some meetings in the afternoon); will maintain stats tools|
 |Tero Kivinen|mailto:kivinen@iki.fi|Learning|Not yet|I will be there modifying the secdir-review tool to use the new database instead of mysql.|
 |Chris Newman|mailto:chris.newman@sun.com|Some|Some|Willing to focus on whatever needs work. Will bring Django book to share.|
+|Aaron Stone|mailto:aaron@serendipity.cx|Yes|No|Can has social network?|
