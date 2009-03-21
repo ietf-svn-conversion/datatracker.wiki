@@ -192,7 +192,7 @@ Then it is followed by the list of annoncements (keyed by nomcom_chair_id):
 Announcement subject is presented, followed by the announcement date.
 The subject is a link <https://datatracker.ietf.org/public/show_nomcom_message.cgi?id=$announcement_id>.
 
-## update-web-pages-pwg
+## update-web-pages-pwg (in progress - RjS)
 
 This script creates the page www/ietf/IESG/internal/PWG.html
 
