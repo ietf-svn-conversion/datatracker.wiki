@@ -48,3 +48,5 @@ DATABASE_PASSWORD = 'ietf'
 DATABASE_HOST     = '130.129.52.254'
 DATABASE_PORT     = ''
 ```
+
+This information goes in ietf/settings.py in your SVN checkout (see above)
