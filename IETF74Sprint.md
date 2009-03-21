@@ -78,3 +78,11 @@ Or, if you'd prefer to check them out into a local tree, you can use subversion:
 http://svn.tools.ietf.org/svn/tools/ietfdb/branch/legacy/
 ```
 You won't be working in that branch -- it's only to get the old scripts so you can read them.
+
+### Setting up your environment to run django scripts from the command line
+
+You'll need a couple of environment variables:
+```
+export PYTHONPATH=(path to your branch - the ietf directory should be in what you put here)
+export DJANGO_SETTINGS_MODULE=ietf.settings
+```
