@@ -84,6 +84,8 @@ which is a list of current and past WG web-based mailing list archives.
 
 Note: Replaced cron-generated page with Django generated page "list/wg".  The `'2000'` exception was not made in the replacement.  The archive for that is a broken link so when we have database update logs, it can be removed.  The `'822ext'` special case appears unnecessary as does the `'www%'` pattern.
 
+Public URL: [https://datatracker.ietf.org/list/wg/](https://datatracker.ietf.org/list/wg/)
+
 ## update-web-pages-charters
 
 This script generates the text and html charter texts. It calls the **wginfo.pl GROUP_ACRONYM -charter -id -rfc** (which is exactly same as update-web-pages-wginfo script) to do the actual charter text. The output is written to the ietf-ftp/ietf/GROUP_ACRONYM/GROUP_ACRONYM-charter.txt and ietf-ftp/ietf/GROUP_ACRONYM/GROUP_ACRONYM-charter.html.
@@ -230,9 +232,11 @@ select person_or_org_tag from iesg_login \
 ```
 
 
-## update-web-pages-wgsummary *(Done)*
+## update-web-pages-wgsummary *(Not integrated, replacement done)*
 
 ### *Usable replacement in sprint-ietf-73 svn revision 1251,1283 by Chris*
+
+### *Also in sprint 74 svn branch for chris revision 1382*
 
 This script is used to generate two pages:
   http://www.ietf.org/ietf/1wg-summary.txt 
