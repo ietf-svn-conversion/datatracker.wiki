@@ -669,6 +669,8 @@ Another addition is that rfc lists contain "obsoleted by RFC xxxx,...", "updates
 
 ## support/wg_dir_html.pl
 
+### (in progress by Chris)
+
 This script writes the /a/www/ietf/html.charters/wg-dir.html page.
 
 It fetches the area specific additional web urls from the /a/www/ietf/wg.www.pages. It first seaches the line with "Area Name" text and then skips one line, and then starts reading the lines in format **name_key|url_value|url_name**, until it finds "#" line ending the Area Name section.
