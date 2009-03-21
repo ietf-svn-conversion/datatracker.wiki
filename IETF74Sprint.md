@@ -50,3 +50,20 @@ DATABASE_PORT     = ''
 ```
 
 This information goes in ietf/settings.py in your SVN checkout (see above)
+
+### Initial Setup
+You can test that everything is ready go do by changing into the IETF directory and issuing a simple admin command:
+```
+python manage.py sql ipr
+```
+
+If you get an error like this:
+```
+Error: Can't find the file 'settings.py' in the directory containing './manage.py'. It appears you've customized things.
+You'll have to run django-admin.py, passing it your settings module.
+(If the file settings.py does indeed exist, it's causing an ImportError somehow.)
+```
+It's probably because you don't have a local settings file. You can get started by creating a basically empty one:
+```
+echo '#' > settings_local.py
+```
