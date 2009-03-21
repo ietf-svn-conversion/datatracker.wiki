@@ -67,3 +67,10 @@ It's probably because you don't have a local settings file. You can get started 
 ```
 echo '#' > settings_local.py
 ```
+
+### Old Perl Scripts
+The old perl scripts that we'll be converting are available via subversion at:
+```
+http://trac.tools.ietf.org/tools/ietfdb/browser/branch/legacy
+```
+You won't be working in that branch -- it's only to get the old scripts so you can read them.
