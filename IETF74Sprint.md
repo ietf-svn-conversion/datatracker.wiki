@@ -69,7 +69,7 @@ echo '#' > settings_local.py
 ```
 
 ### Old Perl Scripts
-The old perl scripts that we'll be converting are available via subversion at:
+The old perl scripts that we'll be can be read at:
 ```
 http://trac.tools.ietf.org/tools/ietfdb/browser/branch/legacy
 ```
