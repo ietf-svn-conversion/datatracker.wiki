@@ -163,7 +163,9 @@ The replacement is in ietf/bin/generate-allids-txt
 
 ## update-web-pages-nomcom
 
-This script generates context of the main Nomcom page:
+(I'm going to make a run at this one --adam)
+
+This script generates content of the main Nomcom page:
 <http://www.ietf.org/nomcom/index.html>
 
 First unique id of the current Nomcom chair is extracted:
