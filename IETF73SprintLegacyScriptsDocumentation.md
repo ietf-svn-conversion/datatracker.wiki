@@ -267,7 +267,6 @@ The abstracts are nog 'sanitized' with the regular expressions at the end.
 
 ## update-web-pages-abstracts
 
-(Ben: trying this one)
 
 This script generates a list of abstracts of current internet drafts (optionally for a specific area) in txt format.
 
