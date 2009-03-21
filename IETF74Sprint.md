@@ -38,3 +38,13 @@ Each sprint participant will gets thier own branch to work in. You'll do somethi
 svn co http://svn.tools.ietf.org/svn/tools/ietfdb/sprint/74/yourname
 ```
 
+### MySQL Configuration
+The database we're using for the sprint is running on Robert's mini:
+```
+DATABASE_ENGINE   = 'mysql'
+DATABASE_NAME     = 'ietf'
+DATABASE_USER     = 'ietf'
+DATABASE_PASSWORD = 'ietf'
+DATABASE_HOST     = '130.129.52.254'
+DATABASE_PORT     = ''
+```
