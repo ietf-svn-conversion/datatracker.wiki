@@ -24,7 +24,7 @@ The information is found from **telechat_minutes** table by searching all rows n
 
 
 ## update-web-pages-wgdescriptions
-
+(in progress by arifumi)
 
 This script generates list of working group names, either in by acronym (if -byacronym option is given to script) order, or in the area name, working group name order. After it has generated the list of working groups, it calls **update-web-pages-wginfo** with the group acronym and with **-description -id** options to get the group description.
 
