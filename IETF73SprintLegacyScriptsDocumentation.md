@@ -236,11 +236,9 @@ select person_or_org_tag from iesg_login \
 ```
 
 
-## update-web-pages-wgsummary *(Not integrated, replacement done)*
+## update-web-pages-wgsummary *(Done, Not integrated)*
 
-### *Usable replacement in sprint-ietf-73 svn revision 1251,1283 by Chris*
-
-### *Also in sprint 74 svn branch for chris revision 1382*
+### *In sprint 74 svn branch for chris revision 1382,1386*
 
 This script is used to generate two pages:
   http://www.ietf.org/ietf/1wg-summary.txt 
@@ -258,14 +256,6 @@ The dynamically generated replacements are accessed by:
     wginfo/summary-by-area.txt
 
 The replacement includes a view for each, a template for each and a new filter "dashify" used for the textual underline effect.
-
-Issues:
-
-1. The pages are a bit slow, particularly summary-by-area.  It might be better to make this a cron script.
-
-2. The summary-by-area.txt template iterates over the area director list to find the appropriate
-area directors for each wg's area.  This is not elegant.  There doesn't appear to be a way in
-the data model to find the area's area directors from the IETFWG model.  It's possible there is a way and I just don't know it, but if there isn't a way, there probably should be.
 
 ## update-web-pages-abstracts.orig
 
