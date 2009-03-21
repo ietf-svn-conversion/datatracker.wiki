@@ -25,7 +25,6 @@ The information is found from **telechat_minutes** table by searching all rows n
 
 ## update-web-pages-wgdescriptions
 
-(Making a run at this one: Ben)
 
 This script generates list of working group names, either in by acronym (if -byacronym option is given to script) order, or in the area name, working group name order. After it has generated the list of working groups, it calls **update-web-pages-wginfo** with the group acronym and with **-description -id** options to get the group description.
 
@@ -277,6 +276,8 @@ The abstracts are not indented.
 The abstracts are nog 'sanitized' with the regular expressions at the end.
 
 ## update-web-pages-abstracts
+
+(Ben: trying this one)
 
 This script generates a list of abstracts of current internet drafts (optionally for a specific area) in txt format.
 
