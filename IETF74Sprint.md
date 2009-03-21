@@ -73,4 +73,8 @@ The old perl scripts that we'll be can be read at:
 ```
 http://trac.tools.ietf.org/tools/ietfdb/browser/branch/legacy
 ```
+Or, if you'd prefer to check them out into a local tree, you can use subversion:
+```
+http://svn.tools.ietf.org/svn/tools/ietfdb/branch/legacy/
+```
 You won't be working in that branch -- it's only to get the old scripts so you can read them.
