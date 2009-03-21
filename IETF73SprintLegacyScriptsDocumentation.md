@@ -156,6 +156,8 @@ draft-arkko-arp-iana-rules-01   2008-10-24      \
 
 The output is _not_ html.
 
+The replacement is in ietf/bin/generate-allids-txt
+
 
 ## update-web-pages-nomcom
 
