@@ -10,3 +10,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 | --- | --- | --- | --- | --- |
 |Henrik Levkowetz|[mailto:henrik@levkowetz.com]|Yes|Yes| |
 |Chris Newman|mailto:chris.newman@sun.com|Some|Some|Willing to focus on whatever needs work. Will bring Django book to share.|
+|Pasi Eronen|[mailto:pasi.eronen@nokia.com]|Yes|Yes| |
