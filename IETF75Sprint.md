@@ -1,6 +1,6 @@
 # IETF75 Code Sprint
 
-There will be a code sprint in Stockholm on July 15 (the Saturday before IETF 75).
+There will be a code sprint in Stockholm on July 25 (the Saturday before IETF 75).
 
 If you plan to participate, please sign up on the [IETF75SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF75SprintSignUp#) page.
 
