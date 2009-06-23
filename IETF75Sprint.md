@@ -41,7 +41,8 @@ svn co http://svn.tools.ietf.org/svn/tools/ietfdb/sprint/75/yourname
 ```
 
 ### MySQL Configuration
-The database we're using for the sprint is running on Robert's mini:
+
+To be determined - here's what we used on Robert's mini at IETF 74 for reference:
 ```
 DATABASE_ENGINE   = 'mysql'
 DATABASE_NAME     = 'ietf'
