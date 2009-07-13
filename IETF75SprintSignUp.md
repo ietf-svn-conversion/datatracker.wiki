@@ -13,3 +13,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Pasi Eronen|[mailto:pasi.eronen@nokia.com]|Yes|Yes| |
 |Robert Sparks|[mailto:rjsparks@nostrum.com]|Yes|Yes|I'd really like to focus on whatever we can do to finish migrating the database structure.|
 |Ben Campbell|[mailto:ben@nostrum.com]|some|some| |
+|Tero Kivinen|[mailto:kivinen@iki.fi]|no|no|Secdir review tool AD parts|
