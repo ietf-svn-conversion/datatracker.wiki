@@ -64,6 +64,15 @@ You can test that everything is ready go do by changing into the IETF directory 
 python manage.py sql ipr
 ```
 
+You should see a series of database table definitions:
+```
+BEGIN;
+CREATE TABLE `ipr_updates` (
+    `id` integer NOT NULL PRIMARY KEY,
+    `ipr_id` integer NOT NULL,
+etc.
+```
+
 If you get an error like this:
 ```
 Error: Can't find the file 'settings.py' in the directory containing './manage.py'. It appears you've customized things.
