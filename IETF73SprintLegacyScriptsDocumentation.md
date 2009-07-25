@@ -434,7 +434,7 @@ s/^[\n ]*/\n    /;	# ensure one leading '\n    '
 s/[\n ]*$/\n/;	# ensure one trailing '\n'
 ```
 
-## update-web-pages-meetingagenda
+## update-web-pages-meetingagenda *(Done+integrated)*
 
 This one generates the meeting agenda and stores it in two places /a/www/ietf/meetings/agenda_MEETING_NUM.txt and /a/www/ietf/meetings/agenda/agenda_MEETING_NUM.txt. It only writes the agenda out if the agenda is updated, i.e. if **val** in the **switches** table is non zero where **name** = "agenda_updated". From that same place it also gets the **updated_date** and **updated_time** giving the last modification time of the agenda.
 
