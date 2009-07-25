@@ -266,6 +266,7 @@ The abstracts are nog 'sanitized' with the regular expressions at the end.
 
 ## update-web-pages-abstracts
 
+### Jelte is looking at this, there has been something made for this in sprint 73
 
 This script generates a list of abstracts of current internet drafts (optionally for a specific area) in txt format.
 
@@ -593,6 +594,8 @@ RFCxxxx YY DATE        RFC_NAME
 where xxxx is RFC number, YY is status (PS # Proposed, DS Draft, S # Full, H Historic, I # Informational, E Experimental), DATE is publication date.
 
 ## update-web-pages-abstracts-html
+
+### Jelte is looking at this, there has been something made for this in sprint 73
 
 The script, as it is now, takes the .txt output from update-web-pages-abstracts and creates an html file out of that (stored in .html)
 
