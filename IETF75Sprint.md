@@ -36,7 +36,7 @@ See you in Stockholm!
 
 ### Reference information
 
-Each sprint participant will gets thier own branch to work in. You'll do something like this to check it out:
+Each sprint participant will get their own branch to work in. You'll do something like this to check it out:
 
 ```
 svn co http://svn.tools.ietf.org/svn/tools/ietfdb/sprint/75/yourname
