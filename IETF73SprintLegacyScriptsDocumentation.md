@@ -238,13 +238,17 @@ select person_or_org_tag from iesg_login \
 
 ## update-web-pages-wgsummary *(Done+integrated, redirect needed)*
 
-Old: http://www.ietf.org/ietf/1wg-summary.txt 
+Old: 
 
-     http://www.ietf.org/ietf/1wg-summary-by-acronym.txt 
+ http://www.ietf.org/ietf/1wg-summary.txt 
 
-New: https://datatracker.ietf.org/wg/summary-by-area.txt 
+ http://www.ietf.org/ietf/1wg-summary-by-acronym.txt 
 
-     https://datatracker.ietf.org/wg/summary-by-acronym.txt
+New: 
+
+ http://datatracker.ietf.org/wg/summary-by-area.txt 
+
+ http://datatracker.ietf.org/wg/summary-by-acronym.txt
 
 (done in sprint 74 svn branch for chris revision 1382,1386)
 
