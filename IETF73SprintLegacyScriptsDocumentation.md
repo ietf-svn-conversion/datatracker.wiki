@@ -4,7 +4,7 @@
 
 Legacy scripts in size order, starting from the smallest to the largest. 
 
-## update-web-pages-export-minutes *(Done)*
+## update-web-pages-export-minutes *(Done. Integration not needed)*
 (I believe its finished. arifumi)
 
 This script takes items not yet exported from the minutes and saves telechat minutes to iesg.<telechat_date> (for example: http://www.ietf.org/iesg/iesg.2008-10-09)
