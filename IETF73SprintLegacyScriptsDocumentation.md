@@ -88,7 +88,7 @@ This is a list of current and past WG web-based mailing list archives.
 Note: Replaced cron-generated page with Django generated page "list/wg".  The `'2000'` exception was not made in the replacement.  The archive for that is a broken link so when we have database update logs, it can be removed.  The `'822ext'` special case appears unnecessary as does the `'www%'` pattern.
 
 
-## update-web-pages-charters
+## update-web-pages-charters *(Not Needed, as the pages will be )*
 
 This script generates the text and html charter texts. It calls the **wginfo.pl GROUP_ACRONYM -charter -id -rfc** (which is exactly same as update-web-pages-wginfo script) to do the actual charter text. The output is written to the ietf-ftp/ietf/GROUP_ACRONYM/GROUP_ACRONYM-charter.txt and ietf-ftp/ietf/GROUP_ACRONYM/GROUP_ACRONYM-charter.html.
 
