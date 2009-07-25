@@ -66,13 +66,14 @@ It might be easier to just find the list of areas first and sort them by name, a
     its output to the final output
 ```
 
-## update-web-pages-wgwebmail *(Done)*
+## update-web-pages-wgwebmail *(Done, redirect needed)*
 
 ### *Done in sprint-ietf-73 svn revision 1227 & 1228 by Chris*
 
-This script generates this page:
-  http://www.ietf.org/WG-WEB-Mail.html
-which is a list of current and past WG web-based mailing list archives.
+Legacy URL: [http://www.ietf.org/WG-WEB-Mail.html](http://www.ietf.org/WG-WEB-Mail.html)
+New URL: [https://datatracker.ietf.org/list/wg/](https://datatracker.ietf.org/list/wg/)
+
+This is a list of current and past WG web-based mailing list archives.
 
 ```
 # db code from script:
@@ -85,7 +86,6 @@ which is a list of current and past WG web-based mailing list archives.
 
 Note: Replaced cron-generated page with Django generated page "list/wg".  The `'2000'` exception was not made in the replacement.  The archive for that is a broken link so when we have database update logs, it can be removed.  The `'822ext'` special case appears unnecessary as does the `'www%'` pattern.
 
-Public URL: [https://datatracker.ietf.org/list/wg/](https://datatracker.ietf.org/list/wg/)
 
 ## update-web-pages-charters
 
