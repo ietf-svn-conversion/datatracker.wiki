@@ -264,7 +264,7 @@ The dynamically generated replacements are accessed by:
 
 The replacement includes a view for each, a template for each and a new filter "dashify" used for the textual underline effect.
 
-## update-web-pages-abstracts.orig (copy of update-web-pages-abstracts)
+## *(update-web-pages-abstracts.orig -- copy of update-web-pages-abstracts)*
 
 Same as update-web-pages-abstracts (see below), with the following exceptions:
 
@@ -690,7 +690,7 @@ This is left to Pasi, and is not documented here.
 *Done and deployed in a1f58629f9e60114b4912a97763878297284e54e*
 
 
-## support/wginfo.pl (copy of update-web-pages-wginfo)
+## *(support/wginfo.pl -- copy of update-web-pages-wginfo)*
 
 Identical copy of the update-web-pages-wginfo, see documentation of that.
 
