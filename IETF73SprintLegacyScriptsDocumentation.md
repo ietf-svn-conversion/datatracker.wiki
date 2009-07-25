@@ -172,6 +172,10 @@ The replacement is in ietf/bin/generate-allids-txt
 
 ## update-web-pages-nomcom *(Done+integrated, redirect needed)*
 
+Legacy URL: [http://www4.ietf.org/nomcom/index.html](http://www4.ietf.org/nomcom/index.html)
+
+New URL: [http://datatracker.ietf.org/ann/nomcom/](http://datatracker.ietf.org/ann/nomcom/)
+
 (done --adam)
 
 This script generates content of the main Nomcom page:
