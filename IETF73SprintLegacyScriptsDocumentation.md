@@ -95,7 +95,7 @@ This is a list of current and past WG web-based mailing list archives.
 Note: Replaced cron-generated page with Django generated page "list/wg".  The `'2000'` exception was not made in the replacement.  The archive for that is a broken link so when we have database update logs, it can be removed.  The `'822ext'` special case appears unnecessary as does the `'www%'` pattern.
 
 
-## update-web-pages-charters *(Not Needed, as the pages will be )*
+## update-web-pages-charters *(Not Needed, as the pages will be (dynamically generated?))*
 
 This script generates the text and html charter texts. It calls the **wginfo.pl GROUP_ACRONYM -charter -id -rfc** (which is exactly same as update-web-pages-wginfo script) to do the actual charter text. The output is written to the ietf-ftp/ietf/GROUP_ACRONYM/GROUP_ACRONYM-charter.txt and ietf-ftp/ietf/GROUP_ACRONYM/GROUP_ACRONYM-charter.html.
 
@@ -203,7 +203,7 @@ Then it is followed by the list of annoncements (keyed by nomcom_chair_id):
 Announcement subject is presented, followed by the announcement date.
 The subject is a link <https://datatracker.ietf.org/public/show_nomcom_message.cgi?id=$announcement_id>.
 
-## update-web-pages-pwg *(in progress - RjS - on hold - this page may not be necessary)*
+## update-web-pages-pwg *(page no longer needed - this will not be ported)*
 
 This script creates the page www/ietf/IESG/internal/PWG.html
 
