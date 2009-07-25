@@ -17,3 +17,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Adam Roach|[mailto:adam@nostrum.com]|vaguely|sorta| |
 |Jelte Jansen|[mailto:jelte@NLnetLabs.nl]|Yes|A bit| |
 |Tony Hansen|[mailto:tony@att.com]|some|No| |
+|Theo Zourzouvillys|[mailto:theo@crazygreek.co.uk]|some|No| |
