@@ -24,6 +24,8 @@ See you in Stockholm!
   * Begin the migration to from Django 0.96 to Django 1.0
     * In ipr/new.py there is a call "forms.form_for_model" which needs to be changed to use the Djano 1.0 approach.  Remove "CustomForm" and change template to look like old formatting.
 
+  * Update links outdated/broken by IETF reorg (ietf 75 chris rev 1587) 
+
 ### Prerequisites
 
  * A working knowledge of python and/or web design
