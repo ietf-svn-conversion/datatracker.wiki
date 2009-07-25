@@ -676,14 +676,14 @@ Return to IETF home page.
 ```
 
 
-## update-web-pages-agenda-public *(Done)*
+## update-web-pages-agenda-public *(Done+integrated)*
 
 This is left to Pasi, and is not documented here.
 
 *Done and deployed in a1f58629f9e60114b4912a97763878297284e54e.*
 
 
-## update-web-pages-agenda *(Done)*
+## update-web-pages-agenda *(Done+integrated)*
 
 This is left to Pasi, and is not documented here.
 
