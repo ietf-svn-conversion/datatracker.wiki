@@ -236,14 +236,17 @@ select person_or_org_tag from iesg_login \
 ```
 
 
-## update-web-pages-wgsummary *(Done, Not integrated)*
+## update-web-pages-wgsummary *(Done+integrated, redirect needed)*
 
-### *In sprint 74 svn branch for chris revision 1382,1386*
+Old: http://www.ietf.org/ietf/1wg-summary.txt 
 
-This script is used to generate two pages:
-  http://www.ietf.org/ietf/1wg-summary.txt 
+     http://www.ietf.org/ietf/1wg-summary-by-acronym.txt 
 
-  http://www.ietf.org/ietf/1wg-summary-by-acronym.txt
+New: https://datatracker.ietf.org/wg/summary-by-area.txt 
+
+     https://datatracker.ietf.org/wg/summary-by-acronym.txt
+
+(done in sprint 74 svn branch for chris revision 1382,1386)
 
 This is a text summary list of WGs sorted either by area or acronym, including:
 WG title, WG acronym, WG area, WG chair(s), WG mail list, "To join" and "archive"
