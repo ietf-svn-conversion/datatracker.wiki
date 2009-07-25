@@ -718,12 +718,16 @@ In addition to that section there is also link to the tools.ietf.org/wg/$group_a
 Another addition is that rfc lists contain "obsoleted by RFC xxxx,...", "updates RFC xxxx,...", and "updated by RFC xxxx,..." texts which are not present in the text version.
 
 
-## support/wg_dir_html.pl *(Done but data population and integration needed)*
-
-### Checked in on svn branch for 74 code sprint rev 1399 by chris
+## support/wg_dir_html.pl *(v1 Done+integrated, need DB changes and work to finalize)*
 
 Status: replacement page is in wginfo/wg-dir.html
-Original page: http://www.ietf.org/html.charters/wg-dir.html
+Oldv1: http://www.ietf.org/html.charters/wg-dir.html 
+
+Oldv2: http://www.ietf.org/dyn/wg/charter.html 
+
+New: http://datatracker.ietf.org/wg/
+
+(Checked in on svn branch for 74 code sprint rev 1399 by chris)
 
 Problem: original Perl incorporates additional URLs from this file:
   http://www.ietf.org/wg.www.pages
