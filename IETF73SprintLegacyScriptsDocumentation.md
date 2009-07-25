@@ -163,7 +163,7 @@ The output is _not_ html.
 The replacement is in ietf/bin/generate-allids-txt
 
 
-## update-web-pages-nomcom *(Done)*
+## update-web-pages-nomcom *(Done+integrated, redirect needed)*
 
 (done --adam)
 
