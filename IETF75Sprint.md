@@ -4,6 +4,8 @@ There will be a code sprint in Stockholm on July 25 (the Saturday before IETF 75
 
 If you plan to participate, please sign up on the [IETF75SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF75SprintSignUp#) page.
 
+There is a jabber room at codesprint@conference.resiprocate.org.
+
 This sprint will be in the City Conference Center room 503-504 (IETF terminal room) from 9:30
 to 18:00.
 
@@ -42,13 +44,12 @@ svn co http://svn.tools.ietf.org/svn/tools/ietfdb/sprint/75/yourname
 
 ### MySQL Configuration
 
-To be determined - here's what we used on Robert's mini at IETF 74 for reference:
 ```
 DATABASE_ENGINE   = 'mysql'
 DATABASE_NAME     = 'ietf'
 DATABASE_USER     = 'ietf'
 DATABASE_PASSWORD = 'ietf'
-DATABASE_HOST     = '130.129.52.254'
+DATABASE_HOST     = 'merlot.tools.ietf.org'
 DATABASE_PORT     = ''
 ```
 
