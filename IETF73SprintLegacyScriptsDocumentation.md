@@ -66,12 +66,13 @@ It might be easier to just find the list of areas first and sort them by name, a
     its output to the final output
 ```
 
-## update-web-pages-wgwebmail *(Done, redirect needed)*
-
-### *Done in sprint-ietf-73 svn revision 1227 & 1228 by Chris*
+## update-web-pages-wgwebmail *(Done+integrated, redirect needed)*
 
 Legacy URL: [http://www.ietf.org/WG-WEB-Mail.html](http://www.ietf.org/WG-WEB-Mail.html)
+
 New URL: [https://datatracker.ietf.org/list/wg/](https://datatracker.ietf.org/list/wg/)
+
+(Done in sprint-ietf-73 svn revision 1227 & 1228 by Chris)
 
 This is a list of current and past WG web-based mailing list archives.
 
