@@ -130,7 +130,7 @@ After that it has list of valid active working group acronyms. For each of those
   run wg_dir_html.pl
 ```
 
-## update-web-pages-allid (done)
+## update-web-pages-allid *(Done)*
 (RjS)
 Run by update-web-pages thus
 ```
@@ -163,7 +163,7 @@ The output is _not_ html.
 The replacement is in ietf/bin/generate-allids-txt
 
 
-## update-web-pages-nomcom (done)
+## update-web-pages-nomcom *(Done)*
 
 (done --adam)
 
@@ -272,7 +272,7 @@ The abstracts are not indented.
 
 The abstracts are nog 'sanitized' with the regular expressions at the end.
 
-## update-web-pages-abstracts (Done in branch 75/jelte, not merged yet)
+## update-web-pages-abstracts *(Done in branch 75/jelte, not merged yet)*
 
 Both this script and update-web-pages-abstracts-html have been replaced by
 bin/abstracts.py
@@ -637,7 +637,7 @@ RFCxxxx YY DATE        RFC_NAME
 
 where xxxx is RFC number, YY is status (PS # Proposed, DS Draft, S # Full, H Historic, I # Informational, E Experimental), DATE is publication date.
 
-## update-web-pages-abstracts-html (Done in branch 75/jelte, ready for test and/or merge)
+## update-web-pages-abstracts-html *(Done in branch 75/jelte, ready for test and/or merge)*
 
 Both this script and update-web-pages-abstracts have been replaced by
 bin/abstracts.py, see the text there for documentation of the replacement
