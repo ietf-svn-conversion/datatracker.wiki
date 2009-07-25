@@ -4,7 +4,7 @@ There will be a code sprint in Stockholm on July 25 (the Saturday before IETF 75
 
 If you plan to participate, please sign up on the [IETF75SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF75SprintSignUp#) page.
 
-This sprint will be in the Clarion Sign Hotel (room currently unknown) from 9:30
+This sprint will be in the City Conference Center room 503-504 (IETF terminal room) from 9:30
 to 18:00.
 
 We have the mailing list "codesprints@ietf.org" to help with coordination and for use during the event. Please make sure you're subscribed before the event starts. More info on the list is available at [https://www.ietf.org/mailman/listinfo/codesprints](https://www.ietf.org/mailman/listinfo/codesprints).
