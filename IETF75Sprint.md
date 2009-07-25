@@ -21,7 +21,8 @@ See you in Stockholm!
   * Once all legacy perl scripts are made superfluous, start refactoring and new
     coding against the new database schema
 
-  * (? Begin the migration to from Django 0.96 to Django 1.0 ?)
+  * Begin the migration to from Django 0.96 to Django 1.0
+  ** In ipr/new.py there is a call "forms.form_for_model" which needs to be changed to use the Djano 1.0 approach.  It depends on "ietf.utils.makeFormattingForm"; changes are likely needed to both.
 
 ### Prerequisites
 
