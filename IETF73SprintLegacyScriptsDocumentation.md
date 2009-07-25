@@ -720,7 +720,6 @@ Another addition is that rfc lists contain "obsoleted by RFC xxxx,...", "updates
 
 ## support/wg_dir_html.pl *(v1 Done+integrated, need DB changes and work to finalize)*
 
-Status: replacement page is in wginfo/wg-dir.html
 Oldv1: http://www.ietf.org/html.charters/wg-dir.html 
 
 Oldv2: http://www.ietf.org/dyn/wg/charter.html 
