@@ -53,8 +53,8 @@ DATABASE_HOST     = 'merlot.tools.ietf.org'
 DATABASE_PORT     = ''
 ```
 
-Create a file named settings_local.py in the ietf directory of your SVN checkout
-(there will already be a settings.py file in that directory that will import
+Create a file named settings_local.py in the ietf directory of your SVN checkout and put the above lines in it.
+(There will already be a settings.py file in that directory that will import
 settings_local for you).
 
 
