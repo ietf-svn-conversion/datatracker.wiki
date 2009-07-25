@@ -22,7 +22,7 @@ See you in Stockholm!
     coding against the new database schema
 
   * Begin the migration to from Django 0.96 to Django 1.0
-    * In ipr/new.py there is a call "forms.form_for_model" which needs to be changed to use the Djano 1.0 approach.  Remove "CustomForm" and change template to look like old formatting.
+    * In ipr/new.py there is a call "forms.form_for_model" which needs to be changed to use the Djano 1.0 approach.  Remove "CustomForm" and change template to look like old formatting. (ietf 75 Jelte rev 1580/1581)
 
   * Update links outdated/broken by IETF reorg (ietf 75 chris rev 1587) 
 
