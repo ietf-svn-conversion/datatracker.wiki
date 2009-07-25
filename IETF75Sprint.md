@@ -53,7 +53,10 @@ DATABASE_HOST     = 'merlot.tools.ietf.org'
 DATABASE_PORT     = ''
 ```
 
-This information goes in ietf/settings.py in your SVN checkout (see above)
+Create a file named settings_local.py in the ietf directory of your SVN checkout
+(there will already be a settings.py file in that directory that will import
+settings_local for you).
+
 
 ### Initial Setup
 You can test that everything is ready go do by changing into the IETF directory and issuing a simple admin command:
