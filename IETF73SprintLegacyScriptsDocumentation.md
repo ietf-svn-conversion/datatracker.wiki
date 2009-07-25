@@ -446,7 +446,7 @@ The rest is not documented here, as there exists already django version doing th
 
 This is left to Pasi, and is not documented here. IESG internal status of items page.
 
-== update-web-pages-wginfo *(In progress, Adam)*==
+## update-web-pages-wginfo *(In progress, Adam)*
 
 This script is used by **update-web-pages-wgdescriptions** script to generate the actual working group info page. It has following options: -id (show the current internet drafts) -rfc (show the RFCs produced by the group) -gm (show the current goals and milestones) -charter (Generate a text charter for the WG (includes -descdription and -gm) -description (show the working group description). The **update-web-pages-wgdescriptions** only uses -id and -description so only those are documented here, but the wginfo.pl (identical copy if this) is also called with -charter -id -rfc, so added documentation of -charter and -rfc here too.
 
