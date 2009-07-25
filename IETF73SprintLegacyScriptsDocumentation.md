@@ -715,7 +715,7 @@ In addition to that section there is also link to the tools.ietf.org/wg/$group_a
 Another addition is that rfc lists contain "obsoleted by RFC xxxx,...", "updates RFC xxxx,...", and "updated by RFC xxxx,..." texts which are not present in the text version.
 
 
-## support/wg_dir_html.pl (Done but data population and integration needed)
+## support/wg_dir_html.pl *(Done but data population and integration needed)*
 
 ### Checked in on svn branch for 74 code sprint rev 1399 by chris
 
