@@ -283,18 +283,17 @@ The abstracts are not indented.
 
 The abstracts are nog 'sanitized' with the regular expressions at the end.
 
-## update-web-pages-abstracts *(Done in branch 75/jelte, not merged yet)*
+## update-web-pages-abstracts *(Done in branch 75/jelte, not merged yet. Cronscript needed)*
 
 Both this script and update-web-pages-abstracts-html have been replaced by
-bin/abstracts.py
+`bin/abstracts.py`
 
-This script generated the txt and html overview of current drafts and their abstracts. It is not called dynamically, but creates static pages (since there is quite a bit of database querying involved).
+The new script ([bin/abstracts.py](https://github.com/ietf-svn-conversion/datatracker/blob/sprint/75/jelte/ietf/bin/abstracts.py)) can be used to generate the txt and html versions of the overview page of the current drafts and their abstracts, and also the subsidiary pages to the html overview page.  It is not intended to be called dynamically, but should rather be run from as a cronjob to create static pages (since there is quite a bit of database querying involved).
 
 The output of the scripts that are replaced by this one is currently at
-http://www.ietf.org/id/1id-abstracts.txt
-and
-http://www4.ietf.org/1id-abstracts.html
+[http://www.ietf.org/id/1id-abstracts.txt](http://www.ietf.org/id/1id-abstracts.txt) and [http://www4.ietf.org/1id-abstracts.html](http://www4.ietf.org/1id-abstracts.html) and the pages linked from it.
 
+```
 Usage: bin/abstracts.py [OPTIONS]
 
 Options:
@@ -307,7 +306,7 @@ Options:
 -i, --idindex=<file>	Create ID index txt list in file
 -q, --silent		Do not show progress
 -t, --txtfile=<file>	Write abstract list to file
-
+```
 
 To generate all relevant pages, use
 ./ietf/bin/abstracts.py -t 1id-abstracts.txt -i 1id-index.txt -d
