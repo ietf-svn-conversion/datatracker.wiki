@@ -18,3 +18,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Jelte Jansen|[mailto:jelte@NLnetLabs.nl]|Yes|A bit| |
 |Tony Hansen|[mailto:tony@att.com]|some|No| |
 |Theo Zourzouvillys|[mailto:theo@crazygreek.co.uk]|some|No| |
+|Lars Eggert|[mailto:lars.eggert@nokia.com]|some|some| |
