@@ -694,7 +694,7 @@ This is left to Pasi, and is not documented here.
 
 Identical copy of the update-web-pages-wginfo, see documentation of that.
 
-## support/wginfotohtml.pl (same as update-web-pages-wginfo except in html format)
+## *(support/wginfotohtml.pl -- same as update-web-pages-wginfo except in html format)*
 
 Same as update-web-pages-wginfo except it produces html output. In addition it supports adding additional urls for the group. Those additional urls are stored in the /a/www/ietf/wg.www.pages file after the "WG-Acronym" line. After "WG-Acronym" is found it skips 2 lines, and after that it splits each line with "|" character. The line format is **keyword_name|url_value|url_name**.
 
