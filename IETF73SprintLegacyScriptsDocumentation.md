@@ -130,7 +130,7 @@ After that it has list of valid active working group acronyms. For each of those
   run wg_dir_html.pl
 ```
 
-## update-web-pages-allid *(Done)*
+## update-web-pages-allid *(Done+integrated)*
 (RjS)
 Run by update-web-pages thus
 ```
