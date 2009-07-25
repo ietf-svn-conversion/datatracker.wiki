@@ -256,7 +256,7 @@ The dynamically generated replacements are accessed by:
 
 The replacement includes a view for each, a template for each and a new filter "dashify" used for the textual underline effect.
 
-## update-web-pages-abstracts.orig
+## update-web-pages-abstracts.orig (copy of update-web-pages-abstracts)
 
 Same as update-web-pages-abstracts (see below), with the following exceptions:
 
@@ -264,7 +264,7 @@ The abstracts are not indented.
 
 The abstracts are nog 'sanitized' with the regular expressions at the end.
 
-## update-web-pages-abstracts
+## update-web-pages-abstracts (Jalte is looking at this)
 
 ### Jelte is looking at this, there has been something made for this in sprint 73
 
@@ -398,9 +398,9 @@ After that fetches the meeting number from the **meetings** table by looking max
 
 The rest is not documented here, as there exists already django version doing the same thing, and that should be fixed to work similarly than this perl version.
 
-## update-web-pages-soi, left to Pasi
+## update-web-pages-soi (left to Pasi)
 
-This is left to Pasi, and is not documented here.
+This is left to Pasi, and is not documented here. IESG internal status of items page.
 
 ## update-web-pages-wginfo
 
@@ -593,7 +593,7 @@ RFCxxxx YY DATE        RFC_NAME
 
 where xxxx is RFC number, YY is status (PS # Proposed, DS Draft, S # Full, H Historic, I # Informational, E Experimental), DATE is publication date.
 
-## update-web-pages-abstracts-html
+## update-web-pages-abstracts-html (Jalte is looking at this)
 
 ### Jelte is looking at this, there has been something made for this in sprint 73
 
@@ -643,11 +643,11 @@ This is left to Pasi, and is not documented here.
 *Done and deployed in a1f58629f9e60114b4912a97763878297284e54e*
 
 
-## support/wginfo.pl
+## support/wginfo.pl (copy of update-web-pages-wginfo)
 
 Identical copy of the update-web-pages-wginfo, see documentation of that.
 
-## support/wginfotohtml.pl
+## support/wginfotohtml.pl (same as update-web-pages-wginfo except in html format)
 
 Same as update-web-pages-wginfo except it produces html output. In addition it supports adding additional urls for the group. Those additional urls are stored in the /a/www/ietf/wg.www.pages file after the "WG-Acronym" line. After "WG-Acronym" is found it skips 2 lines, and after that it splits each line with "|" character. The line format is **keyword_name|url_value|url_name**.
 
