@@ -272,9 +272,45 @@ The abstracts are not indented.
 
 The abstracts are nog 'sanitized' with the regular expressions at the end.
 
-## update-web-pages-abstracts (Jalte is looking at this)
+## update-web-pages-abstracts (Done in branch 75/jelte, not merged yet)
 
-### Jelte is looking at this, there has been something made for this in sprint 73
+Both this script and update-web-pages-abstracts-html have been replaced by
+bin/abstracts.py
+
+This script generated the txt and html overview of current drafts and their abstracts. It is not called dynamically, but creates static pages (since there is quite a bit of database querying involved).
+
+The output of the scripts that are replaced by this one is currently at
+http://www.ietf.org/id/1id-abstracts.txt
+and
+http://www4.ietf.org/1id-abstracts.html
+
+Usage: bin/abstracts.py [OPTIONS]
+
+Options:
+
+-a, --area=<area>	Only handle groups and drafts from area acronym
+                                 	(defaults to all)
+-d, --htmldir=<dir>	Create group-specific html pages in dir
+-f, --htmlfile=<file>	Write HTML index of groups to file
+-h, --help		Show this help
+-i, --idindex=<file>	Create ID index txt list in file
+-q, --silent		Do not show progress
+-t, --txtfile=<file>	Write abstract list to file
+
+
+To generate all relevant pages, use
+./ietf/bin/abstracts.py -t 1id-abstracts.txt -i 1id-index.txt -d
+ids.by.wg -f 1id-abstracts.html
+
+This will create (in the current directory) the index txt file, the abstracts
+txt file, the html group list file, and a directory with specific group files
+(ids.by.wg). The group-specific html files contain links to the current draft versions at www.ietf.org/id/<draft>-<version>.txt
+
+By default it prints the wg acronym is is currently working on to
+stdout, -q makes it silent (unless there is an error).
+
+
+### Old version:
 
 This script generates a list of abstracts of current internet drafts (optionally for a specific area) in txt format.
 
@@ -601,9 +637,12 @@ RFCxxxx YY DATE        RFC_NAME
 
 where xxxx is RFC number, YY is status (PS # Proposed, DS Draft, S # Full, H Historic, I # Informational, E Experimental), DATE is publication date.
 
-## update-web-pages-abstracts-html (Jalte is looking at this)
+## update-web-pages-abstracts-html (Done in branch 75/jelte, ready for test and/or merge)
 
-### Jelte is looking at this, there has been something made for this in sprint 73
+Both this script and update-web-pages-abstracts have been replaced by
+bin/abstracts.py, see the text there for documentation of the replacement
+
+### Done by jelte in sprint 75
 
 The script, as it is now, takes the .txt output from update-web-pages-abstracts and creates an html file out of that (stored in .html)
 
