@@ -4,7 +4,7 @@
 
 Legacy scripts in size order, starting from the smallest to the largest. 
 
-## update-web-pages-export-minutes *(Done. Integration not needed)*
+## - update-web-pages-export-minutes *(Done. Integration not needed)*
 (I believe its finished. arifumi)
 
 This script takes items not yet exported from the minutes and saves telechat minutes to iesg.<telechat_date> (for example: http://www.ietf.org/iesg/iesg.2008-10-09)
@@ -73,7 +73,7 @@ It might be easier to just find the list of areas first and sort them by name, a
     its output to the final output
 ```
 
-## update-web-pages-wgwebmail *(Done+integrated, redirect needed)*
+## - update-web-pages-wgwebmail *(Done+integrated, redirect needed)*
 
 Legacy URL: [http://www.ietf.org/WG-WEB-Mail.html](http://www.ietf.org/WG-WEB-Mail.html)
 
@@ -95,7 +95,7 @@ This is a list of current and past WG web-based mailing list archives.
 Note: Replaced cron-generated page with Django generated page "list/wg".  The `'2000'` exception was not made in the replacement.  The archive for that is a broken link so when we have database update logs, it can be removed.  The `'822ext'` special case appears unnecessary as does the `'www%'` pattern.
 
 
-## * update-web-pages-charters *(Not Needed, as the pages will be (dynamically generated?))*
+## - update-web-pages-charters *(Not Needed, as the pages will be (dynamically generated?))*
 
 This script generates the text and html charter texts. It calls the **wginfo.pl GROUP_ACRONYM -charter -id -rfc** (which is exactly same as update-web-pages-wginfo script) to do the actual charter text. The output is written to the ietf-ftp/ietf/GROUP_ACRONYM/GROUP_ACRONYM-charter.txt and ietf-ftp/ietf/GROUP_ACRONYM/GROUP_ACRONYM-charter.html.
 
@@ -137,7 +137,7 @@ After that it has list of valid active working group acronyms. For each of those
   run wg_dir_html.pl
 ```
 
-## update-web-pages-allid *(Done+integrated)*
+## - update-web-pages-allid *(Done+integrated, cronjob needed)*
 (RjS)
 Run by update-web-pages thus
 ```
@@ -170,7 +170,7 @@ The output is _not_ html.
 The replacement is in ietf/bin/generate-allids-txt
 
 
-## * update-web-pages-nomcom *(Done+integrated+redirected)*
+## - update-web-pages-nomcom *(Done+integrated+redirected)*
 
 Legacy URL: [http://www4.ietf.org/nomcom/index.html](http://www4.ietf.org/nomcom/index.html)
 
@@ -207,7 +207,7 @@ Then it is followed by the list of annoncements (keyed by nomcom_chair_id):
 Announcement subject is presented, followed by the announcement date.
 The subject is a link <https://datatracker.ietf.org/public/show_nomcom_message.cgi?id=$announcement_id>.
 
-## * update-web-pages-pwg *(page no longer needed - this will not be ported)*
+## - update-web-pages-pwg *(page no longer needed - this will not be ported)*
 
 This script creates the page www/ietf/IESG/internal/PWG.html
 
@@ -247,7 +247,7 @@ select person_or_org_tag from iesg_login \
 ```
 
 
-## update-web-pages-wgsummary *(Done+integrated, redirect needed)*
+## - update-web-pages-wgsummary *(Done+integrated, redirect needed)*
 
 Old: 
 
@@ -275,7 +275,7 @@ The dynamically generated replacements are accessed by:
 
 The replacement includes a view for each, a template for each and a new filter "dashify" used for the textual underline effect.
 
-## *(update-web-pages-abstracts.orig -- copy of update-web-pages-abstracts)*
+## - *(update-web-pages-abstracts.orig -- copy of update-web-pages-abstracts)*
 
 Same as update-web-pages-abstracts (see below), with the following exceptions:
 
@@ -445,7 +445,7 @@ s/^[\n ]*/\n    /;	# ensure one leading '\n    '
 s/[\n ]*$/\n/;	# ensure one trailing '\n'
 ```
 
-## update-web-pages-meetingagenda *(Done+integrated, redirect needed)*
+## - update-web-pages-meetingagenda *(Done+integrated, redirect needed)*
 
 Legacy URL example: [http://www.ietf.org/meetings/agenda_75.txt](http://www.ietf.org/meetings/agenda_75.txt)
 
@@ -692,25 +692,25 @@ Return to IETF home page.
 ```
 
 
-## * update-web-pages-agenda-public *(Done+integrated)*
+## - update-web-pages-agenda-public *(Done+integrated)*
 
 This is left to Pasi, and is not documented here.
 
 *Done and deployed in a1f58629f9e60114b4912a97763878297284e54e.*
 
 
-## * update-web-pages-agenda *(Done+integrated)*
+## - update-web-pages-agenda *(Done+integrated)*
 
 This is left to Pasi, and is not documented here.
 
 *Done and deployed in a1f58629f9e60114b4912a97763878297284e54e*
 
 
-## *(support/wginfo.pl -- copy of update-web-pages-wginfo)*
+## - *(support/wginfo.pl -- copy of update-web-pages-wginfo)*
 
 Identical copy of the update-web-pages-wginfo, see documentation of that.
 
-## *(support/wginfotohtml.pl -- same as update-web-pages-wginfo except in html format)*
+## - *(support/wginfotohtml.pl -- same as update-web-pages-wginfo except in html format)*
 
 Same as update-web-pages-wginfo except it produces html output. In addition it supports adding additional urls for the group. Those additional urls are stored in the /a/www/ietf/wg.www.pages file after the "WG-Acronym" line. After "WG-Acronym" is found it skips 2 lines, and after that it splits each line with "|" character. The line format is **keyword_name|url_value|url_name**.
 
