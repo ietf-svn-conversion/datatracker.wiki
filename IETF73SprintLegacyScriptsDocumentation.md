@@ -23,20 +23,14 @@ The information is found from **telechat_minutes** table by searching all rows n
 ```
 
 
-## update-web-pages-wgdescriptions *(Done.  Needs merge and redirects*
+## update-web-pages-wgdescriptions *(Done+Integrated.  Needs cronjob.*
 
 ### Done by arifumi/RjS
 
-Status: 
- * needs adam's template to be completed (DONE!)
- * needs to be merged (from Adam's branch)
+URL to be generated through cronjob:
 
-Redirects:
- * Legacy: http://www.ietf.org/ietf-ftp/1wg-charters.txt
- * New: http://datatracker.ietf.org/wg/1wg-charters.txt
-
- * Legacy: http://www.ietf.org/ietf-ftp/1wg-charters-by-acronym.txt
- * New: http://datatracker.ietf.org
+ http://www.ietf.org/ietf-ftp/1wg-charters.txt
+ http://www.ietf.org/ietf-ftp/1wg-charters-by-acronym.txt
 
 This script generates list of working group names, either in by acronym (if -byacronym option is given to script) order, or in the area name, working group name order. After it has generated the list of working groups, it calls **update-web-pages-wginfo** with the group acronym and with **-description -id** options to get the group description.
 
