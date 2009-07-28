@@ -283,7 +283,8 @@ The abstracts are not indented.
 
 The abstracts are nog 'sanitized' with the regular expressions at the end.
 
-## update-web-pages-abstracts *(Done in branch 75/jelte, not merged yet. Cronscript needed)*
+## update-web-pages-abstracts *(Done+integrated. Cronscript needed)*
+
 
 Both this script and update-web-pages-abstracts-html have been replaced by
 `bin/abstracts.py`
@@ -652,7 +653,9 @@ RFCxxxx YY DATE        RFC_NAME
 
 where xxxx is RFC number, YY is status (PS # Proposed, DS Draft, S # Full, H Historic, I # Informational, E Experimental), DATE is publication date.
 
-## update-web-pages-abstracts-html *(Done in branch 75/jelte, ready for test and/or merge)*
+## update-web-pages-abstracts-html *(Done+integrated, cronscript needed)*
+
+### Merged in from sprint/75/jelte to branch/2.00/ in release 2.29
 
 Both this script and update-web-pages-abstracts have been replaced by
 bin/abstracts.py, see the text there for documentation of the replacement
