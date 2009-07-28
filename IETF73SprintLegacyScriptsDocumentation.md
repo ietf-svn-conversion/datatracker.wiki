@@ -23,14 +23,20 @@ The information is found from **telechat_minutes** table by searching all rows n
 ```
 
 
-## update-web-pages-wgdescriptions *(in progress by arifumi/RjS)*
+## update-web-pages-wgdescriptions *(Done.  Needs merge and redirects*
 
-Status: needs adam's template to be completed (DONE!)
-        needs to be merged (from Adam's branch)
+### Done by arifumi/RjS
 
-Legacy: http://www.ietf.org/ietf-ftp/1wg-charters.txt New: (datatracker)/wg/1wg-charters.txt
+Status: 
+ * needs adam's template to be completed (DONE!)
+ * needs to be merged (from Adam's branch)
 
-Legacy: http://www.ietf.org/ietf-ftp/1wg-charters-by-acronym.txt New: (datatracker)/wg/1wg-charters-by-acronym.txt
+Redirects:
+ * Legacy: http://www.ietf.org/ietf-ftp/1wg-charters.txt
+ * New: http://datatracker.ietf.org/wg/1wg-charters.txt
+
+ * Legacy: http://www.ietf.org/ietf-ftp/1wg-charters-by-acronym.txt
+ * New: http://datatracker.ietf.org
 
 This script generates list of working group names, either in by acronym (if -byacronym option is given to script) order, or in the area name, working group name order. After it has generated the list of working groups, it calls **update-web-pages-wginfo** with the group acronym and with **-description -id** options to get the group description.
 
@@ -464,6 +470,19 @@ The rest is not documented here, as there exists already django version doing th
 This produces an IESG internal page listing documents by their status, identical to http://datatracker.ietf.org/idtracker/status/. Can be replaced with redirect to http://datatracker.ietf.org/idtracker/status/.
 
 ## update-web-pages-wginfo *(Done, waiting for testing & merge, Adam and Ben)*
+
+Redirects:
+ * Legacy: http://www.ietf.org/dyn/wg/charter/.*-charter.html
+ * New: http://datatracker.ietf.org/wg/.*-charter.html
+
+ * Legacy: http://www.ietf.org/dyn/wg/charter/.*-charter.html
+ * New: http://datatracker.ietf.org/wg/.*-charter.html
+
+ * Legacy example: http://www.ietf.org/dyn/wg/charter/alto-charter.html
+ * New example: http://datatracker.ietf.org/wg/alto-charter.html
+
+ * Legacy example: http://www.ietf.org/dyn/wg/charter/alto-charter.txt
+ * New example: http://datatracker.ietf.org/wg/alto-charter.txt
 
 This script is used by **update-web-pages-wgdescriptions** script to generate the actual working group info page. It has following options: -id (show the current internet drafts) -rfc (show the RFCs produced by the group) -gm (show the current goals and milestones) -charter (Generate a text charter for the WG (includes -descdription and -gm) -description (show the working group description). The **update-web-pages-wgdescriptions** only uses -id and -description so only those are documented here, but the wginfo.pl (identical copy if this) is also called with -charter -id -rfc, so added documentation of -charter and -rfc here too.
 
