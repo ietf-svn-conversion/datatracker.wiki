@@ -459,7 +459,7 @@ After that fetches the meeting number from the **meetings** table by looking max
 
 The rest is not documented here, as there exists already django version doing the same thing, and that should be fixed to work similarly than this perl version.
 
-## update-web-pages-soi (known as iesg-doc-status after transition) *Done+integrated, redirect needed*
+## - update-web-pages-soi (known as iesg-doc-status after transition) *Done+integrated, redirect needed*
 
 This produces an IESG internal page listing documents by their status, identical to http://datatracker.ietf.org/idtracker/status/. Can be replaced with redirect to http://datatracker.ietf.org/idtracker/status/.
 
