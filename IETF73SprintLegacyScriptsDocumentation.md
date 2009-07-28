@@ -4,6 +4,9 @@
 
 Legacy scripts in size order, starting from the smallest to the largest. 
 
+Legacy scripts marked with a leading dash ('-') have been completed,
+merged and released.
+
 ## - update-web-pages-export-minutes *(Done. Integration not needed)*
 (I believe its finished. arifumi)
 
