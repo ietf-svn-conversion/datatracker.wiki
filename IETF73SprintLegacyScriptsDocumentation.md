@@ -23,7 +23,7 @@ The information is found from **telechat_minutes** table by searching all rows n
 ```
 
 
-## update-web-pages-wgdescriptions *(Done+Integrated.  Needs cronjob.*
+## - update-web-pages-wgdescriptions *(Done+Integrated.  Needs cronjob.)*
 
 ### Done by arifumi/RjS
 
@@ -463,7 +463,7 @@ The rest is not documented here, as there exists already django version doing th
 
 This produces an IESG internal page listing documents by their status, identical to http://datatracker.ietf.org/idtracker/status/. Can be replaced with redirect to http://datatracker.ietf.org/idtracker/status/.
 
-## update-web-pages-wginfo *(Done, waiting for testing & merge, Adam and Ben)*
+## - update-web-pages-wginfo *(Done, waiting for testing & merge, Adam and Ben)*
 
 Redirects:
  * Legacy: http://www.ietf.org/dyn/wg/charter/.*-charter.html
@@ -747,7 +747,7 @@ In addition to that section there is also link to the tools.ietf.org/wg/$group_a
 Another addition is that rfc lists contain "obsoleted by RFC xxxx,...", "updates RFC xxxx,...", and "updated by RFC xxxx,..." texts which are not present in the text version.
 
 
-## support/wg_dir_html.pl *(v1 Done+integrated, bugfix needs integration, DB population)*
+## - support/wg_dir_html.pl *(Done+integrated+db populated)*
 
 Oldv1: http://www.ietf.org/html.charters/wg-dir.html 
 
