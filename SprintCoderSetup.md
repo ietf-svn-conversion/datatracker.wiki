@@ -8,6 +8,10 @@ Each sprint participant will get their own branch to work in. You'll do somethin
 svn co http://svn.tools.ietf.org/svn/tools/ietfdb/sprint/75/yourname
 ```
 
+We have the mailing list "codesprints@ietf.org" to help with coordination and for use during the event. Please make sure you're subscribed before the event starts. More info on the list is available at [https://www.ietf.org/mailman/listinfo/codesprints](https://www.ietf.org/mailman/listinfo/codesprints).
+
+There also is a jabber room at codesprint@conference.resiprocate.org.
+
 ### MySQL Configuration
 
 ```
