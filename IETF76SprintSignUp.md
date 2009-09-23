@@ -12,3 +12,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Chris Newman|[mailto:chris.newman@sun.com]|Some|Some| |
 |Pasi Eronen|[mailto:pasi.eronen@nokia.com]|Yes|Yes| |
 |Robert Sparks|[mailto:rjsparks@nostrum.com]|Yes|Yes| |
+|Tony Hansen|[mailto:tony@att.com|Some|Some|bringing a linux machine this time!|
