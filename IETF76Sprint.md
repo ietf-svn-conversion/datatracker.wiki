@@ -6,7 +6,8 @@ all got things we'd like to see the datatracker being able to provide...
 
 If you plan to participate, please sign up on the [IETF76SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF76SprintSignUp#) page.
 
-This sprint will take place from 9:30 to 18:00 in $sprint_venue (to be decided).
+This sprint will take place from 9:30 to 18:00 in the Camellia room.  The coding
+will end 18:00 on the dot, with dinner and follow-up afterwards.
 
 We have the mailing list "codesprints@ietf.org" to help with coordination and for use during the event. Please make sure you're subscribed before the event starts. More info on the list is available at [https://www.ietf.org/mailman/listinfo/codesprints](https://www.ietf.org/mailman/listinfo/codesprints).
 
