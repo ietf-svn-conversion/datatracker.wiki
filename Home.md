@@ -33,9 +33,12 @@ participate in.
 
 A series of code sprints have been held, and will continue to be held:
 
- * **IETF 75**: The [IETF75Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF75Sprint#) will be held Saturday before IETF 75 in
+ * **IETF 76**: The [IETF76Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF76Sprint#) will be held Saturday before IETF 76 in
+   Hiroshima.
+   Sign up now on the [IETF 76 Sprint Sign-Up Page](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF76SprintSignUp#).
+
+ * **IETF 75**: The [IETF75Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF75Sprint#) was be held Saturday before IETF 75 in
    Stockholm.
-   Sign up now on the [IETF 75 Sprint Sign-Up Page](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF75SprintSignUp#).
 
  * **IETF 74**: The [IETF74Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF74Sprint#) was held Saturday before IETF 74 in
    San Francisco.
