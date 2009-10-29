@@ -2,8 +2,8 @@
 
 The code repository (which you can browse using the 'Browse Source' menu entry
 above) is available through SVN.  Anybody can check out the code, but only
-the designated committers (currently *Bill Fenner* and *Henrik Levkowetz*)
-can check in code.
+the designated committers (currently *Bill Fenner*, *Henrik Levkowetz*,
+and *Pasi Eronen*) can check in code.
 
 The currently deployed code on http://datatracker.ietf.org/ is available as the
 latest numbered tag under '/tags'; new work is done either on a designated branch,
@@ -16,11 +16,6 @@ In order to check out the django code to work on, make sure you have a SVN
 client installed, cd to the directory where you want to have the code
 subdirectory created, and do this on the command line, or the equivalent in
 whatever GUI client you're using.
-
-To get trunk:
-```
-   svn co http://svn.tools.ietf.org/svn/tools/ietfdb/trunk/
-```
 
 To get the latest code on the maintenance branch:
 ```
