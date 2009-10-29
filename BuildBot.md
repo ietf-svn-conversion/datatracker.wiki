@@ -1,5 +1,12 @@
 # [BuildBot](https://github.com/ietf-svn-conversion/datatracker/wiki/BuildBot) 
 
+This page is out-of-date; we are not currently (October 2009) 
+using a buildbot.
+
+----
+
+# Old Information Follows
+
 Generally speaking, a buildbot is an automated system which either
 continually or triggered by repository changes goes through the
 process of checking out the most recent code in the repository,
