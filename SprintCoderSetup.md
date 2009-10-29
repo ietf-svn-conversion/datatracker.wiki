@@ -5,7 +5,7 @@
 Each sprint participant will get their own branch to work in. You'll do something like this to check it out:
 
 ```
-svn co http://svn.tools.ietf.org/svn/tools/ietfdb/sprint/75/yourname
+svn co http://svn.tools.ietf.org/svn/tools/ietfdb/sprint/76/yourname
 ```
 
 We have the mailing list "codesprints@ietf.org" to help with coordination and for use during the event. Please make sure you're subscribed before the event starts. More info on the list is available at [https://www.ietf.org/mailman/listinfo/codesprints](https://www.ietf.org/mailman/listinfo/codesprints).
@@ -45,16 +45,24 @@ etc.
 
 If you get an error like this:
 ```
-Error: Can't find the file 'settings.py' in the directory containing './manage.py'. It appears you've customized things.
-You'll have to run django-admin.py, passing it your settings module.
-(If the file settings.py does indeed exist, it's causing an ImportError somehow.)
-```
-It's probably because you don't have a local settings file. You can get started by creating a basically empty one:
-```
-echo '#' > settings_local.py
+Traceback (most recent call last):
+  File "manage.py", line 11, in <module>
+    from django.core.management import execute_manager
+ImportError: No module named django.core.management
 ```
 
+Then you don't have Django in your PYTHONPATH; something like "export PYTHONPATH=~/Django-0.96.5/" should help.
+
+If you get an error like this:
+```
+Error: Cannot find 'settings.py' or 'settings_local.py'.
+Usually these are in the directory containing 'manage.py'.
+```
+
+It's probably because you don't have a local settings file. Create one as described above.
+
 ### Old Perl Scripts
+
 The old perl scripts that we'll be can be read at:
 ```
 http://trac.tools.ietf.org/tools/ietfdb/browser/branch/legacy
@@ -67,8 +75,12 @@ You won't be working in that branch -- it's only to get the old scripts so you c
 
 ### Setting up your environment to run django scripts from the command line
 
-You'll need a couple of environment variables:
+When you run Django scripts from command line, your PYTHONPATH needs to point
+to your branch (the "ietf" directory should be under what you put in PYTHONPATH).
+For example:
+
 ```
-export PYTHONPATH=(path to your branch - the ietf directory should be in what you put here)
-export DJANGO_SETTINGS_MODULE=ietf.settings
+$ export PYTHONPATH=~/Django-0.96.5/:~/tracker/pasi/ 
+$ python -m ietf.idindex.generate_all_id_txt > all_id.txt
 ```
+
