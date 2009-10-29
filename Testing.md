@@ -1,70 +1,51 @@
 # Testing
 
-[[PageOutline(2)]]
-
-At the time of writing (repository revision 96b1f822abab7eedcf36bbe40393295b4c6d291c) the test support in the
+At the time of writing (October 2009), the test support in the
 project consists of the facilities described on this page.
 
-## Django's Built-In Test Support
+We're doing automated testing using Django's test support 
+(see [Testing Django applications](http://docs.djangoproject.com/en/dev/topics/testing/)), with three different types of test cases:
 
-Django has some test support built in.  If you place Python 
-[UnitTests](http://docs.python.org/lib/module-unittest.html) or Python 
-[DocTests](http://docs.python.org/lib/module-doctest.html) in any Django
-application's models.py file, Django will find it up and run it if you
-do 
+ * Simple URL tests: these tests download a list of URLs (specified
+   in file "testurl.list") and check that something reasonable
+   is returned (correct return code, no Python exceptions). You can 
+   also compare the output with "known-good" version -- the test
+   case fetches the same page from both, and does a diff.
+   (See further below for instructions.)
+
+ * Python [UnitTests](http://docs.python.org/lib/module-unittest.html): some    
+   functionality (such as filling out a form) can't be adequately tested by 
+   just fetching an URL. See, for example, [/browser/branch/2.00/ietf/ipr/tests.py ipr/tests.py].
+
+ * Python [DocTests](http://docs.python.org/lib/module-doctest.html): currently
+   used only in [/browser/branch/2.00/ietf/idtracker/templatetags/ietf_filters.py idtracker/templatetags/ietf_filters.py] (see [/browser/branch/2.00/ietf/idtracker/tests.py /idtracker/tests.py] for how to tell Django about them).
+
+Whenever you add a new page, you should add at least a simple
+URL test for it. 
+
+## Running Tests
+
+To run all tests, just do:
+
 ```
- $ python manage.py test
+$ python manage.py test
 ```
 
-However (**Important!**) a bug in Django 0.96 prevents us from using
-this directly, but a workaround is available through the
-source:trunk/test/run file.  See below under Command Line Testing.
+To run tests for a single application (subdirectory under ietf/), do:
 
-You can also add a `tests.py` file in the application directory, and
-any unit tests and doctests found there will also be found and run by
-the same mechanism.
-
-More about this on djangoproject.org:
-[Testing Django applications](http://www.djangoproject.com/documentation/testing/)
-
-## Automatic URL Testing
-
-For this project, an automatic URL retrieval facility has been added in
-a top-level tests.py file (source:trunk/ietf/tests.py).  This will go
-through all parameterless URLs found in an urls.py file, and if no other
-URL test has been specified for it, a simple retrieval test will be done.
-More about this on the [UrlTest](https://github.com/ietf-svn-conversion/datatracker/wiki/UrlTest) page.
-
-## Specified URL Testing
-
-In order to specify that the content of a Django URL should match the
-content of another (legacy) URL, a mechanism has been set up which lets
-you specify the new and old URL in a simple text file, and retrieval and
-diff testing will be done.  It is also possible to specify non-200 HTTP
-return codes for verification.  More about this also on the [UrlTest](https://github.com/ietf-svn-conversion/datatracker/wiki/UrlTest) page.
-
-## [BuildBot](https://github.com/ietf-svn-conversion/datatracker/wiki/BuildBot) Testing
-
-Each commit to the [source code repository](https://github.com/ietf-svn-conversion/datatracker/) will trigger the running
-of a full test suite in a [BuildBot](https://github.com/ietf-svn-conversion/datatracker/wiki/BuildBot), with the results available on the
-[/tools/ietfdb/wiki/buildbot [BuildBot](https://github.com/ietf-svn-conversion/datatracker/wiki/BuildBot) page].  This ensures that unexpected
-breakage will be visible as soon as possible after committing new code.
-More about the buildbot on the [BuildBot](https://github.com/ietf-svn-conversion/datatracker/wiki/BuildBot) page.
-
-## Command Line Testing
-
-Because of a bug in Django 0.96, a patched version of Django is needed to
-run Django's `manage.py test`.  The source:trunk/test/run script will
-set up a patched Django which can run the tests, and also adds the ability
-to run individual URL tests, rather than the full set of more than 200
-tests at the time of this writing (96b1f822abab7eedcf36bbe40393295b4c6d291c).  Any arguments you give to test/run
-will be interpreted as URL prefixes, so if you do
 ```
- $ test/run ipr/search idtrack
+$ python manage.py test ipr
 ```
-then all URLs known (through automatic discovery or from URLs specified in the
-URL test files) which begin with `ipr/search` or `idtrack` will be
-tested, but not others.  The matching is actually python regexp matching so
-more advanced pattern than simple prefix matching is possible.
 
+To compare the output against a known-good version running on localhost port 8080,
+do:
+
+```
+$ export IETFDB_REF_PREFIX=http://127.0.0.1:8080/
+$ python manage.py test ipr
+```
+
+Note that if you're running under Django 0.96, you need to have the
+patch in [/browser/branch/2.00/test/61b387faabaeb06cea1f7f38ddf0b16bc8581448.patch test/61b387faabaeb06cea1f7f38ddf0b16bc8581448.patch] installed (the test suite will complain
+about that if you don't).
 
