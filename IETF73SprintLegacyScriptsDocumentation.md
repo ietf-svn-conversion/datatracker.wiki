@@ -76,10 +76,9 @@ It might be easier to just find the list of areas first and sort them by name, a
     its output to the final output
 ```
 
-## - update-web-pages-wgwebmail *(Done+integrated, redirect needed)*
+## - update-web-pages-wgwebmail/email-list *(Done+integrated)*
 
-Legacy URL: [http://www.ietf.org/WG-WEB-Mail.html](http://www.ietf.org/WG-WEB-Mail.html)
-
+Legacy URL: [http://www.ietf.org/WG-WEB-Mail.html](http://www.ietf.org/WG-WEB-Mail.html) and [http://www.ietf.org/dyn/wg/email-list.html](http://www.ietf.org/dyn/wg/email-list.html)
 New URL: [https://datatracker.ietf.org/list/wg/](https://datatracker.ietf.org/list/wg/)
 
 (Done in sprint-ietf-73 svn revision 1227 & 1228 by Chris)
@@ -97,6 +96,7 @@ This is a list of current and past WG web-based mailing list archives.
 
 Note: Replaced cron-generated page with Django generated page "list/wg".  The `'2000'` exception was not made in the replacement.  The archive for that is a broken link so when we have database update logs, it can be removed.  The `'822ext'` special case appears unnecessary as does the `'www%'` pattern.
 
+October 2009: A redirect has been installed, and the old script has been removed.
 
 ## - update-web-pages-charters *(Not Needed, as the pages will be (dynamically generated?))*
 
@@ -170,7 +170,10 @@ draft-arkko-arp-iana-rules-01   2008-10-24      \
 
 The output is _not_ html.
 
-The replacement is in ietf/bin/generate-allids-txt
+The replacement is in ietf/idindex/generate_all_id_txt.py.
+
+October 2009: The code in 4084ecfeb08eaea165ab1dcf785c8628b6255efe should be ready for deployment;
+working on getting it done.
 
 
 ## - update-web-pages-nomcom *(Done+integrated+redirected)*
@@ -284,46 +287,16 @@ Same as update-web-pages-abstracts (see below), with the following exceptions:
 
 The abstracts are not indented.
 
-The abstracts are nog 'sanitized' with the regular expressions at the end.
+The abstracts are not 'sanitized' with the regular expressions at the end.
 
 ## - update-web-pages-abstracts *(Done+integrated. Cronscript needed)*
 
-### Merged in from sprint/75/jelte to branch/2.00/ in release 2.29
+Merged in from sprint/75/jelte to branch/2.00/ in release 2.29.
 
-Both this script and update-web-pages-abstracts-html have been replaced by
-`bin/abstracts.py`
-
-The new script ([bin/abstracts.py](https://github.com/ietf-svn-conversion/datatracker/blob/sprint/75/jelte/ietf/bin/abstracts.py)) can be used to generate the txt and html versions of the overview page of the current drafts and their abstracts, and also the subsidiary pages to the html overview page.  It is not intended to be called dynamically, but should rather be run from as a cronjob to create static pages (since there is quite a bit of database querying involved).
+This script has been replaced by idindex/generate_id_abstracts_txt.py. It is not intended to be called dynamically, but should rather be run from as a cronjob to create static files (since there is quite a bit of database querying involved).
 
 The output of the scripts that are replaced by this one is currently at
-[http://www.ietf.org/id/1id-abstracts.txt](http://www.ietf.org/id/1id-abstracts.txt) and [http://www4.ietf.org/1id-abstracts.html](http://www4.ietf.org/1id-abstracts.html) and the pages linked from it.
-
-```
-Usage: bin/abstracts.py [OPTIONS]
-
-Options:
-
--a, --area=<area>	Only handle groups and drafts from area acronym
-                                 	(defaults to all)
--d, --htmldir=<dir>	Create group-specific html pages in dir
--f, --htmlfile=<file>	Write HTML index of groups to file
--h, --help		Show this help
--i, --idindex=<file>	Create ID index txt list in file
--q, --silent		Do not show progress
--t, --txtfile=<file>	Write abstract list to file
-```
-
-To generate all relevant pages, use
-./ietf/bin/abstracts.py -t 1id-abstracts.txt -i 1id-index.txt -d
-ids.by.wg -f 1id-abstracts.html
-
-This will create (in the current directory) the index txt file, the abstracts
-txt file, the html group list file, and a directory with specific group files
-(ids.by.wg). The group-specific html files contain links to the current draft versions at www.ietf.org/id/<draft>-<version>.txt
-
-By default it prints the wg acronym is is currently working on to
-stdout, -q makes it silent (unless there is an error).
-
+[http://www.ietf.org/id/1id-abstracts.txt](http://www.ietf.org/id/1id-abstracts.txt) and [http://www.ietf.org/id/1id-index.txt](http://www.ietf.org/id/1id-index.txt).
 
 ### Old version:
 
@@ -462,9 +435,9 @@ After that fetches the meeting number from the **meetings** table by looking max
 
 The rest is not documented here, as there exists already django version doing the same thing, and that should be fixed to work similarly than this perl version.
 
-## - update-web-pages-soi (known as iesg-doc-status after transition) *Done+integrated, redirect needed*
+## - update-web-pages-soi (known as iesg-doc-status after transition) *Done+integrated*
 
-This produces an IESG internal page listing documents by their status, identical to http://datatracker.ietf.org/idtracker/status/. Can be replaced with redirect to http://datatracker.ietf.org/idtracker/status/.
+This produced an IESG internal page listing documents by their status, identical to http://datatracker.ietf.org/idtracker/status/. Was retired in October 2009.
 
 ## - update-web-pages-wginfo *(Done, waiting for testing & merge, Adam and Ben)*
 
@@ -670,53 +643,16 @@ RFCxxxx YY DATE        RFC_NAME
 
 where xxxx is RFC number, YY is status (PS # Proposed, DS Draft, S # Full, H Historic, I # Informational, E Experimental), DATE is publication date.
 
-## - update-web-pages-abstracts-html *(Done+integrated, cronscript needed)*
+## - update-web-pages-abstracts-html *(Retired)*
 
-### Merged in from sprint/75/jelte to branch/2.00/ in release 2.29
-
-Both this script and update-web-pages-abstracts have been replaced by
-bin/abstracts.py, see the text there for documentation of the replacement
-
-### Done by jelte in sprint 75
-
-The script, as it is now, takes the .txt output from update-web-pages-abstracts and creates an html file out of that (stored in .html)
-
-It would probably be better to generate them directly from the database. Or even better, make html an output option for update-web-pages-abstracts.
-
-The introduction is removed.
-
-Apart from the general headers and footers, the following is printed in html:
-
-```
-This list and the associated sub-lists were generated on <date>
-
-If you find errors, please notify The (mailto: link) I-D Administrator.
-
-Note that Internet-Drafts which are not associated with an
-IETF working group are collected into the "Individual Submissions"
-item at the bottom of the list.
-```
-
-For all entries, the same information as in -abstracts is printed, with links where possible (to area/draft file/etc.)
-
-At the end the following text is added:
-
-IETF Secretariat - Please send questions, comments, and/or 
-suggestions to (mailto:) ietf-web\@ietf.org.
-
-```
-(link) Return to Internet-Draft directory.
-
-Return to IETF home page.
-```
-
+This script used to generate HTML versions of internet drafts abstracts.
+It was retired in October 2009.
 
 ## - update-web-pages-agenda-public *(Done+integrated)*
 
 This is left to Pasi, and is not documented here.
 
 *Done and deployed in a1f58629f9e60114b4912a97763878297284e54e.*
-
 
 ## - update-web-pages-agenda *(Done+integrated)*
 
