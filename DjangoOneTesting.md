@@ -1,3 +1,13 @@
+In order to move from Django 0.96 to 1.x, we should have automatic
+tests that ensure our code is behaving correctly with both versions
+(or at the very least, behaving the same way :-).
+
+For some parts of the code, we have reasonably good test suite
+coverage, and the tests succeed. For other parts, either the coverage
+needs some improvement, or the tests haven't been run yet, or the
+tests show different behavior with 0.96 and 1.x.
+
+This page contains the current status of these tests.
 
 # Test Suite Coverage
 
