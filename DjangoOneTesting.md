@@ -1,5 +1,5 @@
 
-# Test Coverage
+# Test Suite Coverage
 
 Improvement Needed
 
@@ -40,15 +40,15 @@ Others don't need manual tests.
 
 Work needed
 
- * ietf
+ * ietf: test once coverage is OK
  * idindex: used to be OK, but needs retesting
- * idrfc
- * idtracker
- * idtracker/templatetags:
- * ietfauth
+ * idrfc: test once coverage is OK
+ * idtracker: 
+ * idtracker/templatetags: not tested yet
+ * ietfauth: manual tests not done yet
  * ipr
  * mailinglists
- * templates
+ * templates: test once coverage is OK
  
 Pass
 
