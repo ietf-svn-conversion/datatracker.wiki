@@ -14,3 +14,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Robert Sparks|[mailto:rjsparks@nostrum.com]|Yes|Yes| |
 |Tony Hansen|[mailto:tony@att.com|Some|Some|bringing a linux machine this time!|
 |Ben Campbell|[mailto:ben@nostrum.com]|some|some| |
+|Tero Kivinen|[mailto:kivinen@iki.fi]|No|No| |
