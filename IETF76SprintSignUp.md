@@ -16,3 +16,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Ben Campbell|[mailto:ben@nostrum.com]|some|some| |
 |Tero Kivinen|[mailto:kivinen@iki.fi]|No|No| |
 |Adam Roach|[mailto:adam@nostrum.com]|Slightly|Somewhat|
+|Arifumi Matsumoto|[mailto:arifumi@nttv6.net]]|learned a little at IETF74|leaned a little at IETF74|I may be late|
