@@ -13,13 +13,12 @@ This page contains the current status of these tests.
 
 Improvement Needed
 
- * ietf: testurl.list not currently run; middleware needs testing
- * idrfc
+ * ietf: middleware may need testing
+ * idrfc: TBD
  * idtracker: more search tests needed
  * idtracker/templatetags
  * ipr: file searching not covered, TBD
- * mailinglists: poor coverage
- * templates: missing at least 404, 500
+ * mailinglists: poor coverage (but the MLRT may get retired soon)
   
 Satisfactory
 
@@ -33,6 +32,7 @@ Satisfactory
  * meeting
  * proceedings
  * redirects
+ * templates
  * utils: no tests here; tested by code that uses these
  * wginfo: **although some code not deployed yet, may need more testing**
 
@@ -43,6 +43,7 @@ Satisfactory
  * ietfauth: test logging in (both old and new UI)
  * ipr: submission forms probably
  * mailinglists: tbd  
+ * templates: test a page that returns 404, and check URL /_test500/
 
 Others don't need manual tests.
 
@@ -58,7 +59,7 @@ Work needed
  * ietfauth: manual tests not done yet
  * ipr
  * mailinglists
- * templates: test once coverage is OK
+ * templates: manual tests not done yet
  
 Pass
 
