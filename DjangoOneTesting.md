@@ -44,6 +44,8 @@ Satisfactory
 
 # Manual Tests
 
+**Sprint status:  All manual testing needed has been farmed out**
+
  * ietf: tbd
  * idrfc: mirroring scripts, tbd
  * ietfauth: test logging in (both old and new UI)
