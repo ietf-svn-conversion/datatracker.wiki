@@ -16,9 +16,7 @@ This page contains the current status of these tests.
 
  * ben: /idtracker/comment/65232 (Ben: Fixed. Committed ietf/templates/idtracker/documentcomment_detail.html to my branch)
  * adam: /idtracker/rfc2444/
- * tony: /idtracker/draft-ietf-isis-link-attr/
- * /idtracker/draft-ietf-isis-link-attr/comment/65232/ ?
- * /idtracker/ballot/1760/
+ * tony: /idtracker/ballot/1760/
  * /feed/comments/draft-ietf-isis-link-attr/  (*date format difference*)
  * /feed/comments/rfc3373/ (*date format difference*)
  * /sitemap-drafts.xml
@@ -32,6 +30,8 @@ This page contains the current status of these tests.
  * tony: /idtracker/help/state/
  * tony: /idtracker/status/last-call/
  * tony: /idtracker/status/
+ * tony: /idtracker/draft-ietf-isis-link-attr/
+ * tony: /idtracker/draft-ietf-isis-link-attr/comment/65232/ ?
 
 # Test Suite Coverage
 
