@@ -111,11 +111,11 @@ Satisfactory
 **Sprint status:  All manual testing needed has been farmed out**
 
  * ietf: tbd
- * idrfc: mirroring scripts, tbd
+ * idindex: run generate_* scripts (DONE)
+ * idrfc: run mirroring scripts (DONE)
  * ietfauth: test logging in (both old and new UI)
  * ipr: submission forms probably
- * mailinglists: tbd  
- * templates: test a page that returns 404, and check URL /_test500/
+ * templates: test a page that returns 404, and check URL /_test500/ (DONE)
 
 Others don't need manual tests.
 
@@ -129,7 +129,6 @@ Work needed
  * idtracker/templatetags: not tested yet
  * ietfauth: manual tests not done yet
  * ipr
- * templates: manual tests not done yet
  
 Pass
 
@@ -143,6 +142,7 @@ Pass
  * meeting
  * proceedings
  * redirects
+ * templates
  * utils 
  * wginfo
 
