@@ -14,7 +14,6 @@ This page contains the current status of these tests.
 
 **URLs which differ and needs to be fixed**:
 
- * adam: /feed/iesg-agenda/ 
  * adam: /feed/ipr/ 
  * adam: /feed/liaison/from/ccamp/ 
  * adam: /feed/liaison/from/MFA_Forum/ 
@@ -75,6 +74,7 @@ This page contains the current status of these tests.
  * adam: /iesg/agenda/scribe_template.html (*Added safe filter*)
  * adam: /feed/comments/draft-ietf-msec-newtype-keyid/ (*Added safe filter*)
  * adam: /feed/comments/rfc2444/ (*Added safe filter*)
+ * adam: /feed/iesg-agenda/ (*date format difference OK - Looks like 1.1.1 fixed a time zone problem.*)
  
 # Test Suite Coverage
 
