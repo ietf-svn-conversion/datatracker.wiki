@@ -15,16 +15,16 @@ This page contains the current status of these tests.
 **URLs which differ and needs to be fixed**:
 
 
- * /feed/comments/draft-ietf-msec-newtype-keyid/ 
- * /feed/comments/rfc2444/ 
- * /feed/iesg-agenda/ 
- * /feed/ipr/ 
- * /feed/liaison/from/ccamp/ 
- * /feed/liaison/from/MFA_Forum/ 
- * /feed/liaison/recent/ 
- * /feed/liaison/subject/2173/ 
- * /feed/liaison/subject/H.248/ 
- * /feed/wg-proceedings/ 
+ * adam: /feed/comments/draft-ietf-msec-newtype-keyid/ 
+ * adam: /feed/comments/rfc2444/ 
+ * adam: /feed/iesg-agenda/ 
+ * adam: /feed/ipr/ 
+ * adam: /feed/liaison/from/ccamp/ 
+ * adam: /feed/liaison/from/MFA_Forum/ 
+ * adam: /feed/liaison/recent/ 
+ * adam: /feed/liaison/subject/2173/ 
+ * adam: /feed/liaison/subject/H.248/ 
+ * adam: /feed/wg-proceedings/ 
  * pasi: /list/nonwg/update/ 
  * pasi: /list/request/ 
 
