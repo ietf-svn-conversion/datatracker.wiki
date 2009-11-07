@@ -18,3 +18,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Adam Roach|[mailto:adam@nostrum.com]|Slightly|Somewhat|
 |Arifumi Matsumoto|[mailto:arifumi@nttv6.net]|learned a little at IETF74|leaned a little at IETF74|I'm not yet sure I can attend|
 |Ed Juskevicius|[mailto:edj.etc@gmail.com]|Not Yet|Not Yet| |
+|Lars Eggert|[mailto:lars.eggert@nokia.com]|sort of|still not much| |
