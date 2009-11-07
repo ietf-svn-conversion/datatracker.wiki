@@ -26,9 +26,7 @@ This page contains the current status of these tests.
  * /idtracker/rfc3847/ 
  * /idtracker/draft-ietf-isis-link-attr/ 
  * /idtracker/draft-ietf-isis-link-attr/comment/65232/ 
- * /idtracker/comment/65232/ 
  * /idtracker/ballot/1760/ 
- * /feed/comments/draft-ietf-isis-link-attr/ 
  * /feed/comments/rfc3373/ 
  * /feed/last-call/
 
