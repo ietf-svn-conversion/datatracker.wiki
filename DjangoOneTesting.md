@@ -25,7 +25,6 @@ This page contains the current status of these tests.
  * /feed/liaison/subject/2173/ 
  * /feed/liaison/subject/H.248/ 
  * /feed/wg-proceedings/ 
- * adam: /iesg/agenda/scribe_template.html 
  * tony: /list/nonwg/update/ 
  * tony: /list/request/ 
 
@@ -76,6 +75,7 @@ This page contains the current status of these tests.
  * henrik: /wg/csi-charter.html (*Added safe filter*)
  * henrik: /wg/pkix-charter.html (*Added safe filter*)
  * henrik: /wg/v6ops-charter.html (*Added safe filter*)
+ * adam: /iesg/agenda/scribe_template.html (*Added safe filter*)
 
  
 # Test Suite Coverage
