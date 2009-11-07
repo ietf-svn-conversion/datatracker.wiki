@@ -18,8 +18,6 @@ This page contains the current status of these tests.
  * **ben**: /feed/comments/draft-ietf-isis-link-attr/  (*date format difference*)
  * tero: /iesg/agenda/ 
  * pasi: /iesg/agenda/scribe_template.html 
- * tony: /ipr/new-generic/ 
- * tony: /ipr/new-specific/
  * -----
  * /feed/comments/rfc3373/ (*date format difference*)
  * /sitemap-nomcom-announcements.xml 
@@ -37,6 +35,8 @@ This page contains the current status of these tests.
  * tony: /sitemap-drafts.xml (* 1.1.1 XML does not have space between tags *)
  * tony: /sitemap-idtracker.xml (* 1.1.1 XML does not have space between tags *)
  * tony: /idtracker/ballot/1760/ (* issue with rel="nofollow" *)
+ * tony: /ipr/new-generic/ (* diffs are in form field framework *)
+ * tony: /ipr/new-specific/ (* diffs are in form field framework *)
 
 
 # Test Suite Coverage
