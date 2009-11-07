@@ -22,6 +22,8 @@ See you in Hiroshima!
 ## This sprint's plan
 
   * Complete the migration to from Django 0.96 to Django 1.1
+    To set up your environment to run Django against 1.1, see the [DjangoOne](https://github.com/ietf-svn-conversion/datatracker/wiki/DjangoOne)
+    page.
 
   * Once the migration to Django 1.1 is done, start new 
     coding against the new database schema.  
