@@ -18,8 +18,6 @@ This page contains the current status of these tests.
  * tony: /idtracker/ballot/1760/ (* issue with rel="nofollow" *)
  * ben: /feed/comments/draft-ietf-isis-link-attr/  (*date format difference*)
  * /feed/comments/rfc3373/ (*date format difference*)
- * tony: /sitemap-drafts.xml (* 1.1.1 XML does not have space between tags *)
- * tony: /sitemap-idtracker.xml (* 1.1.1 XML does not have space between tags *)
  
  * arifumo: /ann/nomcom/1607/ 
  * /ann/nomcom/2001/ 
@@ -106,6 +104,9 @@ This page contains the current status of these tests.
  * tony: /idtracker/draft-ietf-isis-link-attr/
  * tony: /idtracker/draft-ietf-isis-link-attr/comment/65232/ ?
  * ben: /idtracker/comment/65232 (Ben: Fixed. Committed ietf/templates/idtracker/documentcomment_detail.html to my branch)
+ * tony: /sitemap-drafts.xml (* 1.1.1 XML does not have space between tags *)
+ * tony: /sitemap-idtracker.xml (* 1.1.1 XML does not have space between tags *)
+
 
 
 # Test Suite Coverage
