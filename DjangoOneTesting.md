@@ -24,7 +24,7 @@ This page contains the current status of these tests.
  * /feed/liaison/recent/ 
  * /feed/liaison/subject/2173/ 
  * /feed/liaison/subject/H.248/ 
- * tony: /feed/wg-proceedings/ 
+ * /feed/wg-proceedings/ 
  * pasi: /list/nonwg/update/ 
  * pasi: /list/request/ 
 
