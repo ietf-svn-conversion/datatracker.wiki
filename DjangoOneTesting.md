@@ -72,10 +72,10 @@ This page contains the current status of these tests.
  * pasi: /drafts/_test/all_id.txt 
  * pasi: /drafts/ (* diff OK -- change in attribute order *)
  * pasi: /iesg/agenda/scribe_template.html 
- * tero: /iesg/agenda/ (Tero: Fixed. Commited ietf/templates/iesg/agenda_doc.html to my branch (there was missing |safe at doc.obj.note))
- * arifumi: /ipr/update/1176/ (django attribute changes)
+ * tero: /iesg/agenda/ (*Fixed. Commited ietf/templates/iesg/agenda_doc.html to my branch (there was missing |safe at doc.obj.note)*)
+ * arifumi: /ipr/update/1176/ (*django attribute changes*)
  * ben: /feed/comments/draft-ietf-isis-link-attr/  (*date format difference OK - Looks like 1.1.1 fixed a time zone problem.*)
- * adam: /doc/rfc3852/ (nofollow problem) 
+ * adam: /doc/rfc3852/ (*nofollow problem*) 
 
 # Test Suite Coverage
 
