@@ -18,7 +18,6 @@ This page contains the current status of these tests.
  * /doc/draft-eronen-mobike-mopo/ 
  * /doc/draft-ietf-avt-rtp-atrac-family/ 
  * /doc/draft-ietf-avt-rtp-atrac-family/_debug.data 
- * /doc/rfc3852/ 
  * /feed/comments/draft-ietf-msec-newtype-keyid/ 
  * /feed/comments/rfc2444/ 
  * /feed/iesg-agenda/ 
@@ -76,6 +75,7 @@ This page contains the current status of these tests.
  * tero: /iesg/agenda/ (Tero: Fixed. Commited ietf/templates/iesg/agenda_doc.html to my branch (there was missing |safe at doc.obj.note))
  * arifumi: /ipr/update/1176/ (django attribute changes)
 * **ben**: /feed/comments/draft-ietf-isis-link-attr/  (*date format difference*) - Looks like 1.1.1 fixed a time zone problem.
+* adam: /doc/rfc3852/ (nofollow problem) 
 
 # Test Suite Coverage
 
