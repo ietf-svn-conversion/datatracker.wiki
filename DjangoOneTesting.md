@@ -14,12 +14,6 @@ This page contains the current status of these tests.
 
 **URLs which differ and needs to be fixed**:
 
-
- * adam: /feed/liaison/from/ccamp/ 
- * adam: /feed/liaison/from/MFA_Forum/ 
- * adam: /feed/liaison/recent/ 
- * adam: /feed/liaison/subject/2173/ 
- * adam: /feed/liaison/subject/H.248/ 
  * adam: /feed/wg-proceedings/ 
  * pasi: /list/nonwg/update/ 
  * pasi: /list/request/ 
@@ -76,6 +70,12 @@ This page contains the current status of these tests.
  * adam: /feed/comments/rfc2444/ (*Added safe filter*)
  * adam: /feed/iesg-agenda/ (*date format difference OK - Looks like 1.1.1 fixed a time zone problem.*)
  * adam: /feed/ipr/ (*harmless apostrophe substitution*)
+ * adam: /feed/liaison/from/ccamp/ (*date differences, some apostrophe substitutions*)
+ * adam: /feed/liaison/from/MFA_Forum/ (*date differences, some apostrophe substitutions*)
+ * adam: /feed/liaison/recent/ (*date differences, some apostrophe substitutions*)
+ * adam: /feed/liaison/subject/2173/ (*date differences, some apostrophe substitutions*)
+ * adam: /feed/liaison/subject/H.248/ (*date differences, some apostrophe substitutions*)
+
  
 # Test Suite Coverage
 
