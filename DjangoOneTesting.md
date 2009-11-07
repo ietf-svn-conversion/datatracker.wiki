@@ -14,9 +14,6 @@ This page contains the current status of these tests.
 
 **URLs which differ and needs to be fixed**:
 
-
- * adam: /feed/comments/draft-ietf-msec-newtype-keyid/ 
- * adam: /feed/comments/rfc2444/ 
  * adam: /feed/iesg-agenda/ 
  * adam: /feed/ipr/ 
  * adam: /feed/liaison/from/ccamp/ 
@@ -76,7 +73,8 @@ This page contains the current status of these tests.
  * henrik: /wg/pkix-charter.html (*Added safe filter*)
  * henrik: /wg/v6ops-charter.html (*Added safe filter*)
  * adam: /iesg/agenda/scribe_template.html (*Added safe filter*)
-
+ * adam: /feed/comments/draft-ietf-msec-newtype-keyid/ (*Added safe filter*)
+ * adam: /feed/comments/rfc2444/ (*Added safe filter*)
  
 # Test Suite Coverage
 
