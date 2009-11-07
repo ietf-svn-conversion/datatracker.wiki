@@ -52,7 +52,6 @@ Others don't need manual tests.
 Work needed
 
  * ietf: test once coverage is OK
- * idindex: used to be OK, but needs retesting
  * idrfc: test once coverage is OK
  * idtracker: 
  * idtracker/templatetags: not tested yet
@@ -66,6 +65,7 @@ Pass
  * announcements
  * bin
  * contrib
+ * idindex
  * iesg
  * liaisons
  * meeting
