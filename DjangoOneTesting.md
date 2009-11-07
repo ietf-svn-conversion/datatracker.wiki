@@ -17,7 +17,11 @@ This page contains the current status of these tests.
  * ben: /idtracker/comment/65232
  * tony: /idtracker/status/last-call/
  * adam: /idtracker/rfc2444/
- * tero: /ipr/search/?rfc_search=1034&option=rfc_search
+
+Already done
+
+ * /ipr/search/?rfc_search=1034&option=rfc_search (checked by Tero, 1.1 output is correct)
+ * /ipr/search/?wg_search=dnsext&option=wg_search (checked by Tero, 1.1 output is correct)
 
 **Fixed:**
 
