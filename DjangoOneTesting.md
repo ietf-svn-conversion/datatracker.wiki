@@ -11,6 +11,12 @@ This page contains the current status of these tests.
 
 # Test Suite Coverage
 
+Run the test suite by asking the Django `manage.py` script to
+run the tests:
+```
+   $ ietf/manage.py test
+```
+
 Improvement Needed
 
  * ietf: middleware may need testing
