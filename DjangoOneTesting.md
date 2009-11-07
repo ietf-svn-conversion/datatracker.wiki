@@ -15,8 +15,6 @@ This page contains the current status of these tests.
 **URLs which differ and needs to be fixed**:
 
 
- * tony: /sitemap-nomcom-announcements.xml  
-
  * /doc/draft-eronen-mobike-mopo/ 
  * /doc/draft-ietf-avt-rtp-atrac-family/ 
  * /doc/draft-ietf-avt-rtp-atrac-family/_debug.data 
@@ -31,14 +29,12 @@ This page contains the current status of these tests.
  * /feed/liaison/subject/2173/ 
  * /feed/liaison/subject/H.248/ 
  * /feed/wg-proceedings/ 
- * /iesg/agenda/ 
+ * tony: /iesg/agenda/ 
  * /iesg/agenda/scribe_template.html 
  * /iesg/ann/1563/ 
  * /iesg/ann/2422/ 
  * /ipr/1129/ 
- * /ipr/new-generic/ 
- * /ipr/new-specific/ 
- * /ipr/new-third-party/ 
+ * tony: /ipr/new-third-party/ 
  * /ipr/search/?rfc_search=1034&option=rfc_search 
  * /ipr/search/?wg_search=dnsext&option=wg_search 
  * /ipr/update/657/ 
@@ -72,6 +68,7 @@ This page contains the current status of these tests.
  * ben: /idtracker/comment/65232 (Ben: Fixed. Committed ietf/templates/idtracker/documentcomment_detail.html to my branch)
  * tony: /sitemap-drafts.xml (* 1.1.1 XML does not have space between tags *)
  * tony: /sitemap-idtracker.xml (* 1.1.1 XML does not have space between tags *)
+ * tony: /sitemap-nomcom-announcements.xml (* 1.1.1 XML does not have space between tags *)
  * tony: /idtracker/ballot/1760/ (* issue with rel="nofollow" *)
  * tony: /ipr/new-generic/ (* diffs are in form field framework *)
  * tony: /ipr/new-specific/ (* diffs are in form field framework *)
