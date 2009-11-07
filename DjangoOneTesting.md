@@ -45,12 +45,12 @@ This page contains the current status of these tests.
  * /iesg/ann/2422/ 
  * /iesg/ann/1563/ 
  * /feed/iesg-agenda/ 
- * tony: /ipr/ 
+ * tony: /ipr/ (* no diff *)
  * /ipr/1140/ 
  * /ipr/1069/ 
  * /ipr/1129/ 
- * /ipr/new-generic/ 
- * /ipr/new-specific/ 
+ * tony: /ipr/new-generic/ 
+ * tony: /ipr/new-specific/ 
  * /ipr/new-third-party/ 
  * /ipr/new-generic/?_testpost=1 
  * /ipr/new-specific/?_testpost=1 
