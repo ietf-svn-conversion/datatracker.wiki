@@ -12,13 +12,10 @@ This page contains the current status of these tests.
 
 **Manual Testing: All tests needed has been farmed out**
 
-**URLs which differ and needs to be fixed**:
-
- * pasi: /list/nonwg/update/ 
- * pasi: /list/request/ 
-
 **Done:**
 
+ * pasi: /list/nonwg/update/ (removed)
+ * pasi: /list/request/ (removed)
  * tero: /ipr/search/?rfc_search=1034&option=rfc_search (checked by Tero, 1.1 output is correct)
  * tero: /ipr/search/?wg_search=dnsext&option=wg_search (checked by Tero, 1.1 output is correct)
  * tony: /idtracker/help/state/
@@ -87,7 +84,6 @@ run the tests:
 Improvement Needed
 
  * ietf: middleware may need testing
- * idrfc: TBD
  * idtracker: more search tests needed
  * idtracker/templatetags
  * ipr: file searching not covered, TBD
@@ -98,6 +94,7 @@ Satisfactory
  * bin: **some unused/untested code: notify-expirations, send-scheduled-mail**
  * contrib: no tests here; tested by code that uses these
  * idindex
+ * idrfc
  * iesg: **but rare agenda cases are difficult to test**
  * ietfauth: no tests, but will go away soon
  * liaisons
