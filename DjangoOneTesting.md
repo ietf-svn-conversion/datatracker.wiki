@@ -28,9 +28,6 @@ This page contains the current status of these tests.
  * /iesg/agenda/scribe_template.html 
  * tony: /list/nonwg/update/ 
  * tony: /list/request/ 
- * henrik: /wg/csi-charter.html 
- * henrik: /wg/pkix-charter.html 
- * henrik: /wg/v6ops-charter.html 
 
 **Done:**
 
@@ -76,6 +73,10 @@ This page contains the current status of these tests.
  * adam: /ipr/update/657/ (change in attribute orders, new maxlength attribute -- all looks correct)
  * henrik: /wg/1wg-charters-by-acronym.txt (*Added safe filter*)
  * henrik: /wg/1wg-charters.txt (*Added safe filter*)
+ * henrik: /wg/csi-charter.html (*Added safe filter*)
+ * henrik: /wg/pkix-charter.html (*Added safe filter*)
+ * henrik: /wg/v6ops-charter.html (*Added safe filter*)
+
  
 # Test Suite Coverage
 
