@@ -16,10 +16,8 @@ This page contains the current status of these tests.
 
  * **adam**: /idtracker/rfc2444/
  * **ben**: /feed/comments/draft-ietf-isis-link-attr/  (*date format difference*)
- * **arifumo**: /ann/nomcom/1607/
  * -----
  * /feed/comments/rfc3373/ (*date format difference*)
- * /ann/nomcom/2001/ 
  * /sitemap-nomcom-announcements.xml 
  * /drafts/draft-shockey-enum-cnam/ 
  * /drafts/ 
@@ -62,8 +60,6 @@ This page contains the current status of these tests.
  * /ipr/update/657/?_testpost=1&email=test@example.com&name=Test&telephone=123&update_auth=on 
  * /ipr/update/820/?_testpost=1&email=test@example.com&name=Test&telephone=123&update_auth=on 
  * /ipr/update/844/?_testpost=1&email=test@example.com&name=Test&telephone=123&update_auth=on 
- * /ipr/search/?rfc_search=1034&option=rfc_search 
- * /ipr/search/?wg_search=dnsext&option=wg_search 
  * /feed/ipr/ 
  * /sitemap-ipr.xml 
  * /liaison/ 
