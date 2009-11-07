@@ -26,7 +26,6 @@ This page contains the current status of these tests.
  * /feed/liaison/subject/H.248/ 
  * /feed/wg-proceedings/ 
  * /iesg/agenda/scribe_template.html 
- * tony: /list/nonwg/ 
  * tony: /list/nonwg/update/ 
  * tony: /list/request/ 
  * henrik: /wg/csi-charter.html 
@@ -59,6 +58,7 @@ This page contains the current status of these tests.
  * tony: /meeting/agenda.txt 
  * tony: /meeting/agenda/ 
  * tony: /meeting/agenda/?_testiphone=1 
+ * tony: /list/nonwg/ 
  * adam: /idtracker/rfc2444/
  * pasi: /drafts/_test/all_id.txt 
  * pasi: /drafts/ (* diff OK -- change in attribute order *)
