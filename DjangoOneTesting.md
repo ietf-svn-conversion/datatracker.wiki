@@ -41,15 +41,11 @@ This page contains the current status of these tests.
  * /meeting/agenda.txt 
  * /meeting/agenda/ 
  * /meeting/agenda/?_testiphone=1 
- * tony: /sitemap-drafts.xml 
- * tony: /sitemap-idtracker.xml 
- * tony: /sitemap-ipr.xml 
- * tony: /sitemap-liaison.xml 
- * /wg/1wg-charters-by-acronym.txt
- * /wg/1wg-charters.txt 
- * /wg/csi-charter.html 
- * /wg/pkix-charter.html 
- * /wg/v6ops-charter.html 
+ * tony: /wg/1wg-charters-by-acronym.txt
+ * tony: /wg/1wg-charters.txt 
+ * tony: /wg/csi-charter.html 
+ * tony: /wg/pkix-charter.html 
+ * tony: /wg/v6ops-charter.html 
 
 **Done:**
 
@@ -64,6 +60,10 @@ This page contains the current status of these tests.
  * tony: /sitemap-drafts.xml (* 1.1.1 XML does not have space between tags *)
  * tony: /sitemap-idtracker.xml (* 1.1.1 XML does not have space between tags *)
  * tony: /sitemap-nomcom-announcements.xml (* 1.1.1 XML does not have space between tags *)
+ * tony: /sitemap-drafts.xml (* 1.1.1 XML does not have space between tags *)
+ * tony: /sitemap-idtracker.xml (* 1.1.1 XML does not have space between tags *)
+ * tony: /sitemap-ipr.xml (* 1.1.1 XML does not have space between tags *)
+ * tony: /sitemap-liaison.xml (* 1.1.1 XML does not have space between tags *)
  * tony: /idtracker/ballot/1760/ (* issue with rel="nofollow" *)
  * tony: /ipr/new-generic/ (* diffs are in form field framework *)
  * tony: /ipr/new-specific/ (* diffs are in form field framework *)
