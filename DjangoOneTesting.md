@@ -15,10 +15,8 @@ This page contains the current status of these tests.
 **URLs which differ and needs to be fixed**:
 
  * adam: /idtracker/rfc2444/
- * tony: /idtracker/ballot/1760/ (* issue with rel="nofollow" *)
  * ben: /feed/comments/draft-ietf-isis-link-attr/  (*date format difference*)
  * /feed/comments/rfc3373/ (*date format difference*)
- 
  * arifumo: /ann/nomcom/1607/ 
  * /ann/nomcom/2001/ 
  * /sitemap-nomcom-announcements.xml 
@@ -106,7 +104,7 @@ This page contains the current status of these tests.
  * ben: /idtracker/comment/65232 (Ben: Fixed. Committed ietf/templates/idtracker/documentcomment_detail.html to my branch)
  * tony: /sitemap-drafts.xml (* 1.1.1 XML does not have space between tags *)
  * tony: /sitemap-idtracker.xml (* 1.1.1 XML does not have space between tags *)
-
+ * tony: /idtracker/ballot/1760/ (* issue with rel="nofollow" *)
 
 
 # Test Suite Coverage
