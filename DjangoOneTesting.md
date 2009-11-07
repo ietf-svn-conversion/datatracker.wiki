@@ -14,7 +14,7 @@ This page contains the current status of these tests.
 
 **URLs which differ and needs to be fixed**:
 
- * ben: /idtracker/comment/65232
+ * ben: /idtracker/comment/65232 (Ben: Fixed. Committed ietf/templates/idtracker/documentcomment_detail.html to my branch)
  * adam: /idtracker/rfc2444/
  * tony: /idtracker/draft-ietf-isis-link-attr/
  * /idtracker/draft-ietf-isis-link-attr/comment/65232/ ?
