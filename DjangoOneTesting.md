@@ -113,8 +113,8 @@ Satisfactory
  * ietf: tbd
  * idindex: run generate_* scripts (DONE)
  * idrfc: run mirroring scripts (DONE)
- * ietfauth: test logging in (both old and new UI)
- * ipr: submission forms probably
+ * ietfauth: test logging in, both old and new UI (DONE)
+ * ipr: submission forms probably (DONE by Lars)
  * templates: test a page that returns 404, and check URL /_test500/ (DONE)
 
 Others don't need manual tests.
