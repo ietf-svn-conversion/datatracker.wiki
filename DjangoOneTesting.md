@@ -18,8 +18,8 @@ This page contains the current status of these tests.
  * tony: /idtracker/ballot/1760/ (* issue with rel="nofollow" *)
  * ben: /feed/comments/draft-ietf-isis-link-attr/  (*date format difference*)
  * /feed/comments/rfc3373/ (*date format difference*)
- * tony: /sitemap-drafts.xml (* new XML does not have spaces between tags *)
- * tony: /sitemap-idtracker.xml 
+ * tony: /sitemap-drafts.xml (* 1.1.1 XML does not have space between tags *)
+ * tony: /sitemap-idtracker.xml (* 1.1.1 XML does not have space between tags *)
 
 
 **Done:**
