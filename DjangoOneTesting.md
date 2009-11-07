@@ -14,7 +14,6 @@ This page contains the current status of these tests.
 
 **URLs which differ and needs to be fixed**:
 
- * adam: /feed/wg-proceedings/ 
  * pasi: /list/nonwg/update/ 
  * pasi: /list/request/ 
 
@@ -75,7 +74,7 @@ This page contains the current status of these tests.
  * adam: /feed/liaison/recent/ (*date differences, some apostrophe substitutions*)
  * adam: /feed/liaison/subject/2173/ (*date differences, some apostrophe substitutions*)
  * adam: /feed/liaison/subject/H.248/ (*date differences, some apostrophe substitutions*)
-
+ * adam: /feed/wg-proceedings/ (*date differences*)
  
 # Test Suite Coverage
 
