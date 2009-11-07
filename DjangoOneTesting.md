@@ -91,7 +91,6 @@ Improvement Needed
  * idtracker: more search tests needed
  * idtracker/templatetags
  * ipr: file searching not covered, TBD
- * mailinglists: poor coverage (but the MLRT may get retired soon)
   
 Satisfactory
 
@@ -102,6 +101,7 @@ Satisfactory
  * iesg: **but rare agenda cases are difficult to test**
  * ietfauth: no tests, but will go away soon
  * liaisons
+ * mailinglists
  * meeting
  * proceedings
  * redirects
@@ -132,7 +132,6 @@ Work needed
  * idtracker/templatetags: not tested yet
  * ietfauth: manual tests not done yet
  * ipr
- * mailinglists
  * templates: manual tests not done yet
  
 Pass
@@ -143,6 +142,7 @@ Pass
  * idindex
  * iesg
  * liaisons
+ * mailinglists
  * meeting
  * proceedings
  * redirects
