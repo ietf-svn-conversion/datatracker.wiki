@@ -32,7 +32,6 @@ This page contains the current status of these tests.
  * /iesg/ann/1563/ 
  * /iesg/ann/2422/ 
  * /ipr/1129/ 
- * tony: /ipr/new-third-party/ 
  * /ipr/update/657/ 
  * /list/nonwg/ 
  * /list/nonwg/update/ 
@@ -42,10 +41,10 @@ This page contains the current status of these tests.
  * /meeting/agenda.txt 
  * /meeting/agenda/ 
  * /meeting/agenda/?_testiphone=1 
- * /sitemap-drafts.xml 
- * /sitemap-idtracker.xml 
- * /sitemap-ipr.xml 
- * /sitemap-liaison.xml 
+ * tony: /sitemap-drafts.xml 
+ * tony: /sitemap-idtracker.xml 
+ * tony: /sitemap-ipr.xml 
+ * tony: /sitemap-liaison.xml 
  * /wg/1wg-charters-by-acronym.txt
  * /wg/1wg-charters.txt 
  * /wg/csi-charter.html 
@@ -68,6 +67,7 @@ This page contains the current status of these tests.
  * tony: /idtracker/ballot/1760/ (* issue with rel="nofollow" *)
  * tony: /ipr/new-generic/ (* diffs are in form field framework *)
  * tony: /ipr/new-specific/ (* diffs are in form field framework *)
+ * tony: /ipr/new-third-party/ (* diffs are in form field framework *)
  * adam: /idtracker/rfc2444/
  * pasi: /drafts/_test/all_id.txt 
  * pasi: /drafts/ (* diff OK -- change in attribute order *)
