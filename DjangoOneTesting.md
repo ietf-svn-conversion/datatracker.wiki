@@ -38,9 +38,10 @@ This page contains the current status of these tests.
  * tony: /ipr/new-specific/ (* diffs are in form field framework *)
  * adam: /idtracker/rfc2444/
  * pasi: /drafts/_test/all_id.txt 
- * pasi:  /drafts/ (* diff OK -- change in attribute order *)
+ * pasi: /drafts/ (* diff OK -- change in attribute order *)
  * pasi: /iesg/agenda/scribe_template.html 
  * tero: /iesg/agenda/ (Tero: Fixed. Commited ietf/templates/iesg/agenda_doc.html to my branch (there was missing |safe at doc.obj.note))
+ * arifumi: /ipr/update/1176/ (django attribute changes)
 
 # Test Suite Coverage
 
