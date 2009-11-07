@@ -16,7 +16,7 @@ This page contains the current status of these tests.
 
  * adam: /idtracker/rfc2444/
  * tony: /idtracker/ballot/1760/
- * /feed/comments/draft-ietf-isis-link-attr/  (*date format difference*)
+ * ben: /feed/comments/draft-ietf-isis-link-attr/  (*date format difference*)
  * /feed/comments/rfc3373/ (*date format difference*)
  * /sitemap-drafts.xml
  * /sitemap-idtracker.xml 
