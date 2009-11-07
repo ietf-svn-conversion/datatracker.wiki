@@ -10,6 +10,13 @@ tests show different behavior with 0.96 and 1.x.
 This page contains the current status of these tests.
 # Sprint testing status
 
+**Remaining Tasks**
+
+ * ietf: perhaps create additional test cases for middleware
+ * idtracker: more search tests needed? retest everything
+ * idtracker/templatetags: determine coverage, create additional tests as needed
+ * ipr: determine how good coverage we have, re-test everything
+
 **Manual Testing: All tests needed has been farmed out**
 
 **Done:**
@@ -110,7 +117,6 @@ Satisfactory
 
 **Sprint status:  All manual testing needed has been farmed out**
 
- * ietf: tbd
  * idindex: run generate_* scripts (DONE)
  * idrfc: run mirroring scripts (DONE)
  * ietfauth: test logging in, both old and new UI (DONE)
@@ -118,31 +124,3 @@ Satisfactory
  * templates: test a page that returns 404, and check URL /_test500/ (DONE)
 
 Others don't need manual tests.
-
-# Django 1.x Status
-
-Work needed
-
- * ietf: test once coverage is OK
- * idrfc: test once coverage is OK
- * idtracker: 
- * idtracker/templatetags: not tested yet
- * ietfauth: manual tests not done yet
- * ipr
- 
-Pass
-
- * announcements
- * bin
- * contrib
- * idindex
- * iesg
- * liaisons
- * mailinglists
- * meeting
- * proceedings
- * redirects
- * templates
- * utils 
- * wginfo
-
