@@ -16,8 +16,7 @@ This page contains the current status of these tests.
 
  * ben: /idtracker/comment/65232
  * adam: /idtracker/rfc2444/
- * tony: /idtracker/status/
- * /idtracker/draft-ietf-isis-link-attr/
+ * tony: /idtracker/draft-ietf-isis-link-attr/
  * /idtracker/draft-ietf-isis-link-attr/comment/65232/ ?
  * /idtracker/ballot/1760/
  * /feed/comments/draft-ietf-isis-link-attr/  (*date format difference*)
@@ -32,7 +31,7 @@ This page contains the current status of these tests.
  * /ipr/search/?wg_search=dnsext&option=wg_search (checked by Tero, 1.1 output is correct)
  * tony: /idtracker/help/state/
  * tony: /idtracker/status/last-call/
-
+ * tony: /idtracker/status/
 
 # Test Suite Coverage
 
