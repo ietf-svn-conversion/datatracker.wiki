@@ -29,14 +29,11 @@ This page contains the current status of these tests.
  * /feed/liaison/subject/2173/ 
  * /feed/liaison/subject/H.248/ 
  * /feed/wg-proceedings/ 
- * tony: /iesg/agenda/ 
  * /iesg/agenda/scribe_template.html 
  * /iesg/ann/1563/ 
  * /iesg/ann/2422/ 
  * /ipr/1129/ 
  * tony: /ipr/new-third-party/ 
- * /ipr/search/?rfc_search=1034&option=rfc_search 
- * /ipr/search/?wg_search=dnsext&option=wg_search 
  * /ipr/update/657/ 
  * /list/nonwg/ 
  * /list/nonwg/update/ 
@@ -58,8 +55,8 @@ This page contains the current status of these tests.
 
 **Done:**
 
- * /ipr/search/?rfc_search=1034&option=rfc_search (checked by Tero, 1.1 output is correct)
- * /ipr/search/?wg_search=dnsext&option=wg_search (checked by Tero, 1.1 output is correct)
+ * tero: /ipr/search/?rfc_search=1034&option=rfc_search (checked by Tero, 1.1 output is correct)
+ * tero: /ipr/search/?wg_search=dnsext&option=wg_search (checked by Tero, 1.1 output is correct)
  * tony: /idtracker/help/state/
  * tony: /idtracker/status/last-call/
  * tony: /idtracker/status/
