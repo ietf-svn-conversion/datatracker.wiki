@@ -29,13 +29,9 @@ This page contains the current status of these tests.
  * tony: /list/nonwg/ 
  * tony: /list/nonwg/update/ 
  * tony: /list/request/ 
-
-**Not reproducible:**
- * tony: /wg/1wg-charters-by-acronym.txt
- * tony: /wg/1wg-charters.txt 
- * tony: /wg/csi-charter.html 
- * tony: /wg/pkix-charter.html 
- * tony: /wg/v6ops-charter.html 
+ * henrik: /wg/csi-charter.html 
+ * henrik: /wg/pkix-charter.html 
+ * henrik: /wg/v6ops-charter.html 
 
 **Done:**
 
@@ -78,7 +74,8 @@ This page contains the current status of these tests.
  * tero: /doc/draft-ietf-avt-rtp-atrac-family/ (*nofollow problem*)
  * tero: /doc/draft-ietf-avt-rtp-atrac-family/_debug.data (the 0.96 has extra backslashes inside the friendly_state urls, in 1.1 it does not, the new format seems to be correct)
  * adam: /ipr/update/657/ (change in attribute orders, new maxlength attribute -- all looks correct)
-
+ * henrik: /wg/1wg-charters-by-acronym.txt (*Added safe filter*)
+ * henrik: /wg/1wg-charters.txt (*Added safe filter*)
  
 # Test Suite Coverage
 
