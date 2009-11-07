@@ -25,7 +25,7 @@ This page contains the current status of these tests.
  * /feed/liaison/subject/2173/ 
  * /feed/liaison/subject/H.248/ 
  * /feed/wg-proceedings/ 
- * /iesg/agenda/scribe_template.html 
+ * adam: /iesg/agenda/scribe_template.html 
  * tony: /list/nonwg/update/ 
  * tony: /list/request/ 
 
