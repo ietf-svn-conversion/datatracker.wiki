@@ -28,8 +28,6 @@ This page contains the current status of these tests.
  * /feed/liaison/subject/H.248/ 
  * /feed/wg-proceedings/ 
  * /iesg/agenda/scribe_template.html 
- * /iesg/ann/1563/ 
- * /iesg/ann/2422/ 
  * /ipr/update/657/ 
  * /list/nonwg/ 
  * /list/nonwg/update/ 
@@ -78,8 +76,9 @@ This page contains the current status of these tests.
  * adam: /doc/rfc3852/ (*nofollow problem*) 
  * tero: /doc/draft-eronen-mobike-mopo/  (|safe missing from templates/idrfc/doc_main_id.html after doc.friendly_state causing links to be escaped in state (draft replaced with another). Fixed. Commited change to my branch).
 * ben: /ipr/1129/ - slight differences in linebreaks filter behavior. Doesn't look like a problem.
+* adam: /iesg/ann/1563/ (*nofollow problem*) 
+* adam: /iesg/ann/2422/ (*nofollow problem*) 
  
-
 # Test Suite Coverage
 
 Run the test suite by asking the Django `manage.py` script to
