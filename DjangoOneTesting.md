@@ -14,6 +14,9 @@ This page contains the current status of these tests.
 
 **URLs which differ and needs to be fixed**:
 
+ * /idtracker/comment/65232
+ * /idtracker/status/last-call/
+ * /idtracker/rfc2444/
  * tero: /ipr/search/?rfc_search=1034&option=rfc_search
 
 # Test Suite Coverage
