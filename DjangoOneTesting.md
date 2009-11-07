@@ -15,17 +15,24 @@ This page contains the current status of these tests.
 **URLs which differ and needs to be fixed**:
 
  * ben: /idtracker/comment/65232
- * tony: /idtracker/status/last-call/
  * adam: /idtracker/rfc2444/
+ * tony: /idtracker/status/
+ * /idtracker/draft-ietf-isis-link-attr/
+ * /idtracker/draft-ietf-isis-link-attr/comment/65232/ ?
+ * /idtracker/ballot/1760/
+ * /feed/comments/draft-ietf-isis-link-attr/  (*date format difference*)
+ * /feed/comments/rfc3373/ (*date format difference*)
+ * /sitemap-drafts.xml
+ * /sitemap-idtracker.xml 
 
-Already done
+
+**Done:**
 
  * /ipr/search/?rfc_search=1034&option=rfc_search (checked by Tero, 1.1 output is correct)
  * /ipr/search/?wg_search=dnsext&option=wg_search (checked by Tero, 1.1 output is correct)
-
-**Fixed:**
-
  * tony: /idtracker/help/state/
+ * tony: /idtracker/status/last-call/
+
 
 # Test Suite Coverage
 
