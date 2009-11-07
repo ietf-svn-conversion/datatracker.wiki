@@ -29,14 +29,9 @@ This page contains the current status of these tests.
  * /feed/wg-proceedings/ 
  * /iesg/agenda/scribe_template.html 
  * /ipr/update/657/ 
- * /list/nonwg/ 
- * /list/nonwg/update/ 
- * /list/request/ 
- * tony: /meeting/75/materials.html?_testoverride=1 
- * tony: /meeting/agenda.html 
- * tony: /meeting/agenda.txt 
- * tony: /meeting/agenda/ 
- * tony: /meeting/agenda/?_testiphone=1 
+ * tony: /list/nonwg/ 
+ * tony: /list/nonwg/update/ 
+ * tony: /list/request/ 
 
 **Not reproducible:**
  * tony: /wg/1wg-charters-by-acronym.txt
@@ -66,6 +61,11 @@ This page contains the current status of these tests.
  * tony: /ipr/new-generic/ (* diffs are in form field framework *)
  * tony: /ipr/new-specific/ (* diffs are in form field framework *)
  * tony: /ipr/new-third-party/ (* diffs are in form field framework *)
+ * tony: /meeting/75/materials.html?_testoverride=1 
+ * tony: /meeting/agenda.html 
+ * tony: /meeting/agenda.txt 
+ * tony: /meeting/agenda/ 
+ * tony: /meeting/agenda/?_testiphone=1 
  * adam: /idtracker/rfc2444/
  * pasi: /drafts/_test/all_id.txt 
  * pasi: /drafts/ (* diff OK -- change in attribute order *)
