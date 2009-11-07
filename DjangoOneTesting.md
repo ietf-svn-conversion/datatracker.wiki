@@ -16,78 +16,13 @@ This page contains the current status of these tests.
 
  * **adam**: /idtracker/rfc2444/
  * **ben**: /feed/comments/draft-ietf-isis-link-attr/  (*date format difference*)
+ * tero: /iesg/agenda/ 
+ * pasi: /iesg/agenda/scribe_template.html 
+ * tony: /ipr/new-generic/ 
+ * tony: /ipr/new-specific/
  * -----
  * /feed/comments/rfc3373/ (*date format difference*)
  * /sitemap-nomcom-announcements.xml 
- * /drafts/draft-shockey-enum-cnam/ 
- * /drafts/ 
- * /drafts/_test/all_id.txt 
- * /drafts/_test/id_index.txt 
- * /drafts/_test/id_abstracts.txt  
- * /idtracker/rfc3847/ 
- * /idtracker/draft-ietf-isis-link-attr/ 
- * /idtracker/draft-ietf-isis-link-attr/comment/65232/ 
- * /idtracker/comment/65232/ 
- * /idtracker/ballot/1760/ 
- * /feed/comments/draft-ietf-isis-link-attr/ 
- * /feed/comments/rfc3373/ 
- * /feed/last-call/ 
- * /idtracker/rfc2444/ 
- * /feed/comments/rfc2444/ 
- * /feed/comments/draft-ietf-msec-newtype-keyid/ 
- * tero: /iesg/agenda/ 
- * pasi: /iesg/agenda/scribe_template.html 
- * /iesg/ann/2422/ 
- * /iesg/ann/1563/ 
- * /feed/iesg-agenda/ 
- * tony: /ipr/ (* no diff *)
- * /ipr/1140/ 
- * /ipr/1069/ 
- * /ipr/1129/ 
- * tony: /ipr/new-generic/ 
- * tony: /ipr/new-specific/ 
- * /ipr/new-third-party/ 
- * /ipr/new-generic/?_testpost=1 
- * /ipr/new-specific/?_testpost=1 
- * /ipr/new-third-party/?_testpost=1 
- * /ipr/update/ 
- * /ipr/update/657/ 
- * /ipr/update/820/ 
- * /ipr/update/844/ 
- * /ipr/update/657/?_testpost=1 
- * /ipr/update/820/?_testpost=1 
- * /ipr/update/844/?_testpost=1 
- * /ipr/update/657/?_testpost=1&email=test@example.com&name=Test&telephone=123&update_auth=on 
- * /ipr/update/820/?_testpost=1&email=test@example.com&name=Test&telephone=123&update_auth=on 
- * /ipr/update/844/?_testpost=1&email=test@example.com&name=Test&telephone=123&update_auth=on 
- * /feed/ipr/ 
- * /sitemap-ipr.xml 
- * /liaison/ 
- * /liaison/458/ 
- * /liaison/471/ 
- * /feed/liaison/recent/ 
- * /feed/liaison/from/ccamp/ 
- * /feed/liaison/from/MFA_Forum/ 
- * /feed/liaison/subject/H.248/ 
- * /sitemap-liaison.xml 
- * /list/nonwg/ 
- * /list/nonwg/update/ 
- * /list/request/ 
- * /meeting/agenda/ 
- * /meeting/agenda/?_testiphone=1 
- * /meeting/agenda.html 
- * /meeting/agenda.txt 
- * /meeting/75/materials.html?_testoverride=1 
- * /feed/wg-proceedings/ 
- * /doc/draft-ietf-avt-rtp-atrac-family/ 
- * /doc/draft-ietf-avt-rtp-atrac-family/_debug.data 
- * /doc/draft-eronen-mobike-mopo/ 
- * /doc/rfc3852/ 
- * /wg/pkix-charter.html 
- * /wg/csi-charter.html 
- * /wg/v6ops-charter.html 
- * /wg/1wg-charters.txt 
- * /wg/1wg-charters-by-acronym.txt
 
 **Done:**
 
