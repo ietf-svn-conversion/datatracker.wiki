@@ -16,10 +16,61 @@ This page contains the current status of these tests.
 
 
  * **ben**: /feed/comments/draft-ietf-isis-link-attr/  (*date format difference*) 
- * /feed/comments/rfc3373/ (*date format difference*)
  * tony: /sitemap-nomcom-announcements.xml  
- * /feed/comments/rfc3373/ 
- * /feed/last-call/
+
+ * /doc/draft-eronen-mobike-mopo/ 
+ * /doc/draft-ietf-avt-rtp-atrac-family/ 
+ * /doc/draft-ietf-avt-rtp-atrac-family/_debug.data 
+ * /doc/rfc3852/ 
+ * /feed/comments/draft-ietf-msec-newtype-keyid/ 
+ * /feed/comments/rfc2444/ 
+ * /feed/iesg-agenda/ 
+ * /feed/ipr/ 
+ * /feed/liaison/from/ccamp/ 
+ * /feed/liaison/from/MFA_Forum/ 
+ * /feed/liaison/recent/ 
+ * /feed/liaison/subject/2173/ 
+ * /feed/liaison/subject/H.248/ 
+ * /feed/wg-proceedings/ 
+ * /iesg/agenda/ 
+ * /iesg/agenda/scribe_template.html 
+ * /iesg/ann/1563/ 
+ * /iesg/ann/2422/ 
+ * /ipr/1129/ 
+ * /ipr/new-generic/ 
+ * /ipr/new-generic/?_testpost=1 
+ * /ipr/new-specific/ 
+ * /ipr/new-specific/?_testpost=1 
+ * /ipr/new-third-party/ 
+ * /ipr/new-third-party/?_testpost=1 
+ * /ipr/search/?rfc_search=1034&option=rfc_search 
+ * /ipr/search/?wg_search=dnsext&option=wg_search 
+ * /ipr/update/657/ 
+ * /ipr/update/657/?_testpost=1 
+ * /ipr/update/657/?_testpost=1&email=test@example.com&name=Test&telephone=123&update_auth=on 
+ * /ipr/update/820/ 
+ * /ipr/update/820/?_testpost=1 
+ * /ipr/update/820/?_testpost=1&email=test@example.com&name=Test&telephone=123&update_auth=on 
+ * /ipr/update/844/ 
+ * /ipr/update/844/?_testpost=1 
+ * /ipr/update/844/?_testpost=1&email=test@example.com&name=Test&telephone=123&update_auth=on 
+ * /list/nonwg/ 
+ * /list/nonwg/update/ 
+ * /list/request/ 
+ * /meeting/75/materials.html?_testoverride=1 
+ * /meeting/agenda.html 
+ * /meeting/agenda.txt 
+ * /meeting/agenda/ 
+ * /meeting/agenda/?_testiphone=1 
+ * /sitemap-drafts.xml 
+ * /sitemap-idtracker.xml 
+ * /sitemap-ipr.xml 
+ * /sitemap-liaison.xml 
+ * /wg/1wg-charters-by-acronym.txt
+ * /wg/1wg-charters.txt 
+ * /wg/csi-charter.html 
+ * /wg/pkix-charter.html 
+ * /wg/v6ops-charter.html 
 
 **Done:**
 
