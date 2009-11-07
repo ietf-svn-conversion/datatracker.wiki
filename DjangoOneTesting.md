@@ -40,7 +40,7 @@ This page contains the current status of these tests.
  * pasi: /drafts/_test/all_id.txt 
  * pasi:  /drafts/ (* diff OK -- change in attribute order *)
  * pasi: /iesg/agenda/scribe_template.html 
- * tero: /iesg/agenda/
+ * tero: /iesg/agenda/ (Tero: Fixed. Commited ietf/templates/iesg/agenda_doc.html to my branch (there was missing |safe at doc.obj.note))
 
 # Test Suite Coverage
 
