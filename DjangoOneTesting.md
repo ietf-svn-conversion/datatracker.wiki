@@ -75,9 +75,9 @@ This page contains the current status of these tests.
  * ben: /feed/comments/draft-ietf-isis-link-attr/  (*date format difference OK - Looks like 1.1.1 fixed a time zone problem.*)
  * adam: /doc/rfc3852/ (*nofollow problem*) 
  * tero: /doc/draft-eronen-mobike-mopo/  (|safe missing from templates/idrfc/doc_main_id.html after doc.friendly_state causing links to be escaped in state (draft replaced with another). Fixed. Commited change to my branch).
-* ben: /ipr/1129/ - slight differences in linebreaks filter behavior. Doesn't look like a problem.
-* adam: /iesg/ann/1563/ (*nofollow problem*) 
-* adam: /iesg/ann/2422/ (*nofollow problem*) 
+ * ben: /ipr/1129/ - slight differences in linebreaks filter behavior. Doesn't look like a problem.
+ * adam: /iesg/ann/1563/ (*nofollow problem*) 
+ * adam: /iesg/ann/2422/ (*nofollow problem*) 
  
 # Test Suite Coverage
 
