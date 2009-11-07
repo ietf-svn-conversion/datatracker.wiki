@@ -23,9 +23,6 @@ This page contains the current status of these tests.
  * tony: /sitemap-nomcom-announcements.xml 
  * /drafts/ 
  * /drafts/_test/all_id.txt 
- * /idtracker/help/state/ 
- * /idtracker/status/ 
- * /idtracker/status/last-call/ 
  * /idtracker/rfc3847/ 
  * /idtracker/draft-ietf-isis-link-attr/ 
  * /idtracker/draft-ietf-isis-link-attr/comment/65232/ 
