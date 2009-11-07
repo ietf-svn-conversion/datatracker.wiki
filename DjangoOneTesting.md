@@ -15,13 +15,9 @@ This page contains the current status of these tests.
 **URLs which differ and needs to be fixed**:
 
 
- * **ben**: /feed/comments/draft-ietf-isis-link-attr/  (*date format difference*)
- * tero: /iesg/agenda/ 
- * pasi: /iesg/agenda/scribe_template.html 
- * -----
+ * **ben**: /feed/comments/draft-ietf-isis-link-attr/  (*date format difference*) 
  * /feed/comments/rfc3373/ (*date format difference*)
  * tony: /sitemap-nomcom-announcements.xml  
- * /idtracker/rfc3847/ 
  * /feed/comments/rfc3373/ 
  * /feed/last-call/
 
@@ -43,7 +39,8 @@ This page contains the current status of these tests.
  * adam: /idtracker/rfc2444/
  * pasi: /drafts/_test/all_id.txt 
  * pasi:  /drafts/ (* diff OK -- change in attribute order *)
-
+ * pasi: /iesg/agenda/scribe_template.html 
+ * tero: /iesg/agenda/
 
 # Test Suite Coverage
 
