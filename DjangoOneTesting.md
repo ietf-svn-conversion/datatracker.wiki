@@ -16,7 +16,7 @@ This page contains the current status of these tests.
 
  * ben: /idtracker/comment/65232
  * tony: /idtracker/status/last-call/
- * /idtracker/rfc2444/
+ * adam: /idtracker/rfc2444/
  * tero: /ipr/search/?rfc_search=1034&option=rfc_search
 
 **Fixed:**
