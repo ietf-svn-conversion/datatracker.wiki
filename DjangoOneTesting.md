@@ -37,22 +37,11 @@ This page contains the current status of these tests.
  * /iesg/ann/2422/ 
  * /ipr/1129/ 
  * /ipr/new-generic/ 
- * /ipr/new-generic/?_testpost=1 
  * /ipr/new-specific/ 
- * /ipr/new-specific/?_testpost=1 
  * /ipr/new-third-party/ 
- * /ipr/new-third-party/?_testpost=1 
  * /ipr/search/?rfc_search=1034&option=rfc_search 
  * /ipr/search/?wg_search=dnsext&option=wg_search 
  * /ipr/update/657/ 
- * /ipr/update/657/?_testpost=1 
- * /ipr/update/657/?_testpost=1&email=test@example.com&name=Test&telephone=123&update_auth=on 
- * /ipr/update/820/ 
- * /ipr/update/820/?_testpost=1 
- * /ipr/update/820/?_testpost=1&email=test@example.com&name=Test&telephone=123&update_auth=on 
- * /ipr/update/844/ 
- * /ipr/update/844/?_testpost=1 
- * /ipr/update/844/?_testpost=1&email=test@example.com&name=Test&telephone=123&update_auth=on 
  * /list/nonwg/ 
  * /list/nonwg/update/ 
  * /list/request/ 
