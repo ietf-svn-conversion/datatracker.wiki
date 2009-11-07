@@ -21,6 +21,20 @@ This page contains the current status of these tests.
  * -----
  * /feed/comments/rfc3373/ (*date format difference*)
  * tony: /sitemap-nomcom-announcements.xml 
+/sitemap-nomcom-announcements.xml 
+/drafts/ 
+/drafts/_test/all_id.txt 
+/idtracker/help/state/ 
+/idtracker/status/ 
+/idtracker/status/last-call/ 
+/idtracker/rfc3847/ 
+/idtracker/draft-ietf-isis-link-attr/ 
+/idtracker/draft-ietf-isis-link-attr/comment/65232/ 
+/idtracker/comment/65232/ 
+/idtracker/ballot/1760/ 
+/feed/comments/draft-ietf-isis-link-attr/ 
+/feed/comments/rfc3373/ 
+/feed/last-call/
 
 **Done:**
 
