@@ -8,6 +8,13 @@ needs some improvement, or the tests haven't been run yet, or the
 tests show different behavior with 0.96 and 1.x.
 
 This page contains the current status of these tests.
+# Sprint testing status
+
+**Manual Testing: All tests needed has been farmed out**
+
+**URLs which differ and needs to be fixed**:
+
+ * tero: /ipr/search/?rfc_search=1034&option=rfc_search
 
 # Test Suite Coverage
 
