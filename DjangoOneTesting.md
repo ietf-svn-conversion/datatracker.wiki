@@ -26,7 +26,6 @@ This page contains the current status of these tests.
  * /feed/liaison/subject/H.248/ 
  * /feed/wg-proceedings/ 
  * /iesg/agenda/scribe_template.html 
- * /ipr/update/657/ 
  * tony: /list/nonwg/ 
  * tony: /list/nonwg/update/ 
  * tony: /list/request/ 
@@ -78,6 +77,7 @@ This page contains the current status of these tests.
  * adam: /iesg/ann/2422/ (*nofollow problem*) 
  * tero: /doc/draft-ietf-avt-rtp-atrac-family/ (*nofollow problem*)
  * tero: /doc/draft-ietf-avt-rtp-atrac-family/_debug.data (the 0.96 has extra backslashes inside the friendly_state urls, in 1.1 it does not, the new format seems to be correct)
+ * adam: /ipr/update/657/ (change in attribute orders, new maxlength attribute -- all looks correct)
 
  
 # Test Suite Coverage
