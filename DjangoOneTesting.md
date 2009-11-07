@@ -15,11 +15,11 @@ This page contains the current status of these tests.
 **URLs which differ and needs to be fixed**:
 
  * adam: /idtracker/rfc2444/
- * tony: /idtracker/ballot/1760/ -- issue with rel="nofollow"
+ * tony: /idtracker/ballot/1760/ (* issue with rel="nofollow" *)
  * ben: /feed/comments/draft-ietf-isis-link-attr/  (*date format difference*)
  * /feed/comments/rfc3373/ (*date format difference*)
- * tony: /sitemap-drafts.xml
- * /sitemap-idtracker.xml 
+ * tony: /sitemap-drafts.xml (* new XML does not have spaces between tags *)
+ * tony: /sitemap-idtracker.xml 
 
 
 **Done:**
