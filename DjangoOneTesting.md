@@ -15,9 +15,8 @@ This page contains the current status of these tests.
 **URLs which differ and needs to be fixed**:
 
 
- * /doc/draft-eronen-mobike-mopo/ 
- * /doc/draft-ietf-avt-rtp-atrac-family/ 
- * /doc/draft-ietf-avt-rtp-atrac-family/_debug.data 
+ * tero: /doc/draft-ietf-avt-rtp-atrac-family/ 
+ * tero: /doc/draft-ietf-avt-rtp-atrac-family/_debug.data 
  * /feed/comments/draft-ietf-msec-newtype-keyid/ 
  * /feed/comments/rfc2444/ 
  * /feed/iesg-agenda/ 
@@ -78,6 +77,7 @@ This page contains the current status of these tests.
  * arifumi: /ipr/update/1176/ (*django attribute changes*)
  * ben: /feed/comments/draft-ietf-isis-link-attr/  (*date format difference OK - Looks like 1.1.1 fixed a time zone problem.*)
  * adam: /doc/rfc3852/ (*nofollow problem*) 
+ * tero: /doc/draft-eronen-mobike-mopo/  (|safe missing from templates/idrfc/doc_main_id.html after doc.friendly_state causing links to be escaped in state (draft replaced with another). Fixed. Commited change to my branch).
 
 # Test Suite Coverage
 
