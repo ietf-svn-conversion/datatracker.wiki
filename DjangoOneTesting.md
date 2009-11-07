@@ -20,7 +20,7 @@ This page contains the current status of these tests.
  * pasi: /iesg/agenda/scribe_template.html 
  * -----
  * /feed/comments/rfc3373/ (*date format difference*)
- * /sitemap-nomcom-announcements.xml 
+ * tony: /sitemap-nomcom-announcements.xml 
 
 **Done:**
 
