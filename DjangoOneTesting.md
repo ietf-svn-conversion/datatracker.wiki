@@ -15,8 +15,6 @@ This page contains the current status of these tests.
 **URLs which differ and needs to be fixed**:
 
 
- * tero: /doc/draft-ietf-avt-rtp-atrac-family/ 
- * tero: /doc/draft-ietf-avt-rtp-atrac-family/_debug.data 
  * /feed/comments/draft-ietf-msec-newtype-keyid/ 
  * /feed/comments/rfc2444/ 
  * /feed/iesg-agenda/ 
@@ -78,6 +76,9 @@ This page contains the current status of these tests.
  * ben: /ipr/1129/ - slight differences in linebreaks filter behavior. Doesn't look like a problem.
  * adam: /iesg/ann/1563/ (*nofollow problem*) 
  * adam: /iesg/ann/2422/ (*nofollow problem*) 
+ * tero: /doc/draft-ietf-avt-rtp-atrac-family/ (*nofollow problem*)
+ * tero: /doc/draft-ietf-avt-rtp-atrac-family/_debug.data (the 0.96 has extra backslashes inside the friendly_state urls, in 1.1 it does not, the new format seems to be correct)
+
  
 # Test Suite Coverage
 
