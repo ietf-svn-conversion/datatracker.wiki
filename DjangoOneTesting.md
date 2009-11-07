@@ -22,9 +22,6 @@ This page contains the current status of these tests.
  * /feed/comments/rfc3373/ (*date format difference*)
  * tony: /sitemap-nomcom-announcements.xml  
  * /idtracker/rfc3847/ 
- * /idtracker/draft-ietf-isis-link-attr/ 
- * /idtracker/draft-ietf-isis-link-attr/comment/65232/ 
- * /idtracker/ballot/1760/ 
  * /feed/comments/rfc3373/ 
  * /feed/last-call/
 
@@ -46,6 +43,8 @@ This page contains the current status of these tests.
  * adam: /idtracker/rfc2444/
  * pasi: /drafts/_test/all_id.txt 
  * pasi:  /drafts/ (* diff OK -- change in attribute order *)
+
+
 # Test Suite Coverage
 
 Run the test suite by asking the Django `manage.py` script to
