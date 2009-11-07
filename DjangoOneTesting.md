@@ -36,11 +36,13 @@ This page contains the current status of these tests.
  * /list/nonwg/ 
  * /list/nonwg/update/ 
  * /list/request/ 
- * /meeting/75/materials.html?_testoverride=1 
- * /meeting/agenda.html 
- * /meeting/agenda.txt 
- * /meeting/agenda/ 
- * /meeting/agenda/?_testiphone=1 
+ * tony: /meeting/75/materials.html?_testoverride=1 
+ * tony: /meeting/agenda.html 
+ * tony: /meeting/agenda.txt 
+ * tony: /meeting/agenda/ 
+ * tony: /meeting/agenda/?_testiphone=1 
+
+**Not reproducible:**
  * tony: /wg/1wg-charters-by-acronym.txt
  * tony: /wg/1wg-charters.txt 
  * tony: /wg/csi-charter.html 
