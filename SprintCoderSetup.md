@@ -84,3 +84,9 @@ $ export PYTHONPATH=~/Django-0.96.5/:~/tracker/pasi/
 $ python -m ietf.idindex.generate_all_id_txt > all_id.txt
 ```
 
+### Setting up your environment to run the datatracker with Django 1.1
+
+For the IETF 76 work, converting the datatracker to run with Django 1.1, you
+need to follow the instructions on the [DjangoOne](https://github.com/ietf-svn-conversion/datatracker/wiki/DjangoOne) page.
+
+
