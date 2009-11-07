@@ -14,10 +14,11 @@ This page contains the current status of these tests.
 
 **URLs which differ and needs to be fixed**:
 
- * adam: /idtracker/rfc2444/
- * ben: /feed/comments/draft-ietf-isis-link-attr/  (*date format difference*)
+ * **adam**: /idtracker/rfc2444/
+ * **ben**: /feed/comments/draft-ietf-isis-link-attr/  (*date format difference*)
+ * **arifumo**: /ann/nomcom/1607/
+ * -----
  * /feed/comments/rfc3373/ (*date format difference*)
- * arifumo: /ann/nomcom/1607/ 
  * /ann/nomcom/2001/ 
  * /sitemap-nomcom-announcements.xml 
  * /drafts/draft-shockey-enum-cnam/ 
