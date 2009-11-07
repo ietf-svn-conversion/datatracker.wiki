@@ -22,7 +22,6 @@ This page contains the current status of these tests.
  * /feed/comments/rfc3373/ (*date format difference*)
  * tony: /sitemap-nomcom-announcements.xml 
  * /drafts/ 
- * /drafts/_test/all_id.txt 
  * /idtracker/rfc3847/ 
  * /idtracker/draft-ietf-isis-link-attr/ 
  * /idtracker/draft-ietf-isis-link-attr/comment/65232/ 
@@ -45,7 +44,8 @@ This page contains the current status of these tests.
  * tony: /idtracker/ballot/1760/ (* issue with rel="nofollow" *)
  * tony: /ipr/new-generic/ (* diffs are in form field framework *)
  * tony: /ipr/new-specific/ (* diffs are in form field framework *)
- * **adam**: /idtracker/rfc2444/
+ * adam: /idtracker/rfc2444/
+ * pasi: /drafts/_test/all_id.txt 
 
 # Test Suite Coverage
 
