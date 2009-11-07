@@ -14,7 +14,7 @@ This page contains the current status of these tests.
 
 **URLs which differ and needs to be fixed**:
 
- * **adam**: /idtracker/rfc2444/
+
  * **ben**: /feed/comments/draft-ietf-isis-link-attr/  (*date format difference*)
  * tero: /iesg/agenda/ 
  * pasi: /iesg/agenda/scribe_template.html 
@@ -50,7 +50,7 @@ This page contains the current status of these tests.
  * tony: /idtracker/ballot/1760/ (* issue with rel="nofollow" *)
  * tony: /ipr/new-generic/ (* diffs are in form field framework *)
  * tony: /ipr/new-specific/ (* diffs are in form field framework *)
-
+ * **adam**: /idtracker/rfc2444/
 
 # Test Suite Coverage
 
