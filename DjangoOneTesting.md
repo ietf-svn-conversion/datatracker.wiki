@@ -12,11 +12,9 @@ This page contains the current status of these tests.
 
 **Remaining Tasks**
 
- * feeds: fix quoting diffs (might break other tools if we leave them in)
  * ietf: perhaps create additional test cases for middleware
  * idtracker: more search tests needed? retest everything
  * idtracker/templatetags: determine coverage, create additional tests as needed
- * ipr: determine how good coverage we have, re-test everything
 
 **Manual Testing: All tests needed has been farmed out**
 
