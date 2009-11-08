@@ -14,7 +14,6 @@ This page contains the current status of these tests.
 
  * ietf: perhaps create additional test cases for middleware
  * idtracker: more search tests needed? retest everything
- * idtracker/templatetags: determine coverage, create additional tests as needed
 
 **Manual Testing: All tests needed has been farmed out**
 
@@ -91,7 +90,6 @@ Improvement Needed
 
  * ietf: middleware may need testing
  * idtracker: more search tests needed
- * idtracker/templatetags
  * ipr: file searching not covered, TBD
   
 Satisfactory
@@ -101,6 +99,7 @@ Satisfactory
  * contrib: no tests here; tested by code that uses these
  * idindex
  * idrfc
+ * idtracker/templatetags: not much tests, but tested by code that uses these
  * iesg: **but rare agenda cases are difficult to test**
  * ietfauth: no tests, but will go away soon
  * liaisons
