@@ -13,7 +13,6 @@ This page contains the current status of these tests.
 **Remaining Tasks**
 
  * Resolve idtracker diffs
- * ietf: perhaps create additional test cases for middleware
 
 **Manual Testing: All tests needed has been farmed out**
 
@@ -86,13 +85,9 @@ run the tests:
    $ ietf/manage.py test
 ```
 
-Improvement Needed
-
- * ietf: middleware may need testing
- * ipr: file searching not covered, TBD
-  
 Satisfactory
 
+ * ietf
  * announcements
  * bin: **some unused/untested code: notify-expirations, send-scheduled-mail**
  * contrib: no tests here; tested by code that uses these
