@@ -12,7 +12,15 @@ This page contains the current status of these tests.
 
 **Remaining Tasks**
 
- * Resolve idtracker diffs
+ * Commit Django 1.1.1 to SVN 
+ * Do checkout, run conversion script, create tar.gz
+ * Deploy tar.gz on testtracker.ietf.org
+ * Do some simple testing (e.g. draft searching works)
+ * Commit conversion script results to SVN  
+ * Do a release
+ * Deploy release on datatracker.ietf.org
+ * Repeat simple testing
+ * Have a beer
 
 **Manual Testing: All tests needed has been farmed out**
 
