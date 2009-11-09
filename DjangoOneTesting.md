@@ -12,8 +12,8 @@ This page contains the current status of these tests.
 
 **Remaining Tasks**
 
- * Commit Django 1.1.1 to SVN 
- * Do checkout, run conversion script, create tar.gz
+ * DONE: Commit Django 1.1.1 to SVN 
+ * DONE: Do checkout, run conversion script, create tar.gz
  * Deploy tar.gz on testtracker.ietf.org
  * Do some simple testing (e.g. draft searching works)
  * Commit conversion script results to SVN  
