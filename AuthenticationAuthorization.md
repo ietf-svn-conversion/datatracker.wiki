@@ -1,6 +1,67 @@
 # Authentication
 
-Note that the plans how authentication is done changed in September 2009. 
+This page describes how authentication and authorization works
+currently (as of January 2010).
+
+Apache is configured to use normal HTTP basic authentication for the
+/accounts/login/ URL (more details below). The Apache authentication
+uses normal htpasswd files, maintained by the secretariat manually
+(change requests via email/RT). For the time being, there is no
+automatic functionality for creating accounts or resetting lost
+passwords.
+
+The results of this authentication are used in Django via 
+[RemoteUserBackend](http://docs.djangoproject.com/en/dev/howto/auth-remote-user/) and the code under ietf/ietfauth/.  
+Note that Apache will not request authentication for any other URL
+than /accounts/login/; instead, access control is done by Django code
+(based on a cookie set by the login page). 
+
+Pages that absolutely require authentication redirect the client to /accounts/login/; for an example, see iesg/views.py (look for "group_required"). 
+Other pages may show different views to unauthenticated users. For example, anyone can view the document page, but the "Edit" button is visible only for IESG members (see templates/idrfc/doc_main.html and look for "in_group").
+
+For authorization information (who is allowed to do what), Django uses the existing database tables (used by current Perl CGI scripts) that tell e.g. which users are IESG members, who is chairing what WG, and so on. These tables
+are used to populate the Django group memberships when the user logs 
+in (see ietfauth/auth.py). 
+
+Currently, five different groups/roles are supported: Area_Director,
+IETF_Chair, IAB_Chair, IRTF_Chair, and Secretariat. It is expected that more will be added in the future (for example, WG or BOF chairs are allowed to upload agendas/slides/minutes). Some of these can be based on information in the database. The secretariat
+also maintains couple of access control lists in Apache (used to restricting
+e.g. IESG-internal web pages); if needed, these files could be read 
+by Django and used to populate group memberships.
+
+# Testing Authentication Code
+
+Since Django relies on Apache for user authentication, this means "manage.py runserver" does not work as-is for testing access-controlled functionality.
+
+For simple testing, you can set the REMOTE_USER environment variable;
+for example:
+
+```
+REMOTE_USER=foo.bar@example.com PYTHONPATH=../ python manage.py runserver localhost:<port>
+```
+
+For full testing, you may want to run Django via Apache.
+
+```
+<Location "/">
+  PythonPath "['/home/yourname/directory/2.00/'] + sys.path"
+  SetHandler python-program			 
+  PythonHandler django.core.handlers.modpython
+  SetEnv DJANGO_SETTINGS_MODULE ietf.settings 
+  PythonDebug On
+</Location>
+<LocationMatch "^/accounts/login/">
+  AuthType Basic
+  AuthName "IETF Datatracker"
+  AuthUserFile "/home/yourname/apache.passwd"
+  require valid-user
+</LocationMatch>
+<LocationMatch "^/(robots.txt|images|css|js|media)"> 
+  SetHandler None
+</LocationMatch> 
+```
+
+--------------------
 
 # Current plan (September 2009)
 
