@@ -1,5 +1,10 @@
 # Running Datatracker with Django 1.1
 
+This page is out-of-date; moving to Django 1.x was completed
+in December 2009.
+
+--------
+
 These instructions are valid as of November 2009; they will
 become obsolete once we've permanently moved to Django 1.x. 
 
