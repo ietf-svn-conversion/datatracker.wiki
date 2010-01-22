@@ -1,6 +1,6 @@
 # Testing
 
-At the time of writing (October 2009), the test support in the
+At the time of writing (January 2010), the test support in the
 project consists of the facilities described on this page.
 
 We're doing automated testing using Django's test support 
@@ -28,13 +28,13 @@ URL test for it.
 To run all tests, just do:
 
 ```
-$ python manage.py test
+$ PYTHONPATH=../ python manage.py test
 ```
 
 To run tests for a single application (subdirectory under ietf/), do:
 
 ```
-$ python manage.py test ipr
+$ PYTHONPATH=../ python manage.py test ipr
 ```
 
 To compare the output against a known-good version running on localhost port 8080,
@@ -42,10 +42,6 @@ do:
 
 ```
 $ export IETFDB_REF_PREFIX=http://127.0.0.1:8080/
-$ python manage.py test ipr
+$ PYTHONPATH=../ python manage.py test ipr
 ```
-
-Note that if you're running under Django 0.96, you need to have the
-patch in [/browser/branch/2.00/test/61b387faabaeb06cea1f7f38ddf0b16bc8581448.patch test/61b387faabaeb06cea1f7f38ddf0b16bc8581448.patch] installed (the test suite will complain
-about that if you don't).
 
