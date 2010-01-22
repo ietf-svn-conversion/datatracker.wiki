@@ -1,4 +1,6 @@
-[[PageOutline(2)]]
+The information on this page is from 2007, and is now badly out-of-date.
+
+--------------
 
 # Project Setup
 
