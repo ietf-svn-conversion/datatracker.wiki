@@ -6,13 +6,11 @@ This is an attempt to help newcomers to code sprints to get going with the IETF 
 
  * A working knowledge of python and/or web design
 
- * Learn the basic concepts of Django 0.96, e.g., work through [the excellent tutorial](http://www.djangoproject.com/documentation/0.96/tutorial01/). (Yes, Django 1.0 is out, and we should migrate soon, but it won't be completely trivial - we can discuss the logistics involved during this sprint).
+ * Learn the basic concepts of Django, e.g., work through [the excellent tutorial](http://docs.djangoproject.com/en/1.1/intro/tutorial01/). 
 
- * Bring a laptop with python (2.4 or 2.5), django 0.96, subversion and mysql (4.x is ok, 5.x is better) installed, and be ready to check out a branch of the IETF web site from the tools svn server.
+ * Bring a laptop with Python (2.4/2.5/2.6), subversion and mysql (4.x is ok, 5.x is better) installed, and be ready to check out a branch of the IETF web site from the tools svn server.
 
  * Check out the source code for the sprint; the SVN command should be on the Sprint's page
-
- * You'll need to `chmod +x ietf/manage.py` so you can run that conveniently
 
 ## Code Tree Overview
 
@@ -70,6 +68,8 @@ urlpatterns += patterns('',
 
 Assuming you have the database settings configured already, you can run the server locally with:
 
- `./manage.py runserver localhost:<port>`
+```
+PYTHONPATH=../ python manage.py runserver localhost:<port>`
+```
 
 where `<port>` is arbitrary.  Then connect your web browser to `localhost:<port>` and provide the URL to see your work.
