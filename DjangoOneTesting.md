@@ -1,3 +1,8 @@
+This page is out-of-date; moving to Django 1.x was completed
+in December 2009.
+
+---------
+
 In order to move from Django 0.96 to 1.x, we should have automatic
 tests that ensure our code is behaving correctly with both versions
 (or at the very least, behaving the same way :-).
