@@ -1,0 +1,157 @@
+This page contains ideas for new tracker features, and enhancements to
+the current features.  These are largely unfiltered, so there are both
+good and bad ideas, and ideas that haven't really been thought about
+very much yet. 
+
+-----------
+# New features
+
+If a document has been in the same state for more than N weeks,
+or has not been updated recently, send reminder emails to authors/ADs.
+http://www.ietf.org/mail-archive/web/wgchairs/current/msg07678.html
+
+When a document changes state, include more helpful instructions
+in the email (e.g. who is supposed to do what in this state).
+
+-----------
+# Per-document page(s)
+
+For RFCs, add link to the Internet-Draft (if known).
+
+For RFC, show the BCP/STD/FYI numbers (if any).
+
+Add a link to the comments Atom feed after other links (Check nits, etc.).
+
+Add a new tab for IPR disclosures (probably showing how many there are
+in the tab title: e.g. "IPR disclosures (2)"). (Functions 
+ipr.related.related_docs() and ipr.search.iprs_from_docs() should be
+helpful here.)
+
+If a document is in AUTH48, add a direct link to the document's AUTH48
+page (http://www.rfc-editor.org/auth48/rfcNNNN). However, this
+requires knowing the to-be-RFC-number, which is not in queue2.xml (but
+is in queue2.html).
+
+For MISSREF RFC editor state, add "waiting for draft-foo-bar" (this
+information is already in the database).
+
+Use rfcmarkup to generate HTML, instead of current code (this requires
+Henrik to re-license rfcmarkup, and probably adding caching of the HTML
+versions instead of generating it on-the-fly every time).
+
+For disabled tabs, show a tooltip explaining why it's disabled.
+
+For RFCs, obsoleted/updated/etc. texts should have links to the RFC in
+question.
+
+Correctly handle RFCs that are available only in PDF format, but
+not text (requires parsing the information from rfc-index.xml).
+
+If RFC has a PDF/PS version, too, link to that (requires parsing
+the information from rfc-index.xml).
+
+For RFCs, add a new tab for errata (probably showing how many there
+are in the tab title: e.g. "Errata (3)").
+
+## IESG Evaluation Record tab
+
+Include status summary: "needs X more positions to progress";
+"needs Y discusses to be resolved to progress", etc.
+
+## History tab
+
+When logged in as IESG, also show comments marked as "private".
+
+Allowing adding comments (when logged in).
+
+Allow toggling comments between public/private (when logged in).
+
+The Atom feed should include everything in the history tab,
+not just the document_comments table.
+
+Consider using rfcdiff on datatracker.ietf.org (once Glen has
+installed it) instead of pointing to tools.ietf.org (however,
+not clear if datatracker has copies of all old drafts?).
+
+Avoid HTTP/HTTPS warning for the diff tool form submission.
+
+Diff tool could allow entering a URL or upload a file (which
+http://tools.ietf.org/rfcdiff already supports).
+
+For drafts that are/have been in the RFC editor queue, add a link
+to RFC editor queue history (http://www.rfc-editor.org/Qother.html).
+
+For RFCs, show when RFCs updating/obsoleting this one were published.
+
+For RFCs, show when the maturity level was changed (e.g. RFC was
+progressed to Draft Standard). However, it's not clear if we have this
+information current in the database ("Rfc" model has fields like
+"draft_date", but it's not clear if the information is reliable).
+
+For RFCs, add a pointer to the history for the Internet-Draft.
+
+Include links to IESG minutes that mention this draft (the information
+is not currently in the database, but a script run once a day could
+easily grep all the minute files, and put the information in the
+database).
+
+Include links to ietf-announce emails that mention this draft (usually
+last call and approval announcement). 
+
+Show IPR disclosures.
+
+
+------------
+# Document search
+
+Allowing search by position: "any AD/AD name" has position
+"any/Yes/NoObj/Discuss/..."
+
+Show "has IPR disclosures" flag in search result list.
+
+Show an error if no search term is entered (since searching for
+"everything" doesn't work anyway due to maximum result set limit).
+
+---------------
+# IESG telechat agenda
+
+Include a summary row, counting how many pages there are (total/not
+yet reviwed by me).
+
+Show management item texts if logged in as IESG/Secretariat
+(and retire the current Perl CGI script).
+
+Split rollcall.txt to roll call and dial-in instructions; show roll
+call information in public agenda.
+
+-----------------
+# Meeting agenda/materials
+
+Allow uploading PPTX (Office 2007-) format?
+
+Convert PPTs to PDF/HTML on-the-fly when uploaded (not just later
+when compiling proceedings)
+
+Allow Area Directors to upload material for their WGs.
+
+------------------
+# IPR disclosures
+
+----------
+# General/other (usually visible to users)
+
+Generate xml2rfc bibxml files automatically
+(/doc/draft-foo-bar/reference.I-D.draft-foo-bar.xml).
+
+Make more information available in machine-readable form;
+perhaps something like all_id2.txt with new fields?
+(intended_status, responsible AD, state date, publication
+name, WG acronym for WG drafts, stream...)
+
+-----------------
+# Infrastructure (mostly not visible to users)
+
+Parse stream/wg/file-format from rfc-index.xml.
+
+-------------------
+
