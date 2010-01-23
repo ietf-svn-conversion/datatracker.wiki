@@ -37,9 +37,14 @@ information is already in the database).
 
 Use rfcmarkup to generate HTML, instead of current code (this requires
 Henrik to re-license rfcmarkup, and probably adding caching of the HTML
-versions instead of generating it on-the-fly every time).
+versions instead of generating it on-the-fly every time). Other
+nice-looking HTML versions include http://www.rfc-archive.org/getrfc.php?rfc=5485
+and http://www.apps.ietf.org/rfc/rfc4347.html; perhaps switching between
+different styles could be just based on CSS?
 
 For disabled tabs, show a tooltip explaining why it's disabled.
+
+Allow direct links to a specific tab (e.g. .../draft-foo-bar/#history)
 
 For RFCs, obsoleted/updated/etc. texts should have links to the RFC in
 question.
@@ -52,6 +57,10 @@ the information from rfc-index.xml).
 
 For RFCs, add a new tab for errata (probably showing how many there
 are in the tab title: e.g. "Errata (3)").
+
+New page (e.g. /doc/draft-ietf-foo-bar.html) containing just the HTML
+version of the draft, without navigation bar or any metadata
+(except one link at the top).
 
 ## IESG Evaluation Record tab
 
@@ -77,6 +86,8 @@ Avoid HTTP/HTTPS warning for the diff tool form submission.
 
 Diff tool could allow entering a URL or upload a file (which
 http://tools.ietf.org/rfcdiff already supports).
+
+If filename is rfcNNNN-bis (or like that), offer diff from rfcNNNN.
 
 For drafts that are/have been in the RFC editor queue, add a link
 to RFC editor queue history (http://www.rfc-editor.org/Qother.html).
@@ -147,6 +158,12 @@ Make more information available in machine-readable form;
 perhaps something like all_id2.txt with new fields?
 (intended_status, responsible AD, state date, publication
 name, WG acronym for WG drafts, stream...)
+
+Add help links (e.g. question mark) that pops up a description about what the fields/states/etc. mean
+
+Machine-readable version of WG information? (chairs, mailing list, charter, milestones)
+
+All emails sent by the tracker should have some header identifying them as such (to allow local sorting)
 
 -----------------
 # Infrastructure (mostly not visible to users)
