@@ -123,6 +123,8 @@ Show "has IPR disclosures" flag in search result list.
 Show an error if no search term is entered (since searching for
 "everything" doesn't work anyway due to maximum result set limit).
 
+In search results and per-AD page, sort draft-ietf before individual drafts?
+
 ---------------
 # IESG telechat agenda
 
@@ -145,8 +147,12 @@ when compiling proceedings)
 
 Allow Area Directors to upload material for their WGs.
 
+When someone uploads agenda/minutes/slides, send mail to WG mailing list?
+
 ------------------
 # IPR disclosures
+
+Patent  and application numbers could be links (to patent or patent search)
 
 ----------
 # General/other (usually visible to users)
