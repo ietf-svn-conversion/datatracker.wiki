@@ -1,10 +1,12 @@
+# Enhancement Ideas
+
 This page contains ideas for new tracker features, and enhancements to
 the current features.  These are largely unfiltered, so there are both
 good and bad ideas, and ideas that haven't really been thought about
 very much yet. 
 
 -----------
-# New features
+## New features
 
 If a document has been in the same state for more than N weeks,
 or has not been updated recently, send reminder emails to authors/ADs.
@@ -14,7 +16,7 @@ When a document changes state, include more helpful instructions
 in the email (e.g. who is supposed to do what in this state).
 
 -----------
-# Per-document page(s)
+## Per-document page(s)
 
 For RFCs, add link to the Internet-Draft (if known).
 
@@ -64,12 +66,12 @@ New page (e.g. /doc/draft-ietf-foo-bar.html) containing just the HTML
 version of the draft, without navigation bar or any metadata
 (except one link at the top).
 
-## IESG Evaluation Record tab
+### IESG Evaluation Record tab
 
 Include status summary: "needs X more positions to progress";
 "needs Y discusses to be resolved to progress", etc.
 
-## History tab
+### History tab
 
 Include both events that happened before RFC came out and after in an unified
 history tab (i.e. merge information somehow).
@@ -118,7 +120,7 @@ Show IPR disclosures.
 
 
 ------------
-# Document search
+## Document search
 
 Allowing search by position: "any AD/AD name" has position
 "any/Yes/NoObj/Discuss/..."
@@ -131,7 +133,7 @@ Show an error if no search term is entered (since searching for
 In search results and per-AD page, sort draft-ietf before individual drafts?
 
 ---------------
-# IESG telechat agenda
+## IESG telechat agenda
 
 Include a summary row, counting how many pages there are (total/not
 yet reviwed by me).
@@ -143,7 +145,7 @@ Split rollcall.txt to roll call and dial-in instructions; show roll
 call information in public agenda.
 
 -----------------
-# Meeting agenda/materials
+## Meeting agenda/materials
 
 Allow uploading PPTX (Office 2007-) format?
 
@@ -155,12 +157,12 @@ Allow Area Directors to upload material for their WGs.
 When someone uploads agenda/minutes/slides, send mail to WG mailing list?
 
 ------------------
-# IPR disclosures
+## IPR disclosures
 
 Patent  and application numbers could be links (to patent or patent search)
 
 ----------
-# General/other (usually visible to users)
+## General/other (usually visible to users)
 
 Generate xml2rfc bibxml files automatically
 (/doc/draft-foo-bar/reference.I-D.draft-foo-bar.xml).
@@ -177,7 +179,7 @@ Machine-readable version of WG information? (chairs, mailing list, charter, mile
 All emails sent by the tracker should have some header identifying them as such (to allow local sorting)
 
 -----------------
-# Infrastructure (mostly not visible to users)
+## Infrastructure (mostly not visible to users)
 
 Parse stream/wg/file-format from rfc-index.xml.
 
