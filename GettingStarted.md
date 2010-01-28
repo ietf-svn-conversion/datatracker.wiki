@@ -1,4 +1,4 @@
-# Getting Started for IETF IdTracker Python/Django Development
+# Getting Started with IETF IdTracker Development
 
 This is an attempt to help newcomers to code sprints to get going with the IETF tools.
 
