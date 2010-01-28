@@ -103,8 +103,8 @@ We're using django's authentication system, with a custom backend that allows us
 django permissions allow some authorization info, but we need more flexible things like "wg chair or wg secretary can _".  One thought is to have a generic relation to these common tables (e.g., a permission assigned to "wg chair" by content type is one of the current user's permissions if the current user is the wg chair of the appropriate wg - thus permissions are a little bit more dynamic than the current django infrastructure envisions.)
 
 We should also be able to assign permissions to roles, e.g., "IETF chair can _", "NOMCOM chair can _", "IAD can _".  What about "the wg's AD can _"?
-# Role Based Authorization
-### Roles
+### Role Based Authorization
+#### Roles
 
 There is multiple roles where each user can be in. Most of the roles
 have also context associated to it, i.e. user gains permission for
@@ -119,7 +119,7 @@ that role only if the context also matches.
  * WG Editor
  * IETF Role (there is no context that could be used for this)
 
-### Contexts
+#### Contexts
 
 Each operation should set these contexts (if they are valid for the
 query) before doing the actual query for permissions.
@@ -128,7 +128,7 @@ query) before doing the actual query for permissions.
  * group-name (BOF/WG/Pseudo)
 
 
-### Processing
+#### Processing
 
  1. map user to the set of roles with partial expansion of the valid contexts
   * Cached in the session, re-evaluated on request.
@@ -154,7 +154,7 @@ query) before doing the actual query for permissions.
   * Those django groups do not have any members, but they have
     some permissions. 
 
-### Roles => cached data mapping
+#### Roles => cached data mapping
 
  WG Chair::
 	  `GroupSet :# SELECT group_acronym FROM GChairs WHERE person <user>`
