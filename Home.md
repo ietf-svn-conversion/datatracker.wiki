@@ -1,4 +1,4 @@
-[[PageOutline(2-3)]]
+[[TOC(WikiStart,GettingStarted,ProjectSetup,CodeRepository,AuthenticationAuthorization,Testing,EnhancementIdeas)]]
 
 # The Datatracker Conversion Project
 
