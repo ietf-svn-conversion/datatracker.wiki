@@ -22,6 +22,8 @@ For RFC, show the BCP/STD/FYI numbers (if any).
 
 Add a link to the comments Atom feed after other links (Check nits, etc.).
 
+Mailto-link for emailing the authors.
+
 Add a new tab for IPR disclosures (probably showing how many there are
 in the tab title: e.g. "IPR disclosures (2)"). (Functions 
 ipr.related.related_docs() and ipr.search.iprs_from_docs() should be
@@ -68,6 +70,9 @@ Include status summary: "needs X more positions to progress";
 "needs Y discusses to be resolved to progress", etc.
 
 ## History tab
+
+Include both events that happened before RFC came out and after in an unified
+history tab (i.e. merge information somehow).
 
 When logged in as IESG, also show comments marked as "private".
 
