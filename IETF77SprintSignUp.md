@@ -9,5 +9,3 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |**Name**|**Email Address**|**Familiar with python?**|**Familiar with django?**|**Comments**|
 | --- | --- | --- | --- | --- |
 |Henrik Levkowetz|[mailto:henrik@levkowetz.com]|Yes|Yes| |
-|Pasi Eronen|[mailto:pasi.eronen@nokia.com]|Yes|Yes| |
-|Robert Sparks|[mailto:rjsparks@nostrum.com]|Yes|Yes| |
