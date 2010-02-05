@@ -9,5 +9,5 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |**Name**|**Email Address**|**Familiar with python?**|**Familiar with django?**|**Comments**|
 | --- | --- | --- | --- | --- |
 |Henrik Levkowetz|[mailto:henrik@levkowetz.com]|Yes|Yes| |
-|Robert Sparks|mailto:RjS@nostrum.com|Yes|Yes| |
-|Adam Roach|mailto:adam@nostrum.com|Yes|Yes|And by "Yes," I mean "at a very basic level."|
+|Robert Sparks|RjS@nostrum.com|Yes|Yes| |
+|Adam Roach|adam@nostrum.com|Yes|Yes|And by "Yes," I mean "at a very basic level."|
