@@ -1,0 +1,35 @@
+# IETF77 Code Sprint
+
+The IETF 77 Code Sprint in Anaheim will focus on enhancements to the current
+tracker using parts of the new [database scheme](http://merlot.tools.ietf.org/src/db/new/redesign/models.png)
+
+If you plan to participate, please sign up on the [IETF77SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF77SprintSignUp#) page.
+
+This sprint will take place from 9:30 to 18:00 in the XXXXX room.  The coding
+will end 18:00 on the dot, with dinner and follow-up afterwards.
+
+We have the mailing list "codesprints@ietf.org" to help with coordination and for use during the event. Please make sure you're subscribed before the event starts. More info on the list is available at [https://www.ietf.org/mailman/listinfo/codesprints](https://www.ietf.org/mailman/listinfo/codesprints).
+
+There is also a jabber room at codesprint@conference.resiprocate.org.
+
+For information on setting up your environment, code checkout and commit, etc.,
+see the [SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintCoderSetup) page.
+
+See you in Anaheim!
+
+
+## This sprint's plan
+
+  * (Details -- to be described)
+
+### Prerequisites
+
+ * A working knowledge of python and/or web design
+
+ * Learn the basic concepts of Django 1.1, e.g., work through [the excellent tutorial](http://docs.djangoproject.com/en/1.1/intro/tutorial01/).
+
+ * Review the new database schema and models (see [http://merlot.tools.ietf.org/src/db/new/redesign](http://merlot.tools.ietf.org/src/db/new/redesign))
+
+ * Bring a laptop with Python (2.4/2.5/2.6), Django 1.1, Subversion and Mysql (4.x is ok, 5.x is better) installed, and be ready to check out a branch of the IETF web site from the tools svn server. 
+
+ Note that it's not necessary to "install" Django -- just unpack the tarballs (http://media.djangoproject.com/releases/1.1.1/Django-1.1.1.tar.gz) somewhere, and set PYTHONPATH to point to the version you want to use.
