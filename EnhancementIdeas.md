@@ -73,6 +73,8 @@ Include status summary: "needs X more positions to progress";
 
 ### History tab
 
+For diffs/etc., include other drafts based on heuristics (even if the database doesn't have replaced-by information).
+
 Include both events that happened before RFC came out and after in an unified
 history tab (i.e. merge information somehow).
 
@@ -162,6 +164,11 @@ When someone uploads agenda/minutes/slides, send mail to WG mailing list?
 ## IPR disclosures
 
 Patent  and application numbers could be links (to patent or patent search)
+
+----------
+## IESG discuss page
+
+Click on column title to sort by that column.
 
 ----------
 ## General/other (usually visible to users)
