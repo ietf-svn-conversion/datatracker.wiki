@@ -30,6 +30,5 @@ See you in Anaheim!
 
  * Review the new database schema and models (see [http://merlot.tools.ietf.org/src/db/new/redesign](http://merlot.tools.ietf.org/src/db/new/redesign))
 
- * Bring a laptop with Python (2.4/2.5/2.6), Django 1.1, Subversion and Mysql (4.x is ok, 5.x is better) installed, and be ready to check out a branch of the IETF web site from the tools svn server. 
+ * Bring a laptop with Python (2.4/2.5/2.6), Subversion and Mysql (4.x is ok, 5.x is better) installed, and be ready to check out a branch of the IETF web site from the tools svn server. 
 
- Note that it's not necessary to "install" Django -- just unpack the tarball (http://media.djangoproject.com/releases/1.1.1/Django-1.1.1.tar.gz) somewhere, and set PYTHONPATH to point to the version you want to use.
