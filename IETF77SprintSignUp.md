@@ -12,3 +12,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Robert Sparks|RjS@nostrum.com|Yes|Yes| |
 |Adam Roach|adam@nostrum.com|Yes|Yes|And by "Yes," I mean "at a very basic level."|
 |Tina Tsou|tena@huawei.com|Not very|Not very|Only used them doing unit testing and integrated testing|
+|Pasi Eronen|pasi.eronen@nokia.com|Yes|Yes| |
