@@ -187,6 +187,8 @@ Machine-readable version of WG information? (chairs, mailing list, charter, mile
 
 All emails sent by the tracker should have some header identifying them as such (to allow local sorting)
 
+Allow hiding/unhiding the left navigation bar (similar to new tools.ietf.org) 
+
 -----------------
 ## Infrastructure (mostly not visible to users)
 
