@@ -132,6 +132,8 @@ Show an error if no search term is entered (since searching for
 
 In search results and per-AD page, sort draft-ietf before individual drafts?
 
+Remember search results when clicking "Sign In".
+
 ---------------
 ## IESG telechat agenda
 
