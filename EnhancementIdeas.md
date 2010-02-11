@@ -16,7 +16,7 @@ When a document changes state, include more helpful instructions
 in the email (e.g. who is supposed to do what in this state).
 
 Firefox/etc. search plugin (if 1 result, go directly to document page; if
->1 result, show results), similar to https://addons.mozilla.org/en-US/firefox/addon/73306
+more than 1 result, show results), similar to https://addons.mozilla.org/en-US/firefox/addon/73306
 
 -----------
 ## Per-document page(s)
@@ -26,6 +26,8 @@ Show IANA state info, too.
 Show photos of authors/commenters/etc.
 
 Show dependency data in separate tab.
+
+Comment bubbles in ballot should be clickable; takes you to the text.
 
 For RFCs, add link to the Internet-Draft (if known).
 
@@ -57,6 +59,10 @@ nice-looking HTML versions include http://www.rfc-archive.org/getrfc.php?rfc=548
 and http://www.apps.ietf.org/rfc/rfc4347.html; perhaps switching between
 different styles could be just based on CSS?
 
+Print-to-PDF button, with various options (like 2-up with much less whitespace than printer's 2-up would use, or PDFs that look nice on Kindle/iPhone/whatever).
+
+Don't include navigation elements in print CSS (and place page breaks appropriately).
+
 For disabled tabs, show a tooltip explaining why it's disabled.
 
 Allow direct links to a specific tab (e.g. .../draft-foo-bar/#history)
@@ -71,7 +77,8 @@ If RFC has a PDF/PS version, too, link to that (requires parsing
 the information from rfc-index.xml).
 
 For RFCs, add a new tab for errata (probably showing how many there
-are in the tab title: e.g. "Errata (3)").
+are in the tab title: e.g. "Errata (3)"). Requires mirroring this
+info from rfc-editor.org.
 
 New page (e.g. /doc/draft-ietf-foo-bar.html) containing just the HTML
 version of the draft, without navigation bar or any metadata
@@ -112,6 +119,9 @@ If filename is rfcNNNN-bis (or like that), offer diff from rfcNNNN.
 For drafts that are/have been in the RFC editor queue, add a link
 to RFC editor queue history (http://www.rfc-editor.org/Qother.html).
 
+Include RFC editor queue history (requires mirroring this data
+from rfc-editor.org).
+
 For RFCs, show when RFCs updating/obsoleting this one were published.
 
 For RFCs, show when the maturity level was changed (e.g. RFC was
@@ -129,7 +139,7 @@ database).
 Include links to ietf-announce emails that mention this draft (usually
 last call and approval announcement). 
 
-Show IPR disclosures.
+Show when IPR disclosures were posted.
 
 
 ------------
@@ -158,6 +168,8 @@ Show management item texts if logged in as IESG/Secretariat
 
 Split rollcall.txt to roll call and dial-in instructions; show roll
 call information in public agenda.
+
+Create a ZIP file containing all the documents on next agenda.
 
 -----------------
 ## Meeting agenda/materials
@@ -206,6 +218,14 @@ Allow hiding/unhiding the left navigation bar (similar to new tools.ietf.org)
 ## Infrastructure (mostly not visible to users)
 
 Parse stream/wg/file-format from rfc-index.xml.
+
+Use Django caching for the most expensive pages (like meeting agenda/materials).
+
+Set appropriate HTTP caching headers to allow caching at least some of the pages.
+
+Use GZIP for more pages (currently used only for ietf.idrfc.views_doc.document_main).
+
+Bring the Google Sitemap up-to-date (doesn't include all new URLs; may be confused by http vs. https).
 
 -------------------
 
