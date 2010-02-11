@@ -15,8 +15,17 @@ http://www.ietf.org/mail-archive/web/wgchairs/current/msg07678.html
 When a document changes state, include more helpful instructions
 in the email (e.g. who is supposed to do what in this state).
 
+Firefox/etc. search plugin (if 1 result, go directly to document page; if
+>1 result, show results), similar to https://addons.mozilla.org/en-US/firefox/addon/73306
+
 -----------
 ## Per-document page(s)
+
+Show IANA state info, too.
+
+Show photos of authors/commenters/etc.
+
+Show dependency data in separate tab.
 
 For RFCs, add link to the Internet-Draft (if known).
 
@@ -25,6 +34,8 @@ For RFC, show the BCP/STD/FYI numbers (if any).
 Add a link to the comments Atom feed after other links (Check nits, etc.).
 
 Mailto-link for emailing the authors.
+
+Show state-change-notice-to email list (currently shown only in IESG tracker)
 
 Add a new tab for IPR disclosures (probably showing how many there are
 in the tab title: e.g. "IPR disclosures (2)"). (Functions 
@@ -169,6 +180,8 @@ Patent  and application numbers could be links (to patent or patent search)
 ## IESG discuss page
 
 Click on column title to sort by that column.
+
+Show all discusses (even for docs in e.g. "AD is watching" state).
 
 ----------
 ## General/other (usually visible to users)
