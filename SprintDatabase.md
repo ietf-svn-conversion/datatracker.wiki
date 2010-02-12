@@ -1,6 +1,6 @@
 # Availability of the IETF Database
 
-Copies of the IETF database is available for coders both during
+Copies of the IETF database is available to developers both during
 and outside of the IETF Code Sprints in two ways.  (At some point
 the master database may be made available directly, but for now
 only copies are available):
