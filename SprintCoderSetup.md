@@ -1,6 +1,6 @@
 # Sprint Coder Setup
 
-### Reference information
+## Reference information
 
 Each sprint participant will get their own branch to work in. You'll do something like this to check it out:
 
@@ -12,7 +12,7 @@ We have the mailing list "codesprints@ietf.org" to help with coordination and fo
 
 There also is a jabber room at codesprint@conference.resiprocate.org.
 
-### MySQL Configuration
+## MySQL Configuration
 
 Create a file named settings_local.py in the ietf directory of your SVN checkout and put these lines in it:
 
@@ -28,7 +28,7 @@ DATABASE_PORT     = ''
 (There will already be a settings.py file in that directory that will import
 settings_local for you).
 
-### Initial Setup
+## Initial Setup
 
 You can test that everything is ready go do by changing into the IETF directory and issuing a simple admin command:
 ```
@@ -58,7 +58,7 @@ as shown above to make sure that copy of Django is used
 (instead of other versions, such as those coming with your Linux
 distribution).
 
-### Old Perl Scripts
+## Old Perl Scripts
 
 The old perl scripts that we'll be can be read at:
 ```
