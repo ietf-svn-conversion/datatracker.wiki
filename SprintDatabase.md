@@ -30,7 +30,7 @@ DATABASE_PORT     = ''
 ```
 
 
- 2. The tools servers also provide a gzipped database dump
+ 2. Two of the tools servers also provide a gzipped database dump
     which you can download and suck into mysql.  That still leaves
     you with the task of setting up MySql on your local machine.
     One example of how that can be done is described on the
@@ -38,7 +38,7 @@ DATABASE_PORT     = ''
     
 
 
-    The dump can be downloaded from http://tools.ietf.org/tools/ietfdb/ietfdb.sql.gz .
+    The dump can be downloaded from http://merlot.tools.ietf.org/tools/ietfdb/ietfdb.sql.gz or http://zinfandel.tools.ietf.org/tools/ietfdb/ietfdb.sql.gz .
     Please don't download it too often -- it's updated
     every hour, but if you're working against a local server, you probably
     don't need to update it more often than once every day or week.
