@@ -31,6 +31,7 @@ Please capture everything you think of here - no project is too big or too small
  * Easy web access to search results for responses to last call messages in the ietf-discuss archive (RjS) (It's ok to ask for the impossible)
  * A way to see what's in working group last call (RjS)
  * Diff tools that will let me select a section of a document instead of the full document (to help when the diff programs get confused by large structural changes). (RjS)
+ * An XML accessor for documents on upcoming telechats (RjS)
 
 ### Prerequisites
 
