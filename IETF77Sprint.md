@@ -22,6 +22,16 @@ See you in Anaheim!
 
   * (Details -- to be described)
 
+## Wishlist (for this sprint or future sprints)
+
+Please capture everything you think of here - no project is too big or too small for this list. 
+
+ * Better tools for developing/discussing working group charters (Cullen) (some work already done)
+ * Web visibility to what's in IETF last call right now (RjS)
+ * Easy web access to search results for responses to last call messages in the ietf-discuss archive (RjS) (It's ok to ask for the impossible)
+ * A way to see what's in working group last call (RjS)
+ * Diff tools that will let me select a section of a document instead of the full document (to help when the diff programs get confused by large structural changes). (RjS)
+
 ### Prerequisites
 
  * A working knowledge of python and/or web design
