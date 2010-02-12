@@ -23,8 +23,8 @@ only copies are available):
 ```
 DATABASE_ENGINE   = 'mysql'
 DATABASE_NAME     = 'ietf'
-DATABASE_USER     = 'ietf'
-DATABASE_PASSWORD = 'ietf'
+DATABASE_USER     = 'django'
+DATABASE_PASSWORD = '??????'  # Contact henrik@levkowetz.com to get the password
 DATABASE_HOST     = 'merlot.tools.ietf.org'
 DATABASE_PORT     = ''
 ```
