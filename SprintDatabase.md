@@ -37,7 +37,7 @@ DATABASE_PORT     = ''
     
 
 
-    The dump can be downloaded from http://merlot.tools.ietf.org/tools/ietfdb/ietfdb.sql.gz or http://zinfandel.tools.ietf.org/tools/ietfdb/ietfdb.sql.gz .
+    The dump can be downloaded from http://merlot.tools.ietf.org/tools/ietfdb.sql.gz or http://zinfandel.tools.ietf.org/tools/ietfdb.sql.gz .
     Please don't download it too often -- it's updated
     every hour, but if you're working against a local server, you probably
     don't need to update it more often than once every day or week.
