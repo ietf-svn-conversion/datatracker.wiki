@@ -6,17 +6,32 @@ good and bad ideas, and ideas that haven't really been thought about
 very much yet. 
 
 -----------
-## New features
+## New features/tools
+
+Better per-WG page: replace old
+http://www.ietf.org/dyn/wg/charter/tls-charter with Django code, and
+migrate functionality from http://tools.ietf.org/wg/tls/. Could also
+include things like 10 latest emails from the mailing list; history of
+document updates within last 30 days; recently updated slides/meeting
+materials; etc.
+
+Complete the new Django-based ID submission tool.
+
+Rewrite meeting materials manager in Django.
+
+Better email archive search. For example, "show all emails from (ietf,iesg,secdir,gen-art,mib-doctors) that have draft-ietf-foo-bar in the subject line"
 
 If a document has been in the same state for more than N weeks,
 or has not been updated recently, send reminder emails to authors/ADs.
 http://www.ietf.org/mail-archive/web/wgchairs/current/msg07678.html
 
-When a document changes state, include more helpful instructions
-in the email (e.g. who is supposed to do what in this state).
+Make the "draft-ietf-foo-bar has changed state from X to Y" emails more informative: For example, when the draft moves away from "In Last Call", the email could suggest that the shepherd should post a "Last Call Summary" email, listing the comments received and who has the token for doing something about them. 
 
 Firefox/etc. search plugin (if 1 result, go directly to document page; if
 more than 1 result, show results), similar to https://addons.mozilla.org/en-US/firefox/addon/73306
+
+Generate xml2rfc bibxml files automatically
+(/doc/draft-foo-bar/reference.I-D.draft-foo-bar.xml).
 
 -----------
 ## Per-document page(s)
@@ -197,9 +212,6 @@ Show all discusses (even for docs in e.g. "AD is watching" state).
 
 ----------
 ## General/other (usually visible to users)
-
-Generate xml2rfc bibxml files automatically
-(/doc/draft-foo-bar/reference.I-D.draft-foo-bar.xml).
 
 Make more information available in machine-readable form;
 perhaps something like all_id2.txt with new fields?
