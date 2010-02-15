@@ -33,8 +33,7 @@ DATABASE_PORT     = ''
  2. Two of the tools servers also provide a gzipped database dump
     which you can download and suck into mysql.  That still leaves
     you with the task of setting up MySql on your local machine.
-    One example of how that can be done is described on the
-    SprintMySqlSetup page.
+    One example of how that can be done is described below.
     
 
 
@@ -42,3 +41,21 @@ DATABASE_PORT     = ''
     Please don't download it too often -- it's updated
     every hour, but if you're working against a local server, you probably
     don't need to update it more often than once every day or week.
+
+## Using the database dump locally
+
+First, install mysql, and make sure you know the mysql root password (if you've forgotten, google for "mysql reset root password").
+
+Next, create the database and the user:
+
+```
+$ mysqladmin -u root create ietf
+$ mysql -u root ietf
+GRANT ALL PRIVILEGES ON ietf.* TO django@localhost IDENTIFIED BY 'selectapassword';
+```
+
+Then download the dump, and install it:
+
+```
+$ gunzip < ietfdb.sql.gz | mysql --user=django --password=selectapassword -f ietf
+```
