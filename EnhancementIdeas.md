@@ -106,7 +106,7 @@ Include status summary: "needs X more positions to progress";
 
 ### History tab
 
-For diffs/etc., include other drafts based on heuristics (even if the database doesn't have replaced-by information).
+For diffs/etc., include other drafts based on heuristics (even if the database doesn't have replaced-by information). E.g. if filename is rfcNNNN-bis (or like that), offer diff from rfcNNNN.
 
 Include both events that happened before RFC came out and after in an unified
 history tab (i.e. merge information somehow).
@@ -129,13 +129,12 @@ Avoid HTTP/HTTPS warning for the diff tool form submission.
 Diff tool could allow entering a URL or upload a file (which
 http://tools.ietf.org/rfcdiff already supports).
 
-If filename is rfcNNNN-bis (or like that), offer diff from rfcNNNN.
-
 For drafts that are/have been in the RFC editor queue, add a link
 to RFC editor queue history (http://www.rfc-editor.org/Qother.html).
 
 Include RFC editor queue history (requires mirroring this data
-from rfc-editor.org).
+from rfc-editor.org -- but you can get the data by searching for
+empty string at http://www.rfc-editor.org/Qother.html).
 
 For RFCs, show when RFCs updating/obsoleting this one were published.
 
@@ -216,7 +215,7 @@ Show all discusses (even for docs in e.g. "AD is watching" state).
 Make more information available in machine-readable form;
 perhaps something like all_id2.txt with new fields?
 (intended_status, responsible AD, state date, publication
-name, WG acronym for WG drafts, stream...)
+name, WG acronym for WG drafts (can't be deduced from file name always), stream...)
 
 Add help links (e.g. question mark) that pops up a description about what the fields/states/etc. mean
 
