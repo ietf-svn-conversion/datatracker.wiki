@@ -52,8 +52,6 @@ Add a link to the comments Atom feed after other links (Check nits, etc.).
 
 Mailto-link for emailing the authors.
 
-Show state-change-notice-to email list (currently shown only in IESG tracker)
-
 Add a new tab for IPR disclosures (probably showing how many there are
 in the tab title: e.g. "IPR disclosures (2)"). (Functions 
 ipr.related.related_docs() and ipr.search.iprs_from_docs() should be
