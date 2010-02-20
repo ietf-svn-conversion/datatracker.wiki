@@ -15,4 +15,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Pasi Eronen|pasi.eronen@nokia.com|Yes|Yes| |
 |Tero Kivinen|kivinen@iki.fi|Learning|Learning| |
 |Russ Housley|housley@vigilsec.com|Not much|No| |
-|Tony Hansen|tony@att.com|Some|Some|Need to set up my all over laptop again |
+|Tony Hansen|tony@att.com|Some|Some|Need to set up my laptop all over again |
