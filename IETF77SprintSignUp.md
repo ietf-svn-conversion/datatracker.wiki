@@ -16,3 +16,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Tero Kivinen|kivinen@iki.fi|Learning|Learning| |
 |Russ Housley|housley@vigilsec.com|Not much|No| |
 |Tony Hansen|tony@att.com|Some|Some|Need to set up my laptop all over again |
+|Lars Eggert|lars.eggert@nokia.com|Some|Some| not sure if I can be there all day |
