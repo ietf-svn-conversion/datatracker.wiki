@@ -19,3 +19,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Lars Eggert|lars.eggert@nokia.com|Some|Some| not sure if I can be there all day |
 |Richard Barnes|richard.barnes@gmail.com|Yes|Leaning|Not sure when I'll arrive|
 |Carsten Bormann|cabo@tzi.org|Some (I'm a Ruby guy)|Some (I'm a Rails guy)|Still figuring out how to get to Anaheim from LAX Radisson|
+|Ben Campbell|ben@nostrum.com|Yes|Yes| I provisionally expect to be there, but might end up with a conflict. My "Yes" follows Adam's definition|
