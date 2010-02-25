@@ -1,4 +1,4 @@
-[[TOC(WikiStart,GettingStarted,SprintCoderSetup,ProjectSetup,CodeRepository,AuthenticationAuthorization,Testing,EnhancementIdeas,depth=3)]]
+[[TOC(WikiStart,GettingStarted,SprintCoderSetup,SprintDatabase,ProjectSetup,CodeRepository,AuthenticationAuthorization,Testing,EnhancementIdeas,depth=3)]]
 
 # The Datatracker Conversion Project
 
