@@ -5,7 +5,7 @@ tracker using parts of the new [database scheme](http://merlot.tools.ietf.org/sr
 
 If you plan to participate, please sign up on the [IETF77SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF77SprintSignUp#) page.
 
-This sprint will take place from 9:30 to 18:00 in the XXXXX room.  The coding
+This sprint will take place from 9:30 to 18:00 in the *Lido A* room.  The coding
 will end 18:00 on the dot, with dinner and follow-up afterwards.
 
 We have the mailing list "codesprints@ietf.org" to help with coordination and for use during the event. Please make sure you're subscribed before the event starts. More info on the list is available at [https://www.ietf.org/mailman/listinfo/codesprints](https://www.ietf.org/mailman/listinfo/codesprints).
