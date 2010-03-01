@@ -32,6 +32,7 @@ Please capture everything you think of here - no project is too big or too small
  * A way to see what's in working group last call (RjS)
  * Diff tools that will let me select a section of a document instead of the full document (to help when the diff programs get confused by large structural changes). (RjS)
  * An XML accessor for documents on upcoming telechats (RjS)
+ * Improve the integration of the tracker into the RFC Editor's status pages for things that are in the RFC Editor Queue
 
 ### Prerequisites
 
