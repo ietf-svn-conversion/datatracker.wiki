@@ -19,7 +19,9 @@ Complete the new Django-based ID submission tool.
 
 Rewrite meeting materials manager in Django.
 
-Better email archive search. For example, "show all emails from (ietf,iesg,secdir,gen-art,mib-doctors) that have draft-ietf-foo-bar in the subject line"
+Better email archive search. For example, "show all emails from (ietf,iesg,secdir,gen-art,mib-doctors) that have draft-ietf-foo-bar in the subject line". 
+
+Easy web access to search results for responses to last call messages in the ietf-discuss archive 
 
 If a document has been in the same state for more than N weeks,
 or has not been updated recently, send reminder emails to authors/ADs.
@@ -32,6 +34,12 @@ more than 1 result, show results), similar to https://addons.mozilla.org/en-US/f
 
 Generate xml2rfc bibxml files automatically
 (/doc/draft-foo-bar/reference.I-D.draft-foo-bar.xml).
+
+Better tools for developing/discussing working group charters (some work already done)
+
+A way to see what's in Working Group LC for all or select working groups.
+
+
 
 -----------
 ## Per-document page(s)
@@ -97,6 +105,8 @@ New page (e.g. /doc/draft-ietf-foo-bar.html) containing just the HTML
 version of the draft, without navigation bar or any metadata
 (except one link at the top).
 
+Improve the integration of the tracker into the RFC Editor's status pages for things that are in the RFC Editor Queue 
+
 ### IESG Evaluation Record tab
 
 Include status summary: "needs X more positions to progress";
@@ -126,6 +136,8 @@ Avoid HTTP/HTTPS warning for the diff tool form submission.
 
 Diff tool could allow entering a URL or upload a file (which
 http://tools.ietf.org/rfcdiff already supports).
+
+Diff tools that will let me select a section of a document instead of the full document (to help when the diff programs get confused by large structural changes).
 
 For drafts that are/have been in the RFC editor queue, add a link
 to RFC editor queue history (http://www.rfc-editor.org/Qother.html).
@@ -182,6 +194,8 @@ Split rollcall.txt to roll call and dial-in instructions; show roll
 call information in public agenda.
 
 Create a ZIP file containing all the documents on next agenda.
+
+An XML accessor for documents on upcoming telechats
 
 -----------------
 ## Meeting agenda/materials
