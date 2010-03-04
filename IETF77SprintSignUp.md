@@ -21,3 +21,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Carsten Bormann|cabo@tzi.org|Some (I'm a Ruby guy)|Some (I'm a Rails guy)|Still figuring out how to get to Anaheim from LAX Radisson|
 |Ben Campbell|ben@nostrum.com|Yes|Yes| I provisionally expect to be there, but might end up with a conflict. My "Yes" follows Adam's definition|
 |Bill Fenner|fenner@fenron.net|Yes|Yes| |
+|Suresh Krishnan|suresh.krishnan@ericsson.com|Learning|Learning| |
