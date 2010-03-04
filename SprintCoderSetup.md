@@ -28,6 +28,10 @@ DATABASE_PORT     = ''
 (There will already be a settings.py file in that directory that will import
 settings_local for you).
 
+Alternatively, you can download a snapshot of the database and run against
+an instance of mysql installed on your own machine. Details for setting that
+up are available on the [SprintDatabase](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintDatabase) page.
+
 ## Initial Setup
 
 You can test that everything is ready go do by changing into the IETF directory and issuing a simple admin command:
