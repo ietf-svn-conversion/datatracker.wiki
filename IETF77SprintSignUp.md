@@ -22,3 +22,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Ben Campbell|ben@nostrum.com|Yes|Yes| I provisionally expect to be there, but might end up with a conflict. My "Yes" follows Adam's definition|
 |Bill Fenner|fenner@fenron.net|Yes|Yes| |
 |Suresh Krishnan|suresh.krishnan@ericsson.com|Learning|Learning| |
+|Matthijs Mekking|matthijs@nlnetlabs.nl|Learning|Learning| |
