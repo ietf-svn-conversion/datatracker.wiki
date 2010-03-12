@@ -13,7 +13,7 @@ http://www.ietf.org/dyn/wg/charter/tls-charter with Django code, and
 migrate functionality from http://tools.ietf.org/wg/tls/. Could also
 include things like 10 latest emails from the mailing list; history of
 document updates within last 30 days; recently updated slides/meeting
-materials; etc.
+materials; etc. Something already exists: http://datatracker.ietf.org/wg/tls/ .
 
 Complete the new Django-based ID submission tool.
 
@@ -52,7 +52,7 @@ Show dependency data in separate tab.
 
 Comment bubbles in ballot should be clickable; takes you to the text.
 
-For RFCs, add link to the Internet-Draft (if known).
+~~For RFCs, add link to the Internet-Draft (if known).~~ (done in v2.44)
 
 For RFC, show the BCP/STD/FYI numbers (if any).
 
@@ -88,14 +88,15 @@ For disabled tabs, show a tooltip explaining why it's disabled.
 
 Allow direct links to a specific tab (e.g. .../draft-foo-bar/#history)
 
-For RFCs, obsoleted/updated/etc. texts should have links to the RFC in
-question.
+~~For RFCs, obsoleted/updated/etc. texts should have links to the RFC in
+question.~~ (done in v2.44)
 
 Correctly handle RFCs that are available only in PDF format, but
-not text (requires parsing the information from rfc-index.xml).
+not text ~~(requires parsing the information from rfc-index.xml)~~ (parsing 
+done in v2.45).
 
-If RFC has a PDF/PS version, too, link to that (requires parsing
-the information from rfc-index.xml).
+If RFC has a PDF/PS version, too, link to that ~~(requires parsing
+the information from rfc-index.xml)~~ (parsing done in v2.45).
 
 For RFCs, add a new tab for errata (probably showing how many there
 are in the tab title: e.g. "Errata (3)"). Requires mirroring this
@@ -153,7 +154,7 @@ progressed to Draft Standard). However, it's not clear if we have this
 information current in the database ("Rfc" model has fields like
 "draft_date", but it's not clear if the information is reliable).
 
-For RFCs, add a pointer to the history for the Internet-Draft.
+~~For RFCs, add a pointer to the history for the Internet-Draft.~~ (done in v2.44)
 
 Include links to IESG minutes that mention this draft (the information
 is not currently in the database, but a script run once a day could
@@ -240,7 +241,7 @@ Allow hiding/unhiding the left navigation bar (similar to new tools.ietf.org)
 -----------------
 ## Infrastructure (mostly not visible to users)
 
-Parse stream/wg/file-format from rfc-index.xml.
+~~Parse stream/wg/file-format from rfc-index.xml.~~ (done in v2.45)
 
 Use Django caching for the most expensive pages (like meeting agenda/materials).
 
