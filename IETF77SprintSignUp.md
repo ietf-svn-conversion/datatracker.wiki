@@ -23,3 +23,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Bill Fenner|fenner@fenron.net|Yes|Yes| |
 |Suresh Krishnan|suresh.krishnan@ericsson.com|Learning|Learning| |
 |Matthijs Mekking|matthijs@nlnetlabs.nl|Learning|Learning| |
+|Ed Juskevicius|edj.etc@gmail.com|Just a bit|Learning| |
