@@ -24,3 +24,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Suresh Krishnan|suresh.krishnan@ericsson.com|Learning|Learning| |
 |Matthijs Mekking|matthijs@nlnetlabs.nl|Learning|Learning| |
 |Ed Juskevicius|edj.etc@gmail.com|Just a bit|Learning|Thinking about req'ts to extend Datatracker for WG documents |
+|George Bullis|george.bullis@jdsu.com|Yes|No|  |
