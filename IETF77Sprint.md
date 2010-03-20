@@ -42,6 +42,7 @@ to merge and release:
 | **Who** | **branch@revision** | **Changelog message** |
 | --- | --- | --- |
 | henrik | [sprint/77/henrik@2118](https://github.com/ietf-svn-conversion/datatracker/tree/58a6dc0b85defdccec6af8f36e1579c284328433)| Included the 'South' schema and data migration application (http://south.aeracode.org/) for easier handling of schema migrations |
+| RjS | [sprint/77/rjs@2119](https://github.com/ietf-svn-conversion/datatracker/tree/c1edefdfb4c6c944e0cf0284089bd61ea71c75cb)| Added STD/FYI/BCP info to the standard RFC display page|
 
 ## Wishlist (for this sprint or future sprints)
 
