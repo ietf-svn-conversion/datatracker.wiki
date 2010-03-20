@@ -44,8 +44,6 @@ Explore something like the code available on Google code, at
 http://code.google.com/p/idstats/ and a running instance people can play
 with is up at http://ubiq.tilab.com/cgi-bin/idstats.cgi.
 
-Send reminders when things are expiring or calls are ending: <http://www.ietf.org/mail-archive/web/wgchairs/current/msg07676.html>
-
 -----------
 ## Per-document page(s)
 
