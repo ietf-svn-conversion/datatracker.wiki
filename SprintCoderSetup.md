@@ -66,7 +66,7 @@ distribution).
 
 ## Old Perl Scripts
 
-The old perl scripts that we'll be can be read at:
+The old perl scripts that we'll be converting can be read at:
 ```
 http://trac.tools.ietf.org/tools/ietfdb/browser/branch/legacy
 ```
