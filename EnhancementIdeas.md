@@ -26,7 +26,7 @@ Easy web access to search results for responses to last call messages in the iet
 If a document has been in the same state for more than N weeks,
 or has not been updated recently, send reminder emails to authors/ADs.
 http://www.ietf.org/mail-archive/web/wgchairs/current/msg07678.html
-*NOTE*: Robert's I-D expiration tool has been committed.
+*NOTE*: Robert's I-D expiration tool will be in 2.46.
 
 Make the "draft-ietf-foo-bar has changed state from X to Y" emails more informative: For example, when the draft moves away from "In Last Call", the email could suggest that the shepherd should post a "Last Call Summary" email, listing the comments received and who has the token for doing something about them. 
 
