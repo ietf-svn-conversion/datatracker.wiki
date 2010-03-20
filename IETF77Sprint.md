@@ -26,7 +26,7 @@ See you in Anaheim!
 
  * Mailto-link for emailing the authors. [suresh]
 
- * If a document is in AUTH48, add a direct link to the document's AUTH48 page. [suresh]
+ * Show "has IPR disclosures" flag in search result list. [suresh]
 
  * Include status summary: "needs X more positions to progress"; "needs Y discusses to be resolved to progress", etc. [suresh]
 
@@ -44,6 +44,7 @@ to merge and release:
 | **Who** | **branch@revision** | **Changelog message** |
 | --- | --- | --- |
 | henrik | [sprint/77/henrik@2118](https://github.com/ietf-svn-conversion/datatracker/tree/58a6dc0b85defdccec6af8f36e1579c284328433)| Included the 'South' schema and data migration application (http://south.aeracode.org/) for easier handling of schema migrations |
+| Suresh | [sprint/77/suresh@2114](https://github.com/ietf-svn-conversion/datatracker/tree/45d4da18895173563e65ece205ba88f878535877)| Added E-mail Authors link to drafts |
 | RjS | [sprint/77/rjs@2119](https://github.com/ietf-svn-conversion/datatracker/tree/c1edefdfb4c6c944e0cf0284089bd61ea71c75cb)| Added STD/FYI/BCP info to the standard RFC display page|
 | RjS | [source:sprint/77/rjs@2123| Added a link to the comment feed next to the nits link |
 
