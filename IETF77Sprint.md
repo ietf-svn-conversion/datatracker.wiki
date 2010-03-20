@@ -33,6 +33,8 @@ See you in Anaheim!
  * For RFC, show the BCP/STD/FYI numbers (if any). [RjS]
 
  * Investigating: Add a new tab for IPR disclosures...  [Ben]
+ 
+ * Link to Comment Atom feed on document page [RjS]
 
 ## Completed code ready for merge and release
 
