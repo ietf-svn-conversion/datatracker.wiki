@@ -77,6 +77,20 @@ as shown above to make sure that copy of Django is used
 (instead of other versions, such as those coming with your Linux
 distribution).
 
+## Running the local development server
+```
+PYTHONPATH=../ python manage.py runserver
+```
+
+If you plan to "Sign In" on any page, there are instructions
+at [AuthenticationAuthorization](https://github.com/ietf-svn-conversion/datatracker/wiki/AuthenticationAuthorization) for running your local server
+using Apache. If you only want to be able to log in as one
+identity, say foo.bar@example.com, you can start the django development server like this:
+
+```
+REMOTE_USER=foo.bar@example.com PYTHONPATH=../ python manage.py runserver
+```
+
 ## Old Perl Scripts
 
 The old perl scripts that we'll be converting can be read at:
