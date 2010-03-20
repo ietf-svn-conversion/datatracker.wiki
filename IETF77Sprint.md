@@ -23,6 +23,13 @@ See you in Anaheim!
  * Better per-WG page: replace old  http://www.ietf.org/dyn/wg/charter/tls-charter with Django 
 code, and migrate functionality from  http://tools.ietf.org/wg/tls/. Could also include things like 10 latest emails from the mailing list; history of document updates within last 30 days; recently updated slides/meeting materials; etc. Something already exists:  http://datatracker.ietf.org/wg/tls/ . [matthijs]
 
+ * Mailto-link for emailing the authors. [suresh]
+
+ * If a document is in AUTH48, add a direct link to the document's AUTH48 page. [suresh]
+
+ * Include status summary: "needs X more positions to progress"; "needs Y discusses to be resolved to progress", etc. [suresh]
+
+
 ## Wishlist (for this sprint or future sprints)
 
   See (and add to) the list started at [EnhancementIdeas](https://github.com/ietf-svn-conversion/datatracker/wiki/EnhancementIdeas)
