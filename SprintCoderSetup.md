@@ -28,9 +28,22 @@ DATABASE_PORT     = ''
 (There will already be a settings.py file in that directory that will import
 settings_local for you).
 
+
 Alternatively, you can download a snapshot of the database and run against
 an instance of mysql installed on your own machine. Details for setting that
 up are available on the [SprintDatabase](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintDatabase) page.
+
+If you are using a local database instance, your setting_local.py will look more like
+
+```
+DATABASE_ENGINE   = 'mysql'
+DATABASE_NAME     = 'ietf' # or whatever you named your database
+DATABASE_USER     = 'ietf' # or whatever username you set up
+DATABASE_PASSWORD = 'ietf' # or whatever password you set up
+DATABASE_HOST     = '' # empty means localhost
+DATABASE_PORT     = ''
+```
+
 
 ## Initial Setup
 
