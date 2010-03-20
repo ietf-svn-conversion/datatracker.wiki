@@ -111,8 +111,8 @@ Improve the integration of the tracker into the RFC Editor's status pages for th
 
 ### IESG Evaluation Record tab
 
-Include status summary: "needs X more positions to progress";
-"needs Y discusses to be resolved to progress", etc.
+~~Include status summary: "needs X more positions to progress";
+"needs Y discusses to be resolved to progress", etc.~~ (done at sprint77)
 
 ### History tab
 
