@@ -32,6 +32,15 @@ See you in Anaheim!
 
  * For RFC, show the BCP/STD/FYI numbers (if any). [RjS]
 
+## Completed code ready for merge and release
+
+Please fill in the following table when you have something which is ready
+to merge and release:
+
+| **Who** | **branch@revision** | **Changelog message** |
+| --- | --- | --- |
+| henrik | [sprint/77/henrik@2118](https://github.com/ietf-svn-conversion/datatracker/tree/58a6dc0b85defdccec6af8f36e1579c284328433)| Included the 'South' schema and data migration application (http://south.aeracode.org/) for easier handling of schema migrations |
+
 ## Wishlist (for this sprint or future sprints)
 
   See (and add to) the list started at [EnhancementIdeas](https://github.com/ietf-svn-conversion/datatracker/wiki/EnhancementIdeas)
