@@ -26,8 +26,6 @@ See you in Anaheim!
 
  * Mailto-link for emailing the authors. [suresh]
 
- * Show "has IPR disclosures" flag in search result list. [suresh]
-
  * Include status summary: "needs X more positions to progress"; "needs Y discusses to be resolved to progress", etc. [that fenner jerk stole this from suresh]
 
  * For RFC, show the BCP/STD/FYI numbers (if any). [RjS]
@@ -35,6 +33,8 @@ See you in Anaheim!
  * Investigating: Add a new tab for IPR disclosures...  [Ben]
  
  * Link to Comment Atom feed on document page [RjS]
+
+ * Link to Errata from RFCs [suresh]
 
 ## Completed code ready for merge and release
 
