@@ -59,7 +59,7 @@ Comment bubbles in ballot should be clickable; takes you to the text.
 
 ~~For RFC, show the BCP/STD/FYI numbers (if any).~~ (done at 77Sprint)
 
-Add a link to the comments Atom feed after other links (Check nits, etc.).
+~~Add a link to the comments Atom feed after other links (Check nits, etc.).~~ (done at 77Sprint)
 
 Mailto-link for emailing the authors.
 
