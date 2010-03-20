@@ -39,7 +39,11 @@ Better tools for developing/discussing working group charters (some work already
 
 A way to see what's in Working Group LC for all or select working groups.
 
+Explore something like the code available on Google code, at
+http://code.google.com/p/idstats/ and a running instance people can play
+with is up at http://ubiq.tilab.com/cgi-bin/idstats.cgi.
 
+Send reminders when things are expiring or calls are ending: <http://www.ietf.org/mail-archive/web/wgchairs/current/msg07676.html>
 
 -----------
 ## Per-document page(s)
@@ -235,6 +239,9 @@ Machine-readable version of WG information? (chairs, mailing list, charter, mile
 All emails sent by the tracker should have some header identifying them as such (to allow local sorting)
 
 Allow hiding/unhiding the left navigation bar (similar to new tools.ietf.org) 
+
+Implement the Archived-At message header field for IETF mailing lists. For some implementation hints, please see http://tools.ietf.org/html/rfc5064#section-3.2.
+
 
 -----------------
 ## Infrastructure (mostly not visible to users)
