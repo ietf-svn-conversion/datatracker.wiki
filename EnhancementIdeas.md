@@ -86,17 +86,15 @@ Don't include navigation elements in print CSS (and place page breaks appropriat
 
 For disabled tabs, show a tooltip explaining why it's disabled.
 
-Allow direct links to a specific tab (e.g. .../draft-foo-bar/#history)
+*Pasi working on this* Allow direct links to a specific tab (e.g. .../draft-foo-bar/#history)
 
 ~~For RFCs, obsoleted/updated/etc. texts should have links to the RFC in
 question.~~ (done in v2.44)
 
-Correctly handle RFCs that are available only in PDF format, but
-not text ~~(requires parsing the information from rfc-index.xml)~~ (parsing 
-done in v2.45).
+~~Correctly handle RFCs that are available only in PDF format, but
+not text~~ (committed, will be in v2.46) ~~(requires parsing the information from rfc-index.xml)~~ 
 
-If RFC has a PDF/PS version, too, link to that ~~(requires parsing
-the information from rfc-index.xml)~~ (parsing done in v2.45).
+~~If RFC has a PDF/PS version, too, link to that~~ (committed, will be in v2.46) ~~(requires parsing the information from rfc-index.xml)~~ (parsing done in v2.45).
 
 For RFCs, add a new tab for errata (probably showing how many there
 are in the tab title: e.g. "Errata (3)"). Requires mirroring this
