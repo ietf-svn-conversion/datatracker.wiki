@@ -28,7 +28,7 @@ See you in Anaheim!
 
  * Show "has IPR disclosures" flag in search result list. [suresh]
 
- * Include status summary: "needs X more positions to progress"; "needs Y discusses to be resolved to progress", etc. [suresh]
+ * Include status summary: "needs X more positions to progress"; "needs Y discusses to be resolved to progress", etc. [that fenner jerk stole this from suresh]
 
  * For RFC, show the BCP/STD/FYI numbers (if any). [RjS]
 
@@ -46,7 +46,8 @@ to merge and release:
 | henrik | [sprint/77/henrik@2118](https://github.com/ietf-svn-conversion/datatracker/tree/58a6dc0b85defdccec6af8f36e1579c284328433)| Included the 'South' schema and data migration application (http://south.aeracode.org/) for easier handling of schema migrations |
 | Suresh | [sprint/77/suresh@2114](https://github.com/ietf-svn-conversion/datatracker/tree/45d4da18895173563e65ece205ba88f878535877)| Added E-mail Authors link to drafts |
 | RjS | [sprint/77/rjs@2119](https://github.com/ietf-svn-conversion/datatracker/tree/c1edefdfb4c6c944e0cf0284089bd61ea71c75cb)| Added STD/FYI/BCP info to the standard RFC display page|
-| RjS | [source:sprint/77/rjs@2123| Added a link to the comment feed next to the nits link |
+| RjS | [sprint/77/rjs@2123](https://github.com/ietf-svn-conversion/datatracker/tree/a3edd5335240ff587009f247cee765996295a750)| Added a link to the comment feed next to the nits link |
+| fenner | [sprint/77/fenner@2125](https://github.com/ietf-svn-conversion/datatracker/tree/64367252fc577cf4eb0bea9defbc12a7818f94b0)| Output a summary of what's needed for the document to be approved in the main and ballot views. |
 
 ## Wishlist (for this sprint or future sprints)
 
