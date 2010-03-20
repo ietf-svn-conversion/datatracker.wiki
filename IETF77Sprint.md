@@ -32,6 +32,8 @@ See you in Anaheim!
 
  * For RFC, show the BCP/STD/FYI numbers (if any). [RjS]
 
+ * Investigating: Add a new tab for IPR disclosures...  [Ben]
+
 ## Completed code ready for merge and release
 
 Please fill in the following table when you have something which is ready
