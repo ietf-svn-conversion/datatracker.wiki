@@ -30,7 +30,7 @@ See you in Anaheim!
 
  * Include status summary: "needs X more positions to progress"; "needs Y discusses to be resolved to progress", etc. [suresh]
 
-* For RFC, show the BCP/STD/FYI numbers (if any). [RjS]
+ * For RFC, show the BCP/STD/FYI numbers (if any). [RjS]
 
 ## Wishlist (for this sprint or future sprints)
 
