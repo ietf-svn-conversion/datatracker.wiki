@@ -22,8 +22,7 @@ See you in Anaheim!
 
 ## This sprint's plan
 
- * Better per-WG page: replace old  http://www.ietf.org/dyn/wg/charter/tls-charter with Django 
-code, and migrate functionality from  http://tools.ietf.org/wg/tls/. Could also include things like 10 latest emails from the mailing list; history of document updates within last 30 days; recently updated slides/meeting materials; etc. Something already exists:  http://datatracker.ietf.org/wg/tls/ . [matthijs]
+ * Better per-WG page: replace old http://tools.ietf.org/wg/agenda/ with http://datatracker.ietf.org/wg/tls/agenda . [matthijs]
 
  * Mailto-link for emailing the authors. [suresh]
 
