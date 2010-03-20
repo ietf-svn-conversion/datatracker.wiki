@@ -56,6 +56,8 @@ Usually these are in the directory containing 'manage.py'.
 
 It's probably because you don't have a local settings file. Create one as described above.
 
+If the command complains about `Error loading MySQLdb module`, be sure to install the python-mysqldb package.
+
 Please note that the SVN checkout comes with its own copy
 of Django, and it is important to set the PYTHONPATH variable 
 as shown above to make sure that copy of Django is used 
