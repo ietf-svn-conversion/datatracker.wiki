@@ -213,7 +213,7 @@ An XML accessor for documents on upcoming telechats
 -----------------
 ## Meeting agenda/materials
 
-Allow uploading PPTX (Office 2007-) format? (Pasi working on this)
+~~Allow uploading PPTX (Office 2007-) format~~ (done on 2010-03-21)
 
 Convert PPTs to PDF/HTML on-the-fly when uploaded (not just later
 when compiling proceedings)
