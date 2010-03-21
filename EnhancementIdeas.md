@@ -258,7 +258,7 @@ Implement the Archived-At message header field for IETF mailing lists. For some 
 
 ~~Parse stream/wg/file-format from rfc-index.xml.~~ (done in v2.45)
 
-Use Django caching for the most expensive pages (like meeting agenda/materials).
+~~Use Django caching for the most expensive pages (like meeting agenda/materials).~~ (done in v2.46)
 
 Set appropriate HTTP caching headers to allow caching at least some of the pages.
 
