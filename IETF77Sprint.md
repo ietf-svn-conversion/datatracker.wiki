@@ -22,8 +22,6 @@ See you in Anaheim!
 
 ## This sprint's plan
 
- * Better per-WG page: replace old http://tools.ietf.org/wg/agenda/ with http://datatracker.ietf.org/wg/tls/agenda . [matthijs]
-
  * Mailto-link for emailing the authors. [suresh]
 
  * Include status summary: "needs X more positions to progress"; "needs Y discusses to be resolved to progress", etc. [that fenner jerk stole this from suresh]
@@ -49,6 +47,7 @@ to merge and release:
 | RjS | [sprint/77/rjs@2123](https://github.com/ietf-svn-conversion/datatracker/tree/a3edd5335240ff587009f247cee765996295a750)| Added a link to the comment feed next to the nits link | Merged:76aad4f419918f94398b4dfe94e206d8518c9da7 |
 | fenner | [sprint/77/fenner@2125](https://github.com/ietf-svn-conversion/datatracker/tree/64367252fc577cf4eb0bea9defbc12a7818f94b0)| Output a summary of what's needed for the document to be approved in the main and ballot views. | Merged:86f713fc974744672db5ae50c9da19c167666f74 |
 | Suresh | [sprint/77/suresh@2128](https://github.com/ietf-svn-conversion/datatracker/tree/4a7739c4e54fa30d7eb14bfa1112db32581d3f14)| Pointing to errata from RFCs | Merged:b5223b46b724b0870705c17eb9a5e041b145b58a |
+| matthijs | [sprint/77/matthijs@2141](https://github.com/ietf-svn-conversion/datatracker/tree/7db7c26e5bc137b62655433ce349ec78ce6462a0) | Per WG-page Meeting page (Agenda and Minutes) |  |
 
 ## Wishlist (for this sprint or future sprints)
 
