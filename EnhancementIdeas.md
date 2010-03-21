@@ -30,8 +30,8 @@ http://www.ietf.org/mail-archive/web/wgchairs/current/msg07678.html
 
 Make the "draft-ietf-foo-bar has changed state from X to Y" emails more informative: For example, when the draft moves away from "In Last Call", the email could suggest that the shepherd should post a "Last Call Summary" email, listing the comments received and who has the token for doing something about them. 
 
-Firefox/etc. search plugin (if 1 result, go directly to document page; if
-more than 1 result, show results), similar to https://addons.mozilla.org/en-US/firefox/addon/73306
+~~Firefox/etc. search plugin (if 1 result, go directly to document page; if
+more than 1 result, show results), similar to https://addons.mozilla.org/en-US/firefox/addon/73306~~ (done in IETF77 sprint)
 
 Generate xml2rfc bibxml files automatically
 (/doc/draft-foo-bar/reference.I-D.draft-foo-bar.xml).
