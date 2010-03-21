@@ -44,6 +44,8 @@ Explore something like the code available on Google code, at
 http://code.google.com/p/idstats/ and a running instance people can play
 with is up at http://ubiq.tilab.com/cgi-bin/idstats.cgi.
 
+Feeds: new/revived Internet-Drafts, all IESG state changes, etc.
+
 -----------
 ## Per-document page(s)
 
@@ -222,6 +224,10 @@ Allow Area Directors to upload material for their WGs.
 
 When someone uploads agenda/minutes/slides, send mail to WG mailing list?
 
+Audio stream/recording links (requires data mapping rooms to channels).
+
+Somehow show meeting materials in the agenda? (not clear what this should like)
+
 ------------------
 ## IPR disclosures
 
@@ -265,6 +271,18 @@ Set appropriate HTTP caching headers to allow caching at least some of the pages
 Use GZIP for more pages (currently used only for ietf.idrfc.views_doc.document_main). (some progress in v2.46)
 
 Bring the Google Sitemap up-to-date (doesn't include all new URLs; may be confused by http vs. https).
+
+
+-----------
+## Daily Dose of IETF
+
+Add IETF Trust minutes (http://trustee.ietf.org/minutes.html)
+
+Show IETF Tools Releases Atom feed (http://tools.ietf.org/tools/atomfeed.xml)
+
+Show changes in IANA registries (used to show something earlier; see http://tools.ietf.org/dailydose/101.html)
+
+Make individual "component feeds" available?
 
 -------------------
 
