@@ -48,6 +48,7 @@ to merge and release:
 | fenner | [sprint/77/fenner@2125](https://github.com/ietf-svn-conversion/datatracker/tree/64367252fc577cf4eb0bea9defbc12a7818f94b0)| Output a summary of what's needed for the document to be approved in the main and ballot views. | Merged:86f713fc974744672db5ae50c9da19c167666f74 |
 | Suresh | [sprint/77/suresh@2128](https://github.com/ietf-svn-conversion/datatracker/tree/4a7739c4e54fa30d7eb14bfa1112db32581d3f14)| Pointing to errata from RFCs | Merged:b5223b46b724b0870705c17eb9a5e041b145b58a |
 | matthijs | [sprint/77/matthijs@2141](https://github.com/ietf-svn-conversion/datatracker/tree/7db7c26e5bc137b62655433ce349ec78ce6462a0) | Per WG-page Meeting page (Agenda and Minutes) |  |
+| Suresh | [sprint/77/suresh@2142](https://github.com/ietf-svn-conversion/datatracker/tree/0539599ec3d8b8176cd2380f41700b05cafb0660)| Created direct clickable links to AD comments and Discusses on ballot page| |
 
 ## Wishlist (for this sprint or future sprints)
 
