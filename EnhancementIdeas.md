@@ -106,9 +106,9 @@ For disabled tabs, show a tooltip explaining why it's disabled.
 question.~~ (done in v2.44)
 
 ~~Correctly handle RFCs that are available only in PDF format, but
-not text~~ (committed, will be in v2.46) ~~(requires parsing the information from rfc-index.xml)~~ 
+not text~~ (done in v2.46) ~~(requires parsing the information from rfc-index.xml)~~ 
 
-~~If RFC has a PDF/PS version, too, link to that~~ (committed, will be in v2.46) ~~(requires parsing the information from rfc-index.xml)~~ (parsing done in v2.45).
+~~If RFC has a PDF/PS version, too, link to that~~ (done in v2.46) ~~(requires parsing the information from rfc-index.xml)~~ (done in v2.45).
 
 For RFCs, add a new tab for errata (probably showing how many there
 are in the tab title: e.g. "Errata (3)"). Requires mirroring this
@@ -200,7 +200,7 @@ Remember search results when clicking "Sign In".
 Include a summary row, counting how many pages there are (total/not
 yet reviwed by me).
 
-Show management item texts if logged in as IESG/Secretariat
+~~Show management item texts if logged in as IESG/Secretariat~~ (done in v2.47)
 (and retire the current Perl CGI script).
 
 Split rollcall.txt to roll call and dial-in instructions; show roll
@@ -213,7 +213,7 @@ An XML accessor for documents on upcoming telechats
 -----------------
 ## Meeting agenda/materials
 
-Allow uploading PPTX (Office 2007-) format?
+Allow uploading PPTX (Office 2007-) format? (Pasi working on this)
 
 Convert PPTs to PDF/HTML on-the-fly when uploaded (not just later
 when compiling proceedings)
@@ -262,7 +262,7 @@ Implement the Archived-At message header field for IETF mailing lists. For some 
 
 Set appropriate HTTP caching headers to allow caching at least some of the pages.
 
-Use GZIP for more pages (currently used only for ietf.idrfc.views_doc.document_main).
+Use GZIP for more pages (currently used only for ietf.idrfc.views_doc.document_main). (some progress in v2.46)
 
 Bring the Google Sitemap up-to-date (doesn't include all new URLs; may be confused by http vs. https).
 
