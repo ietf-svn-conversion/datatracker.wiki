@@ -53,7 +53,7 @@ Show photos of authors/commenters/etc.
 
 Show dependency data in separate tab.
 
-Comment bubbles in ballot should be clickable; takes you to the text.
+~~Comment bubbles in ballot should be clickable; takes you to the text.~~ (done at IETF77 code sprint)
 
 ~~For RFCs, add link to the Internet-Draft (if known).~~ (done in v2.44)
 
@@ -61,7 +61,7 @@ Comment bubbles in ballot should be clickable; takes you to the text.
 
 ~~Add a link to the comments Atom feed after other links (Check nits, etc.).~~ (done at 77Sprint)
 
-Mailto-link for emailing the authors.
+~~Mailto-link for emailing the authors.~~ (done at IETF77 code sprint)
 
 Add a new tab for IPR disclosures (probably showing how many there are
 in the tab title: e.g. "IPR disclosures (2)"). (Functions 
