@@ -101,8 +101,8 @@ Print-to-PDF button, with various options (like 2-up with much less whitespace t
 Don't include navigation elements in print CSS (and place page breaks appropriately).
 
 For disabled tabs, show a tooltip explaining why it's disabled.
- * Pasi working on this
- * Allow direct links to a specific tab (e.g. .../draft-foo-bar/#history)
+
+~~Allow direct links to a specific tab (e.g. .../draft-foo-bar/#history)~~ (done in ietf77 sprint)
 
 ~~For RFCs, obsoleted/updated/etc. texts should have links to the RFC in
 question.~~ (done in v2.44)
