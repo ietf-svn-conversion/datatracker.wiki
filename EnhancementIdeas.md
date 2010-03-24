@@ -12,6 +12,10 @@ Complete the new Django-based ID submission tool.
 
 Rewrite meeting materials manager in Django.
 
+Rewrite draft expiration script in Python.
+
+Rewrite IETF last call ending script in Python.
+
 Better email archive search. For example, "show all emails from (ietf,iesg,secdir,gen-art,mib-doctors) that have draft-ietf-foo-bar in the subject line". 
 
 Easy web access to search results for responses to last call messages in the ietf-discuss archive 
@@ -58,6 +62,7 @@ Show dependency data in separate tab.
  * could run the system on the datatracker server, put its tables in the ietfdb database
  * could rewrite from perl into python, since that's popular these days
  * could make the relationship database queryable from the django app
+ * (Additional comment: Tero Kivinen also has a dependency tool)
 
 ~~Comment bubbles in ballot should be clickable; takes you to the text.~~ (done at IETF77 code sprint)
 
@@ -253,10 +258,10 @@ http://www.berenddeboer.net/rest/authentication.html
 https://wiki.tools.ietf.org/group/nomcom/09/logout-info
 http://fishbowl.pastiche.org/2003/12/30/saving_http_authentication/
 
-(Pasi working on this) Make more information available in machine-readable form;
+~~Make more information available in machine-readable form;
 perhaps something like all_id2.txt with new fields?
 (intended_status, responsible AD, state date, publication
-name, WG acronym for WG drafts (can't be deduced from file name always), stream...)
+name, WG acronym for WG drafts (can't be deduced from file name always), stream...)~~ (all_id2.txt deployed in v2.49)
 
 Add help links (e.g. question mark) that pops up a description about what the fields/states/etc. mean
 
