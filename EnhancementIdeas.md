@@ -8,13 +8,6 @@ very much yet.
 -----------
 ## New features/tools
 
-Better per-WG page: replace old
-http://www.ietf.org/dyn/wg/charter/tls-charter with Django code, and
-migrate functionality from http://tools.ietf.org/wg/tls/. Could also
-include things like 10 latest emails from the mailing list; history of
-document updates within last 30 days; recently updated slides/meeting
-materials; etc. Something already exists: http://datatracker.ietf.org/wg/tls/ .
-
 Complete the new Django-based ID submission tool.
 
 Rewrite meeting materials manager in Django.
@@ -241,9 +234,26 @@ Click on column title to sort by that column.
 Show all discusses (even for docs in e.g. "AD is watching" state).
 
 ----------
+## Per-WG page
+
+Migrate functionality from http://tools.ietf.org/wg/tls/: e.g. meeting agenda/materials, charter history.
+
+10 latest emails from the mailing list; history of document updates 
+within last 30 days; recently updated slides/meeting materials?
+
+----------
 ## General/other (usually visible to users)
 
-Make more information available in machine-readable form;
+Datatracker is available both via http and https. Probably /accounts/login/ should always go to https.
+
+"Sign out" button.  This is a bit difficult for HTTP basic authentication, but 
+it's possible to do something that works with many popular browsers:
+http://trac-hacks.org/wiki/TrueHttpLogoutPatch
+http://www.berenddeboer.net/rest/authentication.html
+https://wiki.tools.ietf.org/group/nomcom/09/logout-info
+http://fishbowl.pastiche.org/2003/12/30/saving_http_authentication/
+
+(Pasi working on this) Make more information available in machine-readable form;
 perhaps something like all_id2.txt with new fields?
 (intended_status, responsible AD, state date, publication
 name, WG acronym for WG drafts (can't be deduced from file name always), stream...)
