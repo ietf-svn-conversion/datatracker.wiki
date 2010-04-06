@@ -194,6 +194,8 @@ In search results and per-AD page, sort draft-ietf before individual drafts?
 
 Remember search results when clicking "Sign In".
 
+Allow bookmarking search results: e.g. "bookmark this search" link?
+
 ---------------
 ## IESG telechat agenda
 
