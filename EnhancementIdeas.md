@@ -196,6 +196,9 @@ Remember search results when clicking "Sign In".
 
 Allow bookmarking search results: e.g. "bookmark this search" link?
 
+Click on column title to sort by that column.
+
+
 ---------------
 ## IESG telechat agenda
 
