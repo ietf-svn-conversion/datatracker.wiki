@@ -726,7 +726,7 @@ Then it finds **acronum** and **name** of all working groups in the area (i.e. t
 
 and prints working group acronym (with link to working group page) and working group name for each working group. If there are no working groups in the area, it prints "TDB". 
 
-# Special cases found in scripts which are not documented above
+## Special cases found in scripts which are not documented above
 
 In some of the scripts there are some special cases hardcoded in the scripts. Those are not normally documented above, as we most likely need some proper way to make those. Here is list of that kind of special cases (not actual cases, but just generic description):
 
