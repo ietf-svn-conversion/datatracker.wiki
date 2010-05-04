@@ -1,7 +1,7 @@
 # IETF78 Code Sprint
 
 The IETF 78 Code Sprint in Anaheim will focus on enhancements to the current
-tracker, and on starting to use parts of the new [database scheme](http://merlot.tools.ietf.org/src/db/new/redesign/models.png)
+tracker, and on starting to use parts of the new [database scheme](http://merlot.tools.ietf.org/src/db/new/redesign/models.png).
 
 If you plan to participate, please sign up on the [IETF78SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF78SprintSignUp#) page.
 
@@ -15,6 +15,9 @@ There is also a jabber room at codesprint@conference.resiprocate.org.
 For information on setting up your environment, code checkout and commit, etc.,
 see the [SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintCoderSetup) and [SprintDatabase](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintDatabase) pages.
 
+During the sprint, please update the two tables below; this helps both with
+coordination and with getting the code merged, released, and deployed :-)
+
 See you in Maastricht!
 
 
@@ -23,12 +26,18 @@ See you in Maastricht!
  * Primary focus: Add new functionality you've wanted to have in the datatracker.
  * Secondary: Do test coding against the available tables in the new database model.
 
- * **Add your work item here**
+Please fill in the following table when you've picked a task for the sprint.
+It's quite all right to pick and complete multiple tasks :-)
+
+| **Who** | **Short Description** | **Link to [EnhancementIdeas](https://github.com/ietf-svn-conversion/datatracker/wiki/EnhancementIdeas) item** |
+| --- | --- | --- |
+
 
 ## Completed code ready for merge and release
 
 Please fill in the following table when you have something which is ready
-to merge and release:
+to merge and release, and send a brief message to the sprint's committer
+to notify him about the new code.
 
 | **Who** | **branch@revision** | **Changelog message** | **Release status** |
 | --- | --- | --- | --- |
