@@ -10,3 +10,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 | --- | --- | --- | --- | --- |
 |Henrik Levkowetz|[mailto:henrik@levkowetz.com]|Yes|Yes| |
 |Robert Sparks|RjS@nostrum.com|Yes|Yes| |
+|Russ Housley|housley@vigilsec.com|No|No|Help with needs|
