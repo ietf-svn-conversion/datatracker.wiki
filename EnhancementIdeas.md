@@ -6,7 +6,7 @@ good and bad ideas, and ideas that haven't really been thought about
 very much yet.
 
 *'*If you implement an idea from this page, please mark it as done, by
-adding strikeout (two tildes (~) before and after the text, and a link
+adding strikeout (two tildes (~) before and after the text, and a 
 notation about when it was done (sprint number and/or release number).*'*
 
 -----------
