@@ -39,7 +39,8 @@ It's quite all right to pick and complete multiple tasks :-)
 
 Please fill in the following table when you have something which is ready
 to merge and release, and send a brief message to the sprint's committer
-to notify him about the new code.
+to notify him about the new code.  Committer for the IETF 78 Sprint is
+henrik@levkowetz.com.
 
 | **Who** | **branch@revision** | **Changelog message** | **Release status** |
 | --- | --- | --- | --- |
