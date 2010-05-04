@@ -1,6 +1,6 @@
 # IETF78 Code Sprint
 
-The IETF 78 Code Sprint in Anaheim will focus on enhancements to the current
+The IETF 78 Code Sprint in Maastricht will focus on enhancements to the current
 tracker, and on starting to use parts of the new [database scheme](http://merlot.tools.ietf.org/src/db/new/redesign/models.png).  The Sprint will be
 [run in the same way](https://github.com/ietf-svn-conversion/datatracker/wiki/IETFSprintHowto#) as the successful [IETF77Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF77Sprint#)
 where we [completed and released a good number of individual enhancements](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF77Sprint#completedcodereadyformergeandrelease).
