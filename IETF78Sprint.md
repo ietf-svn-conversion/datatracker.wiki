@@ -7,7 +7,8 @@ where we [completed and released a good number of individual enhancements](https
 
 If you plan to participate, please sign up on the [IETF78SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF78SprintSignUp#) page.
 
-This sprint will take place from 9:30 to 18:00 in the *<TBD>* room.  The coding
+This sprint will take place from 9:30 to 18:00 in the table area outside the
+MECCcafé, where the terminal room will be.  The coding
 will end 18:00 on the dot, with dinner and follow-up afterwards.
 
 We have the mailing list "codesprints@ietf.org" to help with coordination and for use during the event. Please make sure you're subscribed before the event starts. More info on the list is available at [https://www.ietf.org/mailman/listinfo/codesprints](https://www.ietf.org/mailman/listinfo/codesprints).
