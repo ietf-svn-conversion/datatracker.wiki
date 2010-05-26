@@ -12,6 +12,10 @@ notation about when it was done (sprint number and/or release number).*'*
 -----------
 ## New features/tools
 
+Periodically (monthly?) email the list of addresses on any given tools alias
+(like rai-ads@ or draft-foo-bar@) to that alias to improve the chances that
+lists that are wrong get corrected.
+
 Complete the new Django-based ID submission tool.
 
 Rewrite meeting materials manager in Django.
