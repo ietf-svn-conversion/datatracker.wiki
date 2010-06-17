@@ -12,6 +12,8 @@ notation about when it was done (sprint number and/or release number).*'*
 -----------
 ## New features/tools
 
+Put a visual indication on older pages (like the old-iesg-tracker's view of documents on the next agenda) that the page is likely to go away and provide easy to find links to the new pages.
+
 Periodically (monthly?) email the list of addresses on any given tools alias
 (like rai-ads@ or draft-foo-bar@) to that alias to improve the chances that
 lists that are wrong get corrected.
