@@ -241,6 +241,8 @@ Audio stream/recording links (requires data mapping rooms to channels).
 
 Somehow show meeting materials in the agenda? (not clear what this should like)
 
+Prevent meeting materials overview page from "expiring" after a meeting ends.  Allow pages like http://datatracker.ietf.org/meeting/78/materials.html to last forever instead of being replaced with a forwarding message (but still provide a forwarding message to proceedings on the top of the page)  (Added by Glen Barney)
+
 ------------------
 ## IPR disclosures
 
