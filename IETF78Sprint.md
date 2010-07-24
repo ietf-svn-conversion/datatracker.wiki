@@ -35,6 +35,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | **Who** | **Short Description** | **Link to [EnhancementIdeas](https://github.com/ietf-svn-conversion/datatracker/wiki/EnhancementIdeas) item** |
 | --- | --- | --- |
 | Peter M | Add related drafts to WG docs | Per WG Migration |
+| Peter M | Add Agenda to WG page | Per WG Migration |
 | Jelte | 'html document only' view | Per-document page(s) |  |
 
 ## Completed code ready for merge and release
