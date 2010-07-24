@@ -47,6 +47,7 @@ henrik@levkowetz.com.
 
 | **Who** | **branch@revision** | **Changelog message** | **Release status** |
 | --- | --- | --- | --- |
+| PeterM | peter@2395 | Add related docs to WG documents page. |  in branch only |  |
 
 ## Wishlist (for this sprint or future sprints)
 
