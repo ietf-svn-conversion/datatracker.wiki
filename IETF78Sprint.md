@@ -48,6 +48,7 @@ henrik@levkowetz.com.
 | **Who** | **branch@revision** | **Changelog message** | **Release status** |
 | --- | --- | --- | --- |
 | PeterM | peter@2395 | Add related docs to WG documents page. |  in branch only |  |
+| TonyH | n/a | Several xml2rfc fixes | committed |
 
 ## Wishlist (for this sprint or future sprints)
 
