@@ -18,3 +18,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Matthijs Mekking|matthijs@nlnetlabs.nl|More and more|More and more| |
 |Jelte Jansen|jelte@isc.org|Yes|Been a while| Can help out with whatever's needed, no own plans |
 |Yuri Schaeffer|yuri@nlnetlabs.nl|Yes|No|First timer|
+|Adam Roach|adam@nostrum.com|Vaguely|Vaguely| |
