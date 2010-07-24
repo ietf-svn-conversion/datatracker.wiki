@@ -21,3 +21,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Adam Roach|adam@nostrum.com|Vaguely|Vaguely| |
 |Paul Hoffman|paul.hoffman@vpnc.org|Yes|Vaguely|Not good at Django, good at Python|
 |Ryan Cross|rcross@amsl.com|Yes|Yes| |
+|Warren Kumari|warren@kumari.net|Yes|Some|First sprint, not likely to accomplish much|
