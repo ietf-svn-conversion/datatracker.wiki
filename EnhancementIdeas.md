@@ -260,6 +260,8 @@ Show all discusses (even for docs in e.g. "AD is watching" state).
 
 Migrate functionality from http://tools.ietf.org/wg/tls/: e.g. meeting agenda/materials, charter history.
 
+Change `wg_info/view.py` to use Django-ish model interaction and not `SearchForm`
+
 10 latest emails from the mailing list; history of document updates 
 within last 30 days; recently updated slides/meeting materials?
 
