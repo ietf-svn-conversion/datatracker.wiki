@@ -267,6 +267,11 @@ Change `wg_info/view.py` to use Django-ish model interaction and not `SearchForm
 10 latest emails from the mailing list; history of document updates 
 within last 30 days; recently updated slides/meeting materials?
 
+-----------------
+## Announcements
+
+Add IPR information to IETF Last Call announcements automatically
+
 ----------
 ## General/other (usually visible to users)
 
@@ -294,11 +299,6 @@ Allow hiding/unhiding the left navigation bar (similar to new tools.ietf.org)
 
 Implement the Archived-At message header field for IETF mailing lists. For some implementation hints, please see http://tools.ietf.org/html/rfc5064#section-3.2.
 
-
------------------
-## Announcements
-
-Add IPR information to IETF Last Call announcements automatically
 
 -----------------
 ## Infrastructure (mostly not visible to users)
