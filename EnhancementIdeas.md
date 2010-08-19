@@ -1,3 +1,5 @@
+[[TOC(depth=1)]]
+
 # Enhancement Ideas
 
 This page contains ideas for new tracker features, and enhancements to
@@ -292,6 +294,11 @@ Allow hiding/unhiding the left navigation bar (similar to new tools.ietf.org)
 
 Implement the Archived-At message header field for IETF mailing lists. For some implementation hints, please see http://tools.ietf.org/html/rfc5064#section-3.2.
 
+
+-----------------
+## Announcements
+
+Add IPR information to IETF Last Call announcements automatically
 
 -----------------
 ## Infrastructure (mostly not visible to users)
