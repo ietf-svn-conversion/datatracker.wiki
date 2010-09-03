@@ -42,7 +42,7 @@ Also note that InterWiki prefixes are case insensitive.
 # IETF-specific
 #
 
-dt      http://datatracker.ietf.org/doc/$1
+dt      http://datatracker.ietf.org/doc/$1    # The $1 page in the IETF datatracker
 
 #
 # Predefined:
