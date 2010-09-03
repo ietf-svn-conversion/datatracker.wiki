@@ -225,6 +225,8 @@ call information in public agenda.
 
 Create a ZIP file containing all the documents on next agenda.
 
+Also add a ZIP file of the the same documents in pdf form (for kindle readers, etc.)
+
 An XML accessor for documents on upcoming telechats
 
 -----------------
