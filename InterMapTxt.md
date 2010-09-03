@@ -38,12 +38,21 @@ Also note that InterWiki prefixes are case insensitive.
 ## Prefix Definitions
 
 ```
+#
+# IETF-specific
+#
+
+dt      http://datatracker.ietf.org/doc/$1
+
+#
+# Predefined:
+#
 PEP     http://www.python.org/peps/pep-$1.html                                       # Python Enhancement Proposal 
 Trac-ML  http://thread.gmane.org/gmane.comp.version-control.subversion.trac.general/ # Message $1 in Trac Mailing List
 trac-dev http://thread.gmane.org/gmane.comp.version-control.subversion.trac.devel/   # Message $1 in Trac Development Mailing List
 
 Mercurial http://www.selenic.com/mercurial/wiki/index.cgi/ # the wiki for the Mercurial distributed SCM
-RFC       http://rfc.net/rfc$1.html # IETF's RFC $1
+RFC       http://tools.ietf.org/html/rfc$1 # IETF's RFC $1
 
 #
 # A arbitrary pick of [InterWiki](https://github.com/ietf-svn-conversion/datatracker/wiki/InterWiki) prefixes...
