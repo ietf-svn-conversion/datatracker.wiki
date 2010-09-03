@@ -132,6 +132,8 @@ version of the draft, without navigation bar or any metadata
 
 Improve the integration of the tracker into the RFC Editor's status pages for things that are in the RFC Editor Queue 
 
+Make it possible for an IESG member to add a comment (for the document history) in the "change document state" dialog.
+
 ### IESG Evaluation Record tab
 
 ~~Include status summary: "needs X more positions to progress";
@@ -223,7 +225,7 @@ yet reviwed by me).
 Split rollcall.txt to roll call and dial-in instructions; show roll
 call information in public agenda.
 
-Create a ZIP file containing all the documents on next agenda.
+~~~Create a ZIP file containing all the documents on next agenda.~~~ (done in v3.0.2/sprint78)
 
 Also add a ZIP file of the the same documents in pdf form (for kindle readers, etc.)
 
