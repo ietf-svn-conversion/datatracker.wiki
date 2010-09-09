@@ -33,6 +33,12 @@ participate in.
 
 A series of code sprints have been held, and will continue to be held:
 
+ * **IETF 79**: The [IETF79Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF79Sprint#) will be held Saturday before IETF 79 in
+   Beijing.
+
+ * **IETF 78**: The [IETF78Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF78Sprint#) was held Saturday before IETF 78 in
+   Maastricht.
+
  * **IETF 77**: The [IETF77Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF77Sprint#) was held Saturday before IETF 77 in
    Anaheim.
 
