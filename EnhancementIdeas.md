@@ -134,6 +134,8 @@ Improve the integration of the tracker into the RFC Editor's status pages for th
 
 Make it possible for an IESG member to add a comment (for the document history) in the "change document state" dialog.
 
+Show the date of last change to the various writeups on the page displayed on the IESG writeups tab.
+
 ### IESG Evaluation Record tab
 
 ~~Include status summary: "needs X more positions to progress";
