@@ -14,3 +14,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Tony Hansen|tony@att.com|Getting better|Yes| |
 | Peter Musgrave | peter.musgrave@magorcorp.com | Yes | Yes (ish) | |
 | Warren Kumari | warren@kumari.net | Yes| Very rusty |  |
+| Suresh Krishnan | suresh.krishnan@ericsson.com | Yes| Basic | |
