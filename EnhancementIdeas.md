@@ -214,6 +214,7 @@ Allow bookmarking search results: e.g. "bookmark this search" link?
 
 Click on column title to sort by that column.
 
+Add BCP and STD and FYI to the advanced search capabilities.
 
 ---------------
 ## IESG telechat agenda
@@ -272,6 +273,12 @@ Change `wg_info/view.py` to use Django-ish model interaction and not `SearchForm
 
 10 latest emails from the mailing list; history of document updates 
 within last 30 days; recently updated slides/meeting materials?
+
+The list of "Related Active Documents (not working
+group documents)" includes drafts that have long since expired
+(and have or have not been replaced/adopted).  Can they be split out
+into an expired section?
+
 
 -----------------
 ## Announcements
