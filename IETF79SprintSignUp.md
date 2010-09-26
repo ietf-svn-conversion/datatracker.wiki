@@ -16,3 +16,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 | Warren Kumari | warren@kumari.net | Yes| Very rusty |  |
 | Suresh Krishnan | suresh.krishnan@ericsson.com | Yes| Basic | |
 |Tero Kivinen|kivinen@iki.fi|Somewhat|Somewhat| |
+|Lars Eggert|lars.eggert@nokia.com|Somewhat|Somewhat|want to see if memcached can speed up the tracker |
