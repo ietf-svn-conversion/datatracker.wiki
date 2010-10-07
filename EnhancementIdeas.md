@@ -285,6 +285,8 @@ into an expired section?
 
 Add IPR information to IETF Last Call announcements automatically
 
+Add document names to the Subject line of Protocol Action and Document Action messages (see <http://www.ietf.org/mail-archive/web/codesprints/current/msg00136.html>
+
 ----------
 ## General/other (usually visible to users)
 
