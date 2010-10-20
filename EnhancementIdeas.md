@@ -136,6 +136,8 @@ Make it possible for an IESG member to add a comment (for the document history) 
 
 Show the date of last change to the various writeups on the page displayed on the IESG writeups tab.
 
+Add a button to invoke the ARO email list search functions to the main document page.
+
 ### IESG Evaluation Record tab
 
 ~~Include status summary: "needs X more positions to progress";
