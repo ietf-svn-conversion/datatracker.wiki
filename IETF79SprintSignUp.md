@@ -8,7 +8,7 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 
 |**Name**|**Email Address**|**Familiar with python?**|**Familiar with django?**|**Comments**|
 | --- | --- | --- | --- | --- |
-|Henrik Levkowetz|[mailto:henrik@levkowetz.com]|Yes|Yes| |
+|Henrik Levkowetz|henrik@levkowetz.com|Yes|Yes| |
 |Robert Sparks|RjS@nostrum.com|Yes|Yes| |
 |Russ Housley|housley@vigilsec.com|No|No|Help with needs|
 |Tony Hansen|tony@att.com|Getting better|Yes| |
