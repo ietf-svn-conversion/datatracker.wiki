@@ -344,3 +344,5 @@ Make individual "component feeds" available?
 
 -------------------
 
+[[MilestoneTickets(status:assigned;type:enhancement)]]
+[[MilestoneTickets(status:new;type:enhancement)]]
