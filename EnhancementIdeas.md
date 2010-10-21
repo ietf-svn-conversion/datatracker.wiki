@@ -7,9 +7,15 @@ the current features.  These are largely unfiltered, so there are both
 good and bad ideas, and ideas that haven't really been thought about
 very much yet.
 
-*'*If you implement an idea from this page, please mark it as done, by
-adding strikeout (two tildes (~) before and after the text, and a 
-notation about when it was done (sprint number and/or release number).*'*
+''The content of this page is currently being converted to individual
+tickets, to facilitate tracking and classification by importance.  The
+entries converted so far are as follows:''
+
+[[MilestoneTickets(status:assigned;type:enhancement;keyword:sprint)]]
+[[MilestoneTickets(status:new;type:enhancement;keyword:sprint)]]
+
+*'*Please don't edit this page to add or modify enhancement ideas
+-- instead add new ideas as tickets with the type set to 'enhancement'. *'*
 
 -----------
 ## New features/tools
@@ -344,5 +350,5 @@ Make individual "component feeds" available?
 
 -------------------
 
-[[MilestoneTickets(status:assigned;type:enhancement)]]
-[[MilestoneTickets(status:new;type:enhancement)]]
+[[MilestoneTickets(status:assigned;type:enhancement;keyword:sprint)]]
+[[MilestoneTickets(status:new;type:enhancement;keyword:sprint)]]
