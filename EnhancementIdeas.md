@@ -8,14 +8,22 @@ good and bad ideas, and ideas that haven't really been thought about
 very much yet.
 
 ''The content of this page is currently being converted to individual
-tickets, to facilitate tracking and classification by importance.  The
-entries converted so far are as follows:''
+tickets, to facilitate tracking and classification by importance.
+
+To add a ticket with all the right attributes, follow this link and
+fill in the 'Summary' and 'Description' fields, and submit.  If you
+feel up to it, you can also pick the appropriate component for the
+idea, but it's also just fine to ignore that field:
+[/newticket?keywords=sprint&type=enhancement&priority=n/a&version=&component=Other New sprint idea]
+
+The entries converted so far are as follows:''
 
 [[MilestoneTickets(status:assigned;type:enhancement;keyword:sprint)]]
 [[MilestoneTickets(status:new;type:enhancement;keyword:sprint)]]
 
 *'*Please don't edit this page to add or modify enhancement ideas
--- instead add new ideas as tickets with the type set to 'enhancement'. *'*
+-- instead add new ideas as tickets. *'*
+
 
 -----------
 ## New features/tools
@@ -347,8 +355,3 @@ Show IETF Tools Releases Atom feed (http://tools.ietf.org/tools/atomfeed.xml)
 Show changes in IANA registries (used to show something earlier; see http://tools.ietf.org/dailydose/101.html)
 
 Make individual "component feeds" available?
-
--------------------
-
-[[MilestoneTickets(status:assigned;type:enhancement;keyword:sprint)]]
-[[MilestoneTickets(status:new;type:enhancement;keyword:sprint)]]
