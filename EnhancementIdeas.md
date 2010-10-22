@@ -18,10 +18,8 @@ idea, but it's also just fine to ignore that field:
 
 The entries converted so far are as follows:''
 
-[[TicketQuery(format=table,group=component,status~=new|assigned,type=enhancement,keywords~=sprint)]]
+[[TicketQuery(format=table,row=description,group=component,status~=new|assigned,type=enhancement,keywords~=sprint)]]
 
-[ [MilestoneTickets(status:assigned;type:enhancement;keyword:sprint)]]
-[ [MilestoneTickets(status:new;type:enhancement;keyword:sprint)]]
 
 *'*Please don't edit this page to add or modify enhancement ideas
 -- instead add new ideas as [/newticket?keywords=sprint&type=enhancement&priority=n/a&version=&component=Other new tickets]: *'*
