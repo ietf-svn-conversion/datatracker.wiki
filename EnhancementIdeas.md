@@ -1,5 +1,3 @@
-[[TOC(depth=1)]]
-
 # Enhancement Ideas
 
 This page contains ideas for new tracker features, and enhancements to
