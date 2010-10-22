@@ -21,7 +21,7 @@ idea, but it's also just fine to ignore that field.
 -- instead add a new idea as [/newticket?keywords=sprint&type=enhancement&priority=n/a&version=&component=Other a new ticket] *'*
 
 -----------
-# Pre-conversion content
+# Pre-conversion content:
 
 ## New features/tools
 
