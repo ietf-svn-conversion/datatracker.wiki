@@ -14,7 +14,7 @@ feel up to it, you can also pick the appropriate component for the
 idea, but it's also just fine to ignore that field.
 
 The tickets listed on this page are also available in a regular Trac
-[/query?status=assigned&status=new&status=reopened&group=priority&max=0&order=id&report=13&col=id&col=summary&col=owner&col=component&keywords=~sprint&desc=1 issue list page].
+[report:13 issue list page].
 
 ## Priority Tickets
 
