@@ -16,7 +16,7 @@ idea, but it's also just fine to ignore that field:
 
 The entries converted so far are as follows:''
 
-[[TicketQuery(format=table,row=description,group=component,status~=new|assigned,type=enhancement,keywords~=sprint)]]
+[[TicketQuery(group=component,status~=new|assigned,type=enhancement,keywords~=sprint)]]
 
 
 *'*Please don't edit this page to add or modify enhancement ideas
