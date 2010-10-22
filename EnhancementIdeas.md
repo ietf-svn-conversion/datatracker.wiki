@@ -5,16 +5,14 @@ the current features.  These are largely unfiltered, so there are both
 good and bad ideas, and ideas that haven't really been thought about
 very much yet.
 
-''The content of this page is currently being converted to individual
+''The content of this page has been converted to individual
 tickets, to facilitate tracking and classification by importance.
 
 To add a ticket with all the right attributes, follow this link and
-fill in the 'Summary' and 'Description' fields, and submit.  If you
+fill in the 'Summary' and 'Description' fields, and submit: [/newticket?keywords=sprint&type=enhancement&priority=n/a&version=&component=Other New sprint idea].  If you
 feel up to it, you can also pick the appropriate component for the
-idea, but it's also just fine to ignore that field:
-[/newticket?keywords=sprint&type=enhancement&priority=n/a&version=&component=Other New sprint idea].
+idea, but it's also just fine to ignore that field.
 
-The entries converted so far are as follows:''
 
 [[TicketQuery(group=component,status~=new|assigned,type=enhancement,keywords~=sprint)]]
 
@@ -22,8 +20,9 @@ The entries converted so far are as follows:''
 *'*Please don't edit this page to add or modify enhancement ideas
 -- instead add a new idea as [/newticket?keywords=sprint&type=enhancement&priority=n/a&version=&component=Other a new ticket] *'*
 
-
 -----------
+# Pre-conversion content
+
 ## New features/tools
 
 Put a visual indication on older pages (like the old-iesg-tracker's view of documents on the next agenda) that the page is likely to go away and provide easy to find links to the new pages.
