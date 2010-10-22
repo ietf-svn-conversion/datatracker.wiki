@@ -13,6 +13,11 @@ fill in the 'Summary' and 'Description' fields, and submit: [/newticket?keywords
 feel up to it, you can also pick the appropriate component for the
 idea, but it's also just fine to ignore that field.
 
+## Priority Tickets
+
+[[TicketQuery(format=table,group=priority,status~=new|assigned,type=enhancement,keywords~=sprint,priority=medium|major|blocker)]]
+
+## All tickets, grouped by component
 
 [[TicketQuery(group=component,status~=new|assigned,type=enhancement,keywords~=sprint)]]
 
