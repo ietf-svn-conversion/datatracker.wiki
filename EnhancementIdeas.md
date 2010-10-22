@@ -12,7 +12,7 @@ To add a ticket with all the right attributes, follow this link and
 fill in the 'Summary' and 'Description' fields, and submit.  If you
 feel up to it, you can also pick the appropriate component for the
 idea, but it's also just fine to ignore that field:
-[/newticket?keywords=sprint&type=enhancement&priority=n/a&version=&component=Other New sprint idea]
+[/newticket?keywords=sprint&type=enhancement&priority=n/a&version=&component=Other New sprint idea].
 
 The entries converted so far are as follows:''
 
@@ -20,7 +20,7 @@ The entries converted so far are as follows:''
 
 
 *'*Please don't edit this page to add or modify enhancement ideas
--- instead add new ideas as [/newticket?keywords=sprint&type=enhancement&priority=n/a&version=&component=Other new tickets]: *'*
+-- instead add a new idea as [/newticket?keywords=sprint&type=enhancement&priority=n/a&version=&component=Other a new ticket] *'*
 
 
 -----------
