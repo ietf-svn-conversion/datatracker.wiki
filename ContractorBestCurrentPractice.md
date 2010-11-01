@@ -28,13 +28,17 @@
    about 60 lines of content, but should be informative.
 
  * Add test cases for central functionality, and make sure that your
-   test cases are run when doing ietf/manage.py test <app name>
+   test cases are run when doing
+```
+   $ PYTHONPATH=$PWD ietf/manage.py test <app-name>
+```
 
  * Check the issue tracker for issues relevant to your project, and make
    sure to follow up on new issues, and note when a commit is related to
    the issues in your commit messages.  The commit text is checked for
    issue-related keywords, and issues are updated accordingly, as described
-   in [SvnTracHooks](https://github.com/ietf-svn-conversion/datatracker/wiki/SvnTracHooks).
+   in [SvnTracHooks](https://github.com/ietf-svn-conversion/datatracker/wiki/SvnTracHooks).  Each fix for a major bug should also be accompanied
+   by a test for that particular bug.
 
  * A project summary page should be available on the Wiki for the IETF
    datatracker software, and should be listed on the [Contractors](https://github.com/ietf-svn-conversion/datatracker/wiki/Contractors#)
