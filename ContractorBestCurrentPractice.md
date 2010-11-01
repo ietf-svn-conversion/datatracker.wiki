@@ -16,8 +16,8 @@
    but less important than regular and frequent commits.
 
  * If you come across something unexpected in the code or in the
-   requirements, ask the PM about it at once by email or Jabber.
-   Don't wait till the end of the day to 'batch up' questions.
+   requirements, ask the Program Manager (PM) about it at once by email
+   or Jabber.  Don't wait till the end of the day to 'batch up' questions.
 
  * Please run a beta server with your latest working commit.  This will
    both let the IETF look at the current state of the project, and will
