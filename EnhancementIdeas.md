@@ -18,7 +18,7 @@ The tickets listed on this page are also available in a regular Trac
 
 ## Priority Tickets
 
-[[TicketQuery(format=table,group=priority,status~=new|assigned,type=enhancement,keywords~=sprint,priority=medium|major|blocker)]]
+[[TicketQuery(format=table,group=priority,status~=new|assigned,type=enhancement,keywords~=sprint,priority=minor|medium|major|blocker)]]
 
 ## All tickets, grouped by component
 
