@@ -18,3 +18,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Tero Kivinen|kivinen@iki.fi|Somewhat|Somewhat| |
 |Lars Eggert|lars.eggert@nokia.com|Somewhat|Somewhat|want to see if memcached can speed up the tracker |
 |Bill Fenner|fenner@fenron.net|Yes|Yes|I'm baaaaackkkkkk...|
+|Adam Roach|adam@nostrum.com|Kinda|Sorta|Probably doing more work on the meeting schedule page|
