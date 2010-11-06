@@ -40,7 +40,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | --- | --- | --- |
 | **Suresh Krishnan** | **Search function** | **http://trac.tools.ietf.org/tools/ietfdb/ticket/458** |
 | **Suresh Krishnan** | **AD Meeting material upload** | **http://trac.tools.ietf.org/tools/ietfdb/ticket/494** |
-| Peter Musgrave | Add ipr link for docs on WG page | Done |
+| Peter Musgrave | Add ipr link for docs on WG page | |
 | Peter Musgrave | Try and convert WG doc retrieval to Python (from `SearchForm` mechanism | |
 | Lars Eggert | IESG discuss and comment email improvements | #526 and #530 |
 | Bill Fenner | Tear apart document view tabs into multiple pages; also move draft dependency tool | #533 and #536 |
@@ -53,9 +53,10 @@ to merge and release, and send a brief message to the sprint's committer
 to notify him about the new code.  Committer for the IETF 79 Sprint is
 henrik@levkowetz.com.
 
-| **Who** | **branch@revision** | **Changelog message** | **Release status** |
-| --- | --- | --- | --- |
-| Suresh Krishnan | suresh@2605 | Added a search function for drafts on their respective mailing lists |  |
+| **Who** | **branch@revision** | **Changelog message** | **Release status** | **Notes** |
+| --- | --- | --- | --- | --- |
+| Suresh Krishnan | suresh@2605 | Added a search function for drafts on their respective mailing lists |  | |
+| Adam Roach | adam@2609 | Added ink from agenda page to download tarfile of documents for meeting |  | Needs new directory for PDF cache, and new configuration variable INTERNET_DRAFT_PDF_PATH that points to it|
 
 ## Wishlist (for this sprint or future sprints)
 
