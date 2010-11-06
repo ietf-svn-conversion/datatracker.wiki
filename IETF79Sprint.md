@@ -43,6 +43,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | Peter Musgrave | Add ipr link for docs on WG page | |
 | Peter Musgrave | Try and convert WG doc retrieval to Python (from `SearchForm` mechanism | |
 | Lars Eggert | IESG discuss and comment email improvements | #526 and #530 |
+| Bill Fenner | Tear apart document view tabs into multiple pages; also move draft dependency tool | #533 and #536 |
 
 ## Completed code ready for merge and release
 
