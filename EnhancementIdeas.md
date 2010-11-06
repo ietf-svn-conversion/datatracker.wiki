@@ -20,7 +20,11 @@ The tickets listed on this page are also available in a regular Trac
 
 [[TicketQuery(format=table,group=priority,status~=new|assigned,type=enhancement,keywords~=sprint,priority=minor|medium|major|blocker)]]
 
-## All tickets, grouped by component
+## Completed Tickets
+
+[[TicketQuery(format=table,group=priority,status~=closed,keywords~=sprint,priority=minor|medium|major|blocker)]]
+
+## All Tickets, Grouped by Component
 
 [[TicketQuery(group=component,status~=new|assigned,type=enhancement,keywords~=sprint)]]
 
