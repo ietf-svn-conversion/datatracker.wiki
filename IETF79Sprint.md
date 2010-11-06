@@ -59,6 +59,8 @@ henrik@levkowetz.com.
 | Suresh Krishnan | suresh@2605 | Added a search function for drafts on their respective mailing lists |  | |
 | Adam Roach | adam@2609 | Added ink from agenda page to download tarfile of documents for meeting |  | Needs new directory for PDF cache, and new configuration variable INTERNET_DRAFT_PDF_PATH that points to it|
 | Tero Kivinen | kivinen@2619 | Added /cookies/ pages for setting cookies, and use cookies to select what is considered new or expiring soon for drafts.  |    |    |
+| Suresh Krishnan | suresh@2622 | Adding the last call e-mail to the history of the draft.|  | |
+
 
 ## Wishlist (for this sprint or future sprints)
 
