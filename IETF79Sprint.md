@@ -42,6 +42,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | **Suresh Krishnan** | **AD Meeting material upload** | **http://trac.tools.ietf.org/tools/ietfdb/ticket/494** |
 | Peter Musgrave | Add ipr link for docs on WG page | |
 | Peter Musgrave | Try and convert WG doc retrieval to Python (from `SearchForm` mechanism | |
+| Lars Eggert | #526 and #530 | |
 
 ## Completed code ready for merge and release
 
