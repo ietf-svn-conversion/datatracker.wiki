@@ -41,7 +41,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | Suresh Krishnan | Search function | #458 |
 | Suresh Krishnan | Track Last call emails in history | #532 |
 | Peter Musgrave | Add ipr link for docs on WG page | |
-| Peter Musgrave | Try and convert WG doc retrieval to Python (from `SearchForm` mechanism | |
+| Peter Musgrave | Try and convert WG doc retrieval to Python (from `SearchForm` mechanism | #544 |
 | Lars Eggert | IESG discuss and comment email improvements | #526, #530 |
 | Bill Fenner | Tear apart document view tabs into multiple pages; also move draft dependency tool | #533 and #536 |
 | Adam Roach | Add tarfile link for working group documents fraom agenda page | #539 |
@@ -61,7 +61,7 @@ henrik@levkowetz.com.
 | Tero Kivinen | kivinen@2619 | Added /cookies/ pages for setting cookies, and use cookies to select what is considered new or expiring soon for drafts.  |    |    |
 | Suresh Krishnan | suresh@2622 | Adding the last call e-mail to the history of the draft.|  | |
 | Suresh Krishnan | suresh@2641 | Sorting the IESG comments and discusses by date.|  | |
-
+| Peter Musgrave | peter@ | Remove use of SearchForm in WG docs | |
 
 ## Wishlist (for this sprint or future sprints)
 
