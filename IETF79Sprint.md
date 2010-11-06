@@ -55,6 +55,7 @@ henrik@levkowetz.com.
 
 | **Who** | **branch@revision** | **Changelog message** | **Release status** |
 | --- | --- | --- | --- |
+| Suresh Krishnan | suresh@2605 | Added a search function for drafts on their respective mailing lists |  |
 
 ## Wishlist (for this sprint or future sprints)
 
