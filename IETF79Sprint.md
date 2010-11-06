@@ -42,9 +42,10 @@ It's quite all right to pick and complete multiple tasks :-)
 | **Suresh Krishnan** | **AD Meeting material upload** | **http://trac.tools.ietf.org/tools/ietfdb/ticket/494** |
 | Peter Musgrave | Add ipr link for docs on WG page | |
 | Peter Musgrave | Try and convert WG doc retrieval to Python (from `SearchForm` mechanism | |
-| Lars Eggert | IESG discuss and comment email improvements | #526, #530, #372 |
+| Lars Eggert | IESG discuss and comment email improvements | #526, #530 |
 | Bill Fenner | Tear apart document view tabs into multiple pages; also move draft dependency tool | #533 and #536 |
 | Adam Roach | Add tarfile link for working group documents fraom agenda page | **http://trac.tools.ietf.org/tools/ietfdb/ticket/539** |
+| Lars Eggert | Fix some small nits reported in various tickets. | #372 |
 
 ## Completed code ready for merge and release
 
