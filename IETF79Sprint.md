@@ -45,7 +45,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | Lars Eggert | IESG discuss and comment email improvements | #526, #530 |
 | Bill Fenner | Tear apart document view tabs into multiple pages; also move draft dependency tool | #533 and #536 |
 | Adam Roach | Add tarfile link for working group documents fraom agenda page | **http://trac.tools.ietf.org/tools/ietfdb/ticket/539** |
-| Lars Eggert | Fix some small nits reported in various tickets. | #372 |
+| Lars Eggert | Fix some small nits reported in various tickets. | #372, #525 |
 
 ## Completed code ready for merge and release
 
