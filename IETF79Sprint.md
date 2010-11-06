@@ -61,7 +61,7 @@ henrik@levkowetz.com.
 | Tero Kivinen | kivinen@2619 | Added /cookies/ pages for setting cookies, and use cookies to select what is considered new or expiring soon for drafts.  |    |    |
 | Suresh Krishnan | suresh@2622 | Adding the last call e-mail to the history of the draft.|  | |
 | Suresh Krishnan | suresh@2641 | Sorting the IESG comments and discusses by date.|  | |
-| Peter Musgrave | peter@ | Remove use of SearchForm in WG docs | |
+| Peter Musgrave | peter@2642 | Remove use of SearchForm in WG docs | |
 
 ## Wishlist (for this sprint or future sprints)
 
