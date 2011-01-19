@@ -33,6 +33,9 @@ participate in.
 
 A series of code sprints have been held, and will continue to be held:
 
+ * **IETF 80**: The [IETF80Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF80Sprint#) will be held Saturday before IETF 80 in
+   Prague.  Please sign up on the [IETF80SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF80SprintSignUp#) page.
+
  * **IETF 79**: The [IETF79Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF79Sprint#) will be held Saturday before IETF 79 in
    Beijing.  Please sign up on the [IETF79SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF79SprintSignUp#) page.
 
