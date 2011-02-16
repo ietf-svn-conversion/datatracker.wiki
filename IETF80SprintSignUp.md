@@ -10,6 +10,6 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 | --- | --- | --- | --- | --- |
 |Henrik Levkowetz|henrik@levkowetz.com|Yes|Yes| |
 |Robert Sparks|RjS@nostrum.com|Yes|Yes| |
-|Russ Housley|housley@vigilsec.com|No|No|Help with needs|
+|Russ Housley|housley@vigilsec.com|Just a little|No|Help with needs|
 |Tony Hansen|tony@att.com|Getting better|Yes| |
 |Ryan Cross|rcross@amsl.com|Yes|Yes| |
