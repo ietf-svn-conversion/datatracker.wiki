@@ -13,3 +13,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Russ Housley|housley@vigilsec.com|Just a little|No|Help with needs|
 |Tony Hansen|tony@att.com|Getting better|Yes| |
 |Ryan Cross|rcross@amsl.com|Yes|Yes| |
+|Shane Kerr|shane@time-travellers.org|Yes|No| |
