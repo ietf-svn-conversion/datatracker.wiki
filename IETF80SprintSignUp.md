@@ -14,3 +14,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Tony Hansen|tony@att.com|Getting better|Yes| |
 |Ryan Cross|rcross@amsl.com|Yes|Yes| |
 |Shane Kerr|shane@time-travellers.org|Yes|No| |
+|Tero Kivinen|kivinen@iki.fi|Getting there|Getting there| |
