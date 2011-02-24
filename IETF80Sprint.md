@@ -9,7 +9,8 @@ completed and released a good number of individual enhancements.
 
 If you plan to participate, please sign up on the [IETF80SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF80SprintSignUp#) page.
 
-This sprint will take place from 9:30 to 18:00 in the <tbd-room>.
+This sprint will take place from 9:30 to 18:00 in the 'Chez Louis Salon' on Mezzanine Level A
+([map](http://www.hilton.com/en/hotels/groups/popup_floor_map.jhtml?ctyhocn=PRGHITW&floorId=PRGHITW_MEZZANINE_LEVEL_A)).
 The coding will end 18:00 on the dot, with dinner and follow-up afterwards.
 
 We have the mailing list "codesprints@ietf.org" to help with coordination and
