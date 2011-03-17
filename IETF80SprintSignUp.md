@@ -11,7 +11,7 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Henrik Levkowetz|henrik@levkowetz.com|Yes|Yes| |
 |Robert Sparks|RjS@nostrum.com|Yes|Yes| |
 |Russ Housley|housley@vigilsec.com|Just a little|No|Help with needs|
-|Tony Hansen|tony@att.com|Getting better|Yes| |
+|Tony Hansen|tony@att.com|Getting better|Yes|not arriving until ~10:30 |
 |Ryan Cross|rcross@amsl.com|Yes|Yes| |
 |Shane Kerr|shane@time-travellers.org|Yes|No| |
 |Tero Kivinen|kivinen@iki.fi|Getting there|Getting there| |
