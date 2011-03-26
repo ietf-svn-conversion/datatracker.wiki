@@ -41,7 +41,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | --- | --- | --- |
 | Adam Roach | ical link from agenda page | http://trac.tools.ietf.org/tools/ietfdb/ticket/601 |
 | Peter Musgrave | IPR column consistency | http://trac.tools.ietf.org/tools/ietfdb/ticket/552 |
-| Peter Musgrave | IPR column consistency | http://trac.tools.ietf.org/tools/ietfdb/ticket/550 |
+| Peter Musgrave | Don't show Last Call if N/A | http://trac.tools.ietf.org/tools/ietfdb/ticket/550 |
 | Lars Eggert | additional work needed on #537 | #537 |
 | Robert Sparks | Cleaning up display of DISCUSSes from ex-ADs | #608 |
 
