@@ -41,7 +41,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | --- | --- | --- |
 | Adam Roach | ical link from agenda page | http://trac.tools.ietf.org/tools/ietfdb/ticket/601 |
 | Peter Musgrave | IPR column consistency | http://trac.tools.ietf.org/tools/ietfdb/ticket/552 |
-| Robert Sparks | make DEFER easier to find | http://trac.tools.ietf.org/tools/ietfdb/ticket/627 |
+| Robert Sparks | make DEFER easier to find | http://trac.tools.ietf.org/tools/ietfdb/ticket/627 (done) |
 | Lars Eggert | additional work needed on #537 | #537 |
 
 ## Completed code ready for merge and release
