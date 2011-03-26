@@ -23,10 +23,13 @@ DATABASE_USER     = 'ietf'
 DATABASE_PASSWORD = 'ietf'
 DATABASE_HOST     = 'merlot.tools.ietf.org'
 DATABASE_PORT     = ''
+CACHE_BACKEND     = 'locmem://'
+
 ```
 
 (There will already be a settings.py file in that directory that will import
-settings_local for you).
+settings_local for you. Setting CACHE_BACKEND will significantly speed up
+development when using a remote database backend.)
 
 
 Alternatively, you can download a snapshot of the database and run against
