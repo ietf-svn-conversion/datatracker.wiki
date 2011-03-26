@@ -20,3 +20,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Julian Reschke | julian.reschke@gmx.de | No | No | potentially arriving in the afternoon, would be there for xml2rfc&rfc2629 discussions |
 |Warren Kumari | warren@kumari.net | Yes | Somewhat | Have an conflicting meeting, so will be in and out... |
 |Jelte Jansen | jelte@isc.org | Yes | -ish | |
+|Brandon Height | bmheight@gmail.com | Yes | Yes | |
