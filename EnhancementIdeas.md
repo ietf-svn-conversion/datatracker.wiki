@@ -22,7 +22,7 @@ The tickets listed on this page are also available in a regular Trac
 
 ## Completed Tickets
 
-[[TicketQuery(format=table,group=priority,status~=closed,keywords~=sprint,priority=minor|medium|major|blocker)]]
+[[TicketQuery(format=table,group=priority,status~=closed,milestone=3.15,keywords~=sprint,priority=minor|medium|major|blocker)]]
 
 ## All Tickets, Grouped by Component
 
