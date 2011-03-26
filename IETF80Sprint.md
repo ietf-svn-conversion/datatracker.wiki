@@ -58,6 +58,7 @@ henrik@levkowetz.com.
 | Robert Sparks |sprint/80/rjs@2947 | Cleaning up display of DISCUSSes from ex-ADs | | Fixes #608 |
 | Robert Sparks | sprint/80/rjs@2949 | Provide a view of docs in IETF LC | | Fixes #630 |
 | Peter Musgrave | sprint/80/peter@2965 | Don't show last call |  | Fixes #550 |
+| Peter Musgrave | sprint/80/peter@2968 | Fix typo |  | Fixes #566 |
 
 
 ## Wishlist (for this sprint or future sprints)
