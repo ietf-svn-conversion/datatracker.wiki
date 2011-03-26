@@ -21,3 +21,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Warren Kumari | warren@kumari.net | Yes | Somewhat | Have an conflicting meeting, so will be in and out... |
 |Jelte Jansen | jelte@isc.org | Yes | -ish | |
 |Brandon Height | bmheight@gmail.com | Yes | Yes | |
+|Lars Eggert|lars.eggert@nokia.com| | | |
