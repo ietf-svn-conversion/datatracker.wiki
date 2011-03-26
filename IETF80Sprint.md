@@ -56,6 +56,7 @@ henrik@levkowetz.com.
 | --- | --- | --- | --- | --- |
 | Robert Sparks | sprint/80/rjs@2939 | make DEFER easier to find |  | Fixes #627 |
 | Peter Musgrave | sprint/80/peter@2945 | IPR column for IESG agenda |  | Fixes #552 |
+| Robert Sparks |sprint/80/rjs@2947 | Cleaning up display of DISCUSSes from ex-ADs | | Fixes #608 |
 
 
 ## Wishlist (for this sprint or future sprints)
