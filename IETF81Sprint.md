@@ -1,6 +1,6 @@
 # IETF81 Code Sprint
 
-The IETF 81 Code Sprint in Prague will focus on enhancements to the
+The IETF 81 Code Sprint in Quebec will focus on enhancements to the
 current tracker, and on starting to use parts of the new
 [database scheme](http://merlot.tools.ietf.org/src/db/new/redesign/models.png).
 The Sprint will be [run in the same way](https://github.com/ietf-svn-conversion/datatracker/wiki/IETFSprintHowto#) as the
@@ -9,8 +9,7 @@ completed and released a good number of individual enhancements.
 
 If you plan to participate, please sign up on the [IETF81SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF81SprintSignUp#) page.
 
-This sprint will take place from 9:30 to 18:00 in the 'Chez Louis Salon' on Mezzanine Level A
-([map](http://www.hilton.com/en/hotels/groups/popup_floor_map.jhtml?ctyhocn=PRGHITW&floorId=PRGHITW_MEZZANINE_LEVEL_A)).
+This sprint will take place from 9:30 to 18:00 in the [TBD Room].
 The coding will end 18:00 on the dot, with dinner and follow-up afterwards.
 
 We have the mailing list "codesprints@ietf.org" to help with coordination and
@@ -39,10 +38,7 @@ It's quite all right to pick and complete multiple tasks :-)
 
 | **Who** | **Short Description** | **Link to [EnhancementIdeas](https://github.com/ietf-svn-conversion/datatracker/wiki/EnhancementIdeas) item** |
 | --- | --- | --- |
-| Adam Roach | ical link from agenda page | http://trac.tools.ietf.org/tools/ietfdb/ticket/601 |
-| Peter Musgrave | IPR column consistency | http://trac.tools.ietf.org/tools/ietfdb/ticket/552 |
-| Peter Musgrave | Don't show Last Call if N/A | http://trac.tools.ietf.org/tools/ietfdb/ticket/550 |
-| Lars Eggert | additional work needed on #537 | #537 |
+
 
 ## Completed code ready for merge and release
 
@@ -53,12 +49,6 @@ henrik@levkowetz.com.
 
 | **Who** | **branch@revision** | **Changelog message** | **Release status** | **Notes** |
 | --- | --- | --- | --- | --- |
-| Robert Sparks | sprint/81/rjs@2939 | make DEFER easier to find |  | Fixes #627 |
-| Peter Musgrave | sprint/81/peter@2945 | IPR column for IESG agenda |  | Fixes #552 |
-| Robert Sparks |sprint/81/rjs@2947 | Cleaning up display of DISCUSSes from ex-ADs | | Fixes #608 |
-| Robert Sparks | sprint/81/rjs@2949 | Provide a view of docs in IETF LC | | Fixes #630 |
-| Peter Musgrave | sprint/81/peter@2965 | Don't show last call |  | Fixes #550 |
-| Peter Musgrave | sprint/81/peter@2968 | Fix typo |  | Fixes #566 |
 
 
 ## Wishlist (for this sprint or future sprints)
