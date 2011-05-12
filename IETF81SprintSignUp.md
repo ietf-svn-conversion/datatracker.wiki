@@ -11,15 +11,5 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Henrik Levkowetz|henrik@levkowetz.com|Yes|Yes| |
 |Robert Sparks|RjS@nostrum.com|Yes|Yes| |
 |Russ Housley|housley@vigilsec.com|Just a little|No|Help with needs|
-|Tony Hansen|tony@att.com|Getting better|Yes|not arriving until ~10:30 |
-|Ryan Cross|rcross@amsl.com|Yes|Yes| |
-|Shane Kerr|shane@time-travellers.org|Yes|No| |
-|Tero Kivinen|kivinen@iki.fi|Getting there|Getting there| |
-|Adam Roach|adam@nostrum.com|Sort of|Much more than I was a year ago| |
-|Peter Musgrave | peter.musgrave@magorcorp.com | Yes(ish) | Yes(ish) | |
-|Julian Reschke | julian.reschke@gmx.de | No | No | potentially arriving in the afternoon, would be there for xml2rfc&rfc2629 discussions |
-|Warren Kumari | warren@kumari.net | Yes | Somewhat | Have an conflicting meeting, so will be in and out... |
-|Jelte Jansen | jelte@isc.org | Yes | -ish | |
-|Brandon Height | bmheight@gmail.com | Yes | Yes | |
-|Lars Eggert|lars.eggert@nokia.com| | | |
+
 
