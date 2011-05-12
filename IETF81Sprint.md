@@ -1,6 +1,6 @@
 # IETF81 Code Sprint
 
-The IETF 81 Code Sprint in Quebec will focus on enhancements to the
+The IETF 81 Code Sprint in Quebec City will focus on enhancements to the
 current tracker, and on starting to use parts of the new
 [database scheme](http://merlot.tools.ietf.org/src/db/new/redesign/models.png).
 The Sprint will be [run in the same way](https://github.com/ietf-svn-conversion/datatracker/wiki/IETFSprintHowto#) as the
@@ -25,7 +25,7 @@ see the [SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/wi
 During the sprint, please update the two tables below; this helps both with
 coordination and with getting the code merged, released, and deployed :-)
 
-See you in Prague!
+See you in Quebec!
 
 
 ## This sprint's plan
