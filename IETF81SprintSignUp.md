@@ -14,4 +14,5 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Lars Eggert|lars.eggert@nokia.com|A bit|A bit||
 |Adam Roach|adam@nostrum.com|Yes|Yes||
 |Tero Kivinne|kivinen@iki.fi|Somewhat|Somewhat||
+|Suresh Krishnan|suresh.krishnan@ericsson.com|Yes|A bit||
 
