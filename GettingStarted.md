@@ -22,6 +22,8 @@ Most of the other "ietf" sub-directories, such as "idtracker", contain the pytho
 |`models.py`|This has the data models for the tool area. |
 |`views.py`|This has the views for this tool area, and is where views are bound to the template. |
 
+Check [DatabaseSchemaDescription](https://github.com/ietf-svn-conversion/datatracker/wiki/DatabaseSchemaDescription) for an overview of how the database is structured.
+
 ## Adding A New Web Page
 
 To add a new page to the tools, first explore the `models.py` to see if the model you need already exists.  Within `models.py` are classes such as:
