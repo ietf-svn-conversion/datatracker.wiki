@@ -1,3 +1,5 @@
+# Converting to the new schema
+
 Getting from the old schema to the new schema is a three step process:
 
  1. Checkout the conversion branch (IolaSchemaConversion)
