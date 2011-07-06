@@ -16,4 +16,5 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Tero Kivinne|kivinen@iki.fi|Somewhat|Somewhat||
 |Suresh Krishnan|suresh.krishnan@ericsson.com|Yes|A bit||
 |Wes Eddy|wes@mti-systems.com|Yes|Not Yet|Afternoon Only|
+|Dow Street|dow.street@linquest.com|Somewhat|Somewhat|Afternoon Only|
 
