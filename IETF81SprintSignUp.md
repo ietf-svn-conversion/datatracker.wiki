@@ -19,3 +19,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Dow Street|dow.street@linquest.com|Somewhat|Somewhat|Afternoon Only|
 |Ondřej Surý|ondrej@sury.org|Yes|A little|Coffee needed for work :)|
 |Tony Hansen|tony@att.com|yes|some||
+|Ryan Cross|rcross@amsl.com|yes|yes||
