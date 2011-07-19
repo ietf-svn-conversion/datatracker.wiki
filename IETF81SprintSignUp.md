@@ -11,10 +11,8 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Henrik Levkowetz|henrik@levkowetz.com|Yes|Yes| |
 |Robert Sparks|RjS@nostrum.com|Yes|Yes| |
 |Russ Housley|housley@vigilsec.com|Just a little|No|Help with needs|
-|Lars Eggert|lars.eggert@nokia.com|A bit|A bit||
-looking to work on IRTF-related extensions, helpers welcome|
+|Lars Eggert|lars.eggert@nokia.com|A bit|A bit| looking to work on IRTF-related extensions, helpers welcome |
 |Adam Roach|adam@nostrum.com|Yes|Yes||
-| --- | --- | --- | --- |
 |Tero Kivinne|kivinen@iki.fi|Somewhat|Somewhat||
 |Suresh Krishnan|suresh.krishnan@ericsson.com|Yes|A bit||
 |Wes Eddy|wes@mti-systems.com|Yes|Not Yet|Afternoon Only|
