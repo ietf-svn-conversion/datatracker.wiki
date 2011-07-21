@@ -20,3 +20,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Ondřej Surý|ondrej@sury.org|Yes|A little|Coffee needed for work :)|
 |Tony Hansen|tony@att.com|yes|some||
 |Ryan Cross|rcross@amsl.com|yes|yes||
+|Julian Reschke|julian.reschke@greenbytes.de|No|No|(only a ~50% chance of coming) |
