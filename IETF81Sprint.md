@@ -9,7 +9,7 @@ completed and released a good number of individual enhancements.
 
 If you plan to participate, please sign up on the [IETF81SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF81SprintSignUp#) page.
 
-This sprint will take place from 9:30 to 18:00 in the [TBD Room].
+This sprint will take place from 9:30 to 18:00 in room 2000D.
 The coding will end 18:00 on the dot, with dinner and follow-up afterwards.
 
 We have the mailing list "codesprints@ietf.org" to help with coordination and
