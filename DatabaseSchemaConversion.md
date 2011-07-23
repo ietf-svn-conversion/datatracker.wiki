@@ -4,7 +4,7 @@ Getting from the old schema to the new schema is a three step process:
 
  1. Checkout the conversion branch (IolaSchemaConversion):
 ```
-   svn co http://svn.tools.ietf.org/svn/tools/ietfdb/branch/iola/conversion
+svn co http://svn.tools.ietf.org/svn/tools/ietfdb/branch/iola/conversion
 ```
  1. Run `python manage.py syncdb` to get the new model schemas into the database; they're currently in `redesign/*/models.py`
  1. Run the import scripts that imports data from the old schema into the new. They are in `redesign/importing/`.
