@@ -40,6 +40,8 @@ It's quite all right to pick and complete multiple tasks :-)
 | --- | --- | --- |
 | RjS | Combine Edit and Change State Dialogs | http://trac.tools.ietf.org/tools/ietfdb/ticket/683 |
 | Suresh | Allow adding docs in AD is watching | http://trac.tools.ietf.org/tools/ietfdb/ticket/684 |
+| Elwyn | Mangled URLs in tracker comments | http://trac.tools.ietf.org/tools/ietfdb/ticket/689  |
+||
 
 ## Completed code ready for merge and release
 
