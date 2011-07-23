@@ -63,6 +63,7 @@ henrik@levkowetz.com.
 | Suresh | personal/suresh/v3.56@3249 | | Allow ADs to add docs in AD is watching | d29e54081a98e0b18a673f9ea72a5ff036eca4a3 |
 | Suresh | personal/suresh/v3.56@3254 | | Allow ADs to search the IESG ML for a draft | b10079e74075805152a148aaf15233f476d7b58f |
 | Kivinen | personal/kivinen/v.36@3259  |  |  Allow searching for std5 or BCP 79   |   |
+| Kivinen | personal/kivinen/v.36@3260  | Note that this requires that tool style html files are available in the datatracker machine and the 2 new variables point where they can be found.  |    |
 
 ## Wishlist (for this sprint or future sprints)
 
