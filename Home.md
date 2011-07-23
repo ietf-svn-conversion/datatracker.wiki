@@ -24,7 +24,7 @@ on several fronts:
    design is in the last stages.  An overview of the new schema is available
    on the [DatabaseSchemaDescription](https://github.com/ietf-svn-conversion/datatracker/wiki/DatabaseSchemaDescription) page, and a description of how to convert
    the current database to the new one is available on the [DatabaseSchemaConversion](https://github.com/ietf-svn-conversion/datatracker/wiki/DatabaseSchemaConversion)
-   page.
+   page. 
 
    The design was done by Henrik
    Levkowetz and reviewed by Pasi Eronen.  See a graphical representation
