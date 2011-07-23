@@ -53,6 +53,7 @@ henrik@levkowetz.com.
 | --- | --- | --- | --- | --- |
 | Adam | personal/adam/v3.56@3240 | | | Adds .csv agenda format for external tools (e.g. iPhone and Android apps) |
 | RjS | personal/rjs/v3.56@3238 | | | Changes how to get to the IESG state changing form |
+| Suresh | personal/suresh/v3.56@3249 | | | Allow ADs to add docs in AD is watching |
 
 
 ## Wishlist (for this sprint or future sprints)
