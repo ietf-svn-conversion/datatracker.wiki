@@ -24,7 +24,8 @@ DATABASE_PASSWORD = 'ietf'
 DATABASE_HOST     = 'merlot.tools.ietf.org'
 DATABASE_PORT     = ''
 CACHE_BACKEND     = 'locmem://'
-
+SERVER_MODE	  = 'development'
+DEBUG             = True
 ```
 
 (There will already be a settings.py file in that directory that will import
