@@ -21,7 +21,12 @@ on several fronts:
    features and fixes over the last couple of years.
 
  * Conversion from the old 'it-just-grew' database design to a new
-   design is in the last stages.  The design was done by Henrik
+   design is in the last stages.  An overview of the new schema is available
+   on the [DatabaseSchemaDescription](https://github.com/ietf-svn-conversion/datatracker/wiki/DatabaseSchemaDescription) page, and a description of how to convert
+   the current database to the new one is available on the [DatabaseSchemaConversion](https://github.com/ietf-svn-conversion/datatracker/wiki/DatabaseSchemaConversion)
+   page.
+
+   The design was done by Henrik
    Levkowetz and reviewed by Pasi Eronen.  See a graphical representation
    of the [old](http://merlot.tools.ietf.org/src/db/new/redesign/old-models.png)
    and [new](http://merlot.tools.ietf.org/src/db/new/redesign/models.png) schema.
