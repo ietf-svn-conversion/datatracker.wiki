@@ -30,7 +30,8 @@ on several fronts:
    The design was done by Henrik
    Levkowetz and reviewed by Pasi Eronen.  See a graphical representation
    of the [old](http://merlot.tools.ietf.org/src/db/new/redesign/old-models.png)
-   and [new](http://merlot.tools.ietf.org/src/db/new/redesign/models.png) schema.
+   and [new](http://merlot.tools.ietf.org/src/db/iola/conversion/redesign/models.png)
+   schema.
    It is being implemented by a contractor, IOLA.  See IolaSchemaConversion.
 
  * Major Functionality enhancements are accomplished by first developing
