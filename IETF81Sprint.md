@@ -44,6 +44,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | Wes | search for directorate reviews (and learn django!) | n/a/ |
 | --- | --- | --- |
 | Suresh | AD search link for messages related to a specific draft | http://trac.tools.ietf.org/tools/ietfdb/ticket/655 |
+| Ryan | clear ballot ability for secretariat | http://trac.tools.ietf.org/tools/ietfdb/ticket/673 |
 
 ## Completed code ready for merge and release
 
