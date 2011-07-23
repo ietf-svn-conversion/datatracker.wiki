@@ -38,7 +38,6 @@ It's quite all right to pick and complete multiple tasks :-)
 
 | **Who** | **Short Description** | **Link to [EnhancementIdeas](https://github.com/ietf-svn-conversion/datatracker/wiki/EnhancementIdeas) item** |
 | --- | --- | --- |
-| RjS | Combine Edit and Change State Dialogs | http://trac.tools.ietf.org/tools/ietfdb/ticket/683 |
 | Suresh | Allow adding docs in AD is watching | http://trac.tools.ietf.org/tools/ietfdb/ticket/684 |
 | Elwyn | Mangled URLs in tracker comments | http://trac.tools.ietf.org/tools/ietfdb/ticket/689  |
 ||
@@ -53,6 +52,7 @@ henrik@levkowetz.com.
 | **Who** | **branch@revision** | **Changelog message** | **Release status** | **Notes** |
 | --- | --- | --- | --- | --- |
 | Adam | personal/adam/v3.56@3240 | | | Adds .csv agenda format for external tools (e.g. iPhone and Android apps) |
+| RjS | personal/rjs/v3.56@3238 | | |
 
 
 ## Wishlist (for this sprint or future sprints)
