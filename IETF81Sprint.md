@@ -41,6 +41,8 @@ It's quite all right to pick and complete multiple tasks :-)
 | Suresh | Allow adding docs in AD is watching | http://trac.tools.ietf.org/tools/ietfdb/ticket/684 |
 | Elwyn | Mangled URLs in tracker comments | http://trac.tools.ietf.org/tools/ietfdb/ticket/689  |
 ||
+| Wes | search for directorate reviews (and learn django!) | n/a/ |
+| --- | --- | --- |
 
 ## Completed code ready for merge and release
 
