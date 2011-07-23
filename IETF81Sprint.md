@@ -52,7 +52,7 @@ henrik@levkowetz.com.
 | **Who** | **branch@revision** | **Changelog message** | **Release status** | **Notes** |
 | --- | --- | --- | --- | --- |
 | Adam | personal/adam/v3.56@3240 | | | Adds .csv agenda format for external tools (e.g. iPhone and Android apps) |
-| RjS | personal/rjs/v3.56@3238 | | |
+| RjS | personal/rjs/v3.56@3238 | | | Changes how to get to the IESG state changing form |
 
 
 ## Wishlist (for this sprint or future sprints)
