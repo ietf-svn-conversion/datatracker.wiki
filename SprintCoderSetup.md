@@ -5,7 +5,7 @@
 Each sprint participant will get their own branch to work in. You'll do something like this to check it out:
 
 ```
-svn co http://svn.tools.ietf.org/svn/tools/ietfdb/sprint/77/yourname
+svn co http://svn.tools.ietf.org/svn/tools/ietfdb/personal/<<yourname>>/<<version>>
 ```
 
 We have the mailing list "codesprints@ietf.org" to help with coordination and for use during the event. Please make sure you're subscribed before the event starts. More info on the list is available at [https://www.ietf.org/mailman/listinfo/codesprints](https://www.ietf.org/mailman/listinfo/codesprints).
@@ -74,6 +74,15 @@ Usually these are in the directory containing 'manage.py'.
 It's probably because you don't have a local settings file. Create one as described above.
 
 If the command complains about `Error loading MySQLdb module`, be sure to install the python-mysqldb package.
+
+If this doesn't work, and you are running python 2.6.7 or higher, it is possible that the
+python egg import support is broken in its handling of PYTHONPATH.  If so, you need to find
+the `easy-install.pth` file in either python's `dist-packages` or `system-packages` 
+directory, and do the equivalent of
+```
+  sed 's/p=getattr(sys,'__egginsert',0); sys.path[p:p]=new;/p=getattr(sys,'__egginsert',len(os.environ.get('PYTHONPATH','').split(os.pathsep))); sys.path[p:p]=new;/'
+```
+on the last line of this file.
 
 Please note that the SVN checkout comes with its own copy
 of Django, and it is important to set the PYTHONPATH variable 
