@@ -78,11 +78,17 @@ If the command complains about `Error loading MySQLdb module`, be sure to instal
 If this doesn't work, and you are running python 2.6.7 or higher, it is possible that the
 python egg import support is broken in its handling of PYTHONPATH.  If so, you need to find
 the `easy-install.pth` file in either python's `dist-packages` or `system-packages` 
-directory, and do the equivalent of
+directory, and change a part of the last line (which starts out with 'import sys; new=...'):
+
+Change this part:
 ```
-  sed 's/p=getattr(sys,'__egginsert',0); sys.path[p:p]=new;/p=getattr(sys,'__egginsert',len(os.environ.get('PYTHONPATH','').split(os.pathsep))); sys.path[p:p]=new;/'
+p=getattr(sys,'__egginsert',0); sys.path[p:p]=new;
 ```
-on the last line of this file.
+to instead read
+```
+p=getattr(sys,'__egginsert',len(os.environ.get('PYTHONPATH','').split(os.pathsep))); sys.path[p:p]=new;
+```
+.
 
 Please note that the SVN checkout comes with its own copy
 of Django, and it is important to set the PYTHONPATH variable 
