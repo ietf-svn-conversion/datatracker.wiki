@@ -50,6 +50,7 @@ henrik@levkowetz.com.
 
 | **Who** | **branch@revision** | **Changelog message** | **Release status** | **Notes** |
 | --- | --- | --- | --- | --- |
+| Adam | personal/adam/v3.56@3240 | | | Adds .csv agenda format for external tools (e.g. iPhone and Android apps) |
 
 
 ## Wishlist (for this sprint or future sprints)
