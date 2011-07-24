@@ -47,7 +47,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | Ryan | clear ballot ability for secretariat | http://trac.tools.ietf.org/tools/ietfdb/ticket/673 |
 | Kivinen | Allow searching for std5 or BCP 79   | http://trac.tools.ietf.org/tools/ietfdb/ticket/485  |
 | Kivinen | Allow setting of cookie to select tool style html format for draft / rfcs  | http://trac.tools.ietf.org/tools/ietfdb/ticket/682  |
-| Dow | #478 Allowing search by position: "any AD/AD name" has position "any/Yes/NoObj/Discuss/..." |
+| Dow | #478 Allowing search by position: "any AD/AD name" has position "any/Yes/NoObj/Discuss/..." | http://trac.tools.ietf.org/tools/ietfdb/ticket/478 |
 
 ## Completed code ready for merge and release
 
