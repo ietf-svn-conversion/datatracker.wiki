@@ -11,6 +11,6 @@
 |ID Tracking      |Yaco |In Progress |[community](https://github.com/ietf-svn-conversion/datatracker/tree/branch/yaco/community) |{19}|[yaco-community-tool](http://ietf.org/mail-archive/web/yaco-community-tool/)|
 |Rfc-ed/IANA Sync |     |Bid         |[statesync](https://github.com/ietf-svn-conversion/datatracker/tree/branch/xxxx/statesync) |{20}|
 |WG Charter Tool  |IOLA |Awarded     |[wgcharter](https://github.com/ietf-svn-conversion/datatracker/tree/branch/iola/wgcharter) |{21}|[iola-wgcharter-tool](http://www.ietf.org/mail-archive/web/iola-wgcharter-tool)|
-|Liaison Extension|     |Spec Writing|
+|Liaison Extension|     |Spec Writing|   |   |
 
 
