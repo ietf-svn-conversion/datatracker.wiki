@@ -12,7 +12,7 @@
 |WG Charter Tool  |IOLA |In Progress |RFC6292 | martin@iola.dk| [wgcharter](https://github.com/ietf-svn-conversion/datatracker/tree/branch/iola/wgcharter) |{21}|[iola-wgcharter-tool](http://www.ietf.org/mail-archive/web/iola-wgcharter-tool)|
 |*Rfc-ed/IANA Sync* | |Bid         |draft-ietf-genarea-datatracker-iana-rfced-extns | | [statesync](https://github.com/ietf-svn-conversion/datatracker/tree/branch/xxxx/statesync) |{20}|   |
 |Alternate Streams|Yaco  |Awarded | RFC6322| angel@yaco.es| |{15} |[yaco-wgchair-tracker](http://ietf.org/mail-archive/web/yaco-wgchair-tracker/)|
-|*Liaison Extension*| |Discussions|   |   |   | |
-|*Email Archive*|     |Discussions|   |   |   | |
+|*Liaison Extension*| |Discussions|   |   |   | | |
+|*Email Archive*|     |Discussions|   |   |   | | |
 
 
