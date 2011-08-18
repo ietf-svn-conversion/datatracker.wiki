@@ -12,7 +12,8 @@
 |WG Charter Tool  |IOLA |In Progress: *Nearly done. Acceptance start Aug. 19?* |RFC6292 | martin@iola.dk| [wgcharter](https://github.com/ietf-svn-conversion/datatracker/tree/branch/iola/wgcharter) |{21}|[iola-wgcharter-tool](http://www.ietf.org/mail-archive/web/iola-wgcharter-tool)|
 |Rfc-ed/IANA Sync |IOLA |Awarded         |draft-ietf-genarea-datatracker-iana-rfced-extns | martin@iola.dk| [statesync](https://github.com/ietf-svn-conversion/datatracker/tree/branch/xxxx/statesync) |{20}|   |
 |Alternate Streams|Yaco  |In Progress: *Almost done.  Acceptance start Aug. 22* | RFC6322| esanchez@yaco.es| |{15} |[yaco-wgchair-tracker](http://ietf.org/mail-archive/web/yaco-wgchair-tracker/)|
+|*Milestone Management*|     | Spec Work |   |   |   | | |
+|*Agenda Scheduling*|     | Spec. Work |   |   |   | | |
 |*Liaison Extension*| |Discussions|   |   |   | | |
 |*Email Archive*|     |Discussions|   |   |   | | |
-
 
