@@ -1,5 +1,7 @@
+[[TOC(ProjectList,ProjectStatus*,titleindex)]]
 ```
 #!rst
+
 --------------------------------------------------------------------------------
 Status for the Alternate Streams Project: 19 Aug 2011 - 26 Aug 2011
 --------------------------------------------------------------------------------
@@ -220,3 +222,5 @@ b) In response to your latest email about the problem installing the CLI tool un
 
 
 ```
+
+
