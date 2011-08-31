@@ -1,3 +1,4 @@
+[[TOC(ProjectList,ProjectStatus*,titleindex)]]
 ```
 #!rst
 
