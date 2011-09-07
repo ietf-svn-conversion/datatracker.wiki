@@ -1,6 +1,6 @@
-# IETF81 Sprint Signup
+# IETF82 Sprint Signup
 
-Please add yourself to this list if you will be coming to the [code sprint before IETF81 ](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF81Sprint#). 
+Please add yourself to this list if you will be coming to the [code sprint before IETF82 ](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF82Sprint#). 
 
 (You need to sign in first in order to edit this page, in case you don't see any *Edit* button below.)
 
