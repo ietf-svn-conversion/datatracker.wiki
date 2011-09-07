@@ -1,13 +1,13 @@
-# IETF81 Code Sprint
+# IETF82 Code Sprint
 
-The IETF 81 Code Sprint in Quebec City will focus on enhancements to the
+The IETF 82 Code Sprint in Quebec City will focus on enhancements to the
 current tracker, and on starting to use parts of the new
 [database scheme](http://merlot.tools.ietf.org/src/db/new/redesign/models.png).
 The Sprint will be [run in the same way](https://github.com/ietf-svn-conversion/datatracker/wiki/IETFSprintHowto#) as the
 successful [IETF77Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF77Sprint#) and [IETF78Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF78Sprint#) where we
 completed and released a good number of individual enhancements.
 
-If you plan to participate, please sign up on the [IETF81SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF81SprintSignUp#) page.
+If you plan to participate, please sign up on the [IETF82SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF82SprintSignUp#) page.
 
 This sprint will take place from 9:30 to 18:00 in room 2000D.
 The coding will end 18:00 on the dot, with dinner and follow-up afterwards.
@@ -46,14 +46,14 @@ It's quite all right to pick and complete multiple tasks :-)
 | Suresh | AD search link for messages related to a specific draft | http://trac.tools.ietf.org/tools/ietfdb/ticket/655 |
 | Ryan | clear ballot ability for secretariat | http://trac.tools.ietf.org/tools/ietfdb/ticket/673 |
 | Kivinen | Allow searching for std5 or BCP 79   | http://trac.tools.ietf.org/tools/ietfdb/ticket/485  |
-| Kivinen | Allow setting of cookie to select tool style html format for draft / rfcs  | http://trac.tools.ietf.org/tools/ietfdb/ticket/683  |
+| Kivinen | Allow setting of cookie to select tool style html format for draft / rfcs  | http://trac.tools.ietf.org/tools/ietfdb/ticket/682  |
 | Dow | #478 Allowing search by position: "any AD/AD name" has position "any/Yes/NoObj/Discuss/..." | http://trac.tools.ietf.org/tools/ietfdb/ticket/478 |
 
 ## Completed code ready for merge and release
 
 Please fill in the following table when you have something which is ready
 to merge and release, and send a brief message to the sprint's committer
-to notify him about the new code.  Committer for the IETF 81 Sprint is
+to notify him about the new code.  Committer for the IETF 82 Sprint is
 henrik@levkowetz.com.
 
 | **Who** | **branch@revision** | **Changelog message** | **Notes** | **Merged** | **Released** |
