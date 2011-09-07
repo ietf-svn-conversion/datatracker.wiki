@@ -1,6 +1,6 @@
 # IETF82 Code Sprint
 
-The IETF 82 Code Sprint in Quebec City will focus on enhancements to the
+The IETF 82 Code Sprint in Taipei will focus on enhancements to the
 current tracker, and on starting to use parts of the new
 [database scheme](http://merlot.tools.ietf.org/src/db/new/redesign/models.png).
 The Sprint will be [run in the same way](https://github.com/ietf-svn-conversion/datatracker/wiki/IETFSprintHowto#) as the
@@ -9,7 +9,7 @@ completed and released a good number of individual enhancements.
 
 If you plan to participate, please sign up on the [IETF82SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF82SprintSignUp#) page.
 
-This sprint will take place from 9:30 to 18:00 in room 2000D.
+This sprint will take place from 9:30 to 18:00 in room <<tbd>>.
 The coding will end 18:00 on the dot, with dinner and follow-up afterwards.
 
 We have the mailing list "codesprints@ietf.org" to help with coordination and
