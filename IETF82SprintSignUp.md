@@ -12,4 +12,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Robert Sparks|RjS@nostrum.com|Yes|Yes| |
 |Russ Housley|housley@vigilsec.com|Just a little|No|Help with needs|
 |Adam Roach|adam@nostrum.com|Sure|Why not| |
-|Lars Eggert|lars.eggert@nokia.com«|Yes|Somewhat| |
+|Lars Eggert|lars.eggert@nokia.com|Yes|Somewhat| |
