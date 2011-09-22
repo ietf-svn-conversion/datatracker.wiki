@@ -13,3 +13,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Russ Housley|housley@vigilsec.com|Just a little|No|Help with needs|
 |Adam Roach|adam@nostrum.com|Sure|Why not| |
 |Lars Eggert|lars.eggert@nokia.com|Yes|Somewhat| |
+|Tero Kivinen|kivinen@iki.fi|Somewhat|Somewhat| |
