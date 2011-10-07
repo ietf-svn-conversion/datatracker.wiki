@@ -65,35 +65,7 @@ Status for the DB Conversion Project: 23 Sep 2011 - 30 Sep 2011
 Summary
 =======
 
-(Summarize in one or a few sentences the project status)
-
-
-What's done
-===========
-
-(What's been achieved since the previous report, in text form.  Details
-of commits and issues captured in the repository and issue tracker can
-be found there; there's no need to repeat the details here.)
-
-
-What's next
-===========
-
-(What's planned for the next period)
-
-
-Time plan
-=========
-
-(What is the status relative to the original time plan for the project,
-and a rough guess at project completion date(s))
-
-
-Problems and Possibilities
-==========================
-
-(If any, describe any particular problems and/or possibilities which has
-come to light)
+The developer is on parental leave till beginning of November.
 
 
 --------------------------------------------------------------------------------
