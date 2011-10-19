@@ -15,3 +15,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Lars Eggert|lars.eggert@nokia.com|Yes|Somewhat| |
 |Tero Kivinen|kivinen@iki.fi|Somewhat|Somewhat| |
 |Tony Hansen|tony@att.com|enough to get in trouble|ditto| |
+|Jean Mahoney|mahoney@nostrum.com| | |Help with testing and usability |
