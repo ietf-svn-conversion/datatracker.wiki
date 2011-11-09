@@ -14,4 +14,5 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Adam Roach|adam@nostrum.com|Sure|Why not| |
 |Lars Eggert|lars.eggert@nokia.com|Yes|Somewhat| |
 |Tero Kivinen|kivinen@iki.fi|Somewhat|Somewhat| |
-|Jean Mahoney|mahoney@nostrum.com| | |Help with testing and usability |
+|Tony Hansen|tony@att.com| | |Working remotely this time|
+|Jean Mahoney|mahoney@nostrum.com| | |Help with testing and usability|
