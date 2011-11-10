@@ -6,8 +6,8 @@ Getting from the old schema to the new schema is a three step process:
 ```
 svn co http://svn.tools.ietf.org/svn/tools/ietfdb/branch/iola/conversion
 ```
- 1. Run `python manage.py syncdb` to get the new model schemas into the database; they're currently in `redesign/*/models.py`
- 1. Run the import scripts that imports data from the old schema into the new. They are in `redesign/importing/`. Note that some of them depend on others being run first, this is documented in the comments near the top (e.g. `import-groups.py` assumes `import-roles.py` has been run). You can run `import-all.sh` or just check it for the order.
+ 1. Run `python manage.py syncdb` to get the new model schemas into the database; they're currently in `redesign/*/models.py`; you also need to run some South migrations, do that with `python manage.py migrate`.
+ 1. Run the import scripts that imports data from the old schema into the new. They are in `redesign/importing/`. Note that some of them depend on others being run first, this is documented in the comments near the top (e.g. `import-groups.py` assumes `import-roles.py` has been run). You can run `import-all.sh` or just check it to see the ordering.
 
 Importing the drafts and RFCs can take a long time, if you just need to get the thing running, skip them and instead find yourself the name of a draft or RFC and run
 ```
