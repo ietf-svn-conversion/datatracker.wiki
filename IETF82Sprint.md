@@ -50,7 +50,7 @@ henrik@levkowetz.com.
 | --- | --- | --- | --- | --- | --- |
 | RjS | personal/rjs/v3.63@3599 |Changed the AD status page to group documents by current state. | Also fixed one .txt file that wasn't turning autoescape off | | |
 | RjS | personal/rjs/v3.63@3601 |Marked ex-ADs with square brackets | | | |
-
+| Lars | personal/lars/v3.63@3602 | Fix typo. | | | |
 
 
 ## Wishlist (for this sprint or future sprints)
