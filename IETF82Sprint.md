@@ -49,6 +49,7 @@ henrik@levkowetz.com.
 | **Who** | **branch@revision** | **Changelog message** | **Notes** | **Merged** | **Released** |
 | --- | --- | --- | --- | --- | --- |
 | RjS | personal/rjs/v3.63@3599 |Changed the AD status page to group documents by current state. | Also fixed one .txt file that wasn't turning autoescape off | | |
+| RjS | personal/rjs/v3.63@3601 |Marked ex-ADs with square brackets | | | |
 
 
 
