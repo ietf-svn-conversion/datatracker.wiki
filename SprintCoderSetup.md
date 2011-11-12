@@ -88,13 +88,20 @@ to instead read
 ```
 p=getattr(sys,'__egginsert',len(os.environ.get('PYTHONPATH','').split(os.pathsep))); sys.path[p:p]=new;
 ```
-.
+
+Alternatively (this works for Lars, the above setting of `PYTHONPATH` from the command line did not), you can add these two lines to the top of your `manage.py` script:
+```
+import sys 
+sys.path.insert(0, '../')
+```
+
 
 Please note that the SVN checkout comes with its own copy
 of Django, and it is important to set the PYTHONPATH variable 
 as shown above to make sure that copy of Django is used 
 (instead of other versions, such as those coming with your Linux
 distribution).
+
 
 ## Running the local development server
 ```
