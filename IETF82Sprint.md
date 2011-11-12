@@ -49,7 +49,7 @@ henrik@levkowetz.com.
 | **Who** | **branch@revision** | **Changelog message** | **Notes** | **Merged** | **Released** |
 | --- | --- | --- | --- | --- | --- |
 | RjS | personal/rjs/v3.63@3599 |Changed the AD status page to group documents by current state. | Also fixed one .txt file that wasn't turning autoescape off | d51adcf2b3b3afee89c41db734784c3330a58305 | |
-| RjS | personal/rjs/v3.63@3601 |Marked ex-ADs with square brackets | | | |
+| RjS | personal/rjs/v3.63@3601 |Marked ex-ADs with square brackets | | 11002891fd25df4f2686596c702ae8c5131b192e | |
 | Lars | personal/lars/v3.63@3602 | Fix typo. | | | |
 | Lars | personal/lars/v3.63@3603 | Automatically set the recipients of RFC5742 review emails sent by the IESG based on the RFC Stream. Fixes #744. | | | |
 
