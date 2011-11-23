@@ -22,6 +22,16 @@ be considered only a place to jot down notes on instructions'''
    has been fixed, that should be indicated as 'Fixes bug #42' or similar
    as described in [SvnTracHooks](https://github.com/ietf-svn-conversion/datatracker/wiki/SvnTracHooks).
 
+## Issue Tracking
+
+ * A Trac instance will be set up for each project, or an existing Trac
+   instance will be set up with a specific 'component' for the project.
+ * The project documentation (and web pages, if the project creates such)
+   should provide a URL / Link to the issue tracker to make it easy to
+   report issues there.
+ * Users should be expected to report issues in the issue tracker.
+ * Developers should close issues when handled (this is most easily done
+   using the [SvnTracHooks](https://github.com/ietf-svn-conversion/datatracker/wiki/SvnTracHooks) when committing a fix).
 
 ## Required Files
 
