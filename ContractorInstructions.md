@@ -23,8 +23,15 @@ be considered only a place to jot down notes on instructions'''
    license to be used is at all times that prescribed by the IETF Trust,
    with the removal of the words 'and the persons identified as authors of
    the code' when the code has been produced as Work for Hire.
- * A debian 'control' file is desired if the software can be packaged for
-   linux distributions.
+ * *changelog*: A file at the top of the code tree for each separately
+   distributable part of the project.  Normally there are only one, but if
+   the project contains for instance separate CLI and GUI parts, they would
+   have separate *changelog* files.  This file should be in the
+   [debian changelog format](http://www.debian.org/doc/debian-policy/ch-source.html#s-dpkgchangelog)
+ * A debian *control* file is desired, also in cases where the package is not
+   directly intended for debian packaging.  Content from this file is used
+   to automatically build some of the tools description pages at tools.ietf.org.
+   See the [debian control file description](http://www.debian.org/doc/debian-policy/ap-pkg-controlfields.html)
 
 ## Current License
 
