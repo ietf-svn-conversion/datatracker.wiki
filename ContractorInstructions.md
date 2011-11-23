@@ -1,3 +1,4 @@
+[[TOC]]
 
 # Instructions for IETF Software Development Contractors
 
@@ -10,6 +11,17 @@ be considered only a place to jot down notes on instructions'''
    Friday.  Please fill in and return even if nothing has happened.
 
 ## Repository Commits
+
+ * The primary repository for the development shall be the repository set
+   up for the project by the IETF's Project Manager (or equivalent).  For
+   instance, here is the repository for the IESG tracker conversion project:
+   http://svn.tools.ietf.org/svn/tools/ietfdb/branch/iola/iesg-tracker/
+ * Best Current Practice for repository commits should be followed, which
+   means that commits should be done for each completed functional change and
+   bugfix, with commit messages indicating what has been fixed.  If a bug
+   has been fixed, that should be indicated as 'Fixes bug #42' or similar
+   as described in [SvnTracHooks](https://github.com/ietf-svn-conversion/datatracker/wiki/SvnTracHooks).
+
 
 ## Required Files
 
@@ -27,11 +39,29 @@ be considered only a place to jot down notes on instructions'''
    distributable part of the project.  Normally there are only one, but if
    the project contains for instance separate CLI and GUI parts, they would
    have separate *changelog* files.  This file should be in the
-   [debian changelog format](http://www.debian.org/doc/debian-policy/ch-source.html#s-dpkgchangelog)
+   [debian changelog format](http://www.debian.org/doc/debian-policy/ch-source.html#s-dpkgchangelog).  It should contain descriptions of all major functional
+   changes and additions for each release.  For an example, see
+   [code:trunk/changelog]
  * A debian *control* file is desired, also in cases where the package is not
    directly intended for debian packaging.  Content from this file is used
    to automatically build some of the tools description pages at tools.ietf.org.
    See the [debian control file description](http://www.debian.org/doc/debian-policy/ap-pkg-controlfields.html)
+
+## Testing
+
+ * Reasonably comprehensive test suites should be written and committed to
+   the project repository.
+ * Projects written for Django should use Django's test facility, in files
+   tests.py in each application directory.
+ * Other projects, written in Python, should use Python's doctests or unittest
+   framework.
+ * Other projects should use the best practice for the respective code
+   environment for testing.
+ * When a reported functional bug is being addressed, a test must be written
+   or updated to fail while the bug is present and succeed when it has been
+   fixed, and made part of the bugfix.  This is not applicable for minor
+   functional bugs, typos or template changes.
+   
 
 ## Current License
 
