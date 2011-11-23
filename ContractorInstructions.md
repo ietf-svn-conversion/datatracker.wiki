@@ -19,7 +19,7 @@ be considered only a place to jot down notes on instructions'''
  * *LICENCE*: The license prescribed by the IETF Trustees in the latest
    Trust Legal Provisions document at http://trustee.ietf.org/license-info.
    The current license as of 23 Nov. 2011 is reproduced below under
-   *[#Current_Licence Current Licence]* for ease of reference, but the
+   *[#CurrentLicence Current Licence]* for ease of reference, but the
    license to be used is at all times that prescribed by the IETF Trust,
    with the removal of the words 'and the persons identified as authors of
    the code' when the code has been produced as Work for Hire.
