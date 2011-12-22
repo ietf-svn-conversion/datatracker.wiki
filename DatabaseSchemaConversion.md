@@ -1,13 +1,18 @@
 # Converting to the new schema
 
-Getting from the old schema to the new schema is a three step process:
+Before you begin, make sure you got data from old schema loaded in a local MySQL. Then getting from the old schema to the new schema consists of these steps:
 
  1. Checkout the conversion branch (IolaSchemaConversion):
 ```
 svn co http://svn.tools.ietf.org/svn/tools/ietfdb/branch/iola/conversion
 ```
- 1. Run `python manage.py syncdb` to get the new model schemas into the database; they're currently in `redesign/*/models.py`; you also need to run some South migrations, do that with `python manage.py migrate`.
- 1. Run the import scripts that imports data from the old schema into the new. They are in `redesign/importing/`. Note that some of them depend on others being run first, this is documented in the comments near the top (e.g. `import-groups.py` assumes `import-roles.py` has been run). You can run `import-all.sh` or just check it to see the ordering.
+ 1. Rename the old database from "ietf" to "ietf_legacy". You can do this with a script in redesign/importing (it asks for a MySQL admin user/password):
+```
+redesign/importing/move-tables-to-db.sh ietf ietf_legacy
+```
+ Make sure the database user used by Django can read the legacy data (e.g. run `mysql` and type `grant select on ietf_legacy.* to ietf@localhost;`.
+ 1. Run `python manage.py syncdb` inside the "ietf/" subdirectory to get the new model schemas into the "ietf" database which at this point should be empty - answer "no" when it asks for a superuser to be created (you'll get one from the import in the next step).
+ 1. Run the import scripts that import data from the old database into the new. They are in `redesign/importing/`. Note that some of them depend on others being run first, this is documented in the comments near the top (e.g. `import-groups.py` assumes `import-roles.py` has been run). You can run `import-all.sh` or just check it to see the ordering.
 
 Importing the drafts and RFCs can take a long time, if you just need to get the thing running, skip them and instead find yourself the name of a draft or RFC and run
 ```
