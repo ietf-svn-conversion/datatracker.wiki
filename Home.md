@@ -43,8 +43,11 @@ on several fronts:
 
 A series of code sprints have been held, and will continue to be held:
 
- * **IETF 82**: The [IETF82Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF82Sprint#) will be held Saturday before IETF 82 in
-   Taipei.  Please sign up on the [IETF82SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF82SprintSignUp#) page.
+ * **IETF 83**: The [IETF82Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF82Sprint#) will be held Saturday before IETF 83 in
+   Paris.  Please sign up on the [IETF83SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF83SprintSignUp#) page.
+
+ * **IETF 82**: The [IETF82Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF82Sprint#) was held Saturday before IETF 82 in
+   Taipei.
 
  * **IETF 81**: The [IETF81Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF81Sprint#) was held Saturday before IETF 81 in
    Quebec City.
