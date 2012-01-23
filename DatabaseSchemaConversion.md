@@ -16,7 +16,8 @@ create database ietf_new;
     (Please note that the repository version of ietf/settings.py ships without a
     password setting, and the stanza above also doesn't set any password.  In a
     production setting you should probably set a password for the database with
-    ` set password for ietf@localhost = password("<PASSWORD>"); ` and set up
+    ` set password for ietf@localhost = password("<PASSWORD>"); ` (replace
+    '<PASSWORD>' with your actual password) and set up
     a DATABASES = {} structure in your settings_local.py to define the databases
     with password settings.)
 
@@ -37,7 +38,7 @@ All of the scripts are designed to be rerun without ill effects. Thus if a scrip
 
 ## Trying it out
 
-The conversion branch code base is capable of running both the old and the new schema to make testing easier. The setting USE_DB_REDESIGN_PROXY_CLASSES controls whether the new schema is used.
+The conversion branch code base is capable of running both the old and the new schema to make testing easier. The setting `USE_DB_REDESIGN_PROXY_CLASSES` in `settings.py`controls whether the new schema is used.
 
 Some of the code has been ported over directly to the new schema, but there are also a great deal of views that make use of an emulation layer that pretends to be the old models but are in fact using data from the new models. Most of the code for this layer is in redesign/*/proxy.py with a little bit of helper code in the views in some places.
 
