@@ -20,7 +20,6 @@ create database ietf_new;
     '<PASSWORD>' with your actual password) and set up
     a DATABASES = {} structure in your settings_local.py to define the databases
     with password settings.)
-
  1. Run `python manage.py syncdb --noinput --all` inside the "ietf/" subdirectory to get the new model schemas into the new database.
  1. Run the import scripts that import data from the old database into the new. They are in `redesign/importing/`. The easiest way to import everything is running the `import-all.sh` script.
 
