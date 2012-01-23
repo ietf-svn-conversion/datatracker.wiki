@@ -10,6 +10,7 @@ svn co http://svn.tools.ietf.org/svn/tools/ietfdb/branch/iola/conversion
 ```
 grant all privileges on ietf_new.* to ietf@localhost;
 grant all privileges on test_ietf_new.* to ietf@localhost;
+flush privileges;
 create database ietf_new;
 ```
  1. Run `python manage.py syncdb --noinput --all` inside the "ietf/" subdirectory to get the new model schemas into the new database.
