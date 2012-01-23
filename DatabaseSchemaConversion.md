@@ -13,6 +13,13 @@ grant all privileges on test_ietf_new.* to ietf@localhost;
 flush privileges;
 create database ietf_new;
 ```
+    (Please note that the repository version of ietf/settings.py ships without a
+    password setting, and the stanza above also doesn't set any password.  In a
+    production setting you should probably set a password for the database with
+    ` set password for ietf@localhost = password("<PASSWORD>"); ` and set up
+    a DATABASES = {} structure in your settings_local.py to define the databases
+    with password settings.)
+
  1. Run `python manage.py syncdb --noinput --all` inside the "ietf/" subdirectory to get the new model schemas into the new database.
  1. Run the import scripts that import data from the old database into the new. They are in `redesign/importing/`. The easiest way to import everything is running the `import-all.sh` script.
 
