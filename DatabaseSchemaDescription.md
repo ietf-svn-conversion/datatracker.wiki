@@ -4,6 +4,9 @@ What's described here is a new database schema which is set out to replace an ol
 
 The base of the new schema is in three parts, document, person and group models. Note that in Django terms, a model is a table in the database.
 
+To illustrate the differences between the old and new schema, you could take a
+peek at a diagram of the [old](http://merlot.tools.ietf.org/src/db/new/redesign/old-models.png) and [new](http://merlot.tools.ietf.org/src/db/iola/conversion/redesign/models.png) schema.
+
 ## Document models
 
 These models keep track of various kinds of documents and the changes that happen to them. The `Document` model represents an Internet Draft or RFC or various other kinds of documents such as WG charters. Most information on a document is in the attributes on this model, although some state that results from the interactions with the documents is tracked through `DocEvent`, e.g. if the document has been scheduled for an IESG agenda.
