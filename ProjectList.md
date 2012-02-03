@@ -14,5 +14,5 @@
 |Alternate Streams	|Yaco |Delivered				|RFC6322	|esanchez@yaco.es| |{15} |[yaco-wgchair-tracker](http://ietf.org/mail-archive/web/yaco-wgchair-tracker/)|
 |*Milestone Managmt*	|     | Spec Work				|		|   |   | | |
 |*Agenda Scheduling*	|     | Spec. Work				|		|   |   | | |
-|*Liaison Extension*	|     |Discussions				|		|   |   | | |
+|*Liaison Extension*	|     |Spec. Work				|		|   |   | | |
 |*Email Archive*	|     |Discussions				|		|   |   | | |
