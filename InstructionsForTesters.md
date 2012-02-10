@@ -3,9 +3,9 @@
 Instructions for testing of the DB Schema Conversion Release
 ============================================================
 
-The following instructions are applicable for *Phase 2* of the testing
+The following instructions are applicable for *Phase 3* of the testing
 of the database schema conversion datatracker release, scheduled for
-February 2012.  The instructions will be updated for Phase 3 of the testing.
+February 2012.
 
 Background
 ----------
@@ -22,7 +22,7 @@ Testing Phases
 --------------
 
 The testing is planned to take place in 3 phases over the next 4 weeks (from
-January 16th to February 15th).  In each phase, I would like you spend some
+January 16th to February 17th).  In each phase, I would like you spend some
 time doing the things you usually do with the datatracker.
 
 * Phase 1 is a sanity check case.  During this, the code is running in an
@@ -66,21 +66,22 @@ The following timeline is tentative; slippages may occur::
   Feb 15	Go/No Go decision
   Feb 17	Production cut-over ?
 
-Phase 2 Server Setup
+Phase 3 Server Setup
 --------------------
 
-This deployment permits you to log in with your regular tools login, and
-if the tools login matches your WG chair or AD login in the regular tracker,
-you should also have all the permissions you would have in the production
-tracker.
+This deployment permits you to log in with your regular datatracker login, and
+do everything you would normally do in the tracker.  Any changes you commit
+will however not be propagated to the production tracker, and may be over-
+written by data from the production tracker if changes to the equivalent
+page is made there.
 
-The Phase 2 deployment is currently getting new data from the production
-tracker every 3 hours, so in this phase, you should expect data to be
+The Phase 3 deployment is currently getting new data from the production
+tracker every 30 minutes, so in this phase, you should expect data to be
 up-to-date and correct unless the change was very recent.
 
-The Phase 2 deployment is also running under Apache in the same manner that
-the production server is running, so you should expect similar response times
-as with datatracker.ietf.org.
+The Phase 3 deployment is running on the same server and with the same Apache
+configuration as the production server, so you should expect similar response
+times as with datatracker.ietf.org.
 
 Please bang on this test instance by doing the kind of things you normally
 do with the datatracker, and let us know on the mailing list what you find.
@@ -104,15 +105,15 @@ email address to which delivery will be done anyway. The address is stored in
 the testmailcc cookie in your browser, so make sure cookies are enabled.
 
 To set up an address for delivery from the test server, please go here:
-  http://tracker.tools.ietf.org/accounts/testemail/
+  http://trackerbeta.ietf.org/accounts/testemail/
 
 
 
 Starting Point
 --------------
 
-The Phase 2 test deployment is available here:
-  http://tracker.tools.ietf.org/
+The Phase 3 test deployment is available here:
+  http://trackerbeta.ietf.org/
 
 Issue Reporting
 ---------------
