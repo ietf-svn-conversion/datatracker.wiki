@@ -58,13 +58,13 @@ The following timeline is tentative; slippages may occur::
  		sync and iterative conversion running
   Jan 30	Phase 2 testing starts
   Feb  3	Phase 2 testing ends ?
-  Feb 3-5	Phase 3 deployment on main ietf server, with hourly?
+  Feb 6-11	Phase 3 deployment on main ietf server, with hourly?
  		iterative conversion from live database, and tweak
  		of the production tracker as needed
-  Feb 6	        Phase 3 testing starts ?
-  Feb 14	Phase 3 testing ends ?
+  Feb 14        Phase 3 testing starts
+  Feb 17	Phase 3 testing ends ?
   Feb 15	Go/No Go decision
-  Feb 17	Production cut-over ?
+  Feb 18	Production cut-over ?
 
 Phase 3 Server Setup
 --------------------
@@ -75,9 +75,12 @@ will however not be propagated to the production tracker, and may be over-
 written by data from the production tracker if changes to the equivalent
 page is made there.
 
-The Phase 3 deployment is currently getting new data from the production
-tracker every 30 minutes, so in this phase, you should expect data to be
-up-to-date and correct unless the change was very recent.
+The Phase 3 deployment is currently getting new document data from the
+production tracker every 5 minutes, so in this phase, you should expect
+document data to be up-to-date and correct unless the change was very recent.
+
+Data which isn't document-related is converted from the production system
+once per 24 hours, at approximately 01:05 - 02:40 PST.
 
 The Phase 3 deployment is running on the same server and with the same Apache
 configuration as the production server, so you should expect similar response
