@@ -22,7 +22,7 @@ only copies are available):
     is as follows (this is also described on the [SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintCoderSetup) page):
 ```
 DATABASE_ENGINE   = 'mysql'
-DATABASE_NAME     = 'ietf'
+DATABASE_NAME     = 'ietf_utf8'
 DATABASE_USER     = 'django'
 DATABASE_PASSWORD = '??????'  # Contact henrik@levkowetz.com to get the password
 DATABASE_HOST     = 'merlot.tools.ietf.org'
@@ -37,7 +37,7 @@ DATABASE_PORT     = ''
     
 
 
-    The dump can be downloaded from http://tools.ietf.org/tools/ietfdb.sql.gz .
+    The dump can be downloaded from http://grenache.tools.ietf.org/tools/ietf_utf8.sql.gz .
     Please don't download it too often -- it's updated
     every hour, but if you're working against a local server, you probably
     don't need to update it more often than once every day or week.
@@ -49,13 +49,13 @@ First, install mysql, and make sure you know the mysql root password (if you've 
 Next, create the database and the user:
 
 ```
-$ mysqladmin -u root create ietf
-$ mysql -u root ietf
-GRANT ALL PRIVILEGES ON ietf.* TO django@localhost IDENTIFIED BY 'selectapassword';
+$ mysqladmin -u root create ietf_utf8 charset 'utf8'
+$ mysql -u root ietf_utf8
+GRANT ALL PRIVILEGES ON ietf_utf8.* TO django@localhost IDENTIFIED BY 'selectapassword';
 ```
 
 Then download the dump, and install it:
 
 ```
-$ gunzip < ietfdb.sql.gz | mysql --user=django --password=selectapassword -f ietf
+$ gunzip < ietf_utf8.sql.gz | mysql --user=django --password=selectapassword -f ietf_utf8
 ```
