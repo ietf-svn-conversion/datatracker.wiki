@@ -14,4 +14,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Tero Kivinen|kivinen@iki.fi|a bit|a bit| |
 |Shane Kerr|shane@time-travellers.org|Yes|No||
 |Michael Richardson|mcr@sandelman.ca|Yes|Yes||
-
+|Dan York|york@isoc.org|Yes|Yes|Interested in helping with documentation|
