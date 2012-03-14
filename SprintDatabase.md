@@ -5,27 +5,28 @@ and outside of the IETF Code Sprints, in two ways.  (At some point
 the master database may be made available directly, but for now
 only copies are available):
 
- 1. Several of the tools servers run copies of the database.  By
+ 1. Several of the tools servers run replicated copies of the database.  By
     letting the Django application connect to one of these, you
     avoid having to set up MySql on a local machine, and can still
     test your code against a running copy of the database.  Since
-    it's a copy, there is no concern about deleting or corrupting
-    information, either -- a new fresh copy will be available every
-    hour.
-
-
-    The downside to this method is **high latency** and **hourly resets**.
+    this is a replicated copy of the production database, no writes
+    are permitted to this database (as that would break replication).
     
 
 
-    The Django settings needed to use the database on `merlot.tools.ietf.org`
+    The upside to this is that the database is normally less than a
+    second behind the production database.
+    
+
+
+    The Django settings needed to use the database on `grenache.tools.ietf.org`
     is as follows (this is also described on the [SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintCoderSetup) page):
 ```
-DATABASE_ENGINE   = 'mysql'
+DATABASE_ENGINE   = 'django.db.backends.mysql'
 DATABASE_NAME     = 'ietf_utf8'
-DATABASE_USER     = 'django'
+DATABASE_USER     = 'django_readonly'
 DATABASE_PASSWORD = '??????'  # Contact henrik@levkowetz.com to get the password
-DATABASE_HOST     = 'merlot.tools.ietf.org'
+DATABASE_HOST     = 'grenache.tools.ietf.org'
 DATABASE_PORT     = ''
 ```
 
