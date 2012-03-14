@@ -15,3 +15,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Shane Kerr|shane@time-travellers.org|Yes|No||
 |Michael Richardson|mcr@sandelman.ca|Yes|Yes||
 |Dan York|york@isoc.org|Yes|Yes|Interested in helping with documentation|
+|Adam Roach|adam@nostrum.com|sort of|kind of|Plan on migrating agenda pages to use new structures natively|
