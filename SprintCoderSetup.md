@@ -17,11 +17,11 @@ There also is a jabber room at codesprint@conference.resiprocate.org.
 Create a file named settings_local.py in the ietf directory of your SVN checkout and put these lines in it:
 
 ```
-DATABASE_ENGINE   = 'mysql'
-DATABASE_NAME     = 'ietf'
-DATABASE_USER     = 'ietf'
-DATABASE_PASSWORD = 'ietf'
-DATABASE_HOST     = 'merlot.tools.ietf.org'
+DATABASE_ENGINE   = 'django.db.backends.mysql'
+DATABASE_NAME     = 'ietf_utf8'
+DATABASE_USER     = 'django_readonly'
+DATABASE_PASSWORD = '??????'  # Contact henrik@levkowetz.com to get the password
+DATABASE_HOST     = 'grenache.tools.ietf.org'
 DATABASE_PORT     = ''
 CACHE_BACKEND     = 'locmem://'
 SERVER_MODE	  = 'development'
