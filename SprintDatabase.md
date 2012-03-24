@@ -37,7 +37,8 @@ DATABASES = {
         'PASSWORD': '??????', # Contact henrik@levkowetz.com to get the password
         'HOST': 'grenache.tools.ietf.org'
     },
-```}
+}
+```
 
 
  2. Two of the tools servers also provide a gzipped database dump
