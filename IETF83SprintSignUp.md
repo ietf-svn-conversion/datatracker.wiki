@@ -19,3 +19,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Tony Hansen|tony@att.com|sort of|kind of|xml2rfc and ancillary pages|
 |Ryan Cross|rcross@amsl.com|Yes|Yes||
 |Suresh Krishnan|suresh.krishnan@ericsson.com|Yes|A bit||
+|Ole Laursen | olau@iola.dk | Yes | Yes | Contractor which did all the heavy lifting in implementing the database proxy models and database content conversion code :-) |
