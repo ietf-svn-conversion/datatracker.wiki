@@ -53,6 +53,14 @@ henrik@levkowetz.com.
 | --- | --- | --- | --- | --- | --- |
 |  shane@isc.org | 4204@personal/shane/v4.00rc2 | Adds a link to the datatracker main document page in the new-version notification messages | comment:#802:5 |  |  |
 
+Other work completed:
+| **Who** | **Notes** |
+| --- | --- |
+| tony@att.com | fix xml2rfc experimental page to work again |
+| tony@att.com | add link to GUI packages to xml2rfc experimental page |
+| tony@att.com | add option to experimental page to grab xml from a URL |
+| tony@att.com | add agenda venue maps |
+
 ## Wishlist (for this sprint or future sprints)
 
   See (and add to) the list started at [EnhancementIdeas](https://github.com/ietf-svn-conversion/datatracker/wiki/EnhancementIdeas) -- current method of adding items is to [open a new trac ticket](http://trac.tools.ietf.org/tools/ietfdb/newticket?keywords=sprint&type=enhancement&priority=n/a&version=&component=Other).
