@@ -38,6 +38,16 @@ DATABASES = {
         'HOST': 'grenache.tools.ietf.org'
     },
 }
+
+# Since the grenache database above is read-only, you also need to have a
+# different session backend:
+SESSION_ENGINE = "django.contrib.sessions.backends.cache"
+
+# Since the grenache database above is remote, you probably also should
+# use a fast local cache (this requires you to set up memcached.  Alternatively,
+# you could use a disk cache.
+CACHE_BACKEND = 'memcached://127.0.0.1:11211/'
+
 ```
 
 
