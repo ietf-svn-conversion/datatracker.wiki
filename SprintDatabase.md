@@ -22,13 +22,22 @@ only copies are available):
     The Django settings needed to use the database on `grenache.tools.ietf.org`
     is as follows (this is also described on the [SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintCoderSetup) page):
 ```
-DATABASE_ENGINE   = 'django.db.backends.mysql'
-DATABASE_NAME     = 'ietf_utf8'
-DATABASE_USER     = 'django_readonly'
-DATABASE_PASSWORD = '??????'  # Contact henrik@levkowetz.com to get the password
-DATABASE_HOST     = 'grenache.tools.ietf.org'
-DATABASE_PORT     = ''
-```
+DATABASES = {
+    'default': {
+        'NAME': 'ietf_utf8',
+        'ENGINE': 'django.db.backends.mysql',
+        'USER': 'django_readonly',
+        'PASSWORD': '??????', # Contact henrik@levkowetz.com to get the password
+        'HOST': 'grenache.tools.ietf.org'
+    },
+    'legacy': {
+        'NAME': 'ietf',
+        'ENGINE': 'django.db.backends.mysql',
+        'USER': 'django_readonly',
+        'PASSWORD': '??????', # Contact henrik@levkowetz.com to get the password
+        'HOST': 'grenache.tools.ietf.org'
+    },
+```}
 
 
  2. Two of the tools servers also provide a gzipped database dump
