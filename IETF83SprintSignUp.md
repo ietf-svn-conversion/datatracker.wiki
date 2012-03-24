@@ -14,7 +14,7 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Tero Kivinen|kivinen@iki.fi|a bit|a bit| |
 |Shane Kerr|shane@time-travellers.org|Yes|No||
 |Michael Richardson|mcr@sandelman.ca|Yes|Yes||
-|Dan York|york@isoc.org|Yes|Yes|Interested in helping with documentation|
+|Dan York|york@isoc.org|Yes|a bit|Interested in helping with documentation|
 |Adam Roach|adam@nostrum.com|sort of|kind of|Plan on migrating agenda pages to use new structures natively|
 |Tony Hansen|tony@att.com|sort of|kind of|xml2rfc and ancillary pages|
 |Ryan Cross|rcross@amsl.com|Yes|Yes||
