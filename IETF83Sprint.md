@@ -53,6 +53,8 @@ henrik@levkowetz.com.
 | --- | --- | --- | --- | --- | --- |
 |  shane@isc.org | 4204@personal/shane/v4.00rc2 | Adds a link to the datatracker main document page in the new-version notification messages | comment:#802:5 |  |  |
 |  shane@isc.org | 4205@personal/shane/v4.00rc2 | Added a link to the datatracker main document page when we announce a new document | comment:#801:3 |  |  |
+|  Suresh | 4209@personal/suresh/v4.00rc2 | Making doc writeup available as read-only text to regular users who are not shepherd/AD/Secretariat etc. | comment:#679:7 |  |  |
+|  Suresh | 4211@personal/suresh/v4.00rc2 | Adding a link for viewing a writeup to the main datatracker page.  | comment:#679:7 |  |  |
 
 Other work completed:
 | **Who** | **Notes** |
