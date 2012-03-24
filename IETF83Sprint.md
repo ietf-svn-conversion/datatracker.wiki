@@ -71,6 +71,11 @@ Other work completed:
 | tony@att.com | add link to GUI packages to xml2rfc experimental page |
 | tony@att.com | add option to experimental page to grab xml from a URL |
 | tony@att.com | add agenda venue maps |
+| kivinen@iki.fi | Made weekly creation of .mobi and .epub files of RFCs, Documents for each Area, and Documents for each WG. |
+| kivinen@iki.fi | Area review team review tool: Fixed datatracker idnum links to use new style datatracker/doc/<docname> links. |
+| kivinen@iki.fi | Area review team review tool: Implemented http://wiki.tools.ietf.org/tools/art/trac/ticket/9 |
+| kivinen@iki.fi | Area review team review tool: Implemented http://wiki.tools.ietf.org/tools/art/trac/ticket/4 |
+| kivinen@iki.fi | Area review team review tool: Implemented http://wiki.tools.ietf.org/tools/art/trac/ticket/10 |
 
 ## Wishlist (for this sprint or future sprints)
 
