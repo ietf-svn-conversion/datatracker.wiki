@@ -52,6 +52,7 @@ henrik@levkowetz.com.
 | **Who** | **branch@revision** | **Changelog message** | **Notes** | **Merged** | **Released** |
 | --- | --- | --- | --- | --- | --- |
 |  shane@isc.org | 4204@personal/shane/v4.00rc2 | Adds a link to the datatracker main document page in the new-version notification messages | comment:#802:5 |  |  |
+|  shane@isc.org | 4205@personal/shane/v4.00rc2 | Added a link to the datatracker main document page when we announce a new document | comment:#801:3 |  |  |
 
 Other work completed:
 | **Who** | **Notes** |
