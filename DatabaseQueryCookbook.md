@@ -16,3 +16,22 @@ If you just need the document, you can get it directly through Django's join syn
   > from ietf.doc.models import *
   > d = Document.objects.get(docalias__name='rfc5470')
 ```
+
+## Querying for a particular state
+
+Document states have a type and a slug:
+```
+>>> s = State.objects.get(type="draft-iesg", slug="lc")
+>>> s
+<State: In Last Call>
+```
+Since a document can have multiple types of states associated with it, querying is through a many-to-many relation:
+```
+>>> docs = Document.objects.filter(type="draft", states__type="draft-iesg", states__slug="lc")
+>>> len(docs)
+26
+>>> docs[0].get_state("draft-iesg")
+<State: In Last Call>
+>>> docs[0].get_state_slug("draft-iesg")
+u'lc'
+```
