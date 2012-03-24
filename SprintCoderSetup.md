@@ -17,12 +17,24 @@ There also is a jabber room at codesprint@conference.resiprocate.org.
 Create a file named settings_local.py in the ietf directory of your SVN checkout and put these lines in it:
 
 ```
-DATABASE_ENGINE   = 'django.db.backends.mysql'
-DATABASE_NAME     = 'ietf_utf8'
-DATABASE_USER     = 'django_readonly'
-DATABASE_PASSWORD = '??????'  # Contact henrik@levkowetz.com to get the password
-DATABASE_HOST     = 'grenache.tools.ietf.org'
-DATABASE_PORT     = ''
+DATABASES = {
+    'default': {
+        'NAME': 'ietf_utf8',
+        'ENGINE': 'django.db.backends.mysql',
+        'USER': 'django_readonly',
+        'PASSWORD': '??????', # Contact henrik@levkowetz.com to get the password
+        'HOST': 'grenache.tools.ietf.org'
+    },
+    'legacy': {
+        'NAME': 'ietf',
+        'ENGINE': 'django.db.backends.mysql',
+        'USER': 'django_readonly',
+        'PASSWORD': '??????', # Contact henrik@levkowetz.com to get the password
+        'HOST': 'grenache.tools.ietf.org'
+    },
+}
+
+
 CACHE_BACKEND     = 'locmem://'
 SERVER_MODE	  = 'development'
 DEBUG             = True
@@ -40,14 +52,22 @@ up are available on the [SprintDatabase](https://github.com/ietf-svn-conversion/
 If you are using a local database instance, your setting_local.py will look more like
 
 ```
-DATABASE_ENGINE   = 'mysql'
-DATABASE_NAME     = 'ietf' # or whatever you named your database
-DATABASE_USER     = 'ietf' # or whatever username you set up
-DATABASE_PASSWORD = 'ietf' # or whatever password you set up
-DATABASE_HOST     = '' # empty means localhost
-DATABASE_PORT     = ''
+DATABASES = {
+    'default': {
+        'NAME': 'ietf_utf8',
+        'ENGINE': 'django.db.backends.mysql',
+        'USER': 'ietf',
+        'PASSWORD': 'ietf',
+    },
+    'legacy': {
+        'NAME': 'ietf',
+        'ENGINE': 'django.db.backends.mysql',
+        'USER': 'ietf',
+        'PASSWORD': 'ietf',
+    },
+}
 ```
-
+*Note: You'll need to update the user and password to match the user and password you used to set up your database*
 
 ## Initial Setup
 
