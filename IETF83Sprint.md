@@ -58,6 +58,8 @@ henrik@levkowetz.com.
 |  Suresh | personal/suresh/v4.00@4213 | Making doc writeup available as read-only text to regular users who are not shepherd/AD/Secretariat etc. Adding a link for viewing a writeup to the main datatracker page.  | comment:#679:7 | 0e3de358344d187b2834d5c8a24f2955ba92c583 |  |
 |  york@isoc.org  | personal/york/v4.00@4214 | Turns datatracker.ietf.net in the site header into a clickable link bringing users back to the top level page.  | comment:#816:3 | 6d1ef8d8dd9e020af98e8cac9968d28a593f4cff |  |  |
 |  rcross  | personal/rcross/v4.00 | Add the ability for the secretariat to clear a ballot to the tracker  | comment:#673:4 |  |  |
+|  york@isoc.org  | personal/york/v4.00@4223 | Added 401.html to provide better user experience for authentication failure.  | comment:#817:2 |  |  |  |
+
 
 Other work completed:
 | **Who** | **Notes** |
@@ -80,7 +82,6 @@ Other work completed:
  * Review the new database schema and models (see [http://merlot.tools.ietf.org/src/db/new/redesign](http://merlot.tools.ietf.org/src/db/new/redesign))
 
  * Bring a laptop with Python (2.5/2.6), Subversion and Mysql (4.x is ok, 5.x is better) installed, and be ready to check out a branch of the IETF web site from the tools svn server. 
-
 
 
 
