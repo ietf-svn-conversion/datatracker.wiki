@@ -60,6 +60,8 @@ henrik@levkowetz.com.
 |  rcross  | personal/rcross/v4.00@4212 | Add the ability for the secretariat to clear a ballot to the tracker  | comment:#673:4 | 4034532ea15e55b0335849d681ecd43cae714906 |  |
 |  york@isoc.org  | personal/york/v4.00@4223 | Added 401.html to provide better user experience for authentication failure.  | comment:#817:2 | 4d93301a52056040b91b33485512fc4bf11a3746 |  |  |
 |  york@isoc.org  | personal/york/v4.00@4224 | Made IETF logo in the header clickable  |  |  |  |  |
+| adam@nostrum.com | personal/adam/v4.00@4226 | Updated agenda.ics to use new data model. Also, tons more efficient. Additionally, the description field now includes links to relevant meeting materials. |  |  |  |  |
+
 
 
 Other work completed:
