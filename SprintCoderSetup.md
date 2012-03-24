@@ -42,6 +42,14 @@ SESSION_ENGINE = "django.contrib.sessions.backends.cache"
 CACHE_BACKEND     = 'locmem://'
 SERVER_MODE	  = 'development'
 DEBUG             = True
+
+# If you need to debug email, you can start a debugging server that just
+# outputs whatever it receives with:
+#   python -m smtpd -n -c DebuggingServer localhost:1025
+EMAIL_HOST = 'localhost'
+EMAIL_PORT = 1025
+EMAIL_HOST_USER = None
+EMAIL_HOST_PASSWORD = None
 ```
 
 (There will already be a settings.py file in that directory that will import
