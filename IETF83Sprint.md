@@ -55,6 +55,7 @@ henrik@levkowetz.com.
 |  shane@isc.org | 4204@personal/shane/v4.00rc2 | Adds a link to the datatracker main document page in the new-version notification messages | comment:#802:5 |  |  |
 |  shane@isc.org | 4205@personal/shane/v4.00rc2 | Added a link to the datatracker main document page when we announce a new document | comment:#801:3 |  |  |
 |  Suresh | 4213@personal/suresh/v4.00 | Making doc writeup available as read-only text to regular users who are not shepherd/AD/Secretariat etc. Adding a link for viewing a writeup to the main datatracker page.  | comment:#679:7 |  |  |
+|  york@isoc.org  | 4214@personal/york/v4.00 | Turns datatracker.ietf.net in the site header into a clickable link bringing users back to the top level page.  | comment:#816:3 |  |  |
 
 Other work completed:
 | **Who** | **Notes** |
@@ -77,7 +78,6 @@ Other work completed:
  * Review the new database schema and models (see [http://merlot.tools.ietf.org/src/db/new/redesign](http://merlot.tools.ietf.org/src/db/new/redesign))
 
  * Bring a laptop with Python (2.5/2.6), Subversion and Mysql (4.x is ok, 5.x is better) installed, and be ready to check out a branch of the IETF web site from the tools svn server. 
-
 
 
 
