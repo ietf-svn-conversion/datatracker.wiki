@@ -52,10 +52,10 @@ henrik@levkowetz.com.
 
 | **Who** | **branch@revision** | **Changelog message** | **Notes** | **Merged** | **Released** |
 | --- | --- | --- | --- | --- | --- |
-|  shane@isc.org | 4204@personal/shane/v4.00rc2 | Adds a link to the datatracker main document page in the new-version notification messages | comment:#802:5 |  |  |
+|  shane@isc.org | personal/shane/v4.00rc2@4204 | Adds a link to the datatracker main document page in the new-version notification messages | comment:#802:5 |  |  |
 |  adam@nostrum.com | personal/adam/v4.00rc2@4207 | Ported week view over to use the new meeting data model | | |
-|  shane@isc.org | 4205@personal/shane/v4.00rc2 | Added a link to the datatracker main document page when we announce a new document | comment:#801:3 |  |  |
-|  Suresh | 4213@personal/suresh/v4.00 | Making doc writeup available as read-only text to regular users who are not shepherd/AD/Secretariat etc. Adding a link for viewing a writeup to the main datatracker page.  | comment:#679:7 |  |  |
+|  shane@isc.org | personal/shane/v4.00rc24205 | Added a link to the datatracker main document page when we announce a new document | comment:#801:3 |  |  |
+|  Suresh | personal/suresh/v4.00@4213 | Making doc writeup available as read-only text to regular users who are not shepherd/AD/Secretariat etc. Adding a link for viewing a writeup to the main datatracker page.  | comment:#679:7 |  |  |
 
 Other work completed:
 | **Who** | **Notes** |
