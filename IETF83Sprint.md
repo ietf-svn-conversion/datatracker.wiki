@@ -41,6 +41,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | **Who** | **Short Description** | **Link to [EnhancementIdeas](https://github.com/ietf-svn-conversion/datatracker/wiki/EnhancementIdeas) item** |
 | --- | --- | --- |
 | Suresh | Show writeup for normal users | http://trac.tools.ietf.org/tools/ietfdb/ticket/679 |
+| Tony | looking at bibxml generation | |
 
 ## Completed code ready for merge and release
 
