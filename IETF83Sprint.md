@@ -57,6 +57,7 @@ henrik@levkowetz.com.
 |  shane@isc.org | personal/shane/v4.00rc24205 | Added a link to the datatracker main document page when we announce a new document | comment:#801:3 |  |  |
 |  Suresh | personal/suresh/v4.00@4213 | Making doc writeup available as read-only text to regular users who are not shepherd/AD/Secretariat etc. Adding a link for viewing a writeup to the main datatracker page.  | comment:#679:7 |  |  |
 |  york@isoc.org  | personal/york/v4.00@4214 | Turns datatracker.ietf.net in the site header into a clickable link bringing users back to the top level page.  | comment:#816:3 |  |  |  |
+|  rcross  | personal/rcross/v4.00 | Add the ability for the secretariat to clear a ballot to the tracker  | comment:#673:4 |  |  |
 
 Other work completed:
 | **Who** | **Notes** |
