@@ -11,3 +11,8 @@ Documents can have many names. For example, a given document may be known as an 
   > d.document
   <Document: draft-ietf-ipfix-architecture>
 ```
+If you just need the document, you can get it directly through Django's join syntax:
+```
+  > from ietf.doc.models import *
+  > d = Document.objects.get(docalias__name='rfc5470')
+```
