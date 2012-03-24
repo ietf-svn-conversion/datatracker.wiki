@@ -52,11 +52,11 @@ henrik@levkowetz.com.
 
 | **Who** | **branch@revision** | **Changelog message** | **Notes** | **Merged** | **Released** |
 | --- | --- | --- | --- | --- | --- |
-|  shane@isc.org | personal/shane/v4.00rc2@4204 | Adds a link to the datatracker main document page in the new-version notification messages | comment:#802:5 | 161367d320b19450a3cd7593c28ee2d95222ced9 |  |
-|  adam@nostrum.com | personal/adam/v4.00rc2@4207 | Ported week view over to use the new meeting data model | | 6a9c7d1dbba27591c7b2895fb8387dee226ace26 | |
-|  shane@isc.org | personal/shane/v4.00rc24205 | Added a link to the datatracker main document page when we announce a new document | comment:#801:3 | 1da78c6658ac4fdbccefc187292b52eb71375d9b |  |
-|  Suresh | personal/suresh/v4.00@4213 | Making doc writeup available as read-only text to regular users who are not shepherd/AD/Secretariat etc. Adding a link for viewing a writeup to the main datatracker page.  | comment:#679:7 | 19dbc6c9bb9d4d399f92dbd9879fa377876d08b0 |  |
-|  york@isoc.org  | personal/york/v4.00@4214 | Turns datatracker.ietf.net in the site header into a clickable link bringing users back to the top level page.  | comment:#816:3 | 9ddf4d365663e071d40573973eea582c7138f7ac |  |  |
+|  shane@isc.org | personal/shane/v4.00rc2@4204 | Adds a link to the datatracker main document page in the new-version notification messages | comment:#802:5 | a1f3f48aa00ddffa9b5bfa37e024c8e6899854be |  |
+|  adam@nostrum.com | personal/adam/v4.00rc2@4207 | Ported week view over to use the new meeting data model | | dc41de99d0d7726519cfb8d399671f78124edeab | |
+|  shane@isc.org | personal/shane/v4.00rc24205 | Added a link to the datatracker main document page when we announce a new document | comment:#801:3 | c39dff8d7a381274bef47231052cd3974adbb371 |  |
+|  Suresh | personal/suresh/v4.00@4213 | Making doc writeup available as read-only text to regular users who are not shepherd/AD/Secretariat etc. Adding a link for viewing a writeup to the main datatracker page.  | comment:#679:7 | 0e3de358344d187b2834d5c8a24f2955ba92c583 |  |
+|  york@isoc.org  | personal/york/v4.00@4214 | Turns datatracker.ietf.net in the site header into a clickable link bringing users back to the top level page.  | comment:#816:3 | 6d1ef8d8dd9e020af98e8cac9968d28a593f4cff |  |  |
 |  rcross  | personal/rcross/v4.00 | Add the ability for the secretariat to clear a ballot to the tracker  | comment:#673:4 |  |  |
 
 Other work completed:
