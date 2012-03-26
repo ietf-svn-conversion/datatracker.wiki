@@ -17,7 +17,7 @@ If you just need the document, you can get it directly through Django's join syn
   > d = Document.objects.get(docalias__name='rfc5470')
 ```
 
-## Querying for a particular state
+## Finding the documents currently in IETF LC (Querying for a particular state)
 
 Document states have a type and a slug:
 ```
