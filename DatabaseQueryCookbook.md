@@ -35,3 +35,24 @@ Since a document can have multiple types of states associated with it, querying 
 >>> docs[0].get_state_slug("draft-iesg")
 u'lc'
 ```
+
+## Working with related documents
+
+To find the set of documents this document replaces:
+```
+>>> doc=Document.objects.get(docalias__name="draft-ietf-ecrit-lost-sync")
+
+>>> doc.relateddocument_set.filter(relationship='replaces')
+[<RelatedDocument: draft-ietf-ecrit-lost-sync replaces draft-schulzrinne-ecrit-lost-sync>]
+
+>>> [d.target.document for d in doc.relateddocument_set.filter(relationship='replaces')]
+[<Document: draft-schulzrinne-ecrit-lost-sync>]
+```
+
+Following the relationship the other direction (that is, finding the documents that replaced a given document) is a little more complicated:
+```
+>>> ind_doc=Document.objects.get(docalias__name="draft-schulzrinne-ecrit-lost-sync")
+
+>>> [ rel.source for alias in ind_doc.docalias_set.all() for rel in alias.relateddocument_set.filter(relationship='replaces') ]
+[<Document: draft-ietf-ecrit-lost-sync>]
+```
