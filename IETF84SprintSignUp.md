@@ -15,3 +15,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Ryan Cross|rcross@amsl.com|Yes|Yes| |
 |Tero Kivinen|kivinen@iki.fi|Some|Some| |
 |Suresh Krishnan|suresh.krishnan@ericsson.com|Yes|A bit| |
+|Dan York|york@isoc.org|Yes|A bit|(Tentative) Not entirely sure yet that I will be available, but if I can be, I will be at the sprint. |
