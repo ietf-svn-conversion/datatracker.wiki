@@ -14,3 +14,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Adam Roach|adam@nostrum.com|Some|Some| |
 |Ryan Cross|rcross@amsl.com|Yes|Yes| |
 |Tero Kivinen|kivinen@iki.fi|Some|Some| |
+|Suresh Krishnan|suresh.krishnan@ericsson.com|Yes|A bit| |
