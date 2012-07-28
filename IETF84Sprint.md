@@ -59,7 +59,7 @@ henrik@levkowetz.com.
 | **Who** | **branch@revision** | **Changelog message** | **Notes** | **Merged** | **Released** |
 | --- | --- | --- | --- | --- | --- |
 | RjS | rjs/v4.32@4701 | Moved what URL to use for rfcdiff into settings.py and aimed it at www.ietf.org | | | |
-
+| Suresh | suresh/v4.32@4704 | Automatically requesting publication from the WG tracker | | | |
 
 
 Other work completed:
