@@ -61,6 +61,7 @@ henrik@levkowetz.com.
 | RjS | rjs/v4.32@4701 | Moved what URL to use for rfcdiff into settings.py and aimed it at www.ietf.org | | | |
 | Suresh | suresh/v4.32@4704 | Automatically requesting publication from the WG tracker | | | |
 | Adam | adam/v4.32@4705 | Added self-management interface for user profile information | | | |
+| Adam | adam/v4.32@4706 | Updated name of bullet on account management page to reflect new edit ability | | | |
 
 Other work completed:
 | **Who** | **Notes** |
