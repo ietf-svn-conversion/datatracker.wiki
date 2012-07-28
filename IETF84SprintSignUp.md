@@ -16,3 +16,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Tero Kivinen|kivinen@iki.fi|Some|Some| |
 |Suresh Krishnan|suresh.krishnan@ericsson.com|Yes|A bit| |
 |Dan York|york@isoc.org|Yes|A bit|(Tentative) Not entirely sure yet that I will be available, but if I can be, I will be at the sprint. |
+|Richard Barnes|rbarnes@bbn.com|Yes|Kinda|Looking at scribes Etherpad|
