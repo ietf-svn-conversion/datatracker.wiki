@@ -9,7 +9,7 @@ completed and released a good number of individual enhancements.
 
 If you plan to participate, please sign up on the [IETF84SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF84SprintSignUp#) page.
 
-This sprint will take place from 9:30 to 18:00 in room <TBD>.
+This sprint will take place from 9:30 to 18:00 in the 4th floor Turner room.
 The coding will end 18:00 on the dot, with dinner and follow-up afterwards.
 
 We have the mailing list "codesprints@ietf.org" to help with coordination and
@@ -33,6 +33,13 @@ See you in Vancouver!
  * Primary focus: Get aquainted with the new database models
  * Secondary: Add new functionality you've wanted to have in the datatracker,
    **using the new database models**.
+
+Some areas that could use attention:
+
+  * Make document search more flexible (add more complex conditions to advanced search)
+  * Focus on the liaison management tools and reduce the large number of defects/enhancements listed there
+  * Improve account management (making it easier to find where account management is (currently it's under New Account) marking which email addresses are active, finding the cookies)
+  * Adjust the code/UI to handle managing shepherds/writeups for individual submission documents
 
 
 Please fill in the following table when you've picked a task for the sprint.
