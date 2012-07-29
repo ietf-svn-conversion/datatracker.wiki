@@ -64,6 +64,7 @@ henrik@levkowetz.com.
 | Adam | adam/v4.32@4706 | Updated name of bullet on account management page to reflect new edit ability | | | |
 | Russ | housley/v4.32@4709 | Ability to fetch the IESG Telechat Agenda as a JSON object (agenda.json). | | | |
 | Adam | adam/v4.32@4720 | Whoops! Forgot to add new templates to the checkin for 4705 | | | |
+| Adam | adam/v4.32@4721 | Added "href" method to Document class and "DOC_HREFS" variable to settings.py. There is still room for improvement (e.g., pointing to versioned documents on  datatracker), but this is a good start.| | | |
 
 Other work completed:
 | **Who** | **Notes** |
