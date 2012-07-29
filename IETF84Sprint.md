@@ -64,7 +64,7 @@ henrik@levkowetz.com.
 | Adam | adam/v4.32@4706 | Updated name of bullet on account management page to reflect new edit ability | | a13e5065873d30b068b203d3102f9b6b5c4d4ab0 | |
 | Russ | housley/v4.32@4709 | Ability to fetch the IESG Telechat Agenda as a JSON object (agenda.json). | | 848738bbcac6f1ebc9c98c154ce09ec699f6f438 | |
 | Adam | adam/v4.32@4720 | Whoops! Forgot to add new templates to the checkin for 4705 | | 77de554f9baa23803951f04b4e71647e5e9c398e | |
-| Adam | adam/v4.32@4721 | Added "href" method to Document class and "DOC_HREFS" variable to settings.py. There is still room for improvement (e.g., pointing to versioned documents on  datatracker), but this is a good start.| | | |
+| Adam | adam/v4.32@4721 | Added "href" method to Document class and "DOC_HREFS" variable to settings.py. There is still room for improvement (e.g., pointing to versioned documents on  datatracker), but this is a good start.| | c7c4679d57fefd0e0826f0dbd3d5eb912df4f921 | |
 | Richard | rbarnes/v4.32@4724 | Adjusted the scribe template to make it XHTML compliant and fix what Robert broke | | | |
 
 Other work completed:
