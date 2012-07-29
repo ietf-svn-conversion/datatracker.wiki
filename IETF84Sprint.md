@@ -58,10 +58,10 @@ henrik@levkowetz.com.
 
 | **Who** | **branch@revision** | **Changelog message** | **Notes** | **Merged** | **Released** |
 | --- | --- | --- | --- | --- | --- |
-| RjS | rjs/v4.32@4701 | Moved what URL to use for rfcdiff into settings.py and aimed it at www.ietf.org | | | |
-| Suresh | suresh/v4.32@4704 | Automatically requesting publication from the WG tracker | | | |
-| Adam | adam/v4.32@4705 | Added self-management interface for user profile information | | | |
-| Adam | adam/v4.32@4706 | Updated name of bullet on account management page to reflect new edit ability | | | |
+| RjS | rjs/v4.32@4701 | Moved what URL to use for rfcdiff into settings.py and aimed it at www.ietf.org | | 21e4b7e8731efa2f8e13031a741765ce1133242f | |
+| Suresh | suresh/v4.32@4704 | Automatically requesting publication from the WG tracker | | e0ce3838d9244e45fc7814445642eee6e2e0482d | |
+| Adam | adam/v4.32@4705 | Added self-management interface for user profile information | | 0b1158491f4cb616708d4f67e14acdf1c480aa04 | |
+| Adam | adam/v4.32@4706 | Updated name of bullet on account management page to reflect new edit ability | | a13e5065873d30b068b203d3102f9b6b5c4d4ab0 | |
 | Russ | housley/v4.32@4709 | Ability to fetch the IESG Telechat Agenda as a JSON object (agenda.json). | | 848738bbcac6f1ebc9c98c154ce09ec699f6f438 | |
 | Adam | adam/v4.32@4720 | Whoops! Forgot to add new templates to the checkin for 4705 | | | |
 | Adam | adam/v4.32@4721 | Added "href" method to Document class and "DOC_HREFS" variable to settings.py. There is still room for improvement (e.g., pointing to versioned documents on  datatracker), but this is a good start.| | | |
