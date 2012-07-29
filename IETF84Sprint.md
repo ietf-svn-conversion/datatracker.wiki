@@ -63,6 +63,7 @@ henrik@levkowetz.com.
 | Adam | adam/v4.32@4705 | Added self-management interface for user profile information | | | |
 | Adam | adam/v4.32@4706 | Updated name of bullet on account management page to reflect new edit ability | | | |
 | Russ | housley/v4.32@4709 | Ability to fetch the IESG Telechat Agenda as a JSON object (agenda.json). | | | |
+| Adam | adam/v4.32@4720 | Whoops! Forgot to add new templates to the checkin for 4705 | | | |
 
 Other work completed:
 | **Who** | **Notes** |
