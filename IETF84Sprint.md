@@ -62,7 +62,7 @@ henrik@levkowetz.com.
 | Suresh | suresh/v4.32@4704 | Automatically requesting publication from the WG tracker | | | |
 | Adam | adam/v4.32@4705 | Added self-management interface for user profile information | | | |
 | Adam | adam/v4.32@4706 | Updated name of bullet on account management page to reflect new edit ability | | | |
-| Russ | housley/v4.32@4709 | Ability to fetch the IESG Telechat Agenda as a JSON object (agenda.json). | | c89dd21e29ef56ee8bd2001c5fd560f6ff4bff78 | |
+| Russ | housley/v4.32@4709 | Ability to fetch the IESG Telechat Agenda as a JSON object (agenda.json). | | 848738bbcac6f1ebc9c98c154ce09ec699f6f438 | |
 | Adam | adam/v4.32@4720 | Whoops! Forgot to add new templates to the checkin for 4705 | | | |
 | Adam | adam/v4.32@4721 | Added "href" method to Document class and "DOC_HREFS" variable to settings.py. There is still room for improvement (e.g., pointing to versioned documents on  datatracker), but this is a good start.| | | |
 
