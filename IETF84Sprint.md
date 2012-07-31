@@ -66,6 +66,7 @@ henrik@levkowetz.com.
 | Adam | adam/v4.32@4720 | Whoops! Forgot to add new templates to the checkin for 4705 | | 77de554f9baa23803951f04b4e71647e5e9c398e | |
 | Adam | adam/v4.32@4721 | Added "href" method to Document class and "DOC_HREFS" variable to settings.py. There is still room for improvement (e.g., pointing to versioned documents on  datatracker), but this is a good start.| | c7c4679d57fefd0e0826f0dbd3d5eb912df4f921 | |
 | Richard | rbarnes/v4.32@4724 | Adjusted the scribe template to make it XHTML compliant and fix what Robert broke | | | |
+| Adam | adam/v4.32@4737 | Added code to profile update to keep Alias table up to date | | | |
 
 Other work completed:
 | **Who** | **Notes** |
