@@ -69,6 +69,7 @@ henrik@levkowetz.com.
 | Adam | adam/v4.32@4737 | Added code to profile update to keep Alias table up to date | | | |
 | Adam | adam/v4.32@4738 | Added link to cookie settings | | | |
 | Adam | adam/v4.32@4745 | Fixed slide ordering on materials page (and probably elsewhere) | | | |
+| Adam | adam/v4.32@4746 | Added slide presentations to agenda page | | | |
 
 Other work completed:
 | **Who** | **Notes** |
