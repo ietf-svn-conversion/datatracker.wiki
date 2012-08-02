@@ -68,6 +68,7 @@ henrik@levkowetz.com.
 | Richard | rbarnes/v4.32@4724 | Adjusted the scribe template to make it XHTML compliant and fix what Robert broke | | | |
 | Adam | adam/v4.32@4737 | Added code to profile update to keep Alias table up to date | | | |
 | Adam | adam/v4.32@4738 | Added link to cookie settings | | | |
+| Adam | adam/v4.32@4745 | Fixed slide ordering on materials page (and probably elsewhere) | | | |
 
 Other work completed:
 | **Who** | **Notes** |
