@@ -14,5 +14,5 @@ max_allowed_packet=16M
 * port install python27 and py27-mysql
 * port install py27-pip
 * pip-2.7 install pytz
-* pip-2.7 install pyquery
+* pip-2.7 install pyquery (NOTE: This actually resulted in errors much later in the week - running the full test suite resulted in some failed lxml parses. Installing pyquery from ports avoided the error.)
 * Follow the instructions at [SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintCoderSetup) and [SprintDatabase](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintDatabase) to install a local copy of the database and checkout your working copy of the datatracker code. Wherever those instructions say to invoke python, use python2.7
