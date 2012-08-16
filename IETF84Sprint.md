@@ -58,14 +58,14 @@ henrik@levkowetz.com.
 
 | **Who** | **branch@revision** | **Changelog message** | **Notes** | **Merged** | **Released** |
 | --- | --- | --- | --- | --- | --- |
-| RjS | rjs/v4.32@4701 | Moved what URL to use for rfcdiff into settings.py and aimed it at www.ietf.org | | 21e4b7e8731efa2f8e13031a741765ce1133242f | |
-| Suresh | suresh/v4.32@4704 | Automatically requesting publication from the WG tracker | | e0ce3838d9244e45fc7814445642eee6e2e0482d | |
-| Adam | adam/v4.32@4705 | Added self-management interface for user profile information | | 0b1158491f4cb616708d4f67e14acdf1c480aa04 | |
-| Adam | adam/v4.32@4706 | Updated name of bullet on account management page to reflect new edit ability | | a13e5065873d30b068b203d3102f9b6b5c4d4ab0 | |
-| Russ | housley/v4.32@4709 | Ability to fetch the IESG Telechat Agenda as a JSON object (agenda.json). | | 848738bbcac6f1ebc9c98c154ce09ec699f6f438 | |
-| Adam | adam/v4.32@4720 | Whoops! Forgot to add new templates to the checkin for 4705 | | 77de554f9baa23803951f04b4e71647e5e9c398e | |
-| Adam | adam/v4.32@4721 | Added "href" method to Document class and "DOC_HREFS" variable to settings.py. There is still room for improvement (e.g., pointing to versioned documents on  datatracker), but this is a good start.| | c7c4679d57fefd0e0826f0dbd3d5eb912df4f921 | |
-| Richard | rbarnes/v4.32@4724 | Adjusted the scribe template to make it XHTML compliant and fix what Robert broke | | 6dd8086125497a1c46ad22da47ab0d1f1ffb6867 | |
+| RjS | rjs/v4.32@4701 | Moved what URL to use for rfcdiff into settings.py and aimed it at www.ietf.org | | 21e4b7e8731efa2f8e13031a741765ce1133242f | v4.33 |
+| Suresh | suresh/v4.32@4704 | Automatically requesting publication from the WG tracker | | e0ce3838d9244e45fc7814445642eee6e2e0482d | v4.33 |
+| Adam | adam/v4.32@4705 | Added self-management interface for user profile information | | 0b1158491f4cb616708d4f67e14acdf1c480aa04 | v4.33 |
+| Adam | adam/v4.32@4706 | Updated name of bullet on account management page to reflect new edit ability | | a13e5065873d30b068b203d3102f9b6b5c4d4ab0 | v4.33 |
+| Russ | housley/v4.32@4709 | Ability to fetch the IESG Telechat Agenda as a JSON object (agenda.json). | | 848738bbcac6f1ebc9c98c154ce09ec699f6f438 | v4.33 |
+| Adam | adam/v4.32@4720 | Whoops! Forgot to add new templates to the checkin for 4705 | | 77de554f9baa23803951f04b4e71647e5e9c398e | v4.33 |
+| Adam | adam/v4.32@4721 | Added "href" method to Document class and "DOC_HREFS" variable to settings.py. There is still room for improvement (e.g., pointing to versioned documents on  datatracker), but this is a good start.| | c7c4679d57fefd0e0826f0dbd3d5eb912df4f921 | v4.33 |
+| Richard | rbarnes/v4.32@4724 | Adjusted the scribe template to make it XHTML compliant and fix what Robert broke | | 6dd8086125497a1c46ad22da47ab0d1f1ffb6867 | v4.33 |
 | Adam | adam/v4.32@4737 | Added code to profile update to keep Alias table up to date | | | |
 | Adam | adam/v4.32@4738 | Added link to cookie settings | | | |
 | Adam | adam/v4.32@4745 | Fixed slide ordering on materials page (and probably elsewhere) | | 25f3f94c21a3199c6077121d80b00bb62151e0aa | |
