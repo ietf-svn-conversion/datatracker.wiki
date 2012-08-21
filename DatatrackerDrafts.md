@@ -12,4 +12,6 @@ implemented, and some are still evolving.
  | Requirements for Draft Tracking by the IETF Community in the Datatracker			| draft-ietf-genarea-datatracker-community		| RFC6392 |
  | Datatracker Extensions to Include IANA and RFC Editor Processing Information		| draft-ietf-genarea-datatracker-iana-rfced-extns	| RFC6359 |
  | Requirements for a Working Group Charter Tool						| draft-ietf-genarea-charter-tool			| RFC6292 |
-
+ | Requirements for a Working Group Milestones Tool						| draft-ietf-genarea-milestones-tool			|  |
+ | Requirements for IETF Nominations Committee tools						| draft-krishnan-nomcom-tools				|  |
+ | Requirements for Remote Participation Services for the IETF					| draft-ietf-genarea-rps-reqs				|  |
