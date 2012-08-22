@@ -67,10 +67,10 @@ henrik@levkowetz.com.
 | Adam | adam/v4.32@4721 | Added "href" method to Document class and "DOC_HREFS" variable to settings.py. There is still room for improvement (e.g., pointing to versioned documents on  datatracker), but this is a good start.| | c7c4679d57fefd0e0826f0dbd3d5eb912df4f921 | v4.33 |
 | Richard | rbarnes/v4.32@4724 | Adjusted the scribe template to make it XHTML compliant and fix what Robert broke | | 6dd8086125497a1c46ad22da47ab0d1f1ffb6867 | v4.33 |
 | Adam | adam/v4.32@4737 | Added code to profile update to keep Alias table up to date | | d4e8a9834678340ebd464003bb244b0be5ab0800 | |
-| Adam | adam/v4.32@4738 | Added link to cookie settings | | ee6cc10935ff10231e71ced5746dfebdd1514a90 | |
-| Adam | adam/v4.32@4745 | Fixed slide ordering on materials page (and probably elsewhere) | | 25f3f94c21a3199c6077121d80b00bb62151e0aa | |
-| Adam | adam/v4.32@4746 | Added slide presentations to agenda page | | d50eef9e6674ff7dfb8bb50982630842e7e3deda | |
-| Ryan | rcross/v4.32@4722 | Modified Document.get_file_path(), adding support for conflrev type | | 9bde5b91d6916091e703f71caed78619b7e72a2b | |
+| Adam | adam/v4.32@4738 | Added link to cookie settings | | ee6cc10935ff10231e71ced5746dfebdd1514a90 | v4.34 |
+| Adam | adam/v4.32@4745 | Fixed slide ordering on materials page (and probably elsewhere) | | 25f3f94c21a3199c6077121d80b00bb62151e0aa | v4.34 |
+| Adam | adam/v4.32@4746 | Added slide presentations to agenda page | | d50eef9e6674ff7dfb8bb50982630842e7e3deda | v4.34 |
+| Ryan | rcross/v4.32@4722 | Modified Document.get_file_path(), adding support for conflrev type | | 9bde5b91d6916091e703f71caed78619b7e72a2b | v4.34 |
 
 Other work completed:
 | **Who** | **Notes** |
