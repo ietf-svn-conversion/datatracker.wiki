@@ -70,7 +70,7 @@ henrik@levkowetz.com.
 | Adam | adam/v4.32@4738 | Added link to cookie settings | | ee6cc10935ff10231e71ced5746dfebdd1514a90 | |
 | Adam | adam/v4.32@4745 | Fixed slide ordering on materials page (and probably elsewhere) | | 25f3f94c21a3199c6077121d80b00bb62151e0aa | |
 | Adam | adam/v4.32@4746 | Added slide presentations to agenda page | | d50eef9e6674ff7dfb8bb50982630842e7e3deda | |
-| Ryan | rcross/v4.32@4722 | Modified Document.get_file_path(), adding support for conflrev type | | |
+| Ryan | rcross/v4.32@4722 | Modified Document.get_file_path(), adding support for conflrev type | | 9bde5b91d6916091e703f71caed78619b7e72a2b | |
 
 Other work completed:
 | **Who** | **Notes** |
