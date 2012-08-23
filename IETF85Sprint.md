@@ -4,7 +4,7 @@ The IETF 85 Code Sprint in Atlanta will focus on enhancements to the
 new tracker, and rewriting code and templates that use the old models
 through the shim layer to instead use the new models.
 
-The Sprint will be run according to the [IETFSprintHowto](https://github.com/ietf-svn-conversion/datatracker/wiki/IETFSprintHowto#)
+The Sprint will be run according to the [IETFSprintHowto](https://github.com/ietf-svn-conversion/datatracker/wiki/IETFSprintHowto#).
 
 If you plan to participate, please sign up on the [IETF85SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF85SprintSignUp#) page.
 
