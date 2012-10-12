@@ -12,3 +12,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Robert Sparks|RjS@nostrum.com|Yes|Yes| |
 |Russ Housley|housley@vigilsec.com|Some|Some| |
 |Adam Roach|adam@nostrum.com|some|some| |
+|Tero Kivinen|kivinen@iki.fi|some|some|Most likely will work mostly on the area review tool|
