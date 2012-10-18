@@ -51,7 +51,7 @@ be considered only a place to jot down notes on instructions'''
    have separate *changelog* files.  This file should be in the
    [debian changelog format](http://www.debian.org/doc/debian-policy/ch-source.html#s-dpkgchangelog).  It should contain descriptions of all major functional
    changes and additions for each release.  For an example, see
-   [code:trunk/changelog]
+   [trunk/changelog](https://github.com/ietf-svn-conversion/datatracker/blob/main/changelog)
  * A debian *control* file is desired, also in cases where the package is not
    directly intended for debian packaging.  Content from this file is used
    to automatically build some of the tools description pages at tools.ietf.org.
