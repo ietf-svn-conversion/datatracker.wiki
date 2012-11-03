@@ -8,7 +8,7 @@ The Sprint will be run according to the [IETFSprintHowto](https://github.com/iet
 
 If you plan to participate, please sign up on the [IETF85SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF85SprintSignUp#) page.
 
-This sprint will take place from 9:30 to 18:00 in the <tbd> room.
+This sprint will take place from 9:30 to 18:00 in Room 205-207.
 The coding will end 18:00 on the dot, with dinner and follow-up afterwards.
 
 We have the mailing list "codesprints@ietf.org" to help with coordination and
