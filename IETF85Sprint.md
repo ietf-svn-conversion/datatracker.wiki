@@ -58,6 +58,7 @@ henrik@levkowetz.com.
 | --- | --- | --- | --- | --- | --- |
 | RjS | rjs/v4.33-bigmerge@4772 | Composite of many fixes, see e5c3a5adc5974e7c49b64a25451957ef0b56ae3f | | c90a26ca50c072f57b6f33ddf45757c97c15b54f | v4.34 |
 | adam | adam/v4.35.1@4991 | Fixed time column wrapping bug on Safari | Reported by Russ Housley, no formal bug filed | |
+| adam | adam/v4.35.1@4992 | Fixed URL escaping bug exposed by iCloud behavior | No formal bug filed | |
 
 Other work completed:
 | **Who** | **Notes** |
