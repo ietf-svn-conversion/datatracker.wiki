@@ -64,6 +64,7 @@ henrik@levkowetz.com.
 | Joel | jmh/v4.35.1@5002 | Add link from shepherd addition page to document page | No formal bug filed | |
 | adam | adam/v4.35.1@5003 | Added means to remove plenaries, other pan-IETF events from agenda page, ical file. | Fixes ticket #893 | |
 | Joel | jmh/v4.35.1@5004 | Move Replaced by information up to main document header | No formal bug filed | |
+| RjS | rjs/v4.35.1@5005 | Enabled diffs on the history tab for conflict-review docs | Fixes bug #882 | | |
 
 Other work completed:
 | **Who** | **Notes** |
