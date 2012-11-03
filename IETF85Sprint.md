@@ -58,6 +58,7 @@ henrik@levkowetz.com.
 | --- | --- | --- | --- | --- | --- |
 | adam | adam/v4.35.1@4991 | Fixed time column wrapping bug on Safari | Reported by Russ Housley, no formal bug filed | |
 | adam | adam/v4.35.1@4992 | Fixed URL escaping bug exposed by iCloud behavior | No formal bug filed | |
+| RjS | rjs/v4.35.1@5000 | Show reset approval text right away | Fixes bug 900| | |
 
 Other work completed:
 | **Who** | **Notes** |
