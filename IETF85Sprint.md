@@ -61,6 +61,8 @@ henrik@levkowetz.com.
 | RjS | rjs/v4.35.1@5000 | Show reset approval text right away | Fixes bug 900| | |
 | Joel | jmh/v4.35.1@4999 | Clean up Shepherd pending flag | No formal bug filed | |
 | Joel | jmh/v4.35.1@5001 | Make comments optional on WG document adoption and state change | No formal bug filed | |
+| Joel | jmh/v4.35.1@5002 | Add link from shepherd addition page to document page | No formal bug filed | |
+
 
 Other work completed:
 | **Who** | **Notes** |
