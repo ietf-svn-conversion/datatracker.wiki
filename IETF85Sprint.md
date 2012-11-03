@@ -58,11 +58,11 @@ henrik@levkowetz.com.
 | --- | --- | --- | --- | --- | --- |
 | adam | adam/v4.35.1@4991 | Fixed time column wrapping bug on Safari | Reported by Russ Housley, no formal bug filed | |
 | adam | adam/v4.35.1@4992 | Fixed URL escaping bug exposed by iCloud behavior | No formal bug filed | |
-| RjS | rjs/v4.35.1@5000 | Show reset approval text right away | Fixes bug 900| | |
+| RjS | rjs/v4.35.1@5000 | Show reset approval text right away | Fixes bug #900| | |
 | Joel | jmh/v4.35.1@4999 | Clean up Shepherd pending flag | No formal bug filed | |
 | Joel | jmh/v4.35.1@5001 | Make comments optional on WG document adoption and state change | No formal bug filed | |
 | Joel | jmh/v4.35.1@5002 | Add link from shepherd addition page to document page | No formal bug filed | |
-
+| adam | adam/v4.35.1@5003 | Added means to remove plenaries, other pan-IETF events from agenda page, ical file. | Fixes ticket #893 | |
 
 Other work completed:
 | **Who** | **Notes** |
