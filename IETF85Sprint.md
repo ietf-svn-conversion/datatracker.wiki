@@ -60,6 +60,7 @@ henrik@levkowetz.com.
 | adam | adam/v4.35.1@4992 | Fixed URL escaping bug exposed by iCloud behavior | No formal bug filed | |
 | RjS | rjs/v4.35.1@5000 | Show reset approval text right away | Fixes bug 900| | |
 | Joel | jmh/v4.35.1@4999 | Clean up Shepherd pending flag | No formal bug filed | |
+| Joel | jmh/v4.35.1@5001 | Make comments optional on WG document adoption and state change | No formal bug filed | |
 
 Other work completed:
 | **Who** | **Notes** |
@@ -78,6 +79,5 @@ Other work completed:
  * Review the new database schema and models (see [http://merlot.tools.ietf.org/src/db/new/redesign](http://merlot.tools.ietf.org/src/db/new/redesign))
 
  * Bring a laptop with Python (2.5/2.6), Subversion and (optionally) Mysql (4.x is ok, 5.x is better) installed, and be ready to check out a branch of the IETF web site from the tools svn server. (Some hints on preparing mac laptops are at [MacSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/MacSetup))
-
 
 
