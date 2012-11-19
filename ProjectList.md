@@ -15,7 +15,7 @@
 | Rfc-ed/IANA Sync	|IOLA | In Progress: *Waiting for IANA*      |RFC6359	|martin@iola.dk| [statesync](https://github.com/ietf-svn-conversion/datatracker/tree/branch/iola/statesync)	|{20}|   |
 | Alternate Streams	|Yaco | Delivered				|RFC6322	|esanchez@yaco.es|						|{15} |[yaco-wgchair-tracker](http://ietf.org/mail-archive/web/yaco-wgchair-tracker/)|
 | Agenda tool		|SSW  | Awarded				|		|mcr@sandelman.ca| [agenda](https://github.com/ietf-svn-conversion/datatracker/tree/branch/ssw/agenda)	|{22}| [ssw-agenda-tool](http://ietf.org/mail-archive/web/ssw-agenda-tool/) |
-| Nomcom tool		|Yaco | Awarded				|		|esanchez@yaco.es| [nomcom](https://github.com/ietf-svn-conversion/datatracker/tree/branch/yaco/nomcom)	|{23}| [yaco-nomcom-tool](http://ietf.org/mail-archive/web/yaco-nomcom-tool/) |
+| Nomcom tool		|Yaco | Awarded				|		|ejimenez@yaco.es| [nomcom](https://github.com/ietf-svn-conversion/datatracker/tree/branch/yaco/nomcom)	|{23}| [yaco-nomcom-tool](http://ietf.org/mail-archive/web/yaco-nomcom-tool/) |
 |*Milestone Managmt*	|     | Spec Work				|		|   |   | | |
 |*Agenda Scheduling*	|     | Spec. Work				|		|   |   | | |
 |*Liaison Extension*	|     | Spec. Work				|		|   |   | | |
