@@ -12,10 +12,10 @@
 | ID Tracking		|Yaco | Delivered				|RFC6293		|esanchez@yaco.es	| [community](https://github.com/ietf-svn-conversion/datatracker/tree/branch/yaco/community)	|{19}|[yaco-community-tool](http://ietf.org/mail-archive/web/yaco-community-tool/)|
 | WG Charter Tool	|IOLA | Completed				|RFC6292		|olau@iola.dk		| [wgcharter](https://github.com/ietf-svn-conversion/datatracker/tree/branch/iola/wgcharter)	|{21}|[iola-wgcharter-tool](http://www.ietf.org/mail-archive/web/iola-wgcharter-tool)|
 | WG Milestones Tool	|IOLA | In Progress: *Some tweaks needed*	|RFC6292		|olau@iola.dk		| [wgcharter](https://github.com/ietf-svn-conversion/datatracker/tree/branch/iola/wgcharter)	|{21}|[iola-wgcharter-tool](http://www.ietf.org/mail-archive/web/iola-wgcharter-tool)|
-| Rfc-ed/IANA Sync	|IOLA | In Progress: *Waiting for IANA*	|RFC6359		|olau@iola.dk		| [statesync](https://github.com/ietf-svn-conversion/datatracker/tree/branch/iola/statesync)	|{20}|   |
+| Rfc-ed/IANA Sync	|IOLA | In Progress: *Ready to merge*	|RFC6359		|olau@iola.dk		| [statesync](https://github.com/ietf-svn-conversion/datatracker/tree/branch/iola/statesync)	|{20}|   |
 | Alternate Streams	|Yaco | Delivered				|RFC6322		|esanchez@yaco.es	|						|{15} |[yaco-wgchair-tracker](http://ietf.org/mail-archive/web/yaco-wgchair-tracker/)|
-| Agenda tool		|SSW  | Awarded				|			|mcr@sandelman.ca	| [agenda](https://github.com/ietf-svn-conversion/datatracker/tree/branch/ssw/agenda)		|{22}| [ssw-agenda-tool](http://ietf.org/mail-archive/web/ssw-agenda-tool/) |
-| Nomcom tool		|Yaco | Awarded				|RFC6730,RFC3777	|ejimenez@yaco.es	| [nomcom](https://github.com/ietf-svn-conversion/datatracker/tree/branch/yaco/nomcom)		|{23}| [yaco-nomcom-tool](http://ietf.org/mail-archive/web/yaco-nomcom-tool/) |
+| Agenda tool		|SSW  | In Progress				|			|mcr@sandelman.ca	| [agenda](https://github.com/ietf-svn-conversion/datatracker/tree/branch/ssw/agenda)		|{22}| [ssw-agenda-tool](http://ietf.org/mail-archive/web/ssw-agenda-tool/) |
+| Nomcom tool		|Yaco | In Progress				|RFC6730,RFC3777	|ejimenez@yaco.es	| [nomcom](https://github.com/ietf-svn-conversion/datatracker/tree/branch/yaco/nomcom)		|{23}| [yaco-nomcom-tool](http://ietf.org/mail-archive/web/yaco-nomcom-tool/) |
 |Email Archive		|AMS  | In Progress				|RFC6778		|rcross@amsl.com	|   | | |
 |*Liaison Extension*	|     | Spec. Work				|			|			|   | | |
 
