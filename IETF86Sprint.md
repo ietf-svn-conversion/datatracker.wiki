@@ -1,6 +1,6 @@
 # IETF86 Code Sprint
 
-The IETF 86 Code Sprint in Atlanta will focus on enhancements to the
+The IETF 86 Code Sprint in Orlando will focus on enhancements to the
 new tracker, and rewriting code and templates that use the old models
 through the shim layer to instead use the new models.
 
