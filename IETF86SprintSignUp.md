@@ -11,9 +11,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Henrik Levkowetz|henrik@levkowetz.com|Yes|Yes| |
 |Robert Sparks|RjS@nostrum.com|Yes|Yes| |
 |Russ Housley|housley@vigilsec.com|Some|Some| |
-|Adam Roach|adam@nostrum.com|some|some| |
-|Tero Kivinen|kivinen@iki.fi|some|some|Most likely will work mostly on the area review tool|
-|Tom Taylor|tom.taylor.stds@gmail.com|Beginner|Beginner|Arriving in late morning. Will pick up simple stuff to build skills|
-|Joel Halpern|jmh@joelhalpern.com|  |  |  |
-|Ryan Cross|rcross@amsl.com|Yes|Yes| |
-|Timothy B. Terriberry|tterriberry@mozilla.com|Some|No| |
+
