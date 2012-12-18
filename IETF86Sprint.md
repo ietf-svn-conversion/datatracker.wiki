@@ -8,7 +8,7 @@ The Sprint will be run according to the [IETFSprintHowto](https://github.com/iet
 
 If you plan to participate, please sign up on the [IETF86SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF86SprintSignUp#) page.
 
-This sprint will take place from 9:30 to 18:00 in Room 205-207.
+This sprint will take place from 9:30 to 18:00 in Room <tbd>.
 The coding will end 18:00 on the dot, with dinner and follow-up afterwards.
 
 We have the mailing list "codesprints@ietf.org" to help with coordination and
@@ -24,7 +24,7 @@ see the [SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/wi
 During the sprint, please update the two tables below; this helps both with
 coordination and with getting the code merged, released, and deployed :-)
 
-See you in Atlanta!
+See you in Orlando!
 
 
 ## This sprint's plan
@@ -56,15 +56,6 @@ henrik@levkowetz.com.
 
 | **Who** | **branch@revision** | **Changelog message** | **Notes** | **Merged** | **Released** |
 | --- | --- | --- | --- | --- | --- |
-| adam | adam/v4.35.1@4991 | Fixed time column wrapping bug on Safari | Reported by Russ Housley, no formal bug filed | |
-| adam | adam/v4.35.1@4992 | Fixed URL escaping bug exposed by iCloud behavior | No formal bug filed | |
-| RjS | rjs/v4.35.1@5000 | Show reset approval text right away | Fixes bug #900| | |
-| Joel | jmh/v4.35.1@4999 | Clean up Shepherd pending flag | No formal bug filed | |
-| Joel | jmh/v4.35.1@5001 | Make comments optional on WG document adoption and state change | No formal bug filed | |
-| Joel | jmh/v4.35.1@5002 | Add link from shepherd addition page to document page | No formal bug filed | |
-| adam | adam/v4.35.1@5003 | Added means to remove plenaries, other pan-IETF events from agenda page, ical file. | Fixes ticket #893 | |
-| Joel | jmh/v4.35.1@5004 | Move Replaced by information up to main document header | No formal bug filed | |
-| RjS | rjs/v4.35.1@5005 | Enabled diffs on the history tab for conflict-review docs | Fixes bug #882 | | |
 
 Other work completed:
 | **Who** | **Notes** |
