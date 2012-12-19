@@ -75,10 +75,38 @@ $ mysql -u root ietf_utf8
 GRANT ALL PRIVILEGES ON ietf_utf8.* TO django@localhost IDENTIFIED BY 'selectapassword';
 ```
 
-*Note: on OS X, I had to use a slightly different syntax to create the datbase: "mysqladmin -u root create ietf_utf8 --default-character-set='utf8'"*
+*Note: on OS X, I had to use a slightly different syntax to create the database: "mysqladmin -u root create ietf_utf8 --default-character-set='utf8'"*
 
 Then download the dump, and install it:
 
 ```
 $ gunzip < ietf_utf8.sql.gz | mysql --user=django --password=selectapassword -f ietf_utf8
 ```
+
+## Setting up using can-o-mysql
+
+Starting in revision 5115, the project https://github.com/mcr/can-o-mysql has been imported.
+This enables a local mysqld to be run without imposing any externalities on a devel system.
+The passwords used are not that secure, but the mysqld is listening on Unix domain sockets.  
+Using this technique it is also possible to run multiple copies of the ietfdb at the same time on the same machine.  This has been tested on Debian and Ubuntu desktops, and can-o-mysql has run on OSX in the past.
+
+Start by localizing the shell scripts as some full path names are used:
+```
+$ etc/fixup.sh
+```
+
+To start a fresh database:
+```
+$ etc/initdb.sh
+$ cp etc/settings_local.py ietf
+```
+due to hysterical raisins, in order to verify that the root and application passwords have been properly
+initialized and flushed to disk, the mysql prompt is started twice.  Exit each with \q.  The database is
+then shutdown.
+(NEVER commit your settings_local.py)
+
+After a reboot you will have to start the database before you can use it:
+```
+$ etc/rundb.sh
+```
+
