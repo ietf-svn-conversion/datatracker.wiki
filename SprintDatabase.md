@@ -110,3 +110,10 @@ After a reboot you will have to start the database before you can use it:
 $ etc/rundb.sh
 ```
 
+If you need a mysql prompt, such as to load a database dump:
+```
+$ etc/mysql.sh -s
+mysql> source ietf_utf8.sql;
+```
+
+
