@@ -86,9 +86,12 @@ $ gunzip < ietf_utf8.sql.gz | mysql --user=django --password=selectapassword -f 
 ## Setting up using can-o-mysql
 
 Starting in revision 5115, the project https://github.com/mcr/can-o-mysql has been imported.
+[[CanOMysql]] for more details.
 This enables a local mysqld to be run without imposing any externalities on a devel system.
 The passwords used are not that secure, but the mysqld is listening on Unix domain sockets.  
-Using this technique it is also possible to run multiple copies of the ietfdb at the same time on the same machine.  This has been tested on Debian and Ubuntu desktops, and can-o-mysql has run on OSX in the past.
+Using this technique it is also possible to run multiple copies of the ietfdb at the same time on the same machine.  
+This has been tested on Debian and Ubuntu desktops, and can-o-mysql has run on OSX in the past.
+[[DebianPackage]]
 
 Start by localizing the shell scripts as some full path names are used:
 ```
