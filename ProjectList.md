@@ -5,7 +5,7 @@
 
 | **Project**	| **Cont.**| **Status**			| **Spec**		|**Contact**		|**Code**					|**Issues**|**List**|
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Xml2rfc V2		|CSky | Delivered: *In beta testing*	|[xml.resource.org](http://xml.resouce.org/)*	|mike@concentricsky.com| [xml2rfc:source:version2 xml2rfc v2] |{x1}|[xml2rfc-dev](http://www.ietf.org/mail-archive/web/xml2rfc-dev/)|
+| Xml2rfc V2		|CSky | Delivered: *In beta testing*	|[xml.resource.org](http://xml.resouce.org/)*	|mike@concentricsky.com| [xml2rfc:source:version2 xml2rfc v2] |{x9}|[xml2rfc-dev](http://www.ietf.org/mail-archive/web/xml2rfc-dev/)|
 | Rfc-ed/IANA Sync	|IOLA | Delivered: *Ready to release*	|RFC6359		|olau@iola.dk		| [statesync](https://github.com/ietf-svn-conversion/datatracker/tree/branch/iola/statesync)	|{20}|   |
 | WG Milestones Tool	|IOLA | In Progress: *Some tweaks needed*	|RFC6292		|olau@iola.dk		| [wgcharter](https://github.com/ietf-svn-conversion/datatracker/tree/branch/iola/wgcharter)	|{21}|[iola-wgcharter-tool](http://www.ietf.org/mail-archive/web/iola-wgcharter-tool)|
 | Agenda tool		|SSW  | In Progress				|			|mcr@sandelman.ca	| [agenda](https://github.com/ietf-svn-conversion/datatracker/tree/branch/ssw/agenda)		|{22}| [ssw-agenda-tool](http://ietf.org/mail-archive/web/ssw-agenda-tool/) |
