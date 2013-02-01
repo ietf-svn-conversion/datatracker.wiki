@@ -10,6 +10,9 @@ As of Summer 2012, with a newly installed copy of Lion, the following steps were
 max_allowed_packet=16M
 ```
 * Edit /Library/LaunchDaemons/org.macports.mysql5.plist and set Disabled to false so that mysqld runs at boot time. Then use launchctl to start mysql now.
+```
+launchctl load /Library/LaunchDaemons/org.macports.mysql5.plist
+```
 * Follow the instructions printed during the install of mysql5-server to create the initial mysql database
 * port install python27 and py27-mysql
 * port install py27-pip
