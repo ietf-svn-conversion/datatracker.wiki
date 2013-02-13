@@ -80,7 +80,12 @@ GRANT ALL PRIVILEGES ON ietf_utf8.* TO django@localhost IDENTIFIED BY 'selectapa
 Then download the dump, and install it:
 
 ```
-$ gunzip < ietf_utf8.sql.gz | mysql --user=django --password=selectapassword -f ietf_utf8
+$ gunzip < ietf_utf8.sql.gz | mysql --user=django -s --password=selectapassword -f ietf_utf8
+```
+
+If you are running the test cases, you may experience very slow performance because the IETF production database is in MyISAM, which does not support transactions.  Change it as you load it:
+```
+$ gunzip < ietf_utf8.sql.gz | sed -e 's/ENGINE=MyISAM/ENGINE=InnoDB/' | mysql --user=django --password=selectapassword -s -f ietf_utf8
 ```
 
 ## Setting up using can-o-mysql
@@ -118,5 +123,4 @@ If you need a mysql prompt, such as to load a database dump:
 $ etc/mysql.sh -s
 mysql> source ietf_utf8.sql;
 ```
-
 
