@@ -13,3 +13,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Russ Housley|housley@vigilsec.com|Some|Some| |
 |Jim Schaad|ietf@augustcellars.com|Some|Some||
 |Ryan Cross|rcross@amsl.com|Yes|Yes| |
+|Andrew Chi|achi@bbn.com|Yes|Some| |
