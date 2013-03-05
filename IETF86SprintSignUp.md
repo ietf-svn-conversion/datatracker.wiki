@@ -15,3 +15,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Ryan Cross|rcross@amsl.com|Yes|Yes| |
 |Andrew Chi|achi@bbn.com|Yes|Some| |
 |Tony Hansen|tony@att.com|getting better|getting better| |
+|Adam Roach|adam@nostrum.com|Some|Some| |
