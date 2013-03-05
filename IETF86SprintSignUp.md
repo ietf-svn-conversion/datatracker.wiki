@@ -17,3 +17,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Tony Hansen|tony@att.com|getting better|getting better| |
 |Adam Roach|adam@nostrum.com|Some|Some| |
 |Bill Fenner|fenner@fenron.com|Yes|Yes|May have to compete with NOC|
+|Joel Halpern|jmh@oelhalpern.com|getting better|getting better| |
