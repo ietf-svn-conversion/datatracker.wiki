@@ -30,13 +30,6 @@ DATABASES = {
         'PASSWORD': '??????', # Contact henrik@levkowetz.com to get the password
         'HOST': 'grenache.tools.ietf.org'
     },
-    'legacy': {
-        'NAME': 'ietf',
-        'ENGINE': 'django.db.backends.mysql',
-        'USER': 'django_readonly',
-        'PASSWORD': '??????', # Contact henrik@levkowetz.com to get the password
-        'HOST': 'grenache.tools.ietf.org'
-    },
 }
 
 # Since the grenache database above is read-only, you also need to have a
