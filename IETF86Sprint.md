@@ -75,3 +75,20 @@ Other work completed:
  * Review the new database schema and models (see [http://merlot.tools.ietf.org/src/db/new/redesign](http://merlot.tools.ietf.org/src/db/new/redesign))
 
  * Bring a laptop with Python (2.5/2.6), Subversion and (optionally) Mysql (4.x is ok, 5.x is better) installed, and be ready to check out a branch of the IETF web site from the tools svn server. (Some hints on preparing mac laptops are at [MacSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/MacSetup))
+
+## Patch for 4.42
+Index: utils/mail.py
+===================================================================
+--- utils/mail.py	(revision 5495)
++++ utils/mail.py	(working copy)
+@@ -65,8 +65,8 @@
+             log("SMTP server: %s" % repr(server))
+             #if settings.DEBUG:
+             #    server.set_debuglevel(1)
+-            code, msg = server.connect(settings.EMAIL_HOST, settings.EMAIL_PORT)
+-            log("SMTP connect: code: %s; msg: %s" % (code, msg))
++            code, conmsg = server.connect(settings.EMAIL_HOST, settings.EMAIL_PORT)
++            log("SMTP connect: code: %s; msg: %s" % (code, conmsg))
+             if settings.EMAIL_HOST_USER and settings.EMAIL_HOST_PASSWORD:
+                 server.ehlo()
+                 if 'starttls' not in server.esmtp_features:
