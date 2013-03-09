@@ -44,7 +44,7 @@ It's quite all right to pick and complete multiple tasks :-)
 
 | **Who** | **Short Description** | **Link to [EnhancementIdeas](https://github.com/ietf-svn-conversion/datatracker/wiki/EnhancementIdeas) item** |
 | --- | --- | --- |
-| Joel Halpern | upper case error report | #748 |
+| Joel Halpern | upper case error report - already fixed | #748 |
 | Bill Fenner | draft dependency infrastructure | #536 |
 | Jim Schaad | Get what is in WG LC | #414 |
 
