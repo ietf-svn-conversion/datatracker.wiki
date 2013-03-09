@@ -67,7 +67,7 @@ henrik@levkowetz.com.
 | --- | --- | --- | --- | --- | --- |
 | schaad | schaad/v4.42@5509 | Add new rules to get RFCs and State based documents into the community list feed |  |  |  |
 | schaad | schaad/v4.42@5510 | Add new XML based fields in the atom stream to reflect IETF specific state |  |  |  |
-| adam | adam/v4.42@5514 | Bug #966 - Agenda calendar sometimes redraws itself repeatedly with and without scrollbars | | | |
+| adam | adam/v4.42@5514 | Bug #966 - Agenda calendar sometimes redraws itself repeatedly with and without scrollbars | | 96ad6a653e482942fe0c38c83d3f28f3dc11a780 | |
 | Joel Halpern | jmh/v4.42@5516 | Bug #954 - Ballot Count summary incorrect | | | |
 | Suresh Krishnan | suresh/v4.42@5518 | Bug #763 Adding comments without state change | | | |
 
