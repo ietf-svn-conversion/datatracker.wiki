@@ -21,3 +21,5 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Suresh Krishnan|suresh.krishnan@ericsson.com |Yes|A bit|Only be there for the AM|
 |Timothy B. Terriberry|tterriberry@mozilla.com|Some|Some| |
 |Markus Stenberg|markus.stenberg@iki.fi|Yes|Yes| |
+|Jari Arkko|jari.arkko@piuha.net|No|No|Working a bit with much-needed maintance of my stats tools|
+
