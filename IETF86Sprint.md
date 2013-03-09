@@ -71,7 +71,7 @@ henrik@levkowetz.com.
 | Joel Halpern | jmh/v4.42@5516 | Bug #954 - Ballot Count summary incorrect | | | |
 | Suresh Krishnan | suresh/v4.42@5518 | Bug #763 Adding comments without state change | | | |
 | Russ | housley/v4.42@5511 | Bug #880 workaround | | | |
-
+| adam | adam/v4.42@5519 | Improvements to person search Ajax queries | | | |
 
 Other work completed:
 | **Who** | **Notes** |
