@@ -20,3 +20,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Tero Kivinen|kivinen@iki.fi|Some|Some|Mostly working on review team tool|
 |Suresh Krishnan|suresh.krishnan@ericsson.com |Yes|A bit|Only be there for the AM|
 |Timothy B. Terriberry|tterriberry@mozilla.com|Some|Some| |
+|Markus Stenberg|markus.stenberg@iki.fi|Yes|Yes| |
