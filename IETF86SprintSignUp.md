@@ -19,3 +19,5 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Bill Fenner|fenner@fenron.com|Yes|Yes|May have to compete with NOC|
 |Joel Halpern|jmh@oelhalpern.com|getting better|getting better| |
 |Tero Kivinen|kivinen@iki.fi|Some|Some|Mostly working on review team tool|
+|Suresh Krishnan|suresh.krishnan@ericsson.com |Yes|A bit|Only be there for the AM|
+|
