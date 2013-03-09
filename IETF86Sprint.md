@@ -54,7 +54,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | Joel Halpern | Remove the "Set all to not on agenda" button from the documents on future telechat views | #751 |
 | Ryan Cross | Add the ability for the secretariat to clear a ballot to the tracker | #673 |
 | Joel Halpern | Send mail to the document's list of notification addresses when the document leaves IETF LC | #823 |
-
+| Joel Halpern | Fix moderator package conflict review text | #950 |
 
 
 ## Completed code ready for merge and release
