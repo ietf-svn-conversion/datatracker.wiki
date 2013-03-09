@@ -1,8 +1,7 @@
 # IETF86 Code Sprint
 
 The IETF 86 Code Sprint in Orlando will focus on enhancements to the
-new tracker, and rewriting code and templates that use the old models
-through the shim layer to instead use the new models.
+new tracker.
 
 The Sprint will be run according to the [IETFSprintHowto](https://github.com/ietf-svn-conversion/datatracker/wiki/IETFSprintHowto#).
 
