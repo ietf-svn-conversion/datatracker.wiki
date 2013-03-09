@@ -76,6 +76,7 @@ henrik@levkowetz.com.
 | Joel | jmh/v4.42@5524 | Bug #751 - Remove the "Set all to not on agenda" button from the documents on future telechat views | | | |
 | Ryan | rcross/v4.42@5525 | #673 - Add the ability for the secretariat to clear a ballot to the tracker | | | |
 | adam | adam/v4.42@5527 | Add links to timeslot request page in expected places | | | |
+| Joel | jmh/v4.42@5529 | #823 Add the document's notification list to the destination email addresses when the document leaves IETF LC | | | |
 
 Other work completed:
 | **Who** | **Notes** |
