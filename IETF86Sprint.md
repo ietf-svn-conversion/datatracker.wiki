@@ -73,7 +73,7 @@ henrik@levkowetz.com.
 | Suresh | suresh/v4.42@5518 | Bug #763 Adding comments without state change | | 52bda8551a7bc9e7c9fc0adcd90ade0004a5be9c | |  |
 | Russ | housley/v4.42@5511 | Bug #880 workaround | | 960f10d9a2f24b4a50c02e4d2a54b1b25049ab1c | |  |
 | Adam | adam/v4.42@5519 | Improvements to person search Ajax queries | | 1bb79708e65f8f142f3d6e5d5b89ce5142bf9705 | |  |
-| Joel | jmh/v4.42@5524 | Bug #751 - Remove the "Set all to not on agenda" button from the documents on future telechat views | | | |
+| Joel | jmh/v4.42@5524 | Bug #751 - Remove the "Set all to not on agenda" button from the documents on future telechat views | | 609b977f78f685340898294f24e637d96e6e7344 | |
 | Ryan | rcross/v4.42@5525 | #673 - Add the ability for the secretariat to clear a ballot to the tracker | | | |
 | adam | adam/v4.42@5527 | Add links to timeslot request page in expected places | | | |
 | Joel | jmh/v4.42@5529 | #823 Add the document's notification list to the destination email addresses when the document leaves IETF LC | | | |
