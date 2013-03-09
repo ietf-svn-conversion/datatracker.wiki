@@ -78,6 +78,7 @@ henrik@levkowetz.com.
 | adam | adam/v4.42@5527 | Add links to timeslot request page in expected places | | | |
 | Joel | jmh/v4.42@5529 | #823 Add the document's notification list to the destination email addresses when the document leaves IETF LC | | | |
 | adam | adam/v4.42@5534 | Fix #210 | | | |
+| Joel | jmh/v4.42@5535 | #950 Fix moderator package conflict review text | | | |
 
 Other work completed:
 | **Who** | **Notes** |
