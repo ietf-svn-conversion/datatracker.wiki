@@ -70,7 +70,7 @@ henrik@levkowetz.com.
 | Jim | schaad/v4.42@5510 | Add new XML based fields in the atom stream to reflect IETF specific state |  | f5b43964792104face5159e9b997b4c1f9f90eb0 |  |
 | Adam | adam/v4.42@5514 | Bug #966 - Agenda calendar sometimes redraws itself repeatedly with and without scrollbars | | 96ad6a653e482942fe0c38c83d3f28f3dc11a780 | |  |
 | Joel | jmh/v4.42@5516 | Bug #954 - Ballot Count summary incorrect | | ece709e36889c1d8d8770668209434c0415efde5 | |
-| Suresh | suresh/v4.42@5518 | Bug #763 Adding comments without state change | | | |  |
+| Suresh | suresh/v4.42@5518 | Bug #763 Adding comments without state change | | 52bda8551a7bc9e7c9fc0adcd90ade0004a5be9c | |  |
 | Russ | housley/v4.42@5511 | Bug #880 workaround | | 960f10d9a2f24b4a50c02e4d2a54b1b25049ab1c | |  |
 | Adam | adam/v4.42@5519 | Improvements to person search Ajax queries | | | |  |
 | Joel | jmh/v4.42@5524 | Bug #751 - Remove the "Set all to not on agenda" button from the documents on future telechat views | | | |
