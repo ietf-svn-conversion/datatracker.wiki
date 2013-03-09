@@ -59,6 +59,7 @@ henrik@levkowetz.com.
 
 | **Who** | **branch@revision** | **Changelog message** | **Notes** | **Merged** | **Released** |
 | --- | --- | --- | --- | --- | --- |
+| schaad | schaad/v4.42@5510 | Add new XML based fields in the atom stream to reflect IETF specific state |  |  |
 
 Other work completed:
 | **Who** | **Notes** |
