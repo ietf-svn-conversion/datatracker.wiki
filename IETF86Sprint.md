@@ -47,10 +47,11 @@ It's quite all right to pick and complete multiple tasks :-)
 | Joel Halpern | upper case error report - already fixed | #748 |
 | Bill Fenner | draft dependency infrastructure | #536 |
 | Jim Schaad | Get what is in WG LC | #414 |
-| Joel Halpern | Correct Ballot w/ discuss reports | #954 |
+| Joel Halpern | Correct Ballot count w/ discuss reports | #954 |
 | Suresh Krishnan | Alert the secretariat when a WG chair requests publication | #964 |
 | Suresh Krishnan | Ensure that AD comments are accompanied by state change | #763 |
 | Markus Stenberg | Generate draft-author and wg-chairs email alias lists | #713 |
+| Joel Halpern | Remove the "Set all to not on agenda" button from the documents on future telechat views | #751 |
 
 
 
