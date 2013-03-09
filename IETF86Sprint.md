@@ -59,8 +59,8 @@ henrik@levkowetz.com.
 
 | **Who** | **branch@revision** | **Changelog message** | **Notes** | **Merged** | **Released** |
 | --- | --- | --- | --- | --- | --- |
-| schaad | schaad/v4.42@5509 | Add new rules to get RFCs and State based documents into the community list feed |  |  |
-| schaad | schaad/v4.42@5510 | Add new XML based fields in the atom stream to reflect IETF specific state |  |  |
+| schaad | schaad/v4.42@5509 | Add new rules to get RFCs and State based documents into the community list feed |  |  |  |
+| schaad | schaad/v4.42@5510 | Add new XML based fields in the atom stream to reflect IETF specific state |  |  |  |
 
 Other work completed:
 | **Who** | **Notes** |
