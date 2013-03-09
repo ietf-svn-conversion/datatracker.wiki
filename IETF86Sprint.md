@@ -72,7 +72,7 @@ henrik@levkowetz.com.
 | Suresh | suresh/v4.42@5518 | Bug #763 Adding comments without state change | | | |  |
 | Russ | housley/v4.42@5511 | Bug #880 workaround | | 960f10d9a2f24b4a50c02e4d2a54b1b25049ab1c | |  |
 | Adam | adam/v4.42@5519 | Improvements to person search Ajax queries | | | |  |
-| Joel Halpern | jmh/v4.42@5524 | Bug #751 - Remove the "Set all to not on agenda" button from the documents on future telechat views | | | |
+| Joel | jmh/v4.42@5524 | Bug #751 - Remove the "Set all to not on agenda" button from the documents on future telechat views | | | |
 
 Other work completed:
 | **Who** | **Notes** |
