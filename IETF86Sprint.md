@@ -75,6 +75,7 @@ henrik@levkowetz.com.
 | Adam | adam/v4.42@5519 | Improvements to person search Ajax queries | | | |  |
 | Joel | jmh/v4.42@5524 | Bug #751 - Remove the "Set all to not on agenda" button from the documents on future telechat views | | | |
 | Ryan | rcross/v4.42@5525 | #673 - Add the ability for the secretariat to clear a ballot to the tracker | | | |
+| adam | adam/v4.42@5527 | Add links to timeslot request page in expected places | | | |
 
 Other work completed:
 | **Who** | **Notes** |
