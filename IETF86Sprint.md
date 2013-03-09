@@ -47,6 +47,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | Joel Halpern | upper case error report - already fixed | #748 |
 | Bill Fenner | draft dependency infrastructure | #536 |
 | Jim Schaad | Get what is in WG LC | #414 |
+| Joel Halpern | Correct Ballot w/ discuss reports | #954 |
 
 
 ## Completed code ready for merge and release
