@@ -105,7 +105,9 @@ Usually these are in the directory containing 'manage.py'.
 
 It's probably because you don't have a local settings file. Create one as described above.
 
-If the command complains about `Error loading MySQLdb module`, be sure to install the python-mysqldb package.
+If the command complains about `Error loading MySQLdb module`, be sure to install the python-mysqldb package.  (py27-mysql using MacPorts).
+
+If the command complains about `No module named pytz`, be sure to install the python-tz package.  (py27-tz using MacPorts).
 
 If this doesn't work, and you are running python 2.6.7 or higher, it is possible that the
 python egg import support is broken in its handling of PYTHONPATH.  If so, you need to find
@@ -160,4 +162,3 @@ Or, if you'd prefer to check them out into a local tree, you can use subversion:
 http://svn.tools.ietf.org/svn/tools/ietfdb/branch/legacy/
 ```
 You won't be working in that branch -- it's only to get the old scripts so you can read them.
-
