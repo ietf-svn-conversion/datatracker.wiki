@@ -48,7 +48,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | Bill Fenner | draft dependency infrastructure | #536 |
 | Jim Schaad | Get what is in WG LC | #414 |
 | Joel Halpern | Correct Ballot w/ discuss reports | #954 |
-| Suresh Krishnan | Alert the IESG when a WG chair requests publication | #964 |
+| Suresh Krishnan | Alert the secretariat when a WG chair requests publication | #964 |
 | Suresh Krishnan | Ensure that AD comments are accompanied by state change | #763 |
 
 ## Completed code ready for merge and release
