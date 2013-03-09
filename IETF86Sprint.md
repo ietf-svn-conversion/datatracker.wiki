@@ -52,6 +52,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | Suresh Krishnan | Ensure that AD comments are accompanied by state change | #763 |
 | Markus Stenberg | Generate draft-author and wg-chairs email alias lists | #713 |
 | Joel Halpern | Remove the "Set all to not on agenda" button from the documents on future telechat views | #751 |
+| Ryan Cross | Add the ability for the secretariat to clear a ballot to the tracker | #673 |
 
 
 
