@@ -81,6 +81,7 @@ henrik@levkowetz.com.
 | Joel | jmh/v4.42@5535 | #950 Fix moderator package conflict review text | | | |
 | Jim  | schaad/v4.42@5542 | Rules for document references - depends on bills work to get finished |  |  |  |
 | Jim  | schaad/v4.42@5543 | Documents listed on the Working group documents page now have the icon to allow documents to be added to community lists. |  |  |  |
+| Carsten | - | Added javascript functionality to make the UTC agenda convert it's UTC times to Browser local time | | 168d5a3836eef49492e581abfdab587a0bab8c23 | |  |
 
 Other work completed:
 | **Who** | **Notes** |
