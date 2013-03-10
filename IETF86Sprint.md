@@ -84,6 +84,7 @@ Other work completed:
 | **Who** | **Notes** |
 | --- | --- |
 | kivinen@iki.fi | Closed tickets #17, #34, #42, #43, #3 in the review tool. http://trac.tools.ietf.org/tools/art/trac/report |
+| Jari | Ported stats tools to Mac for easier debugging, fixed some number of bugs in detecting author names form documents |
 
 ## Wishlist (for this sprint or future sprints)
 
