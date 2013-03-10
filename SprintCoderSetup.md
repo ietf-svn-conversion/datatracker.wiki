@@ -25,13 +25,6 @@ DATABASES = {
         'PASSWORD': '??????', # Contact henrik@levkowetz.com to get the password
         'HOST': 'grenache.tools.ietf.org'
     },
-    'legacy': {
-        'NAME': 'ietf',
-        'ENGINE': 'django.db.backends.mysql',
-        'USER': 'django_readonly',
-        'PASSWORD': '??????', # Contact henrik@levkowetz.com to get the password
-        'HOST': 'grenache.tools.ietf.org'
-    },
 }
 
 # Since the grenache database above is read-only, you also need to have a
@@ -50,6 +43,24 @@ EMAIL_HOST = 'localhost'
 EMAIL_PORT = 1025
 EMAIL_HOST_USER = None
 EMAIL_HOST_PASSWORD = None
+
+# Depending upon what cases you work on, the
+# server may need to store files locally.  Configuration is
+# required to specif the location.  /home/jmh/tmpietf is merely an exemplar
+# in the following.  Also, if you intend to use the setup extensively,
+# you probably want these to point to distinct directories
+INTERNET_DRAFT_PATH = '/home/jmh/tmpietf/'
+IDSUBMIT_REPOSITORY_PATH = INTERNET_DRAFT_PATH
+RFC_PATH = '/home/jmh/tmpietf/'
+IESG_WG_EVALUATION_DIR = '/home/jmh/tmpietf/'
+IETFWG_DESCRIPTIONS_PATH = '/home/jmh/tmpietf/'
+IPR_DOCUMENT_PATH = '/home/jmh/tmpietf/'
+AGENDA_PATH = '/home/jmh/tmpietf/proceedings/'
+AGENDA_PATH_PATTERN = '/home/jmh/tmpietf/proceedings/%(meeting)s/agenda/%(wg)s.%(ext)s'
+CHARTER_PATH = '/home/jmh/tmpietf/'
+CONFLICT_REVIEW_PATH = '/home/jmh/tmpietf/'
+STATUS_CHANGE_PATH = '/home/jmh/tmpietf/'
+INTERNET_DRAFT_ARCHIVE_DIR = '/home/jmh/tmpietf/'
 ```
 
 (There will already be a settings.py file in that directory that will import
@@ -67,12 +78,6 @@ If you are using a local database instance, your setting_local.py will look more
 DATABASES = {
     'default': {
         'NAME': 'ietf_utf8',
-        'ENGINE': 'django.db.backends.mysql',
-        'USER': 'ietf',
-        'PASSWORD': 'ietf',
-    },
-    'legacy': {
-        'NAME': 'ietf',
         'ENGINE': 'django.db.backends.mysql',
         'USER': 'ietf',
         'PASSWORD': 'ietf',
