@@ -78,7 +78,7 @@ henrik@levkowetz.com.
 | Carsten | - | Added javascript functionality to make the UTC agenda convert it's UTC times to Browser local time | | 168d5a3836eef49492e581abfdab587a0bab8c23 | |  |
 | adam | adam/v4.42@5527 | Add links to timeslot request page in expected places | | 0b0265e0ffb73f1f4888ffd5fee3179f0ef12257 | |
 | Joel | jmh/v4.42@5529 | #823 Add the document's notification list to the destination email addresses when the document leaves IETF LC | | fc5e944199c2f8ef2180d5bb1e655808bade5155 | |
-| Adam | adam/v4.42@5534 | Fix #210 | | | |
+| Adam | adam/v4.42@5534 | Fixes formatting for history page. Fixes #210. | | 7c5da4a92cdc7e120eadf874b3a6ded97c3fa0ba | |
 | Joel | jmh/v4.42@5535 | #950 Fix moderator package conflict review text | | | |
 | Jim  | schaad/v4.42@5542 | Rules for document references - depends on bills work to get finished |  |  |  |
 | Jim  | schaad/v4.42@5543 | Documents listed on the Working group documents page now have the icon to allow documents to be added to community lists. |  |  |  |
