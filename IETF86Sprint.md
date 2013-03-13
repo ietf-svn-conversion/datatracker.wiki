@@ -81,7 +81,7 @@ henrik@levkowetz.com.
 | Adam | adam/v4.42@5534 | Fixes formatting for history page. Fixes #210. | | 7c5da4a92cdc7e120eadf874b3a6ded97c3fa0ba | |
 | Joel | jmh/v4.42@5535 | #950 Fix moderator package conflict review text | | 2697c196c92279e996bb88e9b9d4204d1027c39c | |
 | Jim  | schaad/v4.42@5542 | Rules for document references - depends on bills work to get finished |  |  |  |
-| Jim  | schaad/v4.42@5543 | Documents listed on the Working group documents page now have the icon to allow documents to be added to community lists. |  |  |  |
+| Jim  | schaad/v4.42@5543 | Documents listed on the Working group documents page now have the icon to allow documents to be added to community lists. |  | 6c6107b6d57b4784dc0e9d9bf6b528e514d442f4 |  |
 
 
 Other work completed:
