@@ -76,7 +76,7 @@ henrik@levkowetz.com.
 | Joel | jmh/v4.42@5524 | Bug #751 - Remove the "Set all to not on agenda" button from the documents on future telechat views | | 609b977f78f685340898294f24e637d96e6e7344 | |
 | Ryan | rcross/v4.42@5525 | #673 - Add the ability for the secretariat to clear a ballot to the tracker | | 5ff6e283e412189649419f25222d50bdf0e85649 | |
 | Carsten | - | Added javascript functionality to make the UTC agenda convert it's UTC times to Browser local time | | 168d5a3836eef49492e581abfdab587a0bab8c23 | |  |
-| adam | adam/v4.42@5527 | Add links to timeslot request page in expected places | | | |
+| adam | adam/v4.42@5527 | Add links to timeslot request page in expected places | | 0b0265e0ffb73f1f4888ffd5fee3179f0ef12257 | |
 | Joel | jmh/v4.42@5529 | #823 Add the document's notification list to the destination email addresses when the document leaves IETF LC | | | |
 | Adam | adam/v4.42@5534 | Fix #210 | | | |
 | Joel | jmh/v4.42@5535 | #950 Fix moderator package conflict review text | | | |
