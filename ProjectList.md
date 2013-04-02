@@ -10,7 +10,7 @@
 | WG Milestones Tool	|IOLA | In Progress: *Some tweaks needed*	|RFC6292		|olau@iola.dk		| [wgcharter](https://github.com/ietf-svn-conversion/datatracker/tree/branch/iola/wgcharter)	|{21}|[iola-wgcharter-tool](http://www.ietf.org/mail-archive/web/iola-wgcharter-tool)|
 | Agenda tool		|SSW  | In Progress				|			|mcr@sandelman.ca	| [agenda](https://github.com/ietf-svn-conversion/datatracker/tree/branch/ssw/agenda)		|{22}| [ssw-agenda-tool](http://ietf.org/mail-archive/web/ssw-agenda-tool/) |
 | Nomcom tool		|Yaco | In Progress				|RFC6730,RFC3777	|ejimenez@yaco.es	| [nomcom](https://github.com/ietf-svn-conversion/datatracker/tree/branch/yaco/nomcom)		|{23}| [yaco-nomcom-tool](http://ietf.org/mail-archive/web/yaco-nomcom-tool/) |
-| Email Archive	|AMS  | In Progress				|RFC6778		|rcross@amsl.com	|   | | |
+| Email Archive	|AMS  | In Progress				|RFC6778		|rcross@amsl.com	| [mailarch](http://svn.tools.ietf.org/svn/tools/mailarch/trunk/)  | | |
 | DB Shim removal	|IOLA | In Progress				|Remove the shim layer	|olau@iola.dk		| [shimfree](https://github.com/ietf-svn-conversion/datatracker/tree/branch/iola/shimfree)	|{24}|[iola-conversion-tool](http://www.ietf.org/mail-archive/web/iola-conversion-tool)|
 |*Liaison Extension*	|     | Spec. Work				|			|			|   | | |
 
