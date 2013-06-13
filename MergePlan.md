@@ -1,6 +1,6 @@
 # Datatracker Project Merge Plan
 
-This is the planned merge times for deliverables from the ProjectPlan.
+This is the planned merge times for deliverables from the [ProjectList](https://github.com/ietf-svn-conversion/datatracker/wiki/ProjectList).
 
 | **Date**  | **Chunk**                 |
 | --- | --- |
