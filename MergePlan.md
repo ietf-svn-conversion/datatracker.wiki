@@ -1,4 +1,4 @@
-## Datatracker Project Merge Plan
+# Datatracker Project Merge Plan
 
 | **Date**  | **Chunk**       |
 | --- | --- |
