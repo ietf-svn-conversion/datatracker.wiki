@@ -1,7 +1,9 @@
 # Datatracker Project Merge Plan
 
-| **Date**  | **Chunk**       |
+This is the planned merge times for deliverables from the ProjectPlan.
+
+| **Date**  | **Chunk**                 |
 | --- | --- |
-| Early June  | Agenda Scheduling |
-| Mid June    | Shim removal 1, 2 |
-| Early July  | Nomcom Tool       |
+| Early June  | Agenda Scheduling (part 2)  |
+| Mid June    | Shim removal, parts 1 and 2 |
+| Early July  | Nomcom Tool                 |
