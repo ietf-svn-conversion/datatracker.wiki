@@ -9,3 +9,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |**Name**|**Email Address**|**Familiar with python?**|**Familiar with django?**|**Comments**|
 | --- | --- | --- | --- | --- |
 |Jari Arkko|jari.arkko@piuha.net|No|No|Working a bit with much-needed maintance of my stats tools|
+|Russ Housley|housley@vigilsec.com|Some|Some|Hope to work on IAB document tracker|
