@@ -11,3 +11,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Jari Arkko|jari.arkko@piuha.net|No|No|Working a bit with much-needed maintance of my stats tools|
 |Russ Housley|housley@vigilsec.com|Some|Some|Hope to work on IAB document tracker|
 |Tero Kivinen|kivinen@iki.fi|Some|Some|Working on the area review team tools.|
+|Adam Roach|adam@nostrum.com|some|some|Probably working on agenda-related stuff, maybe document management|
