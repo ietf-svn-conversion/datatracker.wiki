@@ -12,3 +12,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Russ Housley|housley@vigilsec.com|Some|Some|Hope to work on IAB document tracker|
 |Tero Kivinen|kivinen@iki.fi|Some|Some|Working on the area review team tools.|
 |Adam Roach|adam@nostrum.com|some|some|Probably working on agenda-related stuff, maybe document management|
+|Tony Hansen|tony@att.com|some|some|xml2rfc stuff, but disappearing about noon|
