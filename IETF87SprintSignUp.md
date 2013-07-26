@@ -15,3 +15,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Tony Hansen|tony@att.com|some|some|xml2rfc stuff, but disappearing about noon|
 |Suresh Krishnan|suresh.krishnan@ericsson.com |Yes|A bit||
 |Ryan Cross|rcross@amsl.com|Yes|Yes||
+|Timothy B. Terriberry|tterribe@xiph.org|some|some||
