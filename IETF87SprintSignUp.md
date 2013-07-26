@@ -16,3 +16,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Suresh Krishnan|suresh.krishnan@ericsson.com |Yes|A bit||
 |Ryan Cross|rcross@amsl.com|Yes|Yes||
 |Timothy B. Terriberry|tterribe@xiph.org|some|some||
+|Markus Stenberg|markus.stenberg@iki.fi|Yes|Yes|Perhaps finishing what I started in sprint 86, perhaps not ;)|
