@@ -28,8 +28,9 @@ See you in Berlin!
 
 ## This sprint's plan
 
- * IAB tracker
- * ...
+ * improve the IAB tracker
+ * Address whatever is bothering you the most
+ * Fix as many of the issues captured in http://wiki.tools.ietf.org/tools/ietfdb/report/22
 
 Some areas that could use attention:
 
