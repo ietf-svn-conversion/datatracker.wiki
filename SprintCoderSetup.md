@@ -13,9 +13,9 @@ Each sprint participant will get their own branch to work in.  The workflow is r
 
  * Check out your personal branch.  You'll do something like this:
 
-```
+   ```
    svn co http://svn.tools.ietf.org/svn/tools/ietfdb/personal/<<yourname>>/<<version>>
-```
+   ```
 
  * Pick something to work on.  This could be any of the following:
 
@@ -36,9 +36,9 @@ Each sprint participant will get their own branch to work in.  The workflow is r
 
  * *Run the test suite* to make sure that it still passes.
 
-   [
+   ```
       v42.42/ $ PYTHONPATH=$PWD ietf/manage.py test
-   ]
+   ```
 
 
  * Fill in the table of completed code on the sprint wiki page (e.g., IETF87Sprint) so that the merge
