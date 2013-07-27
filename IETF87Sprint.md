@@ -71,6 +71,8 @@ henrik@levkowetz.com.
 Other work completed:
 | **Who** | **Notes** |
 | --- | --- |
+| kivinen@iki.fi | Closed tickets #44, #45, #46, #47, #48, #49, #50 in the review tool. http://trac.tools.ietf.org/tools/art/trac/report |
+
 
 
 ## Wishlist (for this sprint or future sprints)
