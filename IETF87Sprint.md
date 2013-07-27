@@ -63,6 +63,7 @@ henrik@levkowetz.com.
 | suresh | personal/suresh/v4.60@5897 | Fixed bug #884 | | |
 | suresh | personal/suresh/v4.60@5899 | Fixed bug #1046 | | |
 | RjS | personal/RjS/v4.60@5900 | Partially addressed #1071| addresses last call contents, but not search results yet - these are deployable separately | |
+| adam | personal/adam/v4.60@5901 | Fixed bug #916 | | |
 
 Other work completed:
 | **Who** | **Notes** |
