@@ -18,28 +18,28 @@ Each sprint participant will get their own branch to work in.  The workflow is r
    ```
 
  * Pick something to work on.  This could be any of the following:
-
     - something you miss in the datatracker, and would like to add
-
     - fixing a bug that irks you in particular
-
     - fixing a bug or implementing an idea from the curated list of [EnhancementIdeas](https://github.com/ietf-svn-conversion/datatracker/wiki/EnhancementIdeas)
-
    Once you have picked something, please add it to the table on the sprint wiki page (e.g., IETF87Sprint)
    so that other people will know not to pick the same thing to work on, or will know to contact you
    in order to cooperate on it.
 
- * Do the coding.  Try to write directly to the current models (in */models.py) -- do *not* use the old
+ * Do the coding.  Try to write directly to the current models (in */models.py) -- do **not** use the old
    models (in */proxy.py), as these are going away.  If you copy code that does something similar to what
    you want to accomplish, please check that it's not old code written against the old (proxy) models.
    Ask the people running the sprint for advice as needed.
 
- * *Run the test suite* to make sure that it still passes.
+ * **Run the test suite** to make sure that it still passes.
 
    ```
       v42.42/ $ PYTHONPATH=$PWD ietf/manage.py test
    ```
 
+
+ * Commit your code to your branch.  Provide a commit message which can be used in the changelog and
+   announcement of what's gone into a release.  Indicate which bug your code fixes, using the syntax
+   described in [SvnTracHooks](https://github.com/ietf-svn-conversion/datatracker/wiki/SvnTracHooks) -- typically *Fixes issue !#1234*.
 
  * Fill in the table of completed code on the sprint wiki page (e.g., IETF87Sprint) so that the merge
    master for the sprint knows that your code is ready for merging :-)  
