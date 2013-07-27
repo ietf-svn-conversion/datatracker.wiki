@@ -1,13 +1,51 @@
 # Sprint Coder Setup
 
-## Reference information
+## Workflow
 
-Each sprint participant will get their own branch to work in. You'll do something like this to check it out:
+Each sprint participant will get their own branch to work in.  The workflow is roughly as follows:
 
-```
-svn co http://svn.tools.ietf.org/svn/tools/ietfdb/personal/<<yourname>>/<<version>>
-```
+ * Check your email for a notification about the personal branch that has been created for you to
+   work in.  The personal branches are created based on your signup on the the sprint signup page.
+   If you signed up ahead of time, you probably received an email notification during the week
+   leading up to the code sprint; if you just popped in without prior signup, please let the
+   people running the sprint know so that they can push the button on the script that reads the
+   signup page and creates your personal branch.
 
+ * Check out your personal branch.  You'll do something like this:
+
+   ```
+   svn co http://svn.tools.ietf.org/svn/tools/ietfdb/personal/<<yourname>>/<<version>>
+   ```
+
+ * Pick something to work on.  This could be any of the following:
+
+   - something you miss in the datatracker, and would like to add
+
+   - fixing a bug that irks you in particular
+
+   - fixing a bug or implementing an idea from the curated list of [EnhancementIdeas](https://github.com/ietf-svn-conversion/datatracker/wiki/EnhancementIdeas)
+
+   Once you have picked something, please add it to the table on the sprint wiki page (e.g., IETF87Sprint)
+   so that other people will know not to pick the same thing to work on, or will know to contact you
+   in order to cooperate on it.
+
+ * Do the coding.  Try to write directly to the current models (in */models.py) -- do *not* use the old
+   models (in */proxy.py), as these are going away.  If you copy code that does something similar to what
+   you want to accomplish, please check that it's not old code written against the old (proxy) models.
+   Ask the people running the sprint for advice as needed.
+
+ * *Run the test suite* to make sure that it still passes.
+
+   [
+      v42.42/ $ PYTHONPATH=$PWD ietf/manage.py test
+   ]
+
+
+ * Fill in the table of completed code on the sprint wiki page (e.g., IETF87Sprint) so that the merge
+   master for the sprint knows that your code is ready for merging :-)  
+
+## Jabber and Email   
+   
 We have the mailing list "codesprints@ietf.org" to help with coordination and for use during the event. Please make sure you're subscribed before the event starts. More info on the list is available at [https://www.ietf.org/mailman/listinfo/codesprints](https://www.ietf.org/mailman/listinfo/codesprints).
 
 There also is a jabber room at codesprint@conference.resiprocate.org.
