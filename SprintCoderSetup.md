@@ -13,9 +13,9 @@ Each sprint participant will get their own branch to work in.  The workflow is r
 
  * Check out your personal branch.  You'll do something like this:
 
-   ```
+```
    svn co http://svn.tools.ietf.org/svn/tools/ietfdb/personal/<<yourname>>/<<version>>
-   ```
+```
 
  * Pick something to work on.  This could be any of the following:
 
