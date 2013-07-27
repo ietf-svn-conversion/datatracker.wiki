@@ -68,7 +68,13 @@ $ mysql -u root ietf_utf8
 GRANT ALL PRIVILEGES ON ietf_utf8.* TO django@localhost IDENTIFIED BY 'selectapassword';
 ```
 
-*Note: on OS X, I had to use a slightly different syntax to create the database: "mysqladmin -u root create ietf_utf8 --default-character-set='utf8'"*
+On OS X, or MySQL 5.5(+?) in general, you may have to use this instead:
+
+```
+$ mysqladmin -u root create ietf_utf8 --default-character-set=utf8
+$ mysql -u root ietf_utf8
+GRANT ALL PRIVILEGES ON ietf_utf8.* TO django@localhost IDENTIFIED BY 'selectapassword';
+```
 
 Then download the dump, and install it:
 
