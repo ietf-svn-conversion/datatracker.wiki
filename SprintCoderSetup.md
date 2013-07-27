@@ -12,7 +12,6 @@ Each sprint participant will get their own branch to work in.  The workflow is r
    signup page and creates your personal branch.
 
  * Check out your personal branch.  You'll do something like this:
-
    ```
    svn co http://svn.tools.ietf.org/svn/tools/ietfdb/personal/<<yourname>>/<<version>>
    ```
@@ -31,9 +30,8 @@ Each sprint participant will get their own branch to work in.  The workflow is r
    Ask the people running the sprint for advice as needed.
 
  * **Run the test suite** to make sure that it still passes.
-
    ```
-      v42.42/ $ PYTHONPATH=$PWD ietf/manage.py test
+   v42.42/ $ PYTHONPATH=$PWD ietf/manage.py test
    ```
 
 
