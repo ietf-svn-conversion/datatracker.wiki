@@ -28,11 +28,11 @@ See you in Berlin!
 
 ## This sprint's plan
 
- * TBD
+ * IAB tracker
 
 Some areas that could use attention:
 
-  * TBD
+  * Statistics tools improvements
 
 Please fill in the following table when you've picked a task for the sprint.
 It's quite all right to pick and complete multiple tasks :-)
