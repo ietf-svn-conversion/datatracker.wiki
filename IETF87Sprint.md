@@ -49,6 +49,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | Suresh | Error in last call processing code | #884 |
 | Suresh | Chair annotation timeline incorrect | #1046 |
 | Markus | draft- and wg email list generation in Python  | #713 |
+| Tony | agenda venue online map, bib reference extraction tool | |
 
 
 ## Completed code ready for merge and release
