@@ -49,6 +49,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | Suresh | Error in last call processing code | #884 |
 | Suresh | Chair annotation timeline incorrect | #1046 |
 
+
 ## Completed code ready for merge and release
 
 Please fill in the following table when you have something which is ready
@@ -61,6 +62,7 @@ henrik@levkowetz.com.
 | adam | personal/adam/v4.60@5898 |  Fixed bug #838 | | |
 | suresh | personal/suresh/v4.60@5897 | Fixed bug #884 | | |
 | suresh | personal/suresh/v4.60@5899 | Fixed bug #1046 | | |
+| RjS | personal/RjS/v4.60@5900 | Partially addressed #1071| addresses last call contents, but not search results yet - these are deployable separately | |
 
 Other work completed:
 | **Who** | **Notes** |
