@@ -46,6 +46,8 @@ It's quite all right to pick and complete multiple tasks :-)
 | RjS | Display older IPR declarations better | #1071 |
 | Adam | Improve search over new document types | #838 |
 | Russ | Someone else had already done the work | #986 |
+| Suresh | Error in last call processing code | #884 |
+| Suresh | Chair annotation timeline incorrect | #1046 |
 
 ## Completed code ready for merge and release
 
