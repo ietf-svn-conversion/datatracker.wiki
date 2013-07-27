@@ -59,7 +59,8 @@ henrik@levkowetz.com.
 | **Who** | **branch@revision** | **Changelog message** | **Notes** | **Merged** | **Released** |
 | --- | --- | --- | --- | --- | --- |
 | adam | personal/adam/v4.60@5898 |  Fixed bug #838 | | |
-
+| suresh | personal/suresh/v4.60@5897 | Fixed bug #884 | | |
+| suresh | personal/suresh/v4.60@5899 | Fixed bug #1046 | | |
 
 Other work completed:
 | **Who** | **Notes** |
