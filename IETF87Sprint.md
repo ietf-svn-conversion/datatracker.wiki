@@ -44,7 +44,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | --- | --- | --- |
 | Jari | Stats bug fixes | Work on some of the bugs reported on document statistics tools |
 | RjS | Display older IPR declarations better | #1071 |
-
+| Adam | Improve search over new document types | #838 |
 
 ## Completed code ready for merge and release
 
