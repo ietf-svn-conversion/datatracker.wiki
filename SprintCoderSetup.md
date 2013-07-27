@@ -19,11 +19,11 @@ Each sprint participant will get their own branch to work in.  The workflow is r
 
  * Pick something to work on.  This could be any of the following:
 
-   - something you miss in the datatracker, and would like to add
+    - something you miss in the datatracker, and would like to add
 
-   - fixing a bug that irks you in particular
+    - fixing a bug that irks you in particular
 
-   - fixing a bug or implementing an idea from the curated list of [EnhancementIdeas](https://github.com/ietf-svn-conversion/datatracker/wiki/EnhancementIdeas)
+    - fixing a bug or implementing an idea from the curated list of [EnhancementIdeas](https://github.com/ietf-svn-conversion/datatracker/wiki/EnhancementIdeas)
 
    Once you have picked something, please add it to the table on the sprint wiki page (e.g., IETF87Sprint)
    so that other people will know not to pick the same thing to work on, or will know to contact you
