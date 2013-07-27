@@ -48,6 +48,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | Russ | Someone else had already done the work | #986 |
 | Suresh | Error in last call processing code | #884 |
 | Suresh | Chair annotation timeline incorrect | #1046 |
+| Markus | draft- and wg email list generation in Python  | #713 |
 
 
 ## Completed code ready for merge and release
@@ -65,6 +66,7 @@ henrik@levkowetz.com.
 | RjS | personal/RjS/v4.60@5900 | Partially addressed #1071| addresses last call contents, but not search results yet - these are deployable separately | |
 | adam | personal/adam/v4.60@5901 | Fixed bug #916 | | |
 | adam | personal/adam/v4.60@5903 | Fixed bug #448 | added tooltip capability to document tabs | |
+| Markus | personal/markus/v4.60@5904 | Implemented #713 | not sure if it's _complete_ solution yet, but seems close enough (now two sprints worth of fiddling with it, fingers crossed) | |
 
 Other work completed:
 | **Who** | **Notes** |
