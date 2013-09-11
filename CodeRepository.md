@@ -63,7 +63,7 @@ The 'ready for merge' phrases are used as follows:
    including) this commit should be merged.
  * Use the phrase '`Commit ready for merge`' if only the current commit is to be merged.
  * Use the phrase '`Range <range-start>:<range-stop> ready for merge`' if several commits
-   (but not all of the commits of the branch up till this one) should be included in the merge.
+   (but not all of the commits of the branch up to this one) should be included in the merge.
    `<range-start>` is the repository revision before the first commit to be included;
    `<range-stop>` is the revision of the current commit.
 
