@@ -31,8 +31,6 @@ To get the currently deployed release, get the latest tag (2.06 here as example)
 
 ## Checking in code
 
-Contact Bill or Henrik about this.
-
 When committing code, you can refer to issues in the issue tracker by their
 number prefixed by a hash mark ('#').  If you use an issue number with one of
 a set of recognised key phrases, the issue will be updated with the text of
@@ -56,13 +54,43 @@ code is ready for merge, either `Branch ready for merge` or `Commit ready for me
 
 Example:
 ```
-   svn commit 'Fixed regression: wrong URL to IESG state diagram in state help. 
-Fixes issue #1119.  Changeset ready for merge.'```
+   svn commit 'Fixed bad URL to IESG state diagram in state help. Fixes #1119. Commit ready for merge.'
+```
+
+The 'ready for merge' phrases are used as follows:
+
+ * Use the phrase '`Branch ready for merge`' if all the commits on the branch up to (and
+   including) this commit should be merged.
+ * Use the phrase '`Commit ready for merge`' if only the current commit is to be merged.
+ * Use the phrase '`Range <range-start>:<range-stop> ready for merge`' if several commits
+   (but not all of the commits of the branch up till this one) should be included in the merge.
+   `<range-start>` is the repository revision before the first commit to be included;
+   `<range-stop>` is the revision of the current commit.
 
 This will reach the current committers, and the code will be merged to trunk and
 released as soon as feasible.
 
 
+## Long-term use of a development branch
+
+If you are working on a larger project that spans multiple Code Sprints or multiple datatracker
+releases, you need to make sure that your development branch doesn't diverge too much from trunk.
+'Too much' in this case means more or less that there are changes to the same piece(s) of code
+in your branch, in trunk, and/or in another development branch that might be merged to trunk
+before or after yours.
+
+If this happens, there's a fair change that the maintainer who merges you changes to trunk will
+make a mistake when trying to reconcile the overlapping changes, as he doesn't know your new code
+as well as you do.
+
+The way to prevent this is to 're-base' your changes when there's a new release:
+
+ * Make a copy of the new release to a new development branch in your tree
+ * Merge the changes from your old development branch to the new one based on the new release
+ * Continue your development on the new branch
+ * Repeat as needed
+ * When you're ready for a merge to trunk, you've already taken care of most of the potential
+   merge conflicts during your earlier merges, minimizing the changes of merge conflicts.
 
 ## Repository backups
 
