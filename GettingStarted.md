@@ -10,7 +10,9 @@ This is an attempt to help newcomers to code sprints to get going with the IETF 
 
  * Bring a laptop with Python (2.4/2.5/2.6), subversion and mysql (4.x is ok, 5.x is better) installed, and be ready to check out a branch of the IETF web site from the tools svn server.
 
- * Check out the source code for the sprint; the SVN command should be on the Sprint's page
+ * Check out the source code for the sprint; see [SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintCoderSetup) for details.  You will receive
+   an email with the URL for your personal repository copy before the code sprint starts, if
+   you have registered for the sprint on the sprint registration wiki page.
 
 ## Code Tree Overview
 
