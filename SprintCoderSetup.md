@@ -40,7 +40,9 @@ Each sprint participant will get their own branch to work in.  The workflow is r
    described in [SvnTracHooks](https://github.com/ietf-svn-conversion/datatracker/wiki/SvnTracHooks) -- typically *Fixes issue !#1234*.
 
  * Fill in the table of completed code on the sprint wiki page (e.g., IETF87Sprint) so that the merge
-   master for the sprint knows that your code is ready for merging :-)  
+   master for the sprint knows that your code is ready for merging :-).  Alternatively, you can
+   request a merge directly in your commit message, by using a merge request phrase, as described
+   in [[CodeRepository](https://github.com/ietf-svn-conversion/datatracker/wiki/CodeRepository#requestingamergetotrunk)(https://github.com/ietf-svn-conversion/datatracker/wiki/CodeRepository)].
 
 ## Jabber and Email   
    
