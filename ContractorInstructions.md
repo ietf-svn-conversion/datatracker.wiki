@@ -21,6 +21,14 @@ be considered only a place to jot down notes on instructions'''
    bugfix, with commit messages indicating what has been fixed.  If a bug
    has been fixed, that should be indicated as 'Fixes bug #42' or similar
    as described in [SvnTracHooks](https://github.com/ietf-svn-conversion/datatracker/wiki/SvnTracHooks).
+ * When there's a new datatracker release, please merge your current development
+   branch to a new branch copied off the new release.  Doing this ensures
+   that you get the chance to make sure your changes are merged correctly
+   to the current codebase, and also makes life easier for the guy who is
+   eventually going to merge your project into trunk.  (If don't do this,
+   and trunk and your development branch diverges too much, it's quite
+   likely that some of your beautiful code will be lost or mangled in the
+   final merge to trunk).
 
 ## Issue Tracking
 
