@@ -6,9 +6,10 @@ the designated committers (currently *Bill Fenner*, *Henrik Levkowetz*,
 and *Pasi Eronen*) can check in code.
 
 The currently deployed code on http://datatracker.ietf.org/ is available as the
-latest numbered tag under '/tags'; new work is done either on a designated branch,
-(under '/branch') or on the trunk.  Maintenance work on the current release is
-done on the release branch, which currently is '/branch/2.00'.
+latest numbered tag under [tags/](https://github.com/ietf-svn-conversion/datatracker/tags); new work is done either
+on a designated branch, (under [branch/](https://github.com/ietf-svn-conversion/datatracker/branches/all) for contractors or [personal/](https://github.com/ietf-svn-conversion/datatracker/branches/all?query=personal)
+for individuals).  Maintenance work on the current release is done on the release
+branch, which currently is [trunk/](https://github.com/ietf-svn-conversion/datatracker/tree/main).
 
 ## Checking out code
 
@@ -36,34 +37,31 @@ When committing code, you can refer to issues in the issue tracker by their
 number prefixed by a hash mark ('#').  If you use an issue number with one of
 a set of recognised key phrases, the issue will be updated with the text of
 your commit comment, and also closed if appropriate.  The phrases supported
-by the SVN post-commit-hook are:
+by the SVN post-commit-hook are described in [SvnTracHooks](https://github.com/ietf-svn-conversion/datatracker/wiki/SvnTracHooks).  Some examples:
 
- **Updating issue and closing it:**
 
- * Fix
- * Fix For
- * Fixes
- * Closes
+```
+  
+   svn commit ietf/foo/bar.py -m "Changed to use the right fozboz function instead of frooboz.  Fixes issue #42."
+   svn commit ietf/baz.py -m "Partially addresses issue #43, removing redundant code. Also related to #44."
+```
+
+
+## Requesting a merge to trunk
+
+When you have code which is tested and ready for a merge to trunk, then commit it to
+your branch with a commit message which is understandable also if you don't see the
+committed code, and which indicates the issue it fixes and an indication that the
+code is ready for merge, either `Branch ready for merge` or `Commit ready for merge`.
 
 Example:
 ```
-   svn commit -m "Fixes #42, using the right fozboz function instead of frooboz"
-```
+   svn commit 'Fixed regression: wrong URL to IESG state diagram in state help. 
+Fixes issue #1119.  Changeset ready for merge.'```
 
- **Updating an issue:**
+This will reach the current committers, and the code will be merged to trunk and
+released as soon as feasible.
 
- * Addresses
- * References
- * Refs
- * Re
- * Relates To
- * Related To
- * See
-
-Example:
-```
-   svn commit -m "Addresses issue #43, removing redundant code. Related to #44."
-```
 
 
 ## Repository backups
