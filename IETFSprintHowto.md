@@ -1,7 +1,8 @@
 # IETF Sprint HowTo
 
-The following writeup attempts to capture what has been successful in running
-IETF Code Sprints.
+The following writeup attempts to capture what has been successful in *running*
+IETF Code Sprints.  See [SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintCoderSetup) for a writeup of how to participate in
+a Code Sprint.
 
  1. Create a Code Sprint description page (e.g., [IETF77Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF77Sprint#)) which gives
     an overview of what's planned for the sprint.
