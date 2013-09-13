@@ -63,16 +63,16 @@ First, install mysql, and make sure you know the mysql root password (if you've 
 Next, create the database and the user:
 
 ```
-$ mysqladmin -u root create ietf_utf8 charset 'utf8'
-$ mysql -u root ietf_utf8
+$ mysqladmin -u root -p create ietf_utf8 charset 'utf8'
+$ mysql -u root -p ietf_utf8
 GRANT ALL PRIVILEGES ON ietf_utf8.* TO django@localhost IDENTIFIED BY 'selectapassword';
 ```
 
 On OS X, or MySQL 5.5(+?) in general, you may have to use this instead:
 
 ```
-$ mysqladmin -u root create ietf_utf8 --default-character-set=utf8
-$ mysql -u root ietf_utf8
+$ mysqladmin -u root -p create ietf_utf8 --default-character-set=utf8
+$ mysql -u root -p ietf_utf8
 GRANT ALL PRIVILEGES ON ietf_utf8.* TO django@localhost IDENTIFIED BY 'selectapassword';
 ```
 
