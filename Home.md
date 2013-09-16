@@ -40,8 +40,10 @@ on several fronts:
 A series of code sprints have been held, and will continue to be held:
 
  * **IETF 87**: The [IETF87Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF87Sprint#) will be held Saturday before IETF 87 in
-   Berlin.  Please sign up on the [IETF87SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF87SprintSignUp#) page.
+   Vancouver.  Please sign up on the [IETF88SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF88SprintSignUp#) page.
 
+ * **IETF 87**: The [IETF87Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF87Sprint#) was held Saturday before IETF 87 in
+   Berlin.
  * **IETF 86**: The [IETF86Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF86Sprint#) was held Saturday before IETF 86 in
    Orlando.
  * **IETF 85**: The [IETF85Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF85Sprint#) was held Saturday before IETF 85 in
