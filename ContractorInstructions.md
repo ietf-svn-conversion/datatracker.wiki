@@ -2,9 +2,6 @@
 
 # Instructions for IETF Software Development Contractors
 
-''' This page is incomplete, and until this annotation is removed, should
-be considered only a place to jot down notes on instructions'''
-
 ## Reporting
 
  * Weekly reports are required.  A report template will be sent out each
@@ -57,13 +54,52 @@ be considered only a place to jot down notes on instructions'''
    distributable part of the project.  Normally there are only one, but if
    the project contains for instance separate CLI and GUI parts, they would
    have separate *changelog* files.  This file should be in the
-   [debian changelog format](http://www.debian.org/doc/debian-policy/ch-source.html#s-dpkgchangelog).  It should contain descriptions of all major functional
+   [debian changelog format](http://www.debian.org/doc/debian-policy/ch-source.html#s-dpkgchangelog).
+   It should contain descriptions of all major functional
    changes and additions for each release.  For an example, see
    [trunk/changelog](https://github.com/ietf-svn-conversion/datatracker/blob/main/changelog)
  * A debian *control* file is desired, also in cases where the package is not
    directly intended for debian packaging.  Content from this file is used
    to automatically build some of the tools description pages at tools.ietf.org.
    See the [debian control file description](http://www.debian.org/doc/debian-policy/ap-pkg-controlfields.html)
+
+## Coding Practices
+
+Multiple contractors and a bunch of individuals are working on this code.
+To make things go smoothly, there are some practices which are common in team
+coding efforts that must be followed:
+
+ * `>>> import this`
+
+ * Follow the coding style in the piece of code you are working on.  Don't
+   re-format code you're not working on to fit your preferred style.  As a
+   whole, the piece of code you're working on will be more readable if the
+   style is consistent, even if it's not your style.
+
+ * For Python code, PEP 8 is the style guide.  Please adhere to it, except
+   when in conflict with the bullet above.
+
+ * Don't change whitespace in files you are working on, (except for in the
+   code you're actually adding/changing, of course); and don't let your
+   editor do end-of-line space stripping on saving.  Gratuitous whitespace
+   changes may give commit logs and diffs an appearance of there being a
+   lot of changes, and your actual code change can be buried in all the
+   whitespace-change noise.
+
+ * Now and then, code clean-up projects are run.  During those, it can be
+   the right thing to do whitespace clean-up, coding style alignment,
+   moving code around in order to have it live in a more appropriate place,
+   etc.  The point in *those* cases is that when you do that kind of work,
+   it is labelled as such, and actual code changes are not to be inserted
+   in style and whitespace-change commits.  If you are not in a clean-up
+   project, don't move code around if you're not actually doing work on it.
+
+ * If you are modifying existing code, consider whether you're bending it
+   out of shape in order to support your needs.  If you're bending it too
+   much out of shape, consider refactoring.  Always try to leave code you
+   change in a better shape than you found it.
+
+ * import this #
 
 ## Testing
 
