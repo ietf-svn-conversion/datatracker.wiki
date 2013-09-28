@@ -99,8 +99,6 @@ coding efforts that must be followed:
    much out of shape, consider refactoring.  Always try to leave code you
    change in a better shape than you found it.
 
- * import this #
-
 ## Testing
 
  * Reasonably comprehensive test suites should be written and committed to
