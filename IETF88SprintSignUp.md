@@ -13,3 +13,5 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Russ Housley|housley@vigilsec.com|Some|Some| |
 |Tony Hansen|tony@att.com|Some|Some| |
 |Michael Richardson|mcr+ietf@sandelman.ca|Yes|Yes| |
+|Tero Kivinen|kivinen@iki.fi|Some|Some|Again mostly working on the ART|
+
