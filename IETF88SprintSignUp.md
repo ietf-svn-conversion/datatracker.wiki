@@ -17,3 +17,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Bartosz Balazinski|bartosz.balazinski@interdigital.com|Some|Some| |
 |Joel Halpern|jmh@joelhalpern.com|Some|Some| |
 |Brian Trammell|trammell@tik.ee.ethz.ch|Yes|Not yet|interested in review tracking...|
+|Ryan Cross|rcross@amsl.com|Yes|Yes| |
