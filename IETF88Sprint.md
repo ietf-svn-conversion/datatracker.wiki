@@ -29,13 +29,11 @@ See you in Vancouver!
 ## This sprint's plan
 
  * Address whatever is bothering you the most
- * Fix as many of the issues captured in http://wiki.tools.ietf.org/tools/ietfdb/report/22
+ * Fix as many of the issues captured in http://wiki.tools.ietf.org/tools/ietfdb/report/22 as we can.
 
-Some areas that could use attention:
+Please consider the higher priority items first. If you're looking for a short task, look for rows marked "easy". If there's something you hope the sprint will address that's not on that list, please enter it as a new ticket using http://tools.ietf.org/tools/ietfdb/newticket
 
-  * Statistics tools improvements
-  * ...
-
+## Who's working on what?
 Please fill in the following table when you've picked a task for the sprint.
 It's quite all right to pick and complete multiple tasks :-)
 
