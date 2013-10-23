@@ -19,3 +19,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Brian Trammell|trammell@tik.ee.ethz.ch|Yes|Not yet|interested in review tracking...|
 |Ryan Cross|rcross@amsl.com|Yes|Yes| |
 |Jim Schaad|ietf@augustcellars.com|Yes|Yes| |
+|Adam Roach|adam@nostrum.com|sure|enough| |
