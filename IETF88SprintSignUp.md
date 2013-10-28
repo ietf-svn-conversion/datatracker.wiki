@@ -20,3 +20,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Ryan Cross|rcross@amsl.com|Yes|Yes| |
 |Jim Schaad|ietf@augustcellars.com|Yes|Yes| |
 |Adam Roach|adam@nostrum.com|sure|enough| |
+|Suresh Krishnan|suresh.krishnan@ericsson.com |Yes|A bit||
