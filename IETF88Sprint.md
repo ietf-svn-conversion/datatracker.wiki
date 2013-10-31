@@ -61,6 +61,11 @@ Other work completed:
 
   See (and add to) the list started at [EnhancementIdeas](https://github.com/ietf-svn-conversion/datatracker/wiki/EnhancementIdeas) -- current method of adding items is to [open a new trac ticket](http://trac.tools.ietf.org/tools/ietfdb/newticket?keywords=sprint&type=enhancement&priority=n/a&version=&component=Other).
 
+## Special notes for setup for _this_ sprint
+
+A dependency on the python 'decorator' module was added since the last sprint. You'll need to get it
+however you install modules. For many folks that means some variant of 'sudo pip-2.x install decorator'.
+
 ### Prerequisites
 
  * A working knowledge of python and/or web design
