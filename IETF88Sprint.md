@@ -67,6 +67,7 @@ henrik@levkowetz.com.
 | Markus | markus/v4.82@6627 | Took care of #1074 (crazy Kivinen feature request). |  | | |
 | Timothy B. Terriberry | derf/v4.82@6629 | Ticket #1002: Allow wgchairs to add replaces relationships | | | |
 | Joel Halpern | jmh/v4.82@6624 | Ticket #241 add "Last Call Issued: to last call atom feed entry subjects |  | | |
+| Timothy B. Terriberry | derf/v4.82@6635 | Ticket #1136: Mark Concluded BoFs as BoFs, not Concluded WGs | | | |
 
 Other work completed:
 | **Who** | **Notes** |
