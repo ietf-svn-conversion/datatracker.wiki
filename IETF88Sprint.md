@@ -43,6 +43,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | Joel Halpern | put last call expiration date in document header |  |
 | Joel Halpern | Boilerplate fix | #1160 |
 | Bartosz | | #1121 |
+| Markus | | #841 |
 
 ## Completed code ready for merge and release
 
