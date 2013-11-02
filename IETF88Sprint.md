@@ -38,6 +38,7 @@ It's quite all right to pick and complete multiple tasks :-)
 
 | **Who** | **Short Description** | **Link to [EnhancementIdeas](https://github.com/ietf-svn-conversion/datatracker/wiki/EnhancementIdeas) item** |
 | --- | --- | --- |
+| Adam | Fix ics URL creation and parsing | #968 |
 
 
 
