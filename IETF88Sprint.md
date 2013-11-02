@@ -46,6 +46,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | Markus | | #841 #1074 |
 | Joel Halpern | LC Feed header | #241 |
 | Joel Halpern | Add document Title to Status Change request announcement | #1069 |
+| Joel Halpern | Make clear who is receiving I-D submission confirmation emails | #1097 |
 
 ## Completed code ready for merge and release
 
