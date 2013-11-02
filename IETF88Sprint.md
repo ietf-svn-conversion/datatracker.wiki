@@ -56,8 +56,8 @@ henrik@levkowetz.com.
 | **Who** | **branch@revision** | **Changelog message** | **Notes** | **Merged** | **Released** |
 | --- | --- | --- | --- | --- | --- |
 | Joel Halpern | jmh/v4.82@6621 | Add LC Expiration date to doc header' |  | | |
-| Adam Roach | adam/v4.82@6613 plus adam/v4.82@6621 |Ticket #1153: Fixes IPR disclosures being counted multiple times and counting of "not yet approved" IPR disclosures. | | |
-| Adam Roach | adam/v4.82@6615 | Remove extraneous blank lines from agenda.csv | | |
+| Adam Roach | adam/v4.82@6613 plus adam/v4.82@6621 |Ticket #1153: Fixes IPR disclosures being counted multiple times and counting of "not yet approved" IPR disclosures. | | | |
+| Adam Roach | adam/v4.82@6615 | Remove extraneous blank lines from agenda.csv | | | |
 | Joel Halpern | jmh/v4.82@6616| Ticket #1160 Fix IRTF Conflict Review email |  | | |
 | Markus | markus/v4.82@6614| Took care of #841 by moving <span> correctly outside <a> altogether.|  | | |
 | RjS | rjs/v4.82@6622 | populates and maintains reference relations| | | |
