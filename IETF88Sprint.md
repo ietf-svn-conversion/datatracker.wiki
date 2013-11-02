@@ -42,6 +42,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | Suresh | Handle annotation tag change confusion | #1127 |
 | Joel Halpern | put last call expiration date in document header |  |
 | Joel Halpern | Boilerplate fix | #1160 |
+| Bartosz | | #1121 |
 
 ## Completed code ready for merge and release
 
