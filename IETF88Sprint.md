@@ -55,6 +55,7 @@ henrik@levkowetz.com.
 Other work completed:
 | **Who** | **Notes** |
 | --- | --- |
+| Tony Hansen | interactive agenda venue map |
 
 
 ## Wishlist (for this sprint or future sprints)
