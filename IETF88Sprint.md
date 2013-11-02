@@ -45,7 +45,6 @@ It's quite all right to pick and complete multiple tasks :-)
 | Bartosz | | #1121 |
 | Markus | | #841 |
 | Joel Halpern | LC Feed header | #241 |
-| RjS | populating reference relations | #1173 |
 
 ## Completed code ready for merge and release
 
@@ -61,6 +60,7 @@ henrik@levkowetz.com.
 | Adam Roach | adam/v4.82@6615 | Remove extraneous blank lines from agenda.csv | | |
 | Joel Halpern | jmh/v4.82@6616| Ticket #1160 Fix IRTF Conflict Review email |  | | |
 | Markus | markus/v4.82@6614| Took care of #841 by moving <span> correctly outside <a> altogether.|  | | |
+| RjS | rjs/v4.82@6622 | populates and maintains reference relations| | | |
 
 Other work completed:
 | **Who** | **Notes** |
