@@ -40,6 +40,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | --- | --- | --- |
 | Adam | Fix IPR Disclosure Count | #1153 |
 | Suresh | Handle annotation tag change confusion | #1127 |
+| Joel Halpern | put last call expiration date in document header |  |
 
 ## Completed code ready for merge and release
 
