@@ -44,6 +44,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | Joel Halpern | Boilerplate fix | #1160 |
 | Bartosz | | #1121 |
 | Markus | | #841 |
+| Joel Halpern | LC Feed header | #241 |
 
 ## Completed code ready for merge and release
 
