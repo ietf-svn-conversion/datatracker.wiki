@@ -64,7 +64,7 @@ henrik@levkowetz.com.
 | Markus | markus/v4.82@6614 | Took care of #841 by moving <span> correctly outside <a> altogether. |  | 782136bec29b0a7f1da102356893fe1a6ae02851 | |
 | RjS | rjs/v4.82@6622 | populates and maintains reference relations | | 7925223ef8b757de4251780cb8dc94215df471a9 | |
 | Joel Halpern | jmh/v4.82@6624 | Ticket #241 add "Last Call Issued: to last call atom feed entry subjects | | 64145371c6f95bb26be705bdab55d616dd79ed95 | |
-| Markus | markus/v4.82@6627 | Took care of #1074 (crazy Kivinen feature request). |  | | |
+| Markus | markus/v4.82@6627 | Took care of #1074 (crazy Kivinen feature request). |  | 0308b2d72a40953dcfb78dc4ef2c35850dab4f72 | |
 | Timothy B. Terriberry | derf/v4.82@6629 | Ticket #1002: Allow wgchairs to add replaces relationships | | | |
 | Joel Halpern | jmh/v4.82@6624 | Ticket #241 add "Last Call Issued: to last call atom feed entry subjects |  | | |
 | Timothy B. Terriberry | derf/v4.82@6635 | Ticket #1136: Mark Concluded BoFs as BoFs, not Concluded WGs | | | |
