@@ -47,7 +47,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | Joel Halpern | LC Feed header | #241 |
 | Joel Halpern | Add document Title to Status Change request announcement | #1069 |
 | Joel Halpern | Make clear who is receiving I-D submission confirmation emails | #1097 |
-| Joel Halpern | Add ballot link to IESG ballot comment emails | #925 |
+| Joel Halpern | OBE Add ballot link to IESG ballot comment emails - doc link already there| #925 |
 
 ## Completed code ready for merge and release
 
