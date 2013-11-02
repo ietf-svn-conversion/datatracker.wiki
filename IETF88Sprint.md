@@ -54,6 +54,7 @@ henrik@levkowetz.com.
 | **Who** | **branch@revision** | **Changelog message** | **Notes** | **Merged** | **Released** |
 | --- | --- | --- | --- | --- | --- |
 | Joel Halpern | 6621| Add LC Expiration date to doc header' |  | | |
+| Adam Roach | adam/v4.82@6613 |Ticket #1153: Fixes IPR disclosures being counted multiple times and counting of "not yet approved" IPR disclosures. | | |
 
 Other work completed:
 | **Who** | **Notes** |
