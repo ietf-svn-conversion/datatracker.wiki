@@ -65,6 +65,7 @@ Other work completed:
 | **Who** | **Notes** |
 | --- | --- |
 | Tony Hansen | interactive agenda venue map |
+| Tony Hansen | bibxml5 (3GPP) now has bib files named SDO-3GPP as well. Former was only usable by xml2rfc v1, but were not valid XML. |
 
 
 ## Wishlist (for this sprint or future sprints)
