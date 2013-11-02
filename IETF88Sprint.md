@@ -45,6 +45,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | Bartosz | | #1121 |
 | Markus | | #841 |
 | Joel Halpern | LC Feed header | #241 |
+| RjS | populating reference relations | #1173 |
 
 ## Completed code ready for merge and release
 
