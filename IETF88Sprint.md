@@ -7,8 +7,7 @@ The Sprint will be run according to the [IETFSprintHowto](https://github.com/iet
 
 If you plan to participate, please sign up on the [IETF88SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF88SprintSignUp#) page.
 
-This sprint will take place from 9:30 to 18:00 in the Tennyson room.
-The coding will end 18:00 on the dot, with dinner and follow-up afterwards.
+This sprint will take place from 9:30 to 18:00 in the Tennyson room. This is on the 4th floor ([http://www.ietf.org/meeting/88/floor-plans.pdf floor plans](http://www.ietf.org/meeting/88/floor-plans.pdf floor plans)). The coding will end 18:00 on the dot, with dinner and follow-up afterwards.
 
 We have the mailing list "codesprints@ietf.org" to help with coordination and
 for use during the event. Please make sure you're subscribed before the event
@@ -75,4 +74,3 @@ however you install modules. For many folks that means some variant of 'sudo pip
  * Review the new database schema and models (see [http://merlot.tools.ietf.org/src/db/new/redesign](http://merlot.tools.ietf.org/src/db/new/redesign))
 
  * Bring a laptop with Python (2.6/2.7), Subversion and (optionally) Mysql (4.x is ok, 5.x is better) installed, and be ready to check out a branch of the IETF web site from the tools svn server. (Some hints on preparing mac laptops are at [MacSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/MacSetup), hints for Debian 7 at [DebianWheezySetup](https://github.com/ietf-svn-conversion/datatracker/wiki/DebianWheezySetup))
-
