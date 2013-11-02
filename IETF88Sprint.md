@@ -43,7 +43,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | Joel Halpern | put last call expiration date in document header |  |
 | Joel Halpern | Boilerplate fix | #1160 |
 | Bartosz | | #1121 |
-| Markus | | #841 |
+| Markus | | #841 #1074 |
 | Joel Halpern | LC Feed header | #241 |
 | Joel Halpern | Add document Title to Status Change request announcement | #1069 |
 
@@ -63,6 +63,7 @@ henrik@levkowetz.com.
 | Markus | markus/v4.82@6614 | Took care of #841 by moving <span> correctly outside <a> altogether. |  | | |
 | RjS | rjs/v4.82@6622 | populates and maintains reference relations | | | |
 | Joel Halpern | jmh/v4.82@6624 | Ticket #241 add "Last Call Issued: to last call atom feed entry subjects |  | | |
+| Markus | markus/v4.82@6627 | Took care of #1074 (crazy Kivinen feature request). |  | | |
 
 Other work completed:
 | **Who** | **Notes** |
