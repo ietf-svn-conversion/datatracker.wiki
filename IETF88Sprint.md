@@ -7,7 +7,7 @@ The Sprint will be run according to the [IETFSprintHowto](https://github.com/iet
 
 If you plan to participate, please sign up on the [IETF88SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF88SprintSignUp#) page.
 
-This sprint will take place from 9:30 to 18:00 in the Tennyson room. This is on the 4th floor ([http://www.ietf.org/meeting/88/floor-plans.pdf floor plans](http://www.ietf.org/meeting/88/floor-plans.pdf floor plans)). The coding will end 18:00 on the dot, with dinner and follow-up afterwards.
+This sprint will take place from 9:30 to 18:00 in the Tennyson room. This is on the 4th floor ([http://www.ietf.org/meeting/88/floor-plans.pdf](http://www.ietf.org/meeting/88/floor-plans.pdf)). The coding will end 18:00 on the dot, with dinner and follow-up afterwards.
 
 We have the mailing list "codesprints@ietf.org" to help with coordination and
 for use during the event. Please make sure you're subscribed before the event
