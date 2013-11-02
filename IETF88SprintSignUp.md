@@ -22,3 +22,5 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Adam Roach|adam@nostrum.com|sure|enough| |
 |Suresh Krishnan|suresh.krishnan@ericsson.com |Yes|A bit||
 |Jari Arkko|jari.arkko@piuha.net|No|No|Will work on stats tools|
+|Markus Stenberg|markus.stenberg@iki.fi|Yes|Yes|Half day worker, remains to be seen what|
+
