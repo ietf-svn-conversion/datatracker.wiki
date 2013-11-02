@@ -51,6 +51,7 @@ henrik@levkowetz.com.
 
 | **Who** | **branch@revision** | **Changelog message** | **Notes** | **Merged** | **Released** |
 | --- | --- | --- | --- | --- | --- |
+| Joel Halpern | 6621| Add LC Expiration date to doc header' |  | | |
 
 Other work completed:
 | **Who** | **Notes** |
