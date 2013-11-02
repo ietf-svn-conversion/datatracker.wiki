@@ -84,26 +84,31 @@ EMAIL_HOST_PASSWORD = None
 
 # Depending upon what cases you work on, the
 # server may need to store files locally.  Configuration is
-# required to specif the location.  /home/jmh/tmpietf is merely an exemplar
-# in the following.  Also, if you intend to use the setup extensively,
-# you probably want these to point to distinct directories
-INTERNET_DRAFT_PATH = '/home/jmh/tmpietf/'
+# required to specif the location.  /
+# Users/joelhalpern/Documents/ietf_tools/tmpietf is merely an exemplar
+# in the following.  You should also make sure the subdirectories exist.
+ARCHIVE_PATH = '/Users/joelhalpern/Documents/ietf_tools/tmpietf'
+INTERNET_DRAFT_PATH = '%s/draft' % ARCHIVE_PATH
+INTERNET_DRAFT_ARCHIVE_DIR = INTERNET_DRAFT_PATH
 IDSUBMIT_REPOSITORY_PATH = INTERNET_DRAFT_PATH
-RFC_PATH = '/home/jmh/tmpietf/'
-IESG_WG_EVALUATION_DIR = '/home/jmh/tmpietf/'
-IETFWG_DESCRIPTIONS_PATH = '/home/jmh/tmpietf/'
-IPR_DOCUMENT_PATH = '/home/jmh/tmpietf/'
-AGENDA_PATH = '/home/jmh/tmpietf/proceedings/'
-AGENDA_PATH_PATTERN = '/home/jmh/tmpietf/proceedings/%(meeting)s/agenda/%(wg)s.%(ext)s'
-CHARTER_PATH = '/home/jmh/tmpietf/'
-CONFLICT_REVIEW_PATH = '/home/jmh/tmpietf/'
-STATUS_CHANGE_PATH = '/home/jmh/tmpietf/'
-INTERNET_DRAFT_ARCHIVE_DIR = '/home/jmh/tmpietf/'
+RFC_PATH = '%s/rfc/' % ARCHIVE_PATH
+IESG_WG_EVALUATION_DIR = '%s/devsync/www6/iesg/evaluation' % ARCHIVE_PATH
+IETFWG_DESCRIPTIONS_PATH = '%s/devsync/www6s/wg-descriptions'  % ARCHIVE_PATH 
+IPR_DOCUMENT_PATH = '%s/devsync/ietf-ftp/ietf/IPR' % ARCHIVE_PATH
+AGENDA_PATH = '%s/devsync/www6s/proceedings' % ARCHIVE_PATH
+AGENDA_PATH_PATTERN = AGENDA_PATH + '/%(meeting)s/agenda/%(wg)s.%(ext)s'
+CHARTER_PATH = '%s/devsync/ietf-ftp/charter/' % ARCHIVE_PATH
+STATUS_CHANGE_PATH = '%s/devsync/ietf-ftp/status-changes/' % ARCHIVE_PATH
+CONFLICT_REVIEW_PATH = '%s/devsync/ietf-ftp/conflict-reviews' % ARCHIVE_PATH
+NOMCOM_PUBLIC_KEYS_DIR = '%s/nomcom_keys/public_keys' % ARCHIVE_PATH
+IDSUBMIT_IDNITS_BINARY = '/Users/joelhalpern/scripts/idnits'
 ```
 
 (There will already be a settings.py file in that directory that will import
 settings_local for you. Setting CACHE_BACKEND will significantly speed up
 development when using a remote database backend.)
+
+You will also need to download and install a local copy of idnits.
 
 
 Alternatively, you can download a snapshot of the database and run against
