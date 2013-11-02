@@ -62,7 +62,7 @@ henrik@levkowetz.com.
 | Adam Roach | adam/v4.82@6615 | Remove extraneous blank lines from agenda.csv | | Fixed in template a53cdd3c48bdd726471888c02c65a7d3a88a01b4 | |
 | Joel Halpern | jmh/v4.82@6616 | Ticket #1160 Fix IRTF Conflict Review email |  | feaa3310b47d84dc98de8233e84d05ba69182862 | |
 | Markus | markus/v4.82@6614 | Took care of #841 by moving <span> correctly outside <a> altogether. |  | 782136bec29b0a7f1da102356893fe1a6ae02851 | |
-| RjS | rjs/v4.82@6622 | populates and maintains reference relations | | | |
+| RjS | rjs/v4.82@6622 | populates and maintains reference relations | | 7925223ef8b757de4251780cb8dc94215df471a9 | |
 | Joel Halpern | jmh/v4.82@6624 | Ticket #241 add "Last Call Issued: to last call atom feed entry subjects |  | | |
 | Markus | markus/v4.82@6627 | Took care of #1074 (crazy Kivinen feature request). |  | | |
 | Timothy B. Terriberry | derf/v4.82@6629 | Ticket #1002: Allow wgchairs to add replaces relationships | | | |
