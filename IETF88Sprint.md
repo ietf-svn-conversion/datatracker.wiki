@@ -73,6 +73,7 @@ henrik@levkowetz.com.
 | Joel Halpern | jmh/v4.82@6638 | Ticket #1097 Add confirmation email addresses to I-D submission success notice |  | | |
 | Suresh | suresh/v4.82@6640 | Changed handling of state changes, annotation changes and comments. Details at #1127 | | | |
 | Bartosz | bartosz/v4.82@6641 | Ticket #1121 | | | |
+| Timothy B. Terriberry | derf/v4.82@6642 | Ticket #1085: Add 'Track this document' link on drafts | | | |
 
 Other work completed:
 | **Who** | **Notes** |
