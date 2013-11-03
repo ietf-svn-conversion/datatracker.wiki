@@ -71,7 +71,8 @@ henrik@levkowetz.com.
 | Timothy B. Terriberry | derf/v4.82@6635 | Ticket #1136: Mark Concluded BoFs as BoFs, not Concluded WGs | | | |
 | Adam Roach | adam/v4.82@6637 | Added generation of agenda.pdf (see http://www.ietf.org/mail-archive/web/88attendees/current/msg00089.html) | | | |
 | Joel Halpern | jmh/v4.82@6638 | Ticket #1097 Add confirmation email addresses to I-D submission success notice |  | | |
-| Suresh | suresh/v4.82@6640 | Changed handling of state changes, annotation changes and comments. Details at #1127 |
+| Suresh | suresh/v4.82@6640 | Changed handling of state changes, annotation changes and comments. Details at #1127 | | | |
+| Bartosz | bartosz/v4.82@6641 | Ticket #1121 | | | |
 
 Other work completed:
 | **Who** | **Notes** |
