@@ -75,6 +75,7 @@ henrik@levkowetz.com.
 | Suresh | suresh/v4.82@6640 | Changed handling of state changes, annotation changes and comments. Details at #1127 | and #1138| | | |
 | Bartosz | bartosz/v4.82@6641 | Ticket #1121 | | | |
 | Timothy B. Terriberry | derf/v4.82@6642 | Ticket #1085: Add 'Track this document' link on drafts | | | |
+| Ryan Cross | rcross/v4.82@6643 | Ticket #1164 Move replaced document to archive directory | | | |
 
 Other work completed:
 | **Who** | **Notes** |
