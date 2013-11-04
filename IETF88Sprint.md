@@ -69,7 +69,7 @@ henrik@levkowetz.com.
 | Markus | markus/v4.82@6627 | Took care of #1074 (crazy Kivinen feature request). |  | 0308b2d72a40953dcfb78dc4ef2c35850dab4f72 | |
 | Timothy B. Terriberry | derf/v4.82@6629 | Ticket #1002: Allow wgchairs to add replaces relationships | | f029c88347920021d24381752cdd1d98046266e4 | |
 | Joel Halpern | jmh/v4.82@6630 | Add document titles to status change request email. |  | 28bc1d2dce518779fb988ddb77350658ea851486 | |
-| Timothy B. Terriberry | derf/v4.82@6635 | Ticket #1136: Mark Concluded BoFs as BoFs, not Concluded WGs | | | |
+| Timothy B. Terriberry | derf/v4.82@6635 | Ticket #1136: Mark Concluded BoFs as BoFs, not Concluded WGs | | 9302f9b7ab7b1408e0ec2d160cf6d6cfcb75e21a | |
 | Adam Roach | adam/v4.82@6637 | Added generation of agenda.pdf (see http://www.ietf.org/mail-archive/web/88attendees/current/msg00089.html) | | | |
 | Joel Halpern | jmh/v4.82@6638 | Ticket #1097 Add confirmation email addresses to I-D submission success notice |  | | |
 | Suresh | suresh/v4.82@6640 | Changed handling of state changes, annotation changes and comments. Details at #1127 | and #1138| | | |
