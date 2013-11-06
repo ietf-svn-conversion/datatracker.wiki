@@ -73,7 +73,7 @@ henrik@levkowetz.com.
 | Adam Roach | adam/v4.82@6637 | Added generation of agenda.pdf (see http://www.ietf.org/mail-archive/web/88attendees/current/msg00089.html) | | Pending enhancements | |
 | Joel Halpern | jmh/v4.82@6638 | Ticket #1097 Add confirmation email addresses to I-D submission success notice |  | dcc61a7eeea7c680e49e95b14b4a4a303182f0a5 | |
 | Suresh | suresh/v4.82@6640 | Changed handling of state changes, annotation changes and comments. Details at #1127 and #1138 | | 8ec6c336a9e97f38b334a57c6c7950b12a0064c9 | |
-| Bartosz | bartosz/v4.82@6641 | Ticket #1121 | | | |
+| Bartosz | bartosz/v4.82@6641 | Ticket #1121 | | 27895541a471589c2d528c204388796d95a406cd | |
 | Timothy B. Terriberry | derf/v4.82@6642 | Ticket #1085: Add 'Track this document' link on drafts | | | |
 | Ryan Cross | rcross/v4.82@6643 | Ticket #1164 Move replaced document to archive directory | | | |
 
