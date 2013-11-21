@@ -9,10 +9,10 @@
 
 ## Repository Commits
 
- * The primary repository for the development shall be the repository set
+ * The repository for development shall be the repository set
    up for the project by the IETF's Project Manager (or equivalent).  For
    instance, here is the repository for the IESG tracker conversion project:
-   http://svn.tools.ietf.org/svn/tools/ietfdb/branch/iola/iesg-tracker/
+   http://svn.tools.ietf.org/svn/tools/ietfdb/branch/iola/iesg-tracker/.
  * Best Current Practice for repository commits should be followed, which
    means that commits should be done for each completed functional change and
    bugfix, with commit messages indicating what has been fixed.  If a bug
@@ -26,6 +26,15 @@
    and trunk and your development branch diverges too much, it's quite
    likely that some of your beautiful code will be lost or mangled in the
    final merge to trunk).
+ * Progress will be monitored through this repository. Commits should be
+   frequent and regular. Commits and merges must not introduce artifacts
+   specific to local toolchains.
+ * The full test suite must pass on a commit that is ready for merge into
+   trunk, with no exceptions. The full test suite SHOULD pass with the
+   completion of each functional change or bugfix committed while working
+   towards a commit that is ready for merge. If you find yourself making
+   a series of several interim commits where there are failing tests, please
+   stop and focus on bringing things back to a passing state.
 
 ## Issue Tracking
 
@@ -40,7 +49,7 @@
 
 ## Required Files
 
- * *INSTALL*: Installation instructions for end usesrs
+ * *INSTALL*: Installation instructions for end users
  * *BUILD*: How to build a release, for developers
  * *README*: Description of the project, like 'Introduction' in a draft
  * *LICENCE*: The license prescribed by the IETF Trustees in the latest
