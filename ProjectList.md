@@ -6,7 +6,7 @@
 | **Project**	| **Cont.**| **Status**			| **Spec**		|**Contact**		|**Code**					|**Issues**|**List**|
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Rfc-ed/IANA Sync	|IOLA | Delivered: *Deployed (v1)*		|RFC6359		|olau@iola.dk		| [statesync](https://github.com/ietf-svn-conversion/datatracker/tree/branch/iola/statesync)	|{20}|   |
-| Agenda tool		|SSW  | In Progress				|			|mcr@sandelman.ca	| [agenda](https://github.com/ietf-svn-conversion/datatracker/tree/branch/ssw/agenda)		|{22}| [ssw-agenda-tool](http://ietf.org/mail-archive/web/ssw-agenda-tool/) |
+| Agenda tool		|SSW  | Delivered				|			|mcr@sandelman.ca	| [agenda](https://github.com/ietf-svn-conversion/datatracker/tree/branch/ssw/agenda)		|{22}| [ssw-agenda-tool](http://ietf.org/mail-archive/web/ssw-agenda-tool/) |
 | Nomcom tool		|Yaco | Delivered: *Beta testing*		|RFC6730,RFC3777	|ejimenez@yaco.es	| [nomcom](https://github.com/ietf-svn-conversion/datatracker/tree/branch/yaco/nomcom)		|{23}| [yaco-nomcom-tool](http://ietf.org/mail-archive/web/yaco-nomcom-tool/) |
 | Email Archive	|AMS  | In Progress				|RFC6778		|rcross@amsl.com	| [mailarch](http://svn.tools.ietf.org/svn/tools/mailarch/trunk/)  | | |
 | DB Shim removal	|IOLA | In Progress				|Remove the shim layer	|olau@iola.dk		| [shimfree](https://github.com/ietf-svn-conversion/datatracker/tree/branch/iola/shimfree)	|{24}|[iola-conversion-tool](http://www.ietf.org/mail-archive/web/iola-conversion-tool)|
