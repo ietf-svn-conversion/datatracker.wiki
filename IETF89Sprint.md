@@ -52,6 +52,9 @@ henrik@levkowetz.com.
 
 Other work completed:
 
+| **Who** | **Notes** |  |
+| --- | --- | --- |
+
 
 ## Wishlist (for this sprint or future sprints)
 
