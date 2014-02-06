@@ -13,4 +13,5 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Russ Housley|housley@vigilsec.com|Yes|Yes| |
 |Lars Eggert|lars@netapp.com|Yes|Yes| coming after the STRINT workshop ends |
 |Dan York|york@isoc.org|Yes|Yes| (tentative - not confirmed yet) |
+|Bartosz Balazinski| bartosz.balazinski@interdigital.com | Getting better | Getting better | |
 
