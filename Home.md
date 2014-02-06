@@ -39,44 +39,28 @@ on several fronts:
 
 A series of code sprints have been held, and will continue to be held:
 
- * **IETF 87**: The [IETF88Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF88Sprint#) will be held Saturday before IETF 88 in
-   Vancouver.  Please sign up on the [IETF88SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF88SprintSignUp#) page.
+ * **IETF 89**: The [IETF89Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF89Sprint#) will be held Saturday before IETF 89 in
+   London.  Please sign up on the [IETF89SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF89SprintSignUp#) page.
 
- * **IETF 87**: The [IETF87Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF87Sprint#) was held Saturday before IETF 87 in
-   Berlin.
- * **IETF 86**: The [IETF86Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF86Sprint#) was held Saturday before IETF 86 in
-   Orlando.
- * **IETF 85**: The [IETF85Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF85Sprint#) was held Saturday before IETF 85 in
-   Atlanta.
- * **IETF 84**: The [IETF84Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF84Sprint#) was held Saturday before IETF 84 in
-   Vancouver.
- * **IETF 83**: The [IETF83Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF83Sprint#) was held Saturday before IETF 83 in
-   Paris.  
- * **IETF 82**: The [IETF82Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF82Sprint#) was held Saturday before IETF 82 in
-   Taipei.
- * **IETF 81**: The [IETF81Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF81Sprint#) was held Saturday before IETF 81 in
-   Quebec City.
- * **IETF 80**: The [IETF80Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF80Sprint#) was held Saturday before IETF 80 in
-   Prague.
- * **IETF 79**: The [IETF79Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF79Sprint#) was held Saturday before IETF 79 in
-   Beijing.
- * **IETF 78**: The [IETF78Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF78Sprint#) was held Saturday before IETF 78 in
-   Maastricht.
- * **IETF 77**: The [IETF77Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF77Sprint#) was held Saturday before IETF 77 in
-   Anaheim.
- * **IETF 76**: The [IETF76Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF76Sprint#) was held Saturday before IETF 76 in
-   Hiroshima.
- * **IETF 75**: The [IETF75Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF75Sprint#) was be held Saturday before IETF 75 in
-   Stockholm.
- * **IETF 74**: The [IETF74Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF74Sprint#) was held Saturday before IETF 74 in
-   San Francisco.
- * **IETF 73**: The [IETF73Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF73Sprint#) was held Saturday before IETF 73 in
-   Minneapolis.
- * **IETF 71**: On the Saturday before 
-   [IETF 71](http://www.ietf.org/meetings/71-IETF.html), we held the
+ * **IETF 88**: The [IETF88Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF88Sprint#) was held Saturday before IETF 88 in Vancouver.
+ * **IETF 87**: The [IETF87Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF87Sprint#) was held Saturday before IETF 87 in Berlin.
+ * **IETF 86**: The [IETF86Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF86Sprint#) was held Saturday before IETF 86 in Orlando.
+ * **IETF 85**: The [IETF85Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF85Sprint#) was held Saturday before IETF 85 in Atlanta.
+ * **IETF 84**: The [IETF84Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF84Sprint#) was held Saturday before IETF 84 in Vancouver.
+ * **IETF 83**: The [IETF83Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF83Sprint#) was held Saturday before IETF 83 in Paris.  
+ * **IETF 82**: The [IETF82Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF82Sprint#) was held Saturday before IETF 82 in Taipei.
+ * **IETF 81**: The [IETF81Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF81Sprint#) was held Saturday before IETF 81 in Quebec City.
+ * **IETF 80**: The [IETF80Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF80Sprint#) was held Saturday before IETF 80 in Prague.
+ * **IETF 79**: The [IETF79Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF79Sprint#) was held Saturday before IETF 79 in Beijing.
+ * **IETF 78**: The [IETF78Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF78Sprint#) was held Saturday before IETF 78 in Maastricht.
+ * **IETF 77**: The [IETF77Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF77Sprint#) was held Saturday before IETF 77 in Anaheim.
+ * **IETF 76**: The [IETF76Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF76Sprint#) was held Saturday before IETF 76 in Hiroshima.
+ * **IETF 75**: The [IETF75Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF75Sprint#) was held Saturday before IETF 75 in Stockholm.
+ * **IETF 74**: The [IETF74Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF74Sprint#) was held Saturday before IETF 74 in San Francisco.
+ * **IETF 73**: The [IETF73Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF73Sprint#) was held Saturday before IETF 73 in Minneapolis.
+ * **IETF 71**: On the Saturday before [IETF 71](http://www.ietf.org/meetings/71-IETF.html), we held the
    [PhillySprint](https://github.com/ietf-svn-conversion/datatracker/wiki/PhillySprint).
- * **IETF 70**: The [VancouverSprint](https://github.com/ietf-svn-conversion/datatracker/wiki/VancouverSprint) was held on the Saturday before
-   [IETF 70](http://www.ietf.org/PASTMEETINGS/70b-IETF.html)
+ * **IETF 70**: The [VancouverSprint](https://github.com/ietf-svn-conversion/datatracker/wiki/VancouverSprint) was held on the Saturday before [IETF 70](http://www.ietf.org/PASTMEETINGS/70b-IETF.html)
 
 The [SprintSummary](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintSummary) page shows the status after the sprints.  Please update as needed.
 
