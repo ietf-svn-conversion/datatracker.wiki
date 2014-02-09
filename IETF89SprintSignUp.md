@@ -16,3 +16,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Bartosz Balazinski| bartosz.balazinski@interdigital.com | Getting better | Getting better | |
 |Tero Kivinen|kivinen@iki.fi|Some|Some|Mostly working on area review tool|
 |Ryan Cross|rcross@amsl.com|Yes|Yes| |
+|Joel Halpern|jmh@joelhalpern.com|Some|Some| |
