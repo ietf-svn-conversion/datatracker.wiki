@@ -19,3 +19,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Joel Halpern|jmh@joelhalpern.com|Some|Some| |
 |Suresh Krishnan|suresh.krishnan@ericsson.com |Yes|A bit||
 |Michael Richardson|mcr+ietf@sandelman.ca|Yes|Yes|Will bring VirtualBox image|
+|Tom Pusateri|pusateri@bangj.com|Yes|Yes| |
