@@ -67,7 +67,20 @@ DATABASES = {
 # to save session data to the readonly database:
 SESSION_ENGINE = "django.contrib.sessions.backends.cache"
 
-CACHE_BACKEND     = 'locmem://'
+CACHES = {
+    'default': {
+        'BACKEND': 'django.core.cache.backends.dummy.DummyCache',
+    }
+}
+
+# If you are using a remote database, you may want to enable memcached instead:
+#CACHES = {
+#    'default': {
+#        'BACKEND': 'django.core.cache.backends.memcached.MemcachedCache',
+#        'LOCATION': '127.0.0.1:11211',
+#    }
+#}
+
 SERVER_MODE	  = 'development'
 DEBUG             = True
 
@@ -123,6 +136,7 @@ DATABASES = {
         'PASSWORD': 'ietf',
     },
 }
+
 ```
 *Note: You'll need to update the user and password to match the user and password you used to set up your database*
 
