@@ -20,3 +20,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Suresh Krishnan|suresh.krishnan@ericsson.com |Yes|A bit||
 |Michael Richardson|mcr+ietf@sandelman.ca|Yes|Yes|Will bring VirtualBox image|
 |Tom Pusateri|pusateri@bangj.com|Yes|Yes| |
+|Dapeng Liu|liudapeng@chinamobile.com|Yes|Some|(May come late due to my flight arrangement)  |
