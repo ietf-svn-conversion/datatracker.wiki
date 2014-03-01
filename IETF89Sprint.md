@@ -48,7 +48,7 @@ henrik@levkowetz.com.
 
 | **Who** | **branch@revision** | **Changelog message** | **Notes** | **Merged** | **Released** |
 | --- | --- | --- | --- | --- | --- |
-
+| Ryan Cross | rcross@7368 |  | |  | |
 
 Other work completed:
 
