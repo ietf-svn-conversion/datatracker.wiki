@@ -38,6 +38,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | **Who** | **Short Description** | **Related ticket numbers ** |
 | --- | --- | --- |
 | Lars | datatracker bootstrap3 facelift | http://svn.tools.ietf.org/svn/tools/ietfdb/personal/lars/5.0.0-facelift/ |
+| Bartosz | Make it easier to find the page that allows a user to change datatracker cookies | https://trac.tools.ietf.org/tools/ietfdb/ticket/806 |
 
 ## Completed code ready for merge and release
 
