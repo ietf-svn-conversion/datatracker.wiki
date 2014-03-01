@@ -50,7 +50,7 @@ henrik@levkowetz.com.
 | **Who** | **branch@revision** | **Changelog message** | **Notes** | **Merged** | **Released** |
 | --- | --- | --- | --- | --- | --- |
 | Ryan Cross | rcross@7368 |  | |  | |
-| Bartosz | bartosz@7380 | | | | |
+| Bartosz | bartosz@7380 | fixed #806 | | | |
 Other work completed:
 
 | **Who** | **Notes** |  |
