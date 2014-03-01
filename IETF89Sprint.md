@@ -51,6 +51,7 @@ henrik@levkowetz.com.
 | --- | --- | --- | --- | --- | --- |
 | Ryan Cross | rcross@7368 |  | |  | |
 | Bartosz | bartosz@7380 | fixed #806 | | | |
+| Joel Halpern | bjmh@7383 | fixed #924 | | | |
 Other work completed:
 
 | **Who** | **Notes** |  |
