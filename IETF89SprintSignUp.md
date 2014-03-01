@@ -23,3 +23,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Dapeng Liu|liudapeng@chinamobile.com|Yes|Some|(May come late due to my flight arrangement)  |
 |Tony Hansen|tony@att.com|Yes|Some| |
 |Peng Fan|fanpeng@chinamobile.com|Some|Some|(may arrive around noon) |
+|Timothy B. Terriberry|tterribe@xiph.org|Some|Some| |
