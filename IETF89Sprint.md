@@ -52,7 +52,7 @@ henrik@levkowetz.com.
 | Ryan Cross | rcross@7368 |  | |  | |
 | Bartosz | bartosz@7380 | fixed #806 | | | |
 | Joel Halpern | bjmh@7383 | fixed #924 | | | |
-| Dapeng Liu |  | fixed #477 | | | |
+| Dapeng Liu | liudapeng@7369 | fixed #477 | | | |
 Other work completed:
 
 | **Who** | **Notes** |  |
