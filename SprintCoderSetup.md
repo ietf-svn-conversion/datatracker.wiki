@@ -47,7 +47,7 @@ We have the mailing list "codesprints@ietf.org" to help with coordination and fo
 
 There also is a jabber room at codesprint@conference.resiprocate.org.
 
-## MySQL Configuration
+## Provide your local settings
 
 Create a file named settings_local.py in the ietf directory of your SVN checkout and put these lines in it:
 
@@ -94,16 +94,18 @@ EMAIL_HOST_PASSWORD = None
 
 # Depending upon what cases you work on, the
 # server may need to store files locally.  Configuration is
-# required to specif the location.  /
-# Users/joelhalpern/Documents/ietf_tools/tmpietf is merely an exemplar
-# in the following.  You should also make sure the subdirectories exist.
-ARCHIVE_PATH = '/Users/joelhalpern/Documents/ietf_tools/tmpietf'
-INTERNET_DRAFT_PATH = '%s/draft' % ARCHIVE_PATH
+# required to specify the location.  
+# You should create the subdirectories if they don't already exist.
+# You can get a local copy of idnits using the download link at
+# http://tools.ietf.org/tools/idnits/
+
+ARCHIVE_PATH = '<local path to where you want to keep the files below>'
+INTERNET_DRAFT_PATH = '%s/devsync/ietf-ftp/internet-drafts' % ARCHIVE_PATH
 INTERNET_DRAFT_ARCHIVE_DIR = INTERNET_DRAFT_PATH
 IDSUBMIT_REPOSITORY_PATH = INTERNET_DRAFT_PATH
-RFC_PATH = '%s/rfc/' % ARCHIVE_PATH
+RFC_PATH = '%s/devsync/ietf-ftp/rfc/' % ARCHIVE_PATH
 IESG_WG_EVALUATION_DIR = '%s/devsync/www6/iesg/evaluation' % ARCHIVE_PATH
-IETFWG_DESCRIPTIONS_PATH = '%s/devsync/www6s/wg-descriptions'  % ARCHIVE_PATH 
+IETFWG_DESCRIPTIONS_PATH = '%s/devsync/www6s/wg-descriptions'  % ARCHIVE_PATH
 IPR_DOCUMENT_PATH = '%s/devsync/ietf-ftp/ietf/IPR' % ARCHIVE_PATH
 AGENDA_PATH = '%s/devsync/www6s/proceedings' % ARCHIVE_PATH
 AGENDA_PATH_PATTERN = AGENDA_PATH + '/%(meeting)s/agenda/%(wg)s.%(ext)s'
@@ -111,34 +113,43 @@ CHARTER_PATH = '%s/devsync/ietf-ftp/charter/' % ARCHIVE_PATH
 STATUS_CHANGE_PATH = '%s/devsync/ietf-ftp/status-changes/' % ARCHIVE_PATH
 CONFLICT_REVIEW_PATH = '%s/devsync/ietf-ftp/conflict-reviews' % ARCHIVE_PATH
 NOMCOM_PUBLIC_KEYS_DIR = '%s/nomcom_keys/public_keys' % ARCHIVE_PATH
-IDSUBMIT_IDNITS_BINARY = '/Users/joelhalpern/scripts/idnits'
+IDSUBMIT_IDNITS_BINARY = '<path to a local copy of idnits>'
+
 ```
 
 (There will already be a settings.py file in that directory that will import
 settings_local for you. Setting CACHE_BACKEND will significantly speed up
 development when using a remote database backend.)
 
-You will also need to download and install a local copy of idnits.
+## Setting up a local database
 
+See the [SprintDatabase](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintDatabase) page. Remember to update your DATABASES dictionary in 
+settings_local.py
 
-Alternatively, you can download a snapshot of the database and run against
-an instance of mysql installed on your own machine. Details for setting that
-up are available on the [SprintDatabase](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintDatabase) page.
+## Getting a copy of the files the datatracker uses
 
-If you are using a local database instance, your setting_local.py will look more like
-
-```
-DATABASES = {
-    'default': {
-        'NAME': 'ietf_utf8',
-        'ENGINE': 'django.db.backends.mysql',
-        'USER': 'ietf',
-        'PASSWORD': 'ietf',
-    },
-}
+In addition to the database, the datatracker looks in the local filesystem
+for things like drafts, rfcs, ipr disclosures, and proceedings. If you don't
+have these files, you will see something like "Unable to open <somefile>" when
+looking at a draft's main page for example. You can easily get a copy of these
+files using 
 
 ```
-*Note: You'll need to update the user and password to match the user and password you used to set up your database*
+rsync -avz www.ietf.org::developers ./devsync
+```
+
+You could provide an explicit path rather than ./ above.
+
+The suggested settings_local configuration for local files above is crafted to use the result.
+
+Note that this set of files is large. As of Mar 2014, it will take about 3Gb.
+
+If you need local copies of the past proceedings (if you're working on the proceedings pages for example),
+you can get them with
+```
+rsync -avz www.ietf.org::devprocs ./devsync/www6s/proceedings/
+```
+But be aware these are **very** large.
 
 ## Initial Setup
 
@@ -168,26 +179,6 @@ If the command complains about `Error loading MySQLdb module`, be sure to instal
 
 If the command complains about `No module named pytz`, be sure to install the python-tz package.  (py27-tz using MacPorts).
 
-If this doesn't work, and you are running python 2.6.7 or higher, it is possible that the
-python egg import support is broken in its handling of PYTHONPATH.  If so, you need to find
-the `easy-install.pth` file in either python's `dist-packages` or `system-packages` 
-directory, and change a part of the last line (which starts out with 'import sys; new=...'):
-
-Change this part:
-```
-p=getattr(sys,'__egginsert',0); sys.path[p:p]=new;
-```
-to instead read
-```
-p=getattr(sys,'__egginsert',len(os.environ.get('PYTHONPATH','').split(os.pathsep))); sys.path[p:p]=new;
-```
-
-Alternatively (this works for Lars, the above setting of `PYTHONPATH` from the command line did not), you can add these two lines to the top of your `manage.py` script:
-```
-import sys 
-sys.path.insert(0, '../')
-```
-
 
 Please note that the SVN checkout comes with its own copy
 of Django, and it is important to set the PYTHONPATH variable 
@@ -195,6 +186,15 @@ as shown above to make sure that copy of Django is used
 (instead of other versions, such as those coming with your Linux
 distribution).
 
+## **RUN THE TESTS**
+
+Before doing anything else, make sure that
+```
+PYTHONPATH=../ python manage.py test
+```
+runs to completion and reports no errors.
+If you see any errors or failures, you probably have a configuration problem or are missing a required python module.
+If it's not obvious what to do to correct the problem, please ask for help.
 
 ## Running the local development server
 ```
