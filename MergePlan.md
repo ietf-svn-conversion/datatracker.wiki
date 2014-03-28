@@ -18,9 +18,11 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 | IRTF RG functionality          |
 | Additional Agenda Fixes        |
 
-## Next in queue (high uncertainty on completion)
+## Next in queue (high uncertainty on completion date)
 | Improved audio/video link handling for proceedings |
 | --- |
 | Generalized group pages (including edu-team) |
 | Automated testing of agenda tool javascript |
 | Testing of agenda automatic placement |
+| generalized JSON exports |
+| Test coverage tools (potentially with additional code analysis) |
