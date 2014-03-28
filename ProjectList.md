@@ -5,13 +5,8 @@
 
 | **Project**	| **Cont.**| **Status**			| **Spec**		|**Contact**		|**Code**					|**Issues**|**List**|
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Rfc-ed/IANA Sync	|IOLA | Delivered: *Deployed (v1)*		|RFC6359		|olau@iola.dk		| [statesync](https://github.com/ietf-svn-conversion/datatracker/tree/branch/iola/statesync)	|{20}|   |
-| Agenda tool		|SSW  | Delivered				|			|mcr@sandelman.ca	| [agenda](https://github.com/ietf-svn-conversion/datatracker/tree/branch/ssw/agenda)		|{22}| [ssw-agenda-tool](http://ietf.org/mail-archive/web/ssw-agenda-tool/) |
-| Nomcom tool		|Yaco | Delivered: *Deployed*      		|RFC6730,RFC3777	|ejimenez@yaco.es	| [nomcom](https://github.com/ietf-svn-conversion/datatracker/tree/branch/yaco/nomcom)		|{23}| [yaco-nomcom-tool](http://ietf.org/mail-archive/web/yaco-nomcom-tool/) |
-| Email Archive	|AMS  | Delivered:  *Deployed*		|RFC6778		|rcross@amsl.com	| [mailarch](http://svn.tools.ietf.org/svn/tools/mailarch/trunk/)  | | |
-| DB Shim removal	|IOLA | Delivered				|Remove the shim layer	|olau@iola.dk		| [shimfree](https://github.com/ietf-svn-conversion/datatracker/tree/branch/iola/shimfree)	|{24}|[iola-conversion-tool](http://www.ietf.org/mail-archive/web/iola-conversion-tool)|
-|*Liaison Extension*	|     | Spec. Work				|			|			|   | | |
-| *IPR Disclosure*   |     | Spec. Work                            |                      |                      |   | | |
+|*Liaison Extension*	|     | Spec. Work: Community Review				|			|			|   | | |
+| *IPR Disclosure*   |     | Spec. Work: RFB                            |                      |                      |   | | |
 
 Delivered projects are expected to be merged to trunk roughly according to the [MergePlan](https://github.com/ietf-svn-conversion/datatracker/wiki/MergePlan)
 
@@ -29,4 +24,9 @@ Delivered projects are expected to be merged to trunk roughly according to the [
 | Alternate Streams	|Yaco |*Completed*				|RFC6322		|esanchez@yaco.es	|						|{15} |[yaco-wgchair-tracker](http://ietf.org/mail-archive/web/yaco-wgchair-tracker/)|
 | Xml2rfc V2		|CSky | *Completed*				|[xml.resource.org](http://xml.resouce.org/)*	|henrik@levkowetz.com| [xml2rfc:source:version2 xml2rfc v2] |{x9},{x11}|[xml2rfc-dev](http://www.ietf.org/mail-archive/web/xml2rfc-dev/)|
 | WG Milestones Tool	|IOLA | *Completed*				|RFC6292		|olau@iola.dk		| [wgcharter](https://github.com/ietf-svn-conversion/datatracker/tree/branch/iola/wgcharter)	|{21}|[iola-wgcharter-tool](http://www.ietf.org/mail-archive/web/iola-wgcharter-tool)|
+| Rfc-ed/IANA Sync	|IOLA | *Completed*		|RFC6359		|olau@iola.dk		| [statesync](https://github.com/ietf-svn-conversion/datatracker/tree/branch/iola/statesync)	|{20}|   |
+| Agenda tool		|SSW  | *Completed*				|			|mcr@sandelman.ca	| [agenda](https://github.com/ietf-svn-conversion/datatracker/tree/branch/ssw/agenda)		|{22}| [ssw-agenda-tool](http://ietf.org/mail-archive/web/ssw-agenda-tool/) |
+| Nomcom tool		|Yaco | *Completed*      		|RFC6730,RFC3777	|ejimenez@yaco.es	| [nomcom](https://github.com/ietf-svn-conversion/datatracker/tree/branch/yaco/nomcom)		|{23}| [yaco-nomcom-tool](http://ietf.org/mail-archive/web/yaco-nomcom-tool/) |
+| Email Archive	|AMS  | *Completed*		|RFC6778		|rcross@amsl.com	| [mailarch](http://svn.tools.ietf.org/svn/tools/mailarch/trunk/)  | | |
+| DB Shim removal	|IOLA | *Completed*				|Remove the shim layer	|olau@iola.dk		| [shimfree](https://github.com/ietf-svn-conversion/datatracker/tree/branch/iola/shimfree)	|{24}|[iola-conversion-tool](http://www.ietf.org/mail-archive/web/iola-conversion-tool)|
 
