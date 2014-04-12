@@ -84,7 +84,7 @@ Other work completed:
 
  * A working knowledge of python and/or web design
 
- * Learn the basic concepts of Django 1.1, e.g., work through [the excellent tutorial](http://docs.djangoproject.com/en/1.1/intro/tutorial01/).
+ * Learn the basic concepts of Django 1.1, e.g., work through [the excellent tutorial](https://docs.djangoproject.com/en/1.6/intro/tutorial01/).
 
  * Review the new database schema and models (see [http://merlot.tools.ietf.org/src/db/new/redesign](http://merlot.tools.ietf.org/src/db/new/redesign))
 
