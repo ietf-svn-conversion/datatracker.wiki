@@ -21,11 +21,11 @@ repository on merlot.tools.ietf.org.
 You check out the code the first time by going to the directory where you
 want to place your project source directory, and do
 ```
- svn co http://merlot.tools.ietf.org/svn/tools/ietfdb/trunk/ ietfdb
+ svn co http://svn.tools.ietf.org/svn/tools/ietfdb/trunk/ ietfdb
 ```
 
 You should be asked to provide username and password if this is the first
-checkout from merlot.tools.ietf.org.  Use the same username and password
+checkout from svn.tools.ietf.org.  Use the same username and password
 you use to access this Trac wiki and issue-tracker.
 
 That should give you a new directory 'ietfdb' with a subdirectory 'ietf'
