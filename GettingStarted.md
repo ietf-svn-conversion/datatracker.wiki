@@ -6,7 +6,7 @@ This is an attempt to help newcomers to code sprints to get going with the IETF 
 
  * A working knowledge of python and/or web design
 
- * Learn the basic concepts of Django, e.g., work through [the excellent tutorial](http://docs.djangoproject.com/en/1.1/intro/tutorial01/). 
+ * Learn the basic concepts of Django, e.g., work through [the excellent tutorial](https://docs.djangoproject.com/en/1.6/intro/tutorial01/). 
 
  * Bring a laptop with Python (2.4/2.5/2.6), subversion and mysql (4.x is ok, 5.x is better) installed, and be ready to check out a branch of the IETF web site from the tools svn server.
 
