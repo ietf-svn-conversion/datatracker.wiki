@@ -9,7 +9,6 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 ## Imminent
 | **Date**  | **Chunk**                 |
 | --- | --- |
-| April       | Django Authentication       |
 | April       | Agenda Fixes                |
 
 ## Next 1-2 months
