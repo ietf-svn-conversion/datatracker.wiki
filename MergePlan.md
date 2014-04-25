@@ -9,13 +9,12 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 ## Imminent
 | **Date**  | **Chunk**                 |
 | --- | --- |
-| April       | Agenda Fixes                |
+| May         | Schema changes              |
+| May         | IRTF RG functionality       |
 
 ## Next 1-2 months
-| Schema changes                 |
-| --- |
-| IRTF RG functionality          |
 | Additional Agenda Fixes        |
+| --- |
 
 ## Next in queue (high uncertainty on completion date)
 | Improved audio/video link handling for proceedings |
