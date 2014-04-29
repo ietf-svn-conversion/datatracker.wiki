@@ -55,9 +55,10 @@ CACHE_BACKEND = 'memcached://127.0.0.1:11211/'
     Please don't download it too often -- it's updated
     every hour, but if you're working against a local server, you probably
     don't need to update it more often than once every day or week.
+    
 
-In the database dump, all passwords have been set to 'password', overwriting
-the live datatracker information.
+
+    In the database dump, all passwords have been set to 'password', overwriting the live datatracker information.
 
 ## Using the database dump locally
 
