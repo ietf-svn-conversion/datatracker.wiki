@@ -56,6 +56,9 @@ CACHE_BACKEND = 'memcached://127.0.0.1:11211/'
     every hour, but if you're working against a local server, you probably
     don't need to update it more often than once every day or week.
 
+In the database dump, all passwords have been set to 'password', overwriting
+the live datatracker information.
+
 ## Using the database dump locally
 
 First, install mysql, and make sure you know the mysql root password (if you've forgotten, google for "mysql reset root password").
@@ -122,4 +125,3 @@ If you need a mysql prompt, such as to load a database dump:
 $ etc/mysql.sh -s
 mysql> source ietf_utf8.sql;
 ```
-
