@@ -91,6 +91,8 @@ If you are running the test cases, you may experience very slow performance beca
 $ gunzip < ietf_utf8.sql.gz | sed -e 's/ENGINE=MyISAM/ENGINE=InnoDB/' | mysql --user=django --password=selectapassword -s -f ietf_utf8
 ```
 
+Since somewhere around datatracker version 5.4.1, you also need to change the `SESSION_ENGINE` setting in your settings_local.py to `django.contrib.sessions.backends.cached_db`, otherwise the login functionality does not work.
+
 ## Setting up using can-o-mysql
 
 Starting in revision 5115, the project https://github.com/mcr/can-o-mysql has been imported.
