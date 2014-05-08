@@ -5,8 +5,8 @@
 
 | **Project**	| **Cont.**| **Status**			| **Spec**		|**Contact**		|**Code**					|**Issues**|**List**|
 | --- | --- | --- | --- | --- | --- | --- | --- |
-|*Liaison Extension*	|     | Spec. Work: Community Review				|			|			|   | | |
-| *IPR Disclosure*   |     | Spec. Work: RFB                            |                      |                      |   | | |
+| IPR Disclosure	|     | Completing Contract				| http://iaoc.ietf.org/documents/IPR-SOW-04.pdf	|			|   | | |
+| Liaison Extension   |     | Recommendation sent to IAOC                   | http://iaoc.ietf.org/documents/liaison-sow-04.pdf                     |                      |   | | |
 
 Delivered projects are expected to be merged to trunk roughly according to the [MergePlan](https://github.com/ietf-svn-conversion/datatracker/wiki/MergePlan)
 
