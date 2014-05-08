@@ -14,7 +14,7 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 
 
 ## Next 1-2 months
-| Team pages (first steps towards generalized group pages |
+| Team pages (first steps towards generalized group pages) |
 | --- |
 | Additional Agenda Fixes        |
 
