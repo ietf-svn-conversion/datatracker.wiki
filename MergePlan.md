@@ -9,17 +9,18 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 ## Imminent
 | **Date**  | **Chunk**                 |
 | --- | --- |
-| May         | Schema changes              |
 | May         | IRTF RG functionality       |
+| May/Jun     | Schema changes              |
+
 
 ## Next 1-2 months
-| Additional Agenda Fixes        |
+| Team pages (first steps towards generalized group pages |
 | --- |
+| Additional Agenda Fixes        |
 
 ## Next in queue (high uncertainty on completion date)
 | Improved audio/video link handling for proceedings |
 | --- |
-| Generalized group pages (including edu-team) |
 | Automated testing of agenda tool javascript |
 | Testing of agenda automatic placement |
 | generalized JSON exports |
