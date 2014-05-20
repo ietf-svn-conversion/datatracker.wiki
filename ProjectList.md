@@ -5,8 +5,8 @@
 
 | **Project**	| **Cont.**| **Status**			| **Spec**		|**Contact**		|**Code**					|**Issues**|**List**|
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| IPR Disclosure	| AMS  | In Progress				| http://iaoc.ietf.org/documents/IPR-SOW-04.pdf	| rcross@amsl.com	|  [branch/amsl/iprtools](https://github.com/ietf-svn-conversion/datatracker/tree/branch/amsl/iprtools) | | |
-| Liaison Extension   |     | Recommendation sent to IAOC                   | http://iaoc.ietf.org/documents/liaison-sow-04.pdf                     |                      |   | | |
+| IPR Disclosure	| AMS  | In Progress				| [SoW](http://iaoc.ietf.org/documents/IPR-SOW-04.pdf)	| rcross@amsl.com	|  [iprtools](https://github.com/ietf-svn-conversion/datatracker/tree/branch/amsl/iprtools) | | |
+| Liaison Extension   |     | Recommendation sent to IAOC                   | [SoW](http://iaoc.ietf.org/documents/liaison-sow-04.pdf)                |                      |   | | |
 | Datatracker Maintenance | IOLA | In Progress | | olau@iola.dk | | | |
 
 Delivered projects are expected to be merged to trunk roughly according to the [MergePlan](https://github.com/ietf-svn-conversion/datatracker/wiki/MergePlan)
