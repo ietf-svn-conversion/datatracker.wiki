@@ -23,11 +23,11 @@ The key phrases available are:
   Closes <ticket_spec>
   
   Addresses <ticket_spec>
+  Described in <ticket_spec>
   References <ticket_spec>
   Relates to <ticket_spec>
   Related to <ticket_spec>
   See <ticket_spec>
-  Described in <ticket_spec>
 ```
 
 ### Ticket specification
