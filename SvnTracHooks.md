@@ -27,6 +27,7 @@ The key phrases available are:
   Relates to <ticket_spec>
   Related to <ticket_spec>
   See <ticket_spec>
+  Described in <ticket_spec>
 ```
 
 ### Ticket specification
