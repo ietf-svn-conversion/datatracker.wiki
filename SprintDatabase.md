@@ -5,7 +5,10 @@ and outside of the IETF Code Sprints, in two ways.  (At some point
 the master database may be made available directly, but for now
 only copies are available):
 
- 1. Several of the tools servers run replicated copies of the database.  By
+ 1. ** This option is not currently available, due to a disk failure **
+
+
+    Several of the tools servers run replicated copies of the database.  By
     letting the Django application connect to one of these, you
     avoid having to set up MySql on a local machine, and can still
     test your code against a running copy of the database.  Since
