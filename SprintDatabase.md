@@ -51,7 +51,7 @@ CACHE_BACKEND = 'memcached://127.0.0.1:11211/'
     
 
 
-    The dump can be downloaded from http://grenache.tools.ietf.org/tools/ietf_utf8.sql.gz .
+    The dump can be downloaded from http://trac.tools.ietf.org/tools/ietf_utf8.sql.gz .
     Please don't download it too often -- it's updated
     every hour, but if you're working against a local server, you probably
     don't need to update it more often than once every day or week.
