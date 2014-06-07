@@ -18,7 +18,7 @@ default_storage_engine=MyISAM
 * Follow the instructions printed during the install of mysql55-server to create the initial mysql database, and start the server. As of this edit, those steps should be:
 ```
 /opt/local/lib/mysql55/bin/mysql_install_db --user=mysql
-port load myslq55-server 
+port load mysql55-server 
 ```
 * port install mysql_select
 * port select --set mysql mysql55 
@@ -30,7 +30,7 @@ port load myslq55-server
 * Similar to the port select above for mysql, you can save yourself typing later (if it's appropriate for your system) by using
 ```
 port select --set python python27
-port select --set pip pip27-pip
+port select --set pip pip27
 ```
 (Note - I typed those from memory - please fix them if I got it wrong.)
 * Follow the instructions at [SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintCoderSetup) and [SprintDatabase](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintDatabase) to install a local copy of the database and checkout your working copy of the datatracker code. 
