@@ -28,18 +28,23 @@ Each sprint participant will get their own branch to work in.  The workflow is r
 
  * **Run the test suite** to make sure that it still passes.
    ```
-   v42.42/ $ PYTHONPATH=$PWD ietf/manage.py test
+   v42.42/ $ ietf/manage.py test --settings=settings_sqlitetest
    ```
 
 
  * Commit your code to your branch.  Provide a commit message which can be used in the changelog and
    announcement of what's gone into a release.  Indicate which bug your code fixes, using the syntax
-   described in [SvnTracHooks](https://github.com/ietf-svn-conversion/datatracker/wiki/SvnTracHooks) -- typically *Fixes issue !#1234*.
+   described in [SvnTracHooks](https://github.com/ietf-svn-conversion/datatracker/wiki/SvnTracHooks) -- typically *Fixes issue !#1234*.  Also, if your commit is ready to
+   merge, indicate this with the phrase *Commit ready for merge*.  The merge request phrases are
+   also described in [[CodeRepository](https://github.com/ietf-svn-conversion/datatracker/wiki/CodeRepository#requestingamergetotrunk)(https://github.com/ietf-svn-conversion/datatracker/wiki/CodeRepository)].  Some examples:
 
- * Fill in the table of completed code on the sprint wiki page (e.g., IETF87Sprint) so that the merge
-   master for the sprint knows that your code is ready for merging :-).  Alternatively, you can
-   request a merge directly in your commit message, by using a merge request phrase, as described
-   in [[CodeRepository](https://github.com/ietf-svn-conversion/datatracker/wiki/CodeRepository#requestingamergetotrunk)(https://github.com/ietf-svn-conversion/datatracker/wiki/CodeRepository)].
+   ```
+  
+      svn commit ietf/foo/bar.py -m "Changed to use the right fozboz function instead of frooboz.\
+        Fixes issue #42.  Commit ready for merge."
+
+      svn commit ietf/baz.py -m "Partially addresses issue #43, removing redundant code. Also related to #44."
+   ```
 
 ## Jabber and Email   
    
@@ -190,7 +195,7 @@ distribution).
 
 Before doing anything else, make sure that
 ```
-PYTHONPATH=../ python manage.py test
+ $ ietf/manage.py test --settings=settings_sqlitetest
 ```
 runs to completion and reports no errors.
 If you see any errors or failures, you probably have a configuration problem or are missing a required python module.
@@ -198,8 +203,10 @@ If it's not obvious what to do to correct the problem, please ask for help.
 
 ## Running the local development server
 ```
-PYTHONPATH=../ python manage.py runserver
+ $ python manage.py runserver
 ```
+
+**The following does not work on versions 5.3.0 and later, but will be re-introduced eventually:**
 
 If you plan to "Sign In" on any page, there are instructions
 at [AuthenticationAuthorization](https://github.com/ietf-svn-conversion/datatracker/wiki/AuthenticationAuthorization) for running your local server
@@ -207,6 +214,6 @@ using Apache. If you only want to be able to log in as one
 identity, say foo.bar@example.com, you can start the django development server like this:
 
 ```
-REMOTE_USER=foo.bar@example.com PYTHONPATH=../ python manage.py runserver
+REMOTE_USER=foo.bar@example.com  python manage.py runserver
 ```
 
