@@ -3,7 +3,7 @@
 The code repository (which you can browse using the 'Browse Source' menu entry
 above) is available through SVN.  Anybody can check out the code, but only
 the designated committers (currently *Bill Fenner*, *Henrik Levkowetz*,
-and *Pasi Eronen*) can check in code.
+and *Pasi Eronen*) can check in code on trunk/.
 
 The currently deployed code on http://datatracker.ietf.org/ is available as the
 latest numbered tag under [tags/](https://github.com/ietf-svn-conversion/datatracker/tags); new work is done either
@@ -18,15 +18,34 @@ client installed, cd to the directory where you want to have the code
 subdirectory created, and do this on the command line, or the equivalent in
 whatever GUI client you're using.
 
-To get the latest code on the maintenance branch:
-```
-   svn co http://svn.tools.ietf.org/svn/tools/ietfdb/branch/2.00/
-```
+Each sprint participant will get their own branch to work in.  The workflow is roughly as follows:
 
-To get the currently deployed release, get the latest tag (2.06 here as example):
-```
-   svn co http://svn.tools.ietf.org/svn/tools/ietfdb/tags/2.06/
-```
+ * Check your email for a notification about the personal branch that has been created for you to
+   work in.  The personal branches are created based on your signup on the the sprint signup page.
+   If you signed up ahead of time, you probably received an email notification during the week
+   leading up to the code sprint; if you just popped in without prior signup, please let the
+   people running the sprint know so that they can push the button on the script that reads the
+   signup page and creates your personal branch.
+
+ * Check out your personal branch.  You'll do something like this:
+
+ ```
+   svn co http://svn.tools.ietf.org/svn/tools/ietfdb/personal/<<yourname>>/<<version>>
+ ```
+
+ If you for some reason want to check out a different branch than your personal branch,
+ you can get the latest code on the maintenance branch, which is trunk/:
+
+ ```
+   svn co http://svn.tools.ietf.org/svn/tools/ietfdb/trunk/
+ ```
+
+ To get a development copy of the currently deployed release, get the latest tag
+ (5.4.4 here as example) under tags/dev/:
+
+ ```
+   svn co http://svn.tools.ietf.org/svn/tools/ietfdb/tags/dev/5.4.4-dev0/
+ ```
 
 
 ## Checking in code
@@ -35,7 +54,8 @@ When committing code, you can refer to issues in the issue tracker by their
 number prefixed by a hash mark ('#').  If you use an issue number with one of
 a set of recognised key phrases, the issue will be updated with the text of
 your commit comment, and also closed if appropriate.  The phrases supported
-by the SVN post-commit-hook are described in [SvnTracHooks](https://github.com/ietf-svn-conversion/datatracker/wiki/SvnTracHooks).  Some examples:
+by the SVN post-commit-hook are described in [SvnTracHooks](https://github.com/ietf-svn-conversion/datatracker/wiki/SvnTracHooks).  (But see below,
+too, for additional phrases used to request a merge).  Some examples:
 
 
 ```
