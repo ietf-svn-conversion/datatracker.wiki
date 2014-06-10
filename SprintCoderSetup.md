@@ -16,6 +16,12 @@ Each sprint participant will get their own branch to work in.  The workflow is r
    svn co http://svn.tools.ietf.org/svn/tools/ietfdb/personal/<<yourname>>/<<version>>
    ```
 
+ * Add a settings_local.py (described below at "Provide your local settings")
+
+ * **Run the test suite** before making any other changes! You should have no failures. If you
+   do, you are probably missing a dependency, and you won't be able to check the work you are about
+   to do. See "Run the tests" below.
+
  * Pick something to work on.  This could be any of the following:
     - something you miss in the datatracker, and would like to add
     - fixing a bug that irks you in particular
@@ -24,7 +30,8 @@ Each sprint participant will get their own branch to work in.  The workflow is r
    so that other people will know not to pick the same thing to work on, or will know to contact you
    in order to cooperate on it.
 
- * Do the coding. Talk with your fellow sprinters about what you're doing. Ask for advice as needed.
+ * Do the coding. Talk with your fellow sprinters about what you're doing. Ask for advice as needed. Whenever possible,
+   please add tests to cover the code you've added.
 
  * **Run the test suite** to make sure that it still passes.
    ```
@@ -206,14 +213,5 @@ If it's not obvious what to do to correct the problem, please ask for help.
  $ python manage.py runserver
 ```
 
-**The following does not work on versions 5.3.0 and later, but will be re-introduced eventually:**
-
-If you plan to "Sign In" on any page, there are instructions
-at [AuthenticationAuthorization](https://github.com/ietf-svn-conversion/datatracker/wiki/AuthenticationAuthorization) for running your local server
-using Apache. If you only want to be able to log in as one
-identity, say foo.bar@example.com, you can start the django development server like this:
-
-```
-REMOTE_USER=foo.bar@example.com  python manage.py runserver
-```
+You can sign in with any valid username using the password 'password'. Signing out will allow you to sign in with a different username. Trying your new code out as people with different roles will help find issues early.
 
