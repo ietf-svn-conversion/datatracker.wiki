@@ -105,7 +105,7 @@ The following script:
 * starts a local development server
 * configures stunnel, so that HTTPS access to the development server can be tested
 
-It should work on the Mac as-is (with ```mysql``` and ```stunnel``` installed via [Homebrew](http://brew.sh). Other platforms may need small tweaks.
+It should work on the Mac as-is with ```mysql``` and ```stunnel``` installed via [Homebrew](http://brew.sh). Other platforms may need small tweaks.
 
 ```
 #! /usr/bin/env bash
