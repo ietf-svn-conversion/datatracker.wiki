@@ -95,3 +95,45 @@ $ gunzip < ietf_utf8.sql.gz | sed -e 's/ENGINE=MyISAM/ENGINE=InnoDB/' | mysql --
 ```
 
 Since somewhere around datatracker version 5.4.1, you also need to change the `SESSION_ENGINE` setting in your settings_local.py to `django.contrib.sessions.backends.cached_db`, otherwise the login functionality does not work.
+
+## Run script
+
+The following script:
+
+* starts a local mysql server
+* start a local debugging SMTP server (that just prints out the emails)
+* starts a local development server
+* configures stunnel, so that HTTPS access to the development server can be tested
+
+It should work on the Mac as-is (with ```mysql``` and ```stunnel``` installed via [Homebrew](http://brew.sh). Other platforms may need small tweaks.
+
+```
+#! /usr/bin/env bash
+
+trap 'mysql.server stop; kill $pid; exit' INT
+
+mysql.server start
+
+python -m smtpd -n -c DebuggingServer localhost:1025 &
+pid=$!
+
+echo "*** Starting secure development server at https://127.0.0.1:8443/"
+(stunnel -fd 0 << EOF
+	cert = /usr/local/etc/stunnel/stunnel.pem
+	pid # 	output /dev/stdout
+	foreground = yes
+	debug = 4
+	[stunnel]
+	accept = 8443
+	connect = 8000
+	TIMEOUTbusy=3600
+	TIMEOUTclose=3600
+	TIMEOUTconnect=3600
+	TIMEOUTidle=3600
+EOF
+) &
+
+PYTHONWARNINGS="d" HTTPS=1 PYTHONPATH=. python ietf/manage.py runserver
+
+mysql.server stop; kill $pid
+```
