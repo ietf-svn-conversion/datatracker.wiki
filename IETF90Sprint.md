@@ -1,12 +1,13 @@
 # IETF90 Code Sprint
 
-The IETF 90 Code Sprint in London will be working on several tools, with a focus on the new datatracker release.
+The IETF 90 Code Sprint in Toronto will be working on several tools, with a focus on the new datatracker release.
 
 The Sprint will be run according to the [IETFSprintHowto](https://github.com/ietf-svn-conversion/datatracker/wiki/IETFSprintHowto#).
 
 If you plan to participate, please sign up on the [IETF90SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF90SprintSignUp#) page.
 
-This sprint will take place from 9:30 to 18:00 in meeting rooms 13-17. The coding will end 18:00 on the dot, with dinner and follow-up afterwards.
+This sprint will take place from 9:30 to 18:00 in meeting room "British Columbia".
+The coding will end 18:00 on the dot, with dinner and follow-up afterwards.
 
 We have the mailing list "codesprints@ietf.org" to help with coordination and
 for use during the event. Please make sure you're subscribed before the event
@@ -21,7 +22,7 @@ see the [SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/wi
 During the sprint, please update the two tables below; this helps both with
 coordination and with getting the code merged, released, and deployed :-)
 
-See you in London!
+See you in Toronto!
 
 
 ## This sprint's plan
@@ -37,23 +38,18 @@ It's quite all right to pick and complete multiple tasks :-)
 
 | **Who** | **Short Description** | **Related ticket numbers ** |
 | --- | --- | --- |
-| Lars | datatracker bootstrap3 facelift | http://svn.tools.ietf.org/svn/tools/ietfdb/personal/lars/5.0.0-facelift/ |
-| Bartosz | Make it easier to find the page that allows a user to change datatracker cookies | https://trac.tools.ietf.org/tools/ietfdb/ticket/806 |
+|           |                         |                               |
+
 
 ## Completed code ready for merge and release
 
-Please fill in the following table when you have something which is ready
-to merge and release, and send a brief message to the sprint's committer
-to notify him about the new code.  Committer for the IETF 90 Sprint is
-henrik@levkowetz.com.
+When you are ready to commit code which is ready form merge and release,
+please use the phrase `Commit ready for merge` in your commit message, if
+all related changes are contained in one commit, or `Branch ready for merge`
+if all your commits to your branch, up to the current, should be merged as
+one unit.  This is described more extensively in [CodeRepository](https://github.com/ietf-svn-conversion/datatracker/wiki/CodeRepository)#Requestingamergetotrunk
 
-| **Who** | **branch@revision** | **Changelog message** | **Notes** | **Merged** | **Released** |
-| --- | --- | --- | --- | --- | --- |
-| Ryan Cross | rcross@7368 |  | |  | |
-| Bartosz | bartosz@7380 | fixed #806 | | | |
-| Joel Halpern | bjmh@7383 | fixed #924 | | | |
-| Dapeng Liu | liudapeng@7369 | fixed #477 | | | |
-Other work completed:
+For sprint work on other things than the datatracker, please fill in the following table:
 
 | **Who** | **Notes** |  |
 | --- | --- | --- |
