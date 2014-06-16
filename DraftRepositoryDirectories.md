@@ -73,7 +73,7 @@ New subdirectories may be added in the future if new fixed sets of files are fou
 
 Tools placing drafts in the archive should only add files to /a/www/www6s/draft-archive/internet-drafts.
 
-Tools reading from the archive should never access the above directories directly. Instead, there is a composite view, created using symlinks, at /a/www/www6/archive/id. This view is maintained by ghostlinkd (see /usr/local/sbin/ghostlinkd and /etc/ghostlinkd.conf).
+Tools reading from the archive should never access the above directories directly. Instead, there is a composite view, created using symlinks, at /a/www/www6s/archive/id. This view is maintained by ghostlinkd (see /usr/local/sbin/ghostlinkd and /etc/ghostlinkd.conf).
 
 It is possible for a file to appear in more than one of the archive directories above. It is even possible for the contents files with the same name in different directories to not be identical. The combined view will present the file of a given name using the version that is in the earliest appearing directory in the order listed above.
 
