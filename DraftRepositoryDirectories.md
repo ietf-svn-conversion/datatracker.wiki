@@ -11,14 +11,24 @@ Internet-Drafts are stored on the ietf server in several directories.
   This is the ID archive.
 
   This directory is the *only* archive directory that regularly receives new files.
-  Files are moved into this directory by 2 different mechanisms:
-  * A cron job moves drafts into this directory from the repository above as they expire.
-    (by the [expire-ids](https://github.com/ietf-svn-conversion/datatracker/blob/main/ietf/bin/expire-ids) script)
-  * When an active draft is marked as replaced by another draft, it is moved into this
-    directory as part of the replacement update.
+  Files are moved into this directory by 4 different mechanisms:
+   * A cron job moves drafts into this directory from the repository above as they expire.
+     (by the [expire-ids](https://github.com/ietf-svn-conversion/datatracker/blob/main/ietf/bin/expire-ids) script)
+   * When an active draft is marked as replaced by another draft by the secretariat toolset, it is moved
+     into this directory as part of the replacement update.
+   * When a new revision of an active draft is added with the secretariat toolset, the previous version is
+     moved into this directory.
+   * When a draft is marked as published as RFC by the secretariat toolset, the corresponding draft is
+     moved into this directory.
+  
 
-  Additionally, a third mechanism that should be in place is that when a new revision of an active draft is
-  submitted, the previous version should be moved into this directory as part of the submission process.
+  Additionally, there are other mechanisms that should be in place, but aren't:
+   * When a new revision of an active draft is submitted, the previous version should be moved into this
+     directory as part of the submission process.
+   * When a draft is marked as replaced by another draft through the draft's document view, in
+     [doc.views_draft.replaces()](https://github.com/ietf-svn-conversion/datatracker/blob/ec1db884fa523d39bd52e11d144681deba80df2d/ietf/doc/views_draft.py#L341), the replaced draft
+     should be moved to this directory.
+  
 
   There are several subdirectories in this directory. They each have a fixed set of files, described below, 
   that augment the archive. It is expected that these subdirectories would *never* have new files added to
