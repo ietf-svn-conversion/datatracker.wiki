@@ -7,7 +7,7 @@ Internet-Drafts are stored on the ietf server in several directories.
    This is the active ID repository. The id submission tool places drafts in this directory and a cron job moves drafts out of this directory when they expire
 
 ## The Internet-Draft Archive
- /a/www/www6/draft-archive/::
+ /a/www/www6s/draft-archive/::
   This is the ID archive.
 
   This directory is the *only* archive directory that regularly receives new files.
@@ -39,13 +39,15 @@ Internet-Drafts are stored on the ietf server in several directories.
   **Files in this directory and its subdirectories have always been controlled through our official processes.**
 
 
- /a/www/www6/draft-archive/internet-drafts/::
+ /a/www/www6s/draft-archive/internet-drafts/::
   This is a snapshot of a previous toolchain's copy of the active ID repository. It has 5544 files in it with dates that range from Apr 26, 2000 to Oct 28, 2005. 
 
- /a/www/www6/draft-archive/unknown-ids/::
+ /a/www/www6s/draft-archive/unknown-ids/::
    *-- what's in this directory does not match what was described on the call*
 
-   **Call description**: This is a static copy of a directory that was maintained by a previous toolchain.
+   **Call description**: This is a static copy of a directory that was maintained by a previous toolchain. At least
+   one of the uses of this directory was as a place to capture files that couldn't be associated with a draft in the
+   database. Currently, that means a file whose name and version don't match a Document object.
 
    **Observed**: This directory is actively receiving new files. As of this writing, it contains 43288 files.
    The oldest is from Mar 1, 2000. The most recent .txt file is from Feb 5, 2014. There are *many* draft xml files,
@@ -56,12 +58,12 @@ Internet-Drafts are stored on the ietf server in several directories.
    [doc.expire.clean_up_draft_files()](https://github.com/ietf-svn-conversion/datatracker/blob/ec1db884fa523d39bd52e11d144681deba80df2d/ietf/doc/expire.py#L145) which causes
    some files for some reason to be moved to `unknown_ids`.
 
- /a/www/www6/draft-archive/expired_without_tombstone::
+ /a/www/www6s/draft-archive/expired_without_tombstone::
   This is a snapshot of a previous toolchain's directory of drafts that expired without being replaced by a tombstone.
   It contains 4158 drafts with dates ranging from Oct 29, 2002 to Aug 30, 2013.
 
 
- /a/www/www6/tool-id-archive::
+ /a/www/www6s/tool-id-archive::
   This is a static snapshot of the archive from the volunteer maintained tools server with files ranging from Sep 10, 1992
   to Jan 9, 2012. There are more than drafts here - files like all_id2.txt appear as well.
 
