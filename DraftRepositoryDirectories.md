@@ -71,7 +71,7 @@ Internet-Drafts are stored on the ietf server in several directories.
 
 New subdirectories may be added in the future if new fixed sets of files are found to augment the archive further.
 
-Tools placing drafts in the archive should only add files to /a/www/www6/draft-archive/internet-drafts.
+Tools placing drafts in the archive should only add files to /a/www/www6s/draft-archive/internet-drafts.
 
 Tools reading from the archive should never access the above directories directly. Instead, there is a composite view, created using symlinks, at /a/www/www6/archive/id. This view is maintained by ghostlinkd (see /usr/local/sbin/ghostlinkd and /etc/ghostlinkd.conf).
 
