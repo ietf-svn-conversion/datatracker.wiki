@@ -206,7 +206,7 @@ Before doing anything else, make sure that
 ```
 runs to completion and reports no errors.
 If you see any errors or failures, you probably have a configuration problem or are missing a required python module.
-If it's not obvious what to do to correct the problem, please ask for help.
+If it's not obvious what to do to correct the problem, please ask for help. The [Troubleshooting](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintCoderSetupTroubleshooting#) page may provide some hints. Once you resolve the problem, consider adding a new hint on that page.
 
 ## Running the local development server
 ```
