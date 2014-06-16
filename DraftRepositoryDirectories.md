@@ -13,11 +13,11 @@ Internet-Drafts are stored on the ietf server in several directories.
   This directory is the *only* archive directory that regularly receives new files.
   Files are moved into this directory by 2 different mechanisms:
   * A cron job moves drafts into this directory from the repository above as they expire.
-    (by the [expire_ids](https://github.com/ietf-svn-conversion/datatracker/blob/main/ietf/bin/expire-ids) script)
+    (by the [expire-ids](https://github.com/ietf-svn-conversion/datatracker/blob/main/ietf/bin/expire-ids) script)
   * When an active draft is marked as replaced by another draft, it is moved into this
     directory as part of the replacement update.
 
-  Additionally, a third mechanism that should be in place is that hen a new revision of an active draft is
+  Additionally, a third mechanism that should be in place is that when a new revision of an active draft is
   submitted, the previous version should be moved into this directory as part of the submission process.
 
   There are several subdirectories in this directory. They each have a fixed set of files, described below, 
@@ -42,7 +42,9 @@ Internet-Drafts are stored on the ietf server in several directories.
    here up to Jun 12, 2014. I suspect (based only on looking at draft-white-i2rs-use-case 04 and 05) that 
    if a new version is uploaded before the older version expires, the older version is moved here.
 
-   **Found**: In the expired
+   **Found**: In the the [expire-ids](https://github.com/ietf-svn-conversion/datatracker/blob/main/ietf/bin/expire-ids) script, there is a call out to
+   [doc.expire.clean_up_draft_files()](https://github.com/ietf-svn-conversion/datatracker/blob/ec1db884fa523d39bd52e11d144681deba80df2d/ietf/doc/expire.py#L145) which causes
+   some files for some reason to be moved to `unknown_ids`.
 
  /a/www/www6/draft-archive/expired_without_tombstone::
   This is a snapshot of a previous toolchain's directory of drafts that expired without being replaced by a tombstone.
