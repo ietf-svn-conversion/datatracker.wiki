@@ -77,7 +77,7 @@ Tools placing drafts in the archive should only add files to /a/www/www6s/draft-
 
 Tools reading from the archive should never access the above directories directly. Instead, there is a composite view, created using symlinks, at /a/www/www6s/archive/id. This view is maintained by ghostlinkd (see /usr/local/sbin/ghostlinkd and /etc/ghostlinkd.conf). This view is exposed over http at **http://www.ietf.org/archive/id**.
 
-It is possible for a file to appear in more than one of the archive directories above. It is even possible for the contents files with the same name in different directories to not be identical. The combined view will present the file of a given name using the version that is in the earliest appearing directory in the order listed above.
+It is possible for a file to appear in more than one of the archive directories above. It is even possible for the contents of files with the same name in different directories to not be identical. The combined view will present the file of a given name using the version that is in the earliest appearing directory in the order listed above.
 
 
 
