@@ -14,3 +14,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Peng Fan  |fanpeng@chinamobile.com  |Some|Some|  |
 |Cao, Zhen |caozhen@chinamobile.com  |Some|Some|  |
 |Vic Liu   |victor_soury@msn.com     |Some|Some|  |
+|Bartosz Balazinski | bartosz.balazinski@interdigital.com | Some | Some |  |
