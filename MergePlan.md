@@ -9,10 +9,8 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 ## Imminent
 | **Date**  | **Chunk**                 |
 | --- | --- |
-| Jun         | IRTF RG functionality       |
-| Jun         | Schema changes              |
 | Jun         | Team pages (first steps towards generalized group pages) |
-
+| Jun         | Schema changes              |
 
 ## Next 1-2 months
 
