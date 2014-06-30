@@ -14,7 +14,7 @@ for use during the event. Please make sure you're subscribed before the event
 starts. More info on the list is available at
 [https://www.ietf.org/mailman/listinfo/codesprints](https://www.ietf.org/mailman/listinfo/codesprints).
 
-There is also a jabber room at codesprint@conference.resiprocate.org.
+There is also a jabber room at codesprint@jabber.ietf.org.
 
 For information on setting up your environment, code checkout and commit, etc.,
 see the [SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintCoderSetup) and [SprintDatabase](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintDatabase) pages.
