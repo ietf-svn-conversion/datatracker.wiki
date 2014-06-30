@@ -18,3 +18,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Tim Wicinski|tjw.ietf@gmail.com|Yes|Some|  |
 |Tero Kivinen|kivinen@iki.fi|Some|Some|Area review tool work|
 |Qi Sun   |sunqi.csnet.thu@gmail.com     |Some|Some|  |
+|Lars Eggert   |lars@netapp.com     |Some|Some| Will work on facelift |
