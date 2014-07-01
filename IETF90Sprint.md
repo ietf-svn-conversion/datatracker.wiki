@@ -38,6 +38,7 @@ It's quite all right to pick and complete multiple tasks :-)
 
 | **Who** | **Short Description** | **Related ticket numbers ** |
 | --- | --- | --- |
+|Peng Fan|Make it easier to find subscription info and archive of a WG mailing list|http://trac.tools.ietf.org/tools/ietfdb/ticket/958|
 |           |                         |                               |
 
 
