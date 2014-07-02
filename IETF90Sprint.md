@@ -39,6 +39,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | **Who** | **Short Description** | **Related ticket numbers ** |
 | --- | --- | --- |
 |Dapeng Liu|Send a note to a questionnaire submitter when their feedback is classified as a questionnaire response|https://trac.tools.ietf.org/tools/ietfdb/ticket/1161 |
+|Dapeng Liu|History tab: Show when IPR disclosures were posted.|https://trac.tools.ietf.org/tools/ietfdb/ticket/477 |
 |Peng Fan|Make it easier to find subscription info and archive of a WG mailing list|http://trac.tools.ietf.org/tools/ietfdb/ticket/958|
 |           |                         |                               |
 
