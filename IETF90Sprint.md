@@ -38,6 +38,7 @@ It's quite all right to pick and complete multiple tasks :-)
 
 | **Who** | **Short Description** | **Related ticket numbers ** |
 | --- | --- | --- |
+|Dapeng Liu|Send a note to a questionnaire submitter when their feedback is classified as a questionnaire response|https://trac.tools.ietf.org/tools/ietfdb/ticket/1161 |
 |Peng Fan|Make it easier to find subscription info and archive of a WG mailing list|http://trac.tools.ietf.org/tools/ietfdb/ticket/958|
 |           |                         |                               |
 
@@ -79,4 +80,3 @@ Keep an eye out for opportunities to add to the test suite as you go.
  * Learn the basic concepts of Django 1.6, e.g., work through [the excellent tutorial](http://docs.djangoproject.com/en/1.6/intro/tutorial01/).
 
  * Bring a laptop with Python 2.7, Subversion and (optionally) Mysql (4.x is ok, 5.x is better) installed, and be ready to check out a branch of the IETF web site from the tools svn server. (Some hints on preparing mac laptops are at [MacSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/MacSetup), hints for Debian 7 at [DebianWheezySetup](https://github.com/ietf-svn-conversion/datatracker/wiki/DebianWheezySetup))
-
