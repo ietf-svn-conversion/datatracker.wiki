@@ -5,7 +5,7 @@ and outside of the IETF Code Sprints, in two ways.  (At some point
 the master database may be made available directly, but for now
 only copies are available):
 
- 1. **This option is not currently available, due to a disk failure** 
+ 1. **Using the remote database on grenache as described here does not currently work, due to a disk failure. Dumps for local databases are still available.** 
 
 
     Several of the tools servers run replicated copies of the database.  By
