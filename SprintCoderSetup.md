@@ -147,7 +147,7 @@ looking at a draft's main page for example. You can easily get a copy of these
 files using 
 
 ```
-rsync -avz www.ietf.org::developers ./devsync
+rsync -avz rsync.ietf.org::developers ./devsync
 ```
 
 You could provide an explicit path rather than ./ above.
@@ -159,7 +159,7 @@ Note that this set of files is large. As of Mar 2014, it will take about 3Gb.
 If you need local copies of the past proceedings (if you're working on the proceedings pages for example),
 you can get them with
 ```
-rsync -avz www.ietf.org::devprocs ./devsync/www6s/proceedings/
+rsync -avz rsync.ietf.org::devprocs ./devsync/www6s/proceedings/
 ```
 But be aware these are **very** large.
 
