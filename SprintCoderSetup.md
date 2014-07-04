@@ -68,7 +68,7 @@ DATABASES = {
     'default': {
         'NAME': 'ietf_utf8',
         'ENGINE': 'django.db.backends.mysql',
-        'USER': 'django_readonly',
+        'USER': 'django',
         'PASSWORD': '??????', # Contact henrik@levkowetz.com to get the password
         'HOST': 'grenache.tools.ietf.org'
     },
