@@ -77,7 +77,7 @@ DATABASES = {
 # Since the grenache database above is read-only, you also need to have a
 # different session backend in order to avoid exceptions due to attempts
 # to save session data to the readonly database:
-SESSION_ENGINE = "django.contrib.sessions.backends.cache"
+SESSION_ENGINE = "django.contrib.sessions.backends.cached_db,"
 
 CACHES = {
     'default': {
