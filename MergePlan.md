@@ -9,18 +9,19 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 ## Imminent
 | **Date**  | **Chunk**                 |
 | --- | --- |
-| Jun         | Team pages (first steps towards generalized group pages) |
-| Jun         | Schema changes              |
+| Jul         | Schema changes              |
+| Aug         | Additional Agenda fixes     |
 
 ## Next 1-2 months
 
-| Additional Agenda Fixes        |
-| --- |
 | Automated testing of agenda tool javascript |
+| --- |
+| Liaison tool improvements                   |
 
 ## Next in queue (high uncertainty on completion date)
-| Improved audio/video link handling for proceedings |
+| IPR tool improvements                       |
 | --- |
+| Improved audio/video link handling for proceedings |
 | Testing of agenda automatic placement |
 | generalized JSON exports |
 | Test coverage tools (potentially with additional code analysis) |
