@@ -21,3 +21,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Lars Eggert   |lars@netapp.com     |Some|Some| Will work on facelift |
 |Cong Liu|gnocuil@gmail.com|Some|Some|  |
 |Ryan Cross|rcross@amsl.com|Yes|Yes |  |
+|Suresh Krishnan|suresh.krishnan@ericsson.com |Yes|A bit||
