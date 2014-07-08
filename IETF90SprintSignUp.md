@@ -22,3 +22,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Cong Liu|gnocuil@gmail.com|Some|Some|  |
 |Ryan Cross|rcross@amsl.com|Yes|Yes |  |
 |Suresh Krishnan|suresh.krishnan@ericsson.com |Yes|A bit||
+|Tony Hansen|tony@att.com|Yes|Sort of|Probably focus on xml2rfc and bibxml|
