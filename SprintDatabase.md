@@ -3,7 +3,45 @@
 Copies of the IETF database is available to developers both during
 and outside of the IETF Code Sprints, in two ways.  (At some point
 the master database may be made available directly, but for now
-only copies are available):
+only copies are available).
+
+## Using the remote database on grenache as described here does not currently work, due to a disk failure.  Please use local databases for now.
+
+## Using the database dump locally
+
+First, install mysql, and make sure you know the mysql root password (if you've forgotten, google for "mysql reset root password").
+
+Next, create the database and the user:
+
+```
+$ mysqladmin -u root -p create ietf_utf8 charset 'utf8'
+$ mysql -u root -p ietf_utf8
+GRANT ALL PRIVILEGES ON ietf_utf8.* TO django@localhost IDENTIFIED BY 'selectapassword';
+```
+
+On OS X, or MySQL 5.5(+?) in general, you may have to use this instead:
+
+```
+$ mysqladmin -u root -p create ietf_utf8 --default-character-set=utf8
+$ mysql -u root -p ietf_utf8
+GRANT ALL PRIVILEGES ON ietf_utf8.* TO django@localhost IDENTIFIED BY 'selectapassword';
+```
+
+Then download the dump, and install it:
+
+```
+$ gunzip < ietf_utf8.sql.gz | mysql --user=django -s --password=selectapassword -f ietf_utf8
+```
+
+If you are running the test cases, you may experience very slow performance because the IETF production database is in MyISAM, which does not support transactions.  Change it as you load it:
+```
+$ gunzip < ietf_utf8.sql.gz | sed -e 's/ENGINE=MyISAM/ENGINE=InnoDB/' | mysql --user=django --password=selectapassword -s -f ietf_utf8
+```
+
+Since somewhere around datatracker version 5.4.1, you also need to change the `SESSION_ENGINE` setting in your settings_local.py to `django.contrib.sessions.backends.cached_db`, otherwise the login functionality does not work.
+
+
+## Using the database remotely
 
  1. **Using the remote database on grenache as described here does not currently work, due to a disk failure. Dumps for local databases are still available.** 
 
@@ -63,38 +101,6 @@ CACHE_BACKEND = 'memcached://127.0.0.1:11211/'
 
     In the database dump, all passwords have been set to 'password', overwriting the live datatracker information.
 
-## Using the database dump locally
-
-First, install mysql, and make sure you know the mysql root password (if you've forgotten, google for "mysql reset root password").
-
-Next, create the database and the user:
-
-```
-$ mysqladmin -u root -p create ietf_utf8 charset 'utf8'
-$ mysql -u root -p ietf_utf8
-GRANT ALL PRIVILEGES ON ietf_utf8.* TO django@localhost IDENTIFIED BY 'selectapassword';
-```
-
-On OS X, or MySQL 5.5(+?) in general, you may have to use this instead:
-
-```
-$ mysqladmin -u root -p create ietf_utf8 --default-character-set=utf8
-$ mysql -u root -p ietf_utf8
-GRANT ALL PRIVILEGES ON ietf_utf8.* TO django@localhost IDENTIFIED BY 'selectapassword';
-```
-
-Then download the dump, and install it:
-
-```
-$ gunzip < ietf_utf8.sql.gz | mysql --user=django -s --password=selectapassword -f ietf_utf8
-```
-
-If you are running the test cases, you may experience very slow performance because the IETF production database is in MyISAM, which does not support transactions.  Change it as you load it:
-```
-$ gunzip < ietf_utf8.sql.gz | sed -e 's/ENGINE=MyISAM/ENGINE=InnoDB/' | mysql --user=django --password=selectapassword -s -f ietf_utf8
-```
-
-Since somewhere around datatracker version 5.4.1, you also need to change the `SESSION_ENGINE` setting in your settings_local.py to `django.contrib.sessions.backends.cached_db`, otherwise the login functionality does not work.
 
 ## Run script
 
