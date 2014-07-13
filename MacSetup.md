@@ -26,6 +26,7 @@ port load mysql55-server
 * port install py27-mysql +mysql55
 * port install py27-pip
 * port install py27-pyflakes
+* port install py27-cssselect
 * port install idnits
 * pip-2.7 install pytz
 * pip-2.7 install pyquery (At one point a couple of years ago, pip's pyquery caused libxml errors when running the datatracker test suite. It doesn't now, but if you run into it, one thing to try is uninstalling pyquery with pip, and install it with ports.)
