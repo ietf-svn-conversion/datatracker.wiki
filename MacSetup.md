@@ -25,12 +25,14 @@ port load mysql55-server
 * port install python27
 * port install py27-mysql +mysql55
 * port install py27-pip
+* port install py27-pyflakes
 * pip-2.7 install pytz
 * pip-2.7 install pyquery (At one point a couple of years ago, pip's pyquery caused libxml errors when running the datatracker test suite. It doesn't now, but if you run into it, one thing to try is uninstalling pyquery with pip, and install it with ports.)
 * Similar to the port select above for mysql, you can save yourself typing later (if it's appropriate for your system) by using
 ```
 port select --set python python27
 port select --set pip pip27
+port select --set pyflakes py27-pyflakes
 ```
 (Note - I typed those from memory - please fix them if I got it wrong.)
 * Follow the instructions at [SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintCoderSetup) and [SprintDatabase](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintDatabase) to install a local copy of the database and checkout your working copy of the datatracker code. 
