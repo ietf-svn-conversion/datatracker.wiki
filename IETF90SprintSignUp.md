@@ -24,3 +24,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Suresh Krishnan|suresh.krishnan@ericsson.com |Yes|A bit||
 |Tony Hansen|tony@att.com|Yes|Sort of|Probably focus on xml2rfc and bibxml|
 |Gang Chen  |chengang@chinamobile.com  |Some|Some|  |
+|Hui Deng  |denghui@chinamobile.com  |Some|Some|  |
