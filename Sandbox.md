@@ -6,7 +6,7 @@ The database is resynchronized daily (that means any changes you make will be ov
 
 You can login with any valid username. All account passwords have been set to 'password'.
 
-It is safe to perform any action, even those that would send mail in the production system. Any mail that this instance sends is wrapped in a container and sent to the sandbox-mailouput@ietf.org mailing list. It is _not_ sent to the original target addresses.
+It is safe to perform any action, the production database will not be affected. It is safe to perform actions that would send mail in the production system. Any mail that this instance sends is wrapped in a container and sent to the sandbox-mailouput@ietf.org mailing list. It is _not_ sent to the original target addresses.
 
 You can find this test instance at http://sandbox.ietf.org.
 
