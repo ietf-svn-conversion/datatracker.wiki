@@ -45,6 +45,7 @@ It's quite all right to pick and complete multiple tasks :-)
 |Shane Kerr|days in IETF state has a calculation bug|http://trac.tools.ietf.org/tools/ietfdb/ticket/1312|
 |Lars Eggert|datatracker bootstrap facelift||
 |Hui Deng|add revision number to ballot|https://trac.tools.ietf.org/tools/ietfdb/ticket/911|
+|Cong Liu|Secretariat must get email notification when a charter enters internal or external review|https://trac.tools.ietf.org/tools/ietfdb/ticket/1444|
 
 
 ## Completed code ready for merge and release
