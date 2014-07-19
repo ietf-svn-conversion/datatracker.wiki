@@ -49,7 +49,7 @@ It's quite all right to pick and complete multiple tasks :-)
 |Hui Deng|add revision number to ballot|https://trac.tools.ietf.org/tools/ietfdb/ticket/911|
 |Cong Liu|Secretariat must get email notification when a charter enters internal or external |  |
 |Zhen Cao|Notify authors/shepherds when a draft is scheduled on a telechat |https://trac.tools.ietf.org/tools/ietfdb/ticket/978|
-|Qi Sun|nomcom/ann views show lists of addresses as raw python lists|http://trac.tools.ietf.org/tools/ietfdb/ticket/1419|
+|Qi Sun|ADs have to put a document into the IETF stream before they can change the replaces relationships|http://trac.tools.ietf.org/tools/ietfdb/ticket/1305|
 |Shane Kerr|Untrack this document button on drafts|http://trac.tools.ietf.org/tools/ietfdb/ticket/1381|
 
 
