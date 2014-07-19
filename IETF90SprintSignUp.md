@@ -26,3 +26,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Hui Deng  |denghui@chinamobile.com  |Some|Some|  |
 |Sean Leonard|dev+ietf@seantek.com|Yes|A bit|  |
 |Matt Larson|mlarson@amsl.com|Yes|Yes |  |
+|Shane Kerr|shane@time-travellers.org|Yes|No| |
