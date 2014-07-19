@@ -41,7 +41,8 @@ It's quite all right to pick and complete multiple tasks :-)
 |Dapeng Liu|Send a note to a questionnaire submitter when their feedback is classified as a questionnaire response|https://trac.tools.ietf.org/tools/ietfdb/ticket/1161 |
 |Dapeng Liu|History tab: Show when IPR disclosures were posted.|https://trac.tools.ietf.org/tools/ietfdb/ticket/477 |
 |Peng Fan|Make it easier to find subscription info and archive of a WG mailing list|http://trac.tools.ietf.org/tools/ietfdb/ticket/958|
-|Peng Fan|Solve defects on document page|http://trac.tools.ietf.org/tools/ietfdb/ticket/1112 http://trac.tools.ietf.org/tools/ietfdb/ticket/1432|
+|Peng Fan|Solve defects on document page|http://trac.tools.ietf.org/tools/ietfdb/ticket/1112|
+|Peng Fan|Solve defects on document page|http://trac.tools.ietf.org/tools/ietfdb/ticket/1432|
 |Gang Chen|To not annotate groups from the same area, and display another area name the groups belong to|https://trac.tools.ietf.org/tools/ietfdb/ticket/1368|
 |Shane Kerr|days in IETF state has a calculation bug|http://trac.tools.ietf.org/tools/ietfdb/ticket/1312|
 |Lars Eggert|datatracker bootstrap facelift||
