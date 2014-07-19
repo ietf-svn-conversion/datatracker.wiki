@@ -43,6 +43,7 @@ It's quite all right to pick and complete multiple tasks :-)
 |Peng Fan|Make it easier to find subscription info and archive of a WG mailing list|http://trac.tools.ietf.org/tools/ietfdb/ticket/958|
 |Gang Chen|To not annotate groups from the same area, and display another area name the groups belong to|https://trac.tools.ietf.org/tools/ietfdb/ticket/1368|
 |Shane Kerr|days in IETF state has a calculation bug|http://trac.tools.ietf.org/tools/ietfdb/ticket/1312|
+|Lars Eggert|datatracker bootstrap facelift||
 
 
 ## Completed code ready for merge and release
