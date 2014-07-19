@@ -25,3 +25,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Gang Chen  |chengang@chinamobile.com  |Some|Some|  |
 |Hui Deng  |denghui@chinamobile.com  |Some|Some|  |
 |Sean Leonard|dev+ietf@seantek.com|Yes|A bit|  |
+|Matt Larson|mlarson@amsl.com|Yes|Yes |  |
