@@ -168,7 +168,9 @@ But be aware these are **very** large.
 
 You can test that everything is ready go do by changing into the IETF directory and issuing a simple admin command:
 ```
+cd <<version>>/ietf
 PYTHONPATH=../ python manage.py sql ipr
+cd ..
 ```
 
 You should see a series of database table definitions:
