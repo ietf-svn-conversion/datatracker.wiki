@@ -9,20 +9,22 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 ## Imminent
 | **Date**  | **Chunk**                 |
 | --- | --- |
-| Jul         | Schema changes              |
-| Aug         | Additional Agenda fixes     |
+| Sep         | Additional Schema changes (ForeignKey slug length, ScheduledSession) |
+| Sep         | Agenda (removal of dajaxice, bug fixes)    |
+| Sep         | Improvements to defer, editing telechat dates, editing notify lists |
+| Sep         | Improved audio/video link handling for proceedings |
+| Sep         | People chooser |
 
 ## Next 1-2 months
 
-| Automated testing of agenda tool javascript |
+| Associating documents with meetings, edu-team improvements |
 | --- |
-| Liaison tool improvements                   |
+| IPR tool improvements |
+| Liaison tool improvements |
 
 ## Next in queue (high uncertainty on completion date)
-| IPR tool improvements                       |
+| Liaison tool improvements                      |
 | --- |
-| Improved audio/video link handling for proceedings |
-| Testing of agenda automatic placement |
 | generalized JSON exports |
 | Test coverage tools (potentially with additional code analysis) |
 | Statistics |
