@@ -10,4 +10,5 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 | --- | --- | --- | --- | --- |
 |Henrik Levkowetz|henrik@levkowetz.com|Yes|Yes |  |
 |Robert Sparks|RjS@nostrum.com       |Yes |Yes |  |
+|Russ Housley|housley@vigilsec.com|Yes|Somewhat| |
 
