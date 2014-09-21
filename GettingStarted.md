@@ -73,7 +73,17 @@ urlpatterns += patterns('',
 Assuming you have the database settings configured already, you can run the server locally with:
 
 ```
-PYTHONPATH=../ python manage.py runserver localhost:<port>`
+ $ ietf/manage.py runserver localhost:<port>`
 ```
 
 where `<port>` is arbitrary.  Then connect your web browser to `localhost:<port>` and provide the URL to see your work.
+
+When you believe you are ready to commit your work, you should run the test suite to make sure that no tests break.  You do this by running
+```
+ $ ietf/manage.py test --settings=settings_sqlitetest
+```
+
+By default, this will run all the tests except the tests that exercise javascript code; those will be skipped.
+
+In order to also run the javascript tests, which you should do if you have changed javascript code, you need
+to install 2 additional components, as described in [SeleniumTesting](https://github.com/ietf-svn-conversion/datatracker/wiki/SeleniumTesting).
