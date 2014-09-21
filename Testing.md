@@ -25,16 +25,16 @@ URL test for it.
 
 ## Running Tests
 
-To run all tests, just do:
+To run all tests (except the SeleniumTests which does javascript testing), just do:
 
 ```
-$ PYTHONPATH=../ python manage.py test
+  $ ietf/manage.py test
 ```
 
 To run tests for a single application (subdirectory under ietf/), do:
 
 ```
-$ PYTHONPATH=../ python manage.py test ipr
+  $ ietf/manage.py test ipr
 ```
 
 To compare the output against a known-good version running on localhost port 8080,
@@ -42,6 +42,6 @@ do:
 
 ```
 $ export IETFDB_REF_PREFIX=http://127.0.0.1:8080/
-$ PYTHONPATH=../ python manage.py test ipr
+$ ietf/manage.py test ipr
 ```
 
