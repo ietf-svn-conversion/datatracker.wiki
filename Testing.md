@@ -25,7 +25,7 @@ URL test for it.
 
 ## Running Tests
 
-To run all tests (except the SeleniumTests which does javascript testing), just do:
+To run all tests (except the [Selenium Tests](https://github.com/ietf-svn-conversion/datatracker/wiki/SeleniumTesting#) which does javascript testing), just do:
 
 ```
   $ ietf/manage.py test
