@@ -15,7 +15,7 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 | Oct         | People chooser |
 | Oct         | ForeignKey slug length schema change |
 | Oct         | Django 1.7 |
-| Oct/!Nov     | ScheduledSession and meeting cutoffs schema change |
+| Oct/!Nov     | ScheduledSession, meeting cutoffs, floorplan, and possibly document tags schema change |
 
 ## Next 2-3 months
 
