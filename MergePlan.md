@@ -9,11 +9,13 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 ## Imminent
 | **Date**  | **Chunk**                 |
 | --- | --- |
-| Sep         | Agenda (removal of dajaxice, bug fixes)    |
-| Sep/Oct         | Improvements to defer, editing telechat dates, editing notify lists |
-| Sep/Oct         | Improved audio/video link handling for proceedings |
-| Sep/Oct         | People chooser |
-| Oct         | Additional Schema changes (ForeignKey slug length, ScheduledSession) |
+| Oct         | Agenda (removal of dajaxice, bug fixes)    |
+| Oct         | Improvements to defer, editing telechat dates, editing notify lists |
+| Oct         | Improved audio/video link handling for proceedings |
+| Oct         | People chooser |
+| Oct         | ForeignKey slug length schema change |
+| Oct         | Django 1.7 |
+| Oct/!Nov     | ScheduledSession and meeting cutoffs schema change |
 
 ## Next 2-3 months
 
@@ -23,8 +25,9 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 
 
 ## Next in queue (high uncertainty on completion date)
-| Liaison tool improvements                      |
+| Facelift |
 | --- |
+| Liaison tool improvements                      |
 | generalized JSON exports |
 | Test coverage tools (potentially with additional code analysis) |
 | Statistics |
