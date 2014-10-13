@@ -15,4 +15,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Michael Richardson|mcr+ietf@sandelman.ca    |Yes |Yes |  |
 |Ryan Cross|rcross@amsl.com|Yes |Yes |  |
 |Tim Wicinski|tjw.ietf@gmail.com|Yes |Yes |  |
-|Hui Deng|tjw.ietf@gmail.com|somewhat |somewhat |My knee is injured, hope I can be there|
+|Hui Deng|denghui@chinamobile.com|somewhat |somewhat |My knee is injured, hope I can be there|
