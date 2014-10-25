@@ -17,3 +17,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Tim Wicinski|tjw.ietf@gmail.com|Yes |Yes |  |
 |Hui Deng|denghui@chinamobile.com|somewhat |somewhat |My knee is injured, hope I can be there|
 |Dapeng Liu|maxpassion@gmail.com|Yes|Yes|
+|Timothy B. Terriberry|tterribe@xiph.org|Somewhat|Somewhat|
