@@ -22,3 +22,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Lingli Deng|denglingli@chinamobile.com |somewhat|somewhat|  |
 |Harald Alvestrand|harald@alvestrand.no|Yes|No|First time|
 |Qiao Fu|fuqiao@chinamobile.com|somewhat|somewhat|   |
+|Rong Gu|gurong@chinamobile.com|somewhat|no|First Time|
