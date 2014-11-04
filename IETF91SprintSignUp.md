@@ -21,3 +21,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Suresh Krishnan|suresh.krishnan@ericsson.com |Yes|A bit|Some vegetarian food would be good|
 |Lingli Deng|denglingli@chinamobile.com |somewhat|somewhat|  |
 |Harald Alvestrand|harald@alvestrand.no|Yes|No|First time|
+|Qiao Fu|fuqiao@chinamobile.com|somewhat|somewhat |
