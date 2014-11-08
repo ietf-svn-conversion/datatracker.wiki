@@ -26,3 +26,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Carsten Bormann|cabo@tzi.org|remotely|had a short look at 1.0|I'll be there and can possibly do minor Java‍Script things|
 |Adam Roach|adam@nostrum.com|enough|enough|
 |Jon Hardwick|jonathan.hardwick@metaswitch.com|a bit|nope|
+|Loa Andersson|loa@pi.nu|not for a long time|not for a long time|
