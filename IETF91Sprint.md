@@ -39,6 +39,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | **Who** | **Short Description** | **Related ticket numbers ** |
 | --- | --- | --- |
 | Suresh | Annotation tag Handling | #1295 |
+| Dapeng | IPR search tool doesn't show IRTF RGs | #1355 |
 
 ## Completed code ready for merge and release
 
