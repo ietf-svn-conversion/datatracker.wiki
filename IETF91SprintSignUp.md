@@ -25,3 +25,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Rong Gu|gurong@chinamobile.com|somewhat|no|First Time|
 |Carsten Bormann|cabo@tzi.org|remotely|had a short look at 1.0|I'll be there and can possibly do minor Java‍Script things|
 |Adam Roach|adam@nostrum.com|enough|enough|
+|Jon Hardwick|jonathan.hardwick@metaswitch.com|a bit|nope|
