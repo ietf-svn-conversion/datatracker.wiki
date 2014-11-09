@@ -74,7 +74,7 @@ DATABASES = {
     },
 }
 
-# Since the grenache database above is read-only, you also need to have a
+# Since the zinfandel database above is read-only, you also need to have a
 # different session backend in order to avoid exceptions due to attempts
 # to save session data to the readonly database:
 # NOTE: you should omit this if you are using a local database
