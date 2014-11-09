@@ -45,7 +45,7 @@ It's quite all right to pick and complete multiple tasks :-)
 |Hui|add/remove to list displayed in wg document page |#850|
 |Dapeng|Send out new-draft notification to RGs|#956|
 | Suresh | Personnel change notification to IESG secretary | #1357 |
-| Suresh | Delegate change notifications | #1310 |
+| Suresh | Delegate change handling| #1310 |
 
 ## Completed code ready for merge and release
 
