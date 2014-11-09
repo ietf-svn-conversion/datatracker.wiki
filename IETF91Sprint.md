@@ -39,10 +39,11 @@ It's quite all right to pick and complete multiple tasks :-)
 | **Who** | **Short Description** | **Related ticket numbers ** |
 | --- | --- | --- |
 | Suresh | Annotation tag Handling | #1295 |
-| Dapeng | IPR search tool doesn't show IRTF RGs | #1355 |
+| Dapeng | Make IPR search tool shows IRTF RGs | #1355 |
 | Suresh | IESG Agenda management issues | #1374 |
 | Tim | Make it possible to change the Title of a charter document | #1334 |
 |Hui|add/remove to list displayed in wg document page |#850|
+|Dapeng|Send out new-draft notification to RGs|#956|
 ## Completed code ready for merge and release
 
 When you are ready to commit code which is ready form merge and release,
