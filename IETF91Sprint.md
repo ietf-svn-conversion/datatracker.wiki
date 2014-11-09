@@ -44,7 +44,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | Tim | Make it possible to change the Title of a charter document | #1334 |
 |Hui|add/remove to list displayed in wg document page |#850|
 |Dapeng|Send out new-draft notification to RGs|#956|
-| Suresh | IESG Agenda management issues | #1357 |
+| Suresh | Personnel change notification to IESG secretary | #1357 |
 
 ## Completed code ready for merge and release
 
