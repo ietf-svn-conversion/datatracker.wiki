@@ -9,6 +9,7 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 ## Imminent
 | **Date**  | **Chunk**                 |
 | --- | --- |
+| Nov         | generalized JSON exports |
 | Nov         | Django 1.7 |
 | Nov/Dec     | ScheduledSession, meeting cutoffs, floorplan, and possibly document tags schema change |
 
@@ -22,6 +23,5 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 ## Next in queue (high uncertainty on completion date)
 | Liaison tool improvements                      |
 | --- |
-| generalized JSON exports |
 | Test coverage tools (potentially with additional code analysis) |
 | Statistics |
