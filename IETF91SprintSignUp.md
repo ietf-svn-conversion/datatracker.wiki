@@ -27,3 +27,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Adam Roach|adam@nostrum.com|enough|enough|
 |Jon Hardwick|jonathan.hardwick@metaswitch.com|a bit|nope|
 |Loa Andersson|loa@pi.nu|not for a long time|not for a long time|
+|Greg Wood|wood@isoc.org|not really|not really|
