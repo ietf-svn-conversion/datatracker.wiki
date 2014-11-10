@@ -37,5 +37,4 @@ port select --set pip pip27
 port select --set pyflakes py27-pyflakes
 ```
 (Note - I typed those from memory - please fix them if I got it wrong.)
-tjw 7/2014:  I was not able to pass the tests on the mac unless 
 * Follow the instructions at [SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintCoderSetup) and [SprintDatabase](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintDatabase) to install a local copy of the database and checkout your working copy of the datatracker code. 
