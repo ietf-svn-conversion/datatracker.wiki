@@ -10,10 +10,12 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 | **Date**  | **Chunk**                 |
 | --- | --- |
 | Dec         | generalized JSON exports |
-| Dec         | Django 1.7 |
-| Dec         | ScheduledSession, meeting cutoffs, floorplan, and possibly document tags schema change |
-| Dec/Jan     | IPR tool improvements |
-| Dec/Jan     | Associating documents with meetings, edu-team improvements |
+| Dec         | Associating documents with meetings, edu-team improvements |
+| Dec         | IPR tool improvements |
+| Dec/Jan    | Django 1.7 |
+| Dec/Jan    | ScheduledSession, meeting cutoffs, floorplan, and possibly document tags schema change |
+
+
 
 ## Next 2-3 months
 
