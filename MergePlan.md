@@ -7,23 +7,19 @@ For recent releases see http://datatracker.ietf.org/release/
 There will be occasional bug-fix releases, as needed, in addition to what's shown here.
 
 ## Imminent
-| **Date**  | **Chunk**                 |
-| --- | --- |
-| Dec         | generalized JSON exports |
-| Dec         | Associating documents with meetings, edu-team improvements |
-| Dec         | IPR tool improvements |
-| Dec/Jan    | Django 1.7 |
-| Dec/Jan    | ScheduledSession, meeting cutoffs, floorplan, and possibly document tags schema change |
 
+| Jan    | Django 1.7 |
+| --- | --- |
+| Jan    | ScheduledSession, meeting cutoffs, floorplan, and possibly document tags schema change |
+| Feb    | Facelift |
+| Feb    | Scheduling tool improvements (graphical scheduling of leadership meetings) |
 
 
 ## Next 2-3 months
-
-| Facelift |
+| Liaison tool improvements |
 | --- |
 
 ## Next in queue (high uncertainty on completion date)
-| Liaison tool improvements                      |
-| --- |
 | Test coverage tools (potentially with additional code analysis) |
+| --- |
 | Statistics |
