@@ -12,7 +12,7 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 | --- | --- |
 | Jan    | ScheduledSession, meeting cutoffs, floorplan, and possibly document tags schema change |
 | Feb    | Facelift |
-| Feb    | Scheduling tool improvements (graphical scheduling of leadership meetings) |
+| Mar    | Scheduling tool improvements (graphical scheduling of leadership meetings) |
 
 
 ## Next 2-3 months
