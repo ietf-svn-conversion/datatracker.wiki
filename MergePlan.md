@@ -8,16 +8,16 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 
 ## Imminent
 
-| Jan    | Django 1.7 |
+| Feb    | Django 1.7 |
 | --- | --- |
-| Jan    | ScheduledSession, meeting cutoffs, floorplan, and possibly document tags schema change |
+| Feb    | ScheduledSession, meeting cutoffs, floorplan, and possibly document tags schema change |
 | Feb    | Facelift |
-| Mar    | Scheduling tool improvements (graphical scheduling of leadership meetings) |
-
+   
 
 ## Next 2-3 months
 | Liaison tool improvements |
 | --- |
+| Scheduling tool improvements (graphical scheduling of leadership meetings) |
 
 ## Next in queue (high uncertainty on completion date)
 | Test coverage tools (potentially with additional code analysis) |
