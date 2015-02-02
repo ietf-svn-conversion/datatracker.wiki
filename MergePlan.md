@@ -10,8 +10,8 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 
 | Feb    | Django 1.7 |
 | --- | --- |
-| Feb    | ScheduledSession, meeting cutoffs, floorplan, and possibly document tags schema change |
 | Feb    | Facelift |
+| Feb    | ScheduledSession, meeting cutoffs, floorplan, and possibly document tags schema change |
    
 
 ## Next 2-3 months
