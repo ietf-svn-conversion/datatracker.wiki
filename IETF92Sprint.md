@@ -6,7 +6,7 @@ The Sprint will be run according to the [IETFSprintHowto](https://github.com/iet
 
 If you plan to participate, please sign up on the [IETF92SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF92SprintSignUp#) page.
 
-This sprint will take place from 9:30 to 18:00 in meeting room *South Pacific 1*.
+This sprint will take place from 9:30 to 18:00 in meeting room *TBD*.
 The coding will end 18:00 on the dot, with dinner and follow-up afterwards. The meeting rooms map will help you find the way here: http://www.ietf.org/meeting/92/floor-plans.pdf
 
 We have the mailing list "codesprints@ietf.org" to help with coordination and
@@ -38,14 +38,7 @@ It's quite all right to pick and complete multiple tasks :-)
 
 | **Who** | **Short Description** | **Related ticket numbers ** |
 | --- | --- | --- |
-| Suresh | Annotation tag Handling | #1295 |
-| Dapeng | Make IPR search tool shows IRTF RGs | #1355 |
-| Suresh | IESG Agenda management issues | #1374 |
-| Tim | Make it possible to change the Title of a charter document | #1334 |
-|Hui|add/remove to list displayed in wg document page |#850|
-|Dapeng|Send out new-draft notification to RGs|#956|
-| Suresh | Personnel change notification to IESG secretary | #1357 |
-| Suresh | Delegate change handling | #1310 |
+
 
 ## Completed code ready for merge and release
 
