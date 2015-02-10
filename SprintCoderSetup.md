@@ -160,17 +160,32 @@ Note that this set of files is large. As of Mar 2014, it will take about 3Gb.
 If you need local copies of the past proceedings (if you're working on the proceedings pages for example),
 you can get them with
 ```
-rsync -avz rsync.ietf.org::devprocs ./devsync/www6s/proceedings/
+ $ rsync -avz rsync.ietf.org::devprocs ./devsync/www6s/proceedings/
 ```
 But be aware these are **very** large.
+
+## Required Python Modules
+
+The datatracker uses a number of external library models, in addition
+to the standard python library.  These are listed in the `requirements.txt`
+file at the top of your repository checkout.  They can be installed by doing
+```
+ $ pip install -r requirements.txt
+```
+
+or possibly
+
+```
+ $ sudo pip install -r requirements.txt
+```
 
 ## Initial Setup
 
 You can test that everything is ready go do by changing into the IETF directory and issuing a simple admin command:
 ```
-cd <<version>>/ietf
-PYTHONPATH=../ python manage.py sql ipr
-cd ..
+ $ cd <<version>>/ietf
+ $ python manage.py sql ipr
+ $ cd ..
 ```
 
 You should see a series of database table definitions:
