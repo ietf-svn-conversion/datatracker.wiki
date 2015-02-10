@@ -18,15 +18,7 @@ Each sprint participant will get their own branch to work in.  The workflow is r
 
  * Add a settings_local.py (described below at "Provide your local settings")
 
- * (*Optional*) Set up a python virtual sandbox, to permit python lib installation
-   without sudo and without running into a situation where the datatracker requires
-   newer versions of some modules than what other projects do:
-   ```
-    $ pip install virtualenv
-    $ cd <<version>>
-    $ virtualenv .
-    $ source bin/activate
-   ```
+ * (*Optional*) Set up a python virtual sandbox, see below at "Using a virtual python environment".
 
  * Install required python modules.  These are listed in the file requirements at the
    top of your repository checkout:
@@ -179,6 +171,23 @@ you can get them with
  $ rsync -avz rsync.ietf.org::devprocs ./devsync/www6s/proceedings/
 ```
 But be aware these are **very** large.
+
+## Using a Virtual Python Environment
+
+It is possible to set up a virtual Python environment for your project
+coding -- this will permit you to install python modules needed by the
+project without sudo and without running into a situation where the project
+requires newer versions of some modules than what other projects do.
+
+The toolkit that does this for python is called *virtualenv*, and you
+install it as usual, for instance with `pip`:
+   ```
+    $ pip install virtualenv
+    $ cd <<version>>
+    $ virtualenv .
+    $ source bin/activate
+   ```
+If you want to read more, there's the [virtualenv documentation](https://virtualenv.pypa.io/en/latest/).
 
 ## Required Python Modules
 
