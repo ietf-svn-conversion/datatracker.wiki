@@ -208,9 +208,7 @@ or possibly
 
 You can test that everything is ready go do by changing into the IETF directory and issuing a simple admin command:
 ```
- $ cd <<version>>/ietf
- $ python manage.py sql ipr
- $ cd ..
+ $ ietf/python manage.py sql ipr
 ```
 
 You should see a series of database table definitions:
