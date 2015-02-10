@@ -13,10 +13,26 @@ Each sprint participant will get their own branch to work in.  The workflow is r
 
  * Check out your personal branch.  You'll do something like this:
    ```
-   svn co http://svn.tools.ietf.org/svn/tools/ietfdb/personal/<<yourname>>/<<version>>
+    $ svn co http://svn.tools.ietf.org/svn/tools/ietfdb/personal/<<yourname>>/<<version>>
    ```
 
  * Add a settings_local.py (described below at "Provide your local settings")
+
+ * (*Optional*) Set up a python virtual sandbox, to permit python lib installation
+   without sudo and without running into a situation where the datatracker requires
+   newer versions of some modules than what other projects do:
+   ```
+    $ pip install virtualenv
+    $ cd <<version>>
+    $ virtualenv .
+    $ source bin/activate
+   ```
+
+ * Install required python modules.  These are listed in the file requirements at the
+   top of your repository checkout:
+   ```
+    $ pip install -r requirements.txt
+   ```
 
  * **Run the test suite** before making any other changes! You should have no failures. If you
    do, you are probably missing a dependency, and you won't be able to check the work you are about
