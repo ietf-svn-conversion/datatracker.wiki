@@ -14,3 +14,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Russ Housley|housley@vigilsec.com|Yes|More each time| |
 |Tero Kivinen|kivinen@iki.fi|somewhat|somewhat| |
 |Tony Hansen|tony@att.com|Yes|More and more so| |
+|Ryan Cross|rcross@amsl.com|Yes|Yes| |
