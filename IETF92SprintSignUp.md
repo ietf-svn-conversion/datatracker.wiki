@@ -15,3 +15,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Tero Kivinen|kivinen@iki.fi|somewhat|somewhat| |
 |Tony Hansen|tony@att.com|Yes|More and more so| |
 |Ryan Cross|rcross@amsl.com|Yes|Yes| |
+|Suresh Krishnan|suresh.krishnan@ericsson.com |Yes|A bit|Some vegetarian food would be good|
