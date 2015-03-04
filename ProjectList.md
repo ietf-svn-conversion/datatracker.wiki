@@ -5,8 +5,9 @@
 
 | **Project**	   | **Cont.**| **Status**		| **Spec**	                                           |**Contact**      |**Code**                               |**Issues**|**List**|
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| IPR Disclosure	   | AMS        | In Progress			| [SoW](http://iaoc.ietf.org/documents/IPR-SOW-04.pdf)	   | rcross@amsl.com	|  [iprtools](https://github.com/ietf-svn-conversion/datatracker/tree/branch/amsl/iprtools) |            |          |
+
 | Liaison Extension       | YACO       | In Progress                 | [SoW](http://iaoc.ietf.org/documents/liaison-sow-04.pdf) | esanchez@yaco.es  |                                         |            |          |
+| --- | --- | --- | --- | --- | --- | --- | --- |
 | Datatracker Maintenance | IOLA       | In Progress                 |                                                         | olau@iola.dk      |                                         |            |          |
 
 Delivered projects are expected to be merged to trunk roughly according to the [MergePlan](https://github.com/ietf-svn-conversion/datatracker/wiki/MergePlan)
@@ -30,4 +31,5 @@ Delivered projects are expected to be merged to trunk roughly according to the [
 | Nomcom tool		|Yaco | *Completed*      		        |RFC6730,RFC3777	|ejimenez@yaco.es	| [nomcom](https://github.com/ietf-svn-conversion/datatracker/tree/branch/yaco/nomcom)		|{23}| [yaco-nomcom-tool](http://ietf.org/mail-archive/web/yaco-nomcom-tool/) |
 | Email Archive	|AMS  | *Completed*		                |RFC6778		|rcross@amsl.com	| [mailarch](http://svn.tools.ietf.org/svn/tools/mailarch/trunk/)  | | |
 | DB Shim removal	|IOLA | *Completed*				|Remove the shim layer	|olau@iola.dk		| [shimfree](https://github.com/ietf-svn-conversion/datatracker/tree/branch/iola/shimfree)	|{24}|[iola-conversion-tool](http://www.ietf.org/mail-archive/web/iola-conversion-tool)|
+| IPR Disclosure	| AMS | *Completed*			| [SoW](http://iaoc.ietf.org/documents/IPR-SOW-04.pdf)	   | rcross@amsl.com	|  [iprtools](https://github.com/ietf-svn-conversion/datatracker/tree/branch/amsl/iprtools) |            |          |
 
