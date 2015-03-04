@@ -5,9 +5,7 @@
 
 | **Project**	   | **Cont.**| **Status**		| **Spec**	                                           |**Contact**      |**Code**                               |**Issues**|**List**|
 | --- | --- | --- | --- | --- | --- | --- | --- |
-
-| Liaison Extension       | YACO       | In Progress                 | [SoW](http://iaoc.ietf.org/documents/liaison-sow-04.pdf) | esanchez@yaco.es  |                                         |            |          |
-| --- | --- | --- | --- | --- | --- | --- | --- |
+| Liaison Extension       | AMS       | In Progress                 | [SoW](http://iaoc.ietf.org/documents/liaison-sow-04.pdf) | rcross@amsl.com  |                                         |            |          |
 | Datatracker Maintenance | IOLA       | In Progress                 |                                                         | olau@iola.dk      |                                         |            |          |
 
 Delivered projects are expected to be merged to trunk roughly according to the [MergePlan](https://github.com/ietf-svn-conversion/datatracker/wiki/MergePlan)
