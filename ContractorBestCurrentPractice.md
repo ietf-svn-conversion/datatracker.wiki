@@ -35,7 +35,7 @@
    The test suite contains tests which compare the current code, template
    and code coverage of the test suite with what the coverage was at the
    time of the latest release.  It is expected that test coverage should
-   *increase* when your code is merged in.  Please pay attention to this
+   **increase** when your code is merged in.  Please pay attention to this
    early, and make sure to run the full test suite regularly.
 
  * Check the issue tracker for issues relevant to your project, and make
