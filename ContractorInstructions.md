@@ -114,6 +114,12 @@ coding efforts that must be followed:
    the project repository.
  * Projects written for Django should use Django's test facility, in files
    tests.py in each application directory.
+ * As of release 5.12.0, the Django test suite for the datatracker
+   includes tests which measures the coverage and fails if it
+   drop below that of the latest release.  When merged in, your code should
+   not make the test coverage drop below the latest release.  Please shoot
+   for at least 80% code coverage, and 100% template coverage; and run the
+   full test suite regularly.
  * Other projects, written in Python, should use Python's doctests or unittest
    framework.
  * Other projects should use the best practice for the respective code
