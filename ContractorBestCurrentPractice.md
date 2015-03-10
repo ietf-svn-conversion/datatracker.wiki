@@ -1,5 +1,7 @@
 # Best Current Practice for IETF IDIQ Contractors
 
+**The contents of this page is outdated, please read [ContractorInstructions](https://github.com/ietf-svn-conversion/datatracker/wiki/ContractorInstructions) instead.**
+
  * As stated in the IDIQ requirements, we expect you to follow an
    incremental development methodology, such as for instance Scrum
    (but *not* limited to Scrum).
