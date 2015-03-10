@@ -13,11 +13,13 @@
    up for the project by the IETF's Project Manager (or equivalent).  For
    instance, here is the repository for the IESG tracker conversion project:
    http://svn.tools.ietf.org/svn/tools/ietfdb/branch/iola/iesg-tracker/.
+
  * Best Current Practice for repository commits should be followed, which
    means that commits should be done for each completed functional change and
    bugfix, with commit messages indicating what has been fixed.  If a bug
    has been fixed, that should be indicated as 'Fixes bug #42' or similar
    as described in [SvnTracHooks](https://github.com/ietf-svn-conversion/datatracker/wiki/SvnTracHooks).
+
  * When there's a new datatracker release, please merge your current development
    branch to a new branch copied off the new release.  Doing this ensures
    that you get the chance to make sure your changes are merged correctly
@@ -26,9 +28,11 @@
    and trunk and your development branch diverges too much, it's quite
    likely that some of your beautiful code will be lost or mangled in the
    final merge to trunk).
+
  * Progress will be monitored through this repository. Commits should be
    frequent and regular. Commits and merges must not introduce artifacts
    specific to local toolchains.
+
  * The full test suite must pass on a commit that is ready for merge into
    trunk, with no exceptions. The full test suite SHOULD pass with the
    completion of each functional change or bugfix committed while working
@@ -40,18 +44,24 @@
 
  * A Trac instance will be set up for each project, or an existing Trac
    instance will be set up with a specific 'component' for the project.
+
  * The project documentation (and web pages, if the project creates such)
    should provide a URL / Link to the issue tracker to make it easy to
    report issues there.
+
  * Users should be expected to report issues in the issue tracker.
+
  * Developers should close issues when handled (this is most easily done
    using the [SvnTracHooks](https://github.com/ietf-svn-conversion/datatracker/wiki/SvnTracHooks) when committing a fix).
 
 ## Required Files
 
  * *INSTALL*: Installation instructions for end users
+
  * *BUILD*: How to build a release, for developers
+
  * *README*: Description of the project, like 'Introduction' in a draft
+
  * *LICENCE*: The license prescribed by the IETF Trustees in the latest
    Trust Legal Provisions document at http://trustee.ietf.org/license-info.
    The current license as of 23 Nov. 2011 is reproduced below under
@@ -59,6 +69,7 @@
    license to be used is at all times that prescribed by the IETF Trust,
    with the removal of the words 'and the persons identified as authors of
    the code' when the code has been produced as Work for Hire.
+
  * *changelog*: A file at the top of the code tree for each separately
    distributable part of the project.  Normally there are only one, but if
    the project contains for instance separate CLI and GUI parts, they would
@@ -67,6 +78,7 @@
    It should contain descriptions of all major functional
    changes and additions for each release.  For an example, see
    [trunk/changelog](https://github.com/ietf-svn-conversion/datatracker/blob/main/changelog)
+
  * A debian *control* file is desired, also in cases where the package is not
    directly intended for debian packaging.  Content from this file is used
    to automatically build some of the tools description pages at tools.ietf.org.
@@ -112,21 +124,27 @@ coding efforts that must be followed:
 
  * Reasonably comprehensive test suites should be written and committed to
    the project repository.
+
  * Projects written for Django should use Django's test facility, in files
    tests.py in each application directory.
+
  * As of release 5.12.0, the Django test suite for the datatracker
    includes tests which measures the coverage and fails if it
    drop below that of the latest release.  When merged in, your code should
    not make the test coverage drop below the latest release.  Please run
    the full test suite regularly, to keep an eye on your coverage numbers.
+
  * Please shoot for at least 80% code coverage for new code, as measured
    by the built-in coverage tests for the datatracker or standalone use of
    coverage.py for other projects.  For the datatracker, aim for 100% template
    coverage for new code.
+
  * Other projects, written in Python, should use Python's doctests or unittest
    framework.
+
  * Other projects should use the best practice for the respective code
    environment for testing.
+
  * When a reported functional bug is being addressed, a test must be written
    or updated to fail while the bug is present and succeed when it has been
    fixed, and made part of the bugfix.  This is not applicable for minor
