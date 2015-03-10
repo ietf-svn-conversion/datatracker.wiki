@@ -147,7 +147,7 @@ coding efforts that must be followed:
    projects.  For non-Python projects, use the most appropriate test coverage
    measurement tool.
 
- * For the datatracker, aim for 100% test suite template coverage for new code.
+ * For the datatracker, aim for 100% test suite template coverage for new templates.
 
  * When a reported functional bug is being addressed, a test must be written
    or updated to fail while the bug is present and succeed when it has been
