@@ -128,22 +128,26 @@ coding efforts that must be followed:
  * Projects written for Django should use Django's test facility, in files
    tests.py in each application directory.
 
- * As of release 5.12.0, the Django test suite for the datatracker
-   includes tests which measures the coverage and fails if it
-   drop below that of the latest release.  When merged in, your code should
-   not make the test coverage drop below the latest release.  Please run
-   the full test suite regularly, to keep an eye on your coverage numbers.
-
- * Please shoot for at least 80% code coverage for new code, as measured
-   by the built-in coverage tests for the datatracker or standalone use of
-   coverage.py for other projects.  For the datatracker, aim for 100% template
-   coverage for new code.
-
  * Other projects, written in Python, should use Python's doctests or unittest
    framework.
 
  * Other projects should use the best practice for the respective code
    environment for testing.
+
+ * As of release 5.12.0, the Django test suite for the datatracker
+   includes tests which measures the test suite's code, template, and URL 
+   coverage and fails if it drops below that of the latest release.  When
+   merged in, your code should not make the test coverage drop below the
+   latest release.  Please run the full test suite regularly, to keep an
+   eye on your coverage numbers.
+
+ * Please shoot for a test suite with at least 80% code coverage for new code,
+   as measured by the built-in coverage tests for the datatracker or standalone
+   use of [coverage.py](http://nedbatchelder.com/code/coverage/) for other Python
+   projects.  For non-Python projects, use the most appropriate test coverage
+   measurement tool.
+
+ * For the datatracker, aim for 100% test suite template coverage for new code.
 
  * When a reported functional bug is being addressed, a test must be written
    or updated to fail while the bug is present and succeed when it has been
