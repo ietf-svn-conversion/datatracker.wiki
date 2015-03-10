@@ -135,7 +135,7 @@ coding efforts that must be followed:
    environment for testing.
 
  * As of release 5.12.0, the Django test suite for the datatracker
-   includes tests which measures the test suite's code, template, and URL 
+   includes tests which measure the test suite's code, template, and URL 
    coverage and fails if it drops below that of the latest release.  When
    merged in, your code should not make the test coverage drop below the
    latest release.  Please run the full test suite regularly, to keep an
