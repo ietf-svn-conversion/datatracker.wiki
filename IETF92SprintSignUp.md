@@ -18,3 +18,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Suresh Krishnan|suresh.krishnan@ericsson.com |Yes|A bit|Some vegetarian food would be good|
 | Bartosz Balazinski | bartosz.balazinski@interdigital.com | some | some | |
 |David Mandelberg|david@mandelberg.org|Yes|Somewhat| |
+|Richard Hansen|rhansen@bbn.com|Yes|No| |
