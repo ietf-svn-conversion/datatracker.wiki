@@ -85,6 +85,27 @@ Test coverage data:
           Code coverage:  66.20%  (5.12.2:  66.20%)
 ```
 
+### Code Coverage Details
+
+Once you've run the full test suite, raw data for the code coverage will be written
+to a file `.coverage` in the root of your working copy, and html pages showing
+per-file line-by-line coverage will be available under `/static/coverage/` in
+your development server.  For an example, see https://datatracker.ietf.org/static/coverage/ .
+
+### Coverage Changes
+
+More comprehensive code, template, and URL coverage data than the summary
+information mentioned above is written to the file
+`latest-coverage.json` in the root of your working copy.  Coverage data for
+releases from `5.11.0` and onwards are available in `release-coverage.json`.
+
+You can compare the latest run with the most recent release coverage with the
+management command
+
+```
+   $ ietf/manage.py coverage_changes
+```
+
 ## Test Crawler
 
 We have a test crawler which can be set to crawl all internal links which can
