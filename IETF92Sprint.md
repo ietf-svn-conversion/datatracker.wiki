@@ -1,6 +1,55 @@
 # IETF92 Code Sprint
 
-The IETF 92 Code Sprint in Dallas will be working on several tools, with a focus on improving the recent releases, and preparing for the upcoming facelift release.
+## Sprint Goals
+
+The IETF 92 Code Sprint in Dallas will, as always, let you work on fixing
+those things about the datatracker which you most urgently desire to
+do something about.
+
+The overall focus of this Code Sprint will however be testing.  The background
+for this is a number of improvements related to testing which have come in
+with the latest releases.  There is now code coverage measurements, and the
+template and URL coverage measurements we were already doing have been
+refined.
+
+At the end of a complete test suite, you will now get a summary of test
+coverage which will look something like this:
+```
+Test coverage data:
+      Template coverage:  65.06%  (5.12.2:  65.06%)
+           Url coverage:  51.64%  (5.12.2:  51.64%)
+          Code coverage:  66.20%  (5.12.2:  66.20%)
+```
+
+If the test coverage has dropped compared with the latest release, the test
+suite will return an error, which hopefully will encourage everyone to write
+tests for any new code.
+
+If a code coverage report is available, it will now be shown at the datatracker
+relative url `/static/coverage` (see https://datatracker.ietf.org/static/coverage/
+for an example).  You will be able to navigate to the `/static/coverage/` page
+of your development copy of the datatracker and see the code coverage report
+as soon as you've done a test run:
+```
+ $ ietf/manage.py test --settings=settings_sqlitetest
+```
+
+When a release has been done, summary of the code coverage for that
+release will be available at the top of the datatracker's release notes page,
+see https://datatracker.ietf.org/release/5.12.2/ for an example.
+
+There is now also a BuildBot running which runs 3 different test suites
+(pyflakes, the regular test suite, and the full test crawler) on any commit:
+https://trac.tools.ietf.org/tools/ietfdb/buildbot/waterfall .  The buildbot
+is also available on its own standalone site: https://trac.tools.ietf.org:8010/ .
+[buildbot.net [BuildBot](https://github.com/ietf-svn-conversion/datatracker/wiki/BuildBot)] is a continuous integration tool written in Python
+which is very configurable and extensible, and is in use by many software
+projects: [[BuildBot](http://trac.buildbot.net/wiki/SuccessStories)(https://github.com/ietf-svn-conversion/datatracker/wiki/BuildBot) showcases].
+(The datatracker project also used buidbot during the intensive skunkworks
+project to rewrite the public datatracker from Perl to Python/Django, see
+the old BuidBot page).
+
+## Sprint Participation
 
 The Sprint will be run according to the [IETFSprintHowto](https://github.com/ietf-svn-conversion/datatracker/wiki/IETFSprintHowto#).
 
@@ -28,6 +77,7 @@ See you in Dallas!
 ## This sprint's plan
 
  * Address whatever is bothering you the most
+ * Identify an area of code which lacks testing coverage, and write tests
  * Fix as many of the issues captured at [EnhancementIdeas](https://github.com/ietf-svn-conversion/datatracker/wiki/EnhancementIdeas) as we can.
  * Work out any remaining issues with the Facelift
 
