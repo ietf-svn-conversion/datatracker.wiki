@@ -109,14 +109,15 @@ management command
 ## Test Crawler
 
 We have a test crawler which can be set to crawl all internal links which can
-be found from a set of initial pages: [/browser/trunk/bin/test-crawler
-bin/test-crawler]. It takes more than two hours to complete, so isn't normally
+be found from a set of initial pages: 
+[/browser/trunk/bin/test-crawl bin/test-crawl].
+It takes more than two hours to complete, so isn't normally
 run as part of daily bug-fixing or coding, but it's always run before doing a
 release.
 
 To run the test crawler, from the top of the working copy tree:
 ```
-   $ bin/test-crawler
+   $ bin/test-crawl
 ```
 
 Expect the run to take between 2 and 4 hours, with one line of output for
