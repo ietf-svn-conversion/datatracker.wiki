@@ -47,7 +47,7 @@ which is very configurable and extensible, and is in use by many software
 projects: [[BuildBot](http://trac.buildbot.net/wiki/SuccessStories)(https://github.com/ietf-svn-conversion/datatracker/wiki/BuildBot) showcases].
 (The datatracker project also used buidbot during the intensive skunkworks
 project to rewrite the public datatracker from Perl to Python/Django, see
-the old BuidBot page).
+the old [BuildBot](https://github.com/ietf-svn-conversion/datatracker/wiki/BuildBot) page).
 
 ## Sprint Participation
 
