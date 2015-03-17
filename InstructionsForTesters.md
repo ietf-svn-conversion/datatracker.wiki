@@ -1,5 +1,10 @@
 [{
 #!rst
+
+*This page is out-of-date; the database schema conversion was completed in January 2012*
+
+--------
+
 Instructions for testing of the DB Schema Conversion Release
 ============================================================
 
@@ -122,6 +127,5 @@ Issue Reporting
 ---------------
 
 Please report issues to the mailing list iola-conversion-tool@ietf.org.
-
 
 
