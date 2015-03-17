@@ -79,7 +79,14 @@ release.
 
 ## Running Tests
 
-To run all tests (except the [Selenium Tests](https://github.com/ietf-svn-conversion/datatracker/wiki/SeleniumTesting#) which does
+### PyFlakes Check
+```
+   $ ietf/manage.py pyflakes
+```
+
+### Test Suite
+
+To run all test suite tests (except the [Selenium Tests](https://github.com/ietf-svn-conversion/datatracker/wiki/SeleniumTesting#) which does
 javascript testing), just do:
 
 ```
@@ -95,6 +102,16 @@ To run tests for a single application (subdirectory under ietf/), do:
 Alternatively, you can run the tests against the regular database engine, by
 omitting the settings file which specifies an SQLLite3 database, but it will
 run much more slowly.
+
+### Test Crawler
+
+In the top of the working copy tree:
+```
+   $ bin/test-crawler
+```
+
+Expect the run to take between 2 and 4 hours, with one line of output for
+each URL visited.
 
 ## Automatic Test Runs
 
