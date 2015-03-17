@@ -17,7 +17,7 @@ available for standalone pyflakes testing:
 This lets you do a quick check for obvious problems with new code, without
 running the full test suite.
 
-!Pyflakes testing is also part of the full test suite, however, so you don't
+PyFlakes testing is also part of the full test suite, so you don't
 need to run this separately if you're running the full test suite anyhow.
 
 ## Test Suite
@@ -37,6 +37,22 @@ applications]), with two different types of test cases:
    (see [/browser/trunk/ietf/doc/tests.py doc/tests.py] for how to tell Django
    about them).
 
+To run all test suite tests (except the [Selenium Tests](https://github.com/ietf-svn-conversion/datatracker/wiki/SeleniumTesting#) which does
+javascript testing), just do:
+
+```
+  $ ietf/manage.py test --settings=settings_sqlitetest
+```
+
+To run tests for a single application (subdirectory under ietf/), do:
+
+```
+  $ ietf/manage.py test --settings=settings_sqlitetest ipr
+```
+
+Alternatively, you can run the tests against the regular database engine, by
+omitting the settings file which specifies an SQLLite3 database, but it will
+run much more slowly.
 
 ### Coverage Testing
 
@@ -77,35 +93,7 @@ bin/test-crawler]. It takes more than two hours to complete, so isn't normally
 run as part of daily bug-fixing or coding, but it's always run before doing a
 release.
 
-## Running Tests
-
-### PyFlakes Check
-```
-   $ ietf/manage.py pyflakes
-```
-
-### Test Suite
-
-To run all test suite tests (except the [Selenium Tests](https://github.com/ietf-svn-conversion/datatracker/wiki/SeleniumTesting#) which does
-javascript testing), just do:
-
-```
-  $ ietf/manage.py test --settings=settings_sqlitetest
-```
-
-To run tests for a single application (subdirectory under ietf/), do:
-
-```
-  $ ietf/manage.py test --settings=settings_sqlitetest ipr
-```
-
-Alternatively, you can run the tests against the regular database engine, by
-omitting the settings file which specifies an SQLLite3 database, but it will
-run much more slowly.
-
-### Test Crawler
-
-In the top of the working copy tree:
+To run the test crawler, from the top of the working copy tree:
 ```
    $ bin/test-crawler
 ```
@@ -139,4 +127,3 @@ software projects: [[BuildBot](http://trac.buildbot.net/wiki/SuccessStories)(htt
 skunkworks project to rewrite the public datatracker from Perl to Python/Django,
 but it has been offline for some years, triggered by BuildBot version changes
 and changes in our test suite.)
-
