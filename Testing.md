@@ -101,7 +101,7 @@ To run the test crawler, from the top of the working copy tree:
 Expect the run to take between 2 and 4 hours, with one line of output for
 each URL visited.
 
-## Automatic Test Runs
+## BuildBot
 
 As of March 14th, 2015, we again have [[BuildBot](http://buildbot.net/)(https://github.com/ietf-svn-conversion/datatracker/wiki/BuildBot)]
 suport: see the [/buildbot/waterfall [BuildBot](https://github.com/ietf-svn-conversion/datatracker/wiki/BuildBot) Waterfall] display.
