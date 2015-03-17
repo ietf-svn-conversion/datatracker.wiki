@@ -17,5 +17,5 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Suresh Krishnan|suresh.krishnan@ericsson.com |Yes|A bit|Some vegetarian food would be good|
 |Henrik Levkowetz|henrik@levkowetz.com |Yes |Yes |  |
 |David Mandelberg|david@mandelberg.org|Yes|Somewhat| |
-|Robert Sparks|RjS@nostrum.com         |Yes |Yes |  |
+|Robert Sparks|rjs@nostrum.com         |Yes |Yes |  |
 |Tim Wicinski|tjw.ietf@gmail.com       |Yes |Yes |  |
