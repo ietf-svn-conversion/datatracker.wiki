@@ -104,7 +104,7 @@ each URL visited.
 ## Automatic Test Runs
 
 As of March 14th, 2015, we again have [[BuildBot](http://buildbot.net/)(https://github.com/ietf-svn-conversion/datatracker/wiki/BuildBot)]
-coverage: see the [/buildbot/waterfall [BuildBot](https://github.com/ietf-svn-conversion/datatracker/wiki/BuildBot) Waterfall] display.
+suport: see the [/buildbot/waterfall [BuildBot](https://github.com/ietf-svn-conversion/datatracker/wiki/BuildBot) Waterfall] display.
 
 The BuildBot runs the 3 tests described earlier, triggered by repository
 commits:
