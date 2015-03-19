@@ -18,4 +18,5 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Henrik Levkowetz|henrik@levkowetz.com |Yes |Yes |  |
 |David Mandelberg|david@mandelberg.org|Yes|Somewhat| |
 |Robert Sparks|rjs@nostrum.com         |Yes |Yes |  |
+|Willem Toorop|willem@nlnetlabs.nl|Yes |Rusty |  |
 |Tim Wicinski|tjw.ietf@gmail.com       |Yes |Yes |  |
