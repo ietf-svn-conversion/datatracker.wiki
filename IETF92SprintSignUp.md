@@ -8,7 +8,7 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 
 |**Name**|**Email Address**|**Familiar with python?**|**Familiar with django?**|**Comments**|
 | --- | --- | --- | --- | --- |
-| Bartosz Balazinski | bartosz.balazinski@interdigital.com | some | some | |
+| Bartosz Balazinski | bartosz.balazinski@interdigital.com | some | some | ~10h00 |
 |Ryan Cross|rcross@amsl.com|Yes|Yes| |
 |Richard Hansen|rhansen@bbn.com|Yes|No| |
 |Tony Hansen|tony@att.com|Yes|More and more so| |
