@@ -9,41 +9,33 @@ only copies are available).
 
 ## Using the database dump locally
 
-First, install mysql, and make sure you know the mysql root password (if you've forgotten, google for "mysql reset root password").
-
-Next, create the database and the user:
-
-```
+ 1. Install mysql, and make sure you know the mysql root password (if you've forgotten, google for "mysql reset root password").
+ 2. Create the database:
+  * MySQL 5.5(+?) or OS X:
+  ```
+$ mysqladmin -u root -p --default-character-set=utf8 create ietf_utf8
+  ```
+  * Older versions of MySQL:
+  ```
 $ mysqladmin -u root -p create ietf_utf8 charset 'utf8'
+  ```
+ 3. Create a user:
+ ```
 $ mysql -u root -p ietf_utf8
 GRANT ALL PRIVILEGES ON ietf_utf8.* TO django@localhost IDENTIFIED BY 'selectapassword';
-```
+ ```
+ 4. Download the database dump. The dump can be downloaded from ​http://trac.tools.ietf.org/tools/ietf_utf8.sql.gz .  Please don't download it too often -- it's updated every hour, but if you're working against a local server, you probably don't need to update it more often than once every day or week.
 
-On OS X, or MySQL 5.5(+?) in general, you may have to use this instead:
-
-```
-$ mysqladmin -u root -p create ietf_utf8 --default-character-set=utf8
-$ mysql -u root -p ietf_utf8
-GRANT ALL PRIVILEGES ON ietf_utf8.* TO django@localhost IDENTIFIED BY 'selectapassword';
-```
-
-Then download the database dump, and install it. The dump can be downloaded from ​http://trac.tools.ietf.org/tools/ietf_utf8.sql.gz . 
-Please don't download it too often -- it's updated every hour, but if you're working against a local server, you probably 
-don't need to update it more often than once every day or week. 
-
-In the database dump, all passwords have been set to 'password', overwriting the live datatracker information.
-
-```
+ In the database dump, all passwords have been set to 'password', overwriting the live datatracker information.
+ 5. Install the database dump:
+ ```
 $ gunzip < ietf_utf8.sql.gz | mysql --user=django -s --password=selectapassword -f ietf_utf8
-```
-
-If you are running the test cases, you may experience very slow performance because the IETF production database is in MyISAM, which does not support transactions.  Change it as you load it:
-```
+ ```
+ If you are running the test cases, you may experience very slow performance because the IETF production database is in MyISAM, which does not support transactions.  Change it as you load it:
+ ```
 $ gunzip < ietf_utf8.sql.gz | sed -e 's/ENGINE=MyISAM/ENGINE=InnoDB/' | mysql --user=django --password=selectapassword -s -f ietf_utf8
-```
-
-Since somewhere around datatracker version 5.4.1, you also need to change the `SESSION_ENGINE` setting in your settings_local.py to `django.contrib.sessions.backends.cached_db`, otherwise the login functionality does not work.
-
+ ```
+ 6. Since somewhere around datatracker version 5.4.1, you also need to change the `SESSION_ENGINE` setting in your `settings_local.py` to `django.contrib.sessions.backends.cached_db`, otherwise the login functionality does not work.
 
 ## Using the database remotely
 
