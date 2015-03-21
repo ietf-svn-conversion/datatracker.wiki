@@ -1,5 +1,13 @@
 # Sprint Coder Setup
 
+## Prerequisites
+
+ * 64-bit operating system
+ * Python 2.7
+ * [pip](https://pypi.python.org/pypi/pip)
+ * Subversion
+ * Mysql 5.x (optional)
+
 ## Workflow
 
 Each sprint participant will get their own branch to work in.  The workflow is roughly as follows:
