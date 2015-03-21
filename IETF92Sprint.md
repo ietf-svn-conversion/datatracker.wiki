@@ -105,7 +105,7 @@ For sprint work on other things than the datatracker, please fill in the followi
 
 | **Who** | **Notes** |  |
 | --- | --- | --- |
-
+| Joel Halpern | Added nomcom test cases, commit #9317 |
 
 ## Wishlist (for this sprint or future sprints)
 
