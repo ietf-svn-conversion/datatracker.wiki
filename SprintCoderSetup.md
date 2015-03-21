@@ -7,6 +7,7 @@
  * [pip](https://pypi.python.org/pypi/pip)
  * Subversion
  * Mysql 5.x (optional)
+ * For idnits: gawk (not nawk)
 
 ## Workflow
 
