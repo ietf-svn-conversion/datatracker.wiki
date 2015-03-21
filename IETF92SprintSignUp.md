@@ -21,3 +21,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Willem Toorop|willem@nlnetlabs.nl|Yes |Rusty |  |
 |Tim Wicinski|tjw.ietf@gmail.com       |Yes |Yes |  |
 |Joel Halpern|jmh@joelhalpern.com      |Some |Some |  |
+| Joe Turner | joe@turnerhousehold.us      |Some |Some |  |
