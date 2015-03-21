@@ -21,7 +21,7 @@ Each sprint participant will get their own branch to work in.  The workflow is r
  * (*Optional*) Set up a python virtual sandbox, see below at "Using a virtual python environment".
 
  * Install required python modules.  These are listed in the file requirements at the
-   top of your repository checkout:
+   top of your repository checkout (in debian you might need to install pip from python-pip first):
    ```
     $ pip install -r requirements.txt
    ```
