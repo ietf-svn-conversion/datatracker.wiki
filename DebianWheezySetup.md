@@ -3,11 +3,14 @@
 
 At least following packages are needed:
 
-  * apt-get install subversion
-  * apt-get install mysql-client mysql-server
-  * apt-get install python-mysqldb
-  * apt-get install python-tz
-  * apt-get install python-pyquery  (needed if you want to run tests)
+  * sudo apt-get install subversion
+  * sudo apt-get install mysql-client mysql-server
+  * sudo apt-get install python-mysqldb
+  * sudo apt-get install python-tz
+  * sudo apt-get install python-pyquery  (needed if you want to run tests)
+  * sudo apt-get install libmysqlclient-dev
+  * sudo apt-get install python-pip
+  * sudo apt-get install python-dev
 
 Some more might be needed, as I might have had those installed before.
 
