@@ -6,7 +6,7 @@ The IETF 92 Code Sprint in Dallas will, as always, let you work on fixing
 those things about the datatracker which you most urgently desire to
 do something about.
 
-The overall focus of this Code Sprint will however be testing.  The background
+The overall focus of this Code Sprint will however be [Testing](https://github.com/ietf-svn-conversion/datatracker/wiki/Testing#).  The background
 for this is a number of improvements related to testing which have come in
 with the latest releases.  There is now code coverage measurements, and the
 template and URL coverage measurements we were already doing have been
@@ -48,6 +48,8 @@ projects: [[BuildBot](http://trac.buildbot.net/wiki/SuccessStories)(https://gith
 (The datatracker project also used buidbot during the intensive skunkworks
 project to rewrite the public datatracker from Perl to Python/Django, see
 the old [BuildBot](https://github.com/ietf-svn-conversion/datatracker/wiki/BuildBot) page).
+
+More about the points above is covered in the wiki page [Testing](https://github.com/ietf-svn-conversion/datatracker/wiki/Testing#).
 
 ## Sprint Participation
 
