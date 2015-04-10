@@ -17,6 +17,7 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 | Liaison tool improvements |
 | --- |
 | Scheduling tool improvements (graphical scheduling of leadership meetings) |
+| Meeting Materials |
 
 ## Next in queue (high uncertainty on completion date)
 | Statistics |
