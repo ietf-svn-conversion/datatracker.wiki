@@ -8,16 +8,16 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 
 ## Imminent
 
-| Apr    | Facelift |
-| --- | --- |
 | Apr    | ScheduledSession, meeting cutoffs, floorplan, and possibly document tags schema change |
+| --- | --- |
+| May    | Scheduling tool improvements (graphical scheduling of leadership meetings) |
+| Jun    | Liaison tool improvements |
    
 
 ## Next 2-3 months
-| Liaison tool improvements |
-| --- |
-| Scheduling tool improvements (graphical scheduling of leadership meetings) |
+
 | Meeting Materials |
+| --- |
 
 ## Next in queue (high uncertainty on completion date)
 | Statistics |
