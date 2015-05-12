@@ -7,10 +7,9 @@ For recent releases see http://datatracker.ietf.org/release/
 There will be occasional bug-fix releases, as needed, in addition to what's shown here.
 
 ## Imminent
-
-| Apr    | ScheduledSession, meeting cutoffs, floorplan, and possibly document tags schema change |
-| --- | --- |
 | May    | Scheduling tool improvements (graphical scheduling of leadership meetings) |
+| --- | --- |
+| May    | ScheduledSession, meeting cutoffs, floorplan, and possibly document tags schema change |
 | Jun    | Liaison tool improvements |
    
 
