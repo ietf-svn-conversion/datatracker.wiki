@@ -2,54 +2,9 @@
 
 ## Sprint Goals
 
-The IETF 93 Code Sprint in Dallas will, as always, let you work on fixing
+The IETF 93 Code Sprint in Prague will, as always, let you work on fixing
 those things about the datatracker which you most urgently desire to
 do something about.
-
-The overall focus of this Code Sprint will however be [Testing](https://github.com/ietf-svn-conversion/datatracker/wiki/Testing#).  The background
-for this is a number of improvements related to testing which have come in
-with the latest releases.  There is now code coverage measurements, and the
-template and URL coverage measurements we were already doing have been
-refined.
-
-At the end of a complete test suite, you will now get a summary of test
-coverage which will look something like this:
-```
-Test coverage data:
-      Template coverage:  65.06%  (5.12.2:  65.06%)
-           Url coverage:  51.64%  (5.12.2:  51.64%)
-          Code coverage:  66.20%  (5.12.2:  66.20%)
-```
-
-If the test coverage has dropped compared with the latest release, the test
-suite will return an error, which hopefully will encourage everyone to write
-tests for any new code.
-
-If a code coverage report is available, it will now be shown at the datatracker
-relative url `/static/coverage` (see https://datatracker.ietf.org/static/coverage/
-for an example).  You will be able to navigate to the `/static/coverage/` page
-of your development copy of the datatracker and see the code coverage report
-as soon as you've done a test run:
-```
- $ ietf/manage.py test --settings=settings_sqlitetest
-```
-
-When a release has been done, summary of the code coverage for that
-release will be available at the top of the datatracker's release notes page,
-see https://datatracker.ietf.org/release/5.12.2/ for an example.
-
-There is now also a BuildBot running which runs 3 different test suites
-(pyflakes, the regular test suite, and the full test crawler) on any commit:
-https://trac.tools.ietf.org/tools/ietfdb/buildbot/waterfall .  The buildbot
-is also available on its own standalone site: https://trac.tools.ietf.org:8010/ .
-[buildbot.net [BuildBot](https://github.com/ietf-svn-conversion/datatracker/wiki/BuildBot)] is a continuous integration tool written in Python
-which is very configurable and extensible, and is in use by many software
-projects: [[BuildBot](http://trac.buildbot.net/wiki/SuccessStories)(https://github.com/ietf-svn-conversion/datatracker/wiki/BuildBot) showcases].
-(The datatracker project also used buidbot during the intensive skunkworks
-project to rewrite the public datatracker from Perl to Python/Django, see
-the old [BuildBot](https://github.com/ietf-svn-conversion/datatracker/wiki/BuildBot) page).
-
-More about the points above is covered in the wiki page [Testing](https://github.com/ietf-svn-conversion/datatracker/wiki/Testing#).
 
 ## Sprint Participation
 
@@ -57,8 +12,9 @@ The Sprint will be run according to the [IETFSprintHowto](https://github.com/iet
 
 If you plan to participate, please sign up on the [IETF93SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF93SprintSignUp#) page.
 
-This sprint will take place from 9:30 to 18:00 in meeting room *State* on the *B* level.
-The coding will end 18:00 on the dot, with dinner afterwards. The meeting rooms map will help you find the way here: http://www.ietf.org/meeting/93/floor-plans.pdf
+This sprint will take place from 9:30 to 18:00 in meeting room *<TBD>*.
+The coding will end 18:00 on the dot, with dinner afterwards.
+The meeting rooms map will help you find the way here: http://www.ietf.org/meeting/93/floor-plans.pdf
 
 We have the mailing list "codesprints@ietf.org" to help with coordination and
 for use during the event. Please make sure you're subscribed before the event
@@ -91,7 +47,6 @@ It's quite all right to pick and complete multiple tasks :-)
 
 | **Who** | **Short Description** | **Related ticket numbers ** |
 | --- | --- | --- |
-| Suresh | Replaced ID Handling | #1619 |
 
 ## Completed code ready for merge and release
 
@@ -105,7 +60,6 @@ For sprint work on other things than the datatracker, please fill in the followi
 
 | **Who** | **Notes** |  |
 | --- | --- | --- |
-| Joel Halpern | Added nomcom test cases, commit #9317 |
 
 ## Wishlist (for this sprint or future sprints)
 
