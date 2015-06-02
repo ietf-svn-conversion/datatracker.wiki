@@ -11,4 +11,5 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Henrik Levkowetz|henrik@levkowetz.com |Yes |Yes |  |
 |Robert Sparks|rjs@nostrum.com         |Yes |Yes |  |
 |Jari Arkko|jari.arkko@piuha.net|No|No|Will be here part-time; I could help with statistics tools efforts|
+|Russ Housley|housley@vigilsec.com|Yes|Some||
 
