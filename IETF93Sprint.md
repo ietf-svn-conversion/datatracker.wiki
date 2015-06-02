@@ -29,7 +29,7 @@ see the [SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/wi
 During the sprint, please update the two tables below; this helps both with
 coordination and with getting the code merged, released, and deployed :-)
 
-See you in Dallas!
+See you in Prague!
 
 
 ## This sprint's plan
