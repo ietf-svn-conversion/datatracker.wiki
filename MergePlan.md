@@ -7,16 +7,13 @@ For recent releases see http://datatracker.ietf.org/release/
 There will be occasional bug-fix releases, as needed, in addition to what's shown here.
 
 ## Imminent
-| Jun    | ScheduledSession, meeting cutoffs, floorplan, and possibly document tags schema change |
+| Jun    | Support for xml-only draft submission |
 | --- | --- |
-| Jun    | Liaison tool improvements |
+| Jun    | ScheduledSession, meeting cutoffs, floorplan, and possibly document tags schema change |
+| Jun    | Leveraging CDN for serving external static libs |
+| Jul    | Liaison tool improvements |
+| Jul    | Improvements to when and where the tracker sends email |jkk |
    
 
-## Next 2-3 months
 
-| Meeting Materials |
-| --- |
 
-## Next in queue (high uncertainty on completion date)
-| Statistics |
-| --- |
