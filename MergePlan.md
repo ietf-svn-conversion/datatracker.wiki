@@ -12,7 +12,7 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 | Jun    | ScheduledSession, meeting cutoffs, floorplan, and possibly document tags schema change |
 | Jun    | Leveraging CDN for serving external static libs |
 | Jul    | Liaison tool improvements |
-| Jul    | Improvements to when and where the tracker sends email |jkk |
+| Jul    | Improvements to when and where the tracker sends email |
    
 
 
