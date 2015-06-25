@@ -13,3 +13,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Jari Arkko|jari.arkko@piuha.net|No|No|Will be here part-time; I could help with statistics tools efforts|
 |Russ Housley|housley@vigilsec.com|Yes|Some||
 |Tony Hansen|tony@att.com|Yes|Some| |
+|Bartosz Balazinski | bartosz.balazinski@interdigital.com | Some | Some | |
