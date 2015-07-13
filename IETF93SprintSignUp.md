@@ -17,3 +17,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Lars Eggert | lars@netapp.com | Some | Some | Available to chat about all things Bootstrap |
 |Ryan Cross|rcross@amsl.com|Yes |Yes |  |
 |Pete Resnick|presnick@qti.qualcomm.com|Barely|Nope|Getting my feet wet|
+|Adam Roach|adam@nostrum.com|Yes|Yes|
