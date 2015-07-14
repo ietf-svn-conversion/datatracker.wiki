@@ -20,3 +20,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Adam Roach|adam@nostrum.com|Yes|Yes|
 |Joel Halpern|jmh@joelhalpern.com|Some|Some|
 |Tim Wicinski|tjw.ietf@gmail.com|Yes|Some|
+|Suresh Krishnan|suresh.krishnan@ericsson.com |Yes|A bit|Some vegetarian food would be good|
