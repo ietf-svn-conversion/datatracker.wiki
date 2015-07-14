@@ -21,3 +21,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Joel Halpern|jmh@joelhalpern.com|Some|Some|
 |Tim Wicinski|tjw.ietf@gmail.com|Yes|Some|
 |Suresh Krishnan|suresh.krishnan@ericsson.com |Yes|A bit|Some vegetarian food would be good|
+|Ben Campbell|ben@nostrum.com|rusty|outdated|Mainly there for testing. May be part-time|
