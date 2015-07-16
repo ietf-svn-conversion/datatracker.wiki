@@ -39,11 +39,11 @@ on several fronts:
 
 A series of code sprints have been held, and will continue to be held:
 
- * **IETF 92**: The [IETF92Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF92Sprint#) will be held the Saturday before IETF 92 in Dallas. 
-   Please sign up on the [IETF92SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF92SprintSignUp#) page.
+ * **IETF 93**: The [IETF93Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF93Sprint#) will be held the Saturday before IETF 93 in Prague. 
+   Please sign up on the [IETF93SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF93SprintSignUp#) page.
 
- * **IETF 91**: The [IETF91Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF91Sprint#) will be held Saturday before IETF 91 in
-   Honolulu.  
+ * **IETF 92**: The [IETF92Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF92Sprint#) was held the Saturday before IETF 92 in Dallas. 
+ * **IETF 91**: The [IETF91Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF91Sprint#) was held Saturday before IETF 91 in Honolulu.  
  * **IETF 90**: The [IETF90Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF90Sprint#) was held Saturday before IETF 90 in Toronto.
  * **IETF 89**: The [IETF89Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF89Sprint#) was held Saturday before IETF 89 in London.
  * **IETF 88**: The [IETF88Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF88Sprint#) was held Saturday before IETF 88 in Vancouver.
