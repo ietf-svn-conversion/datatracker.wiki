@@ -23,3 +23,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Suresh Krishnan|suresh.krishnan@ericsson.com |Yes|A bit|Some vegetarian food would be good|
 |Ben Campbell|ben@nostrum.com|rusty|outdated|Mainly there for testing. May be part-time|
 |Elwyn Davies|elwynd@dial.pipex.com|Yes|Very basic|Will do whatever is useful|
+|Alia Atlas | akatlas@gmail.com | Yes, but rusty | no | getting started |
