@@ -74,7 +74,7 @@ code is ready for merge, either `Branch ready for merge` or `Commit ready for me
 
 Example:
 ```
-   svn commit 'Fixed bad URL to IESG state diagram in state help. Fixes #1119. Commit ready for merge.'
+   svn commit -m 'Fixed bad URL to IESG state diagram in state help. Fixes #1119. Commit ready for merge.'
 ```
 
 The 'ready for merge' phrases are used as follows:
