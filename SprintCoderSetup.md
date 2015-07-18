@@ -213,6 +213,8 @@ or possibly
  $ sudo pip install -r requirements.txt
 ```
 
+If you are running on Windows (and Cygwin is highly recommended in general), then you may need to download "MySQL Connector C 6.0.2 32-bit version" to resolve a dependency on config-win.h.  This can be found at https://dev.mysql.com/downloads/connector/c/6.0.html. 
+
 ## **RUN THE TESTS**
 
 Before doing anything else, while your current directory is the one above the ietf directory, make sure that
