@@ -215,7 +215,7 @@ or possibly
 
 ## **RUN THE TESTS**
 
-Before doing anything else, make sure that
+Before doing anything else, while your current directory is the one above the ietf directory, make sure that
 ```
  $ ietf/manage.py test --settings=settings_sqlitetest
 ```
