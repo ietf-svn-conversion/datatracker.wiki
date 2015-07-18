@@ -12,7 +12,7 @@ The Sprint will be run according to the [IETFSprintHowto](https://github.com/iet
 
 If you plan to participate, please sign up on the [IETF93SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF93SprintSignUp#) page.
 
-This sprint will take place from 9:30 to 18:00 in meeting room *<TBD>*.
+This sprint will take place from 9:30 to 18:00 in meeting room *Rokoska* (https://tools.ietf.org/agenda/93/venue/?room=rokoska).
 The coding will end 18:00 on the dot, with dinner afterwards.
 The meeting rooms map will help you find the way here: http://www.ietf.org/meeting/93/floor-plans.pdf
 
