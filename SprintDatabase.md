@@ -135,7 +135,7 @@ echo "*** Starting secure development server at https://127.0.0.1:8443/"
 EOF
 ) &
 
-PYTHONWARNINGS="d" HTTPS=1 PYTHONPATH=. python ietf/manage.py runserver
+PYTHONWARNINGS="d" python ietf/manage.py runserver
 
 mysql.server stop; kill $pid
 ```
