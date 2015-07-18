@@ -49,6 +49,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | --- | --- | --- |
 | Suresh | Warn on submission if draft replaced | #1619 |
 | Joel Halpern | Remove back button from IESG Writeup page | #1671 |
+| Suresh | Notify relevant people on group delegate changes | #1310 |
 
 ## Completed code ready for merge and release
 
