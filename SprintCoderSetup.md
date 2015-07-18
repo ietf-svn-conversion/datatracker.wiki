@@ -213,41 +213,6 @@ or possibly
  $ sudo pip install -r requirements.txt
 ```
 
-## Initial Setup
-
-You can test that everything is ready go do by changing into the IETF directory and issuing a simple admin command:
-```
- $ ietf/python manage.py sql ipr
-```
-
-You should see a series of database table definitions:
-```
-BEGIN;
-CREATE TABLE `ipr_updates` (
-    `id` integer NOT NULL PRIMARY KEY,
-    `ipr_id` integer NOT NULL,
-etc.
-```
-
-If you get an error like this:
-```
-Error: Cannot find 'settings.py' or 'settings_local.py'.
-Usually these are in the directory containing 'manage.py'.
-```
-
-It's probably because you don't have a local settings file. Create one as described above.
-
-If the command complains about `Error loading MySQLdb module`, be sure to install the python-mysqldb package.  (py27-mysql using MacPorts).
-
-If the command complains about `No module named pytz`, be sure to install the python-tz package.  (py27-tz using MacPorts).
-
-
-Please note that the SVN checkout comes with its own copy
-of Django, and it is important to set the PYTHONPATH variable 
-as shown above to make sure that copy of Django is used 
-(instead of other versions, such as those coming with your Linux
-distribution).
-
 ## **RUN THE TESTS**
 
 Before doing anything else, make sure that
