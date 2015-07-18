@@ -47,6 +47,7 @@ It's quite all right to pick and complete multiple tasks :-)
 
 | **Who** | **Short Description** | **Related ticket numbers ** |
 | --- | --- | --- |
+| Suresh | Warn on submission if draft replaced | #1619 |
 
 ## Completed code ready for merge and release
 
