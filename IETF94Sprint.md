@@ -1,5 +1,10 @@
 # IETF94 Code Sprint
 
+```
+#!html
+<h1 style="text-align:center;color:orange;background-color:black;">🎃 on Halloween! 🎃 </h1>
+```
+
 ## Sprint Goals
 
 The IETF 94 Code Sprint in Yokohama will, as always, let you work on fixing
