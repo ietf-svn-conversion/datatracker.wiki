@@ -10,16 +10,3 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 | --- | --- | --- | --- | --- |
 |Henrik Levkowetz|henrik@levkowetz.com |Yes |Yes |  |
 |Robert Sparks|rjs@nostrum.com         |Yes |Yes |  |
-|Jari Arkko|jari.arkko@piuha.net|No|No|Will be here part-time; I could help with statistics tools efforts|
-|Russ Housley|housley@vigilsec.com|Yes|Some||
-|Tony Hansen|tony@att.com|Yes|Some| |
-|Bartosz Balazinski | bartosz.balazinski@interdigital.com | Some | Some | |
-|Lars Eggert | lars@netapp.com | Some | Some | Available to chat about all things Bootstrap |
-|Ryan Cross|rcross@amsl.com|Yes |Yes |  |
-|Pete Resnick|presnick@qti.qualcomm.com|Barely|Nope|Getting my feet wet|
-|Adam Roach|adam@nostrum.com|Yes|Yes|
-|Joel Halpern|jmh@joelhalpern.com|Some|Some|
-|Suresh Krishnan|suresh.krishnan@ericsson.com |Yes|A bit|Some vegetarian food would be good|
-|Ben Campbell|ben@nostrum.com|rusty|outdated|Mainly there for testing. May be part-time|
-|Elwyn Davies|elwynd@dial.pipex.com|Yes|Very basic|Will do whatever is useful|
-|Alia Atlas | akatlas@gmail.com | Yes, but rusty | no | getting started |
