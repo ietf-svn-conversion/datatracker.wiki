@@ -2,7 +2,7 @@
 
 ## Sprint Goals
 
-The IETF 94 Code Sprint in Prague will, as always, let you work on fixing
+The IETF 94 Code Sprint in Yokohama will, as always, let you work on fixing
 those things about the datatracker which you most urgently desire to
 do something about.
 
@@ -12,7 +12,7 @@ The Sprint will be run according to the [IETFSprintHowto](https://github.com/iet
 
 If you plan to participate, please sign up on the [IETF94SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF94SprintSignUp#) page.
 
-This sprint will take place from 9:30 to 18:00 in meeting room *Rokoska* (https://tools.ietf.org/agenda/94/venue/?room=rokoska).
+This sprint will take place from 9:30 to 18:00 in meeting room 316 (be sure to check the agenda page for updates).
 The coding will end 18:00 on the dot, with dinner afterwards.
 The meeting rooms map will help you find the way here: http://www.ietf.org/meeting/94/floor-plans.pdf
 
@@ -29,7 +29,7 @@ see the [SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/wi
 During the sprint, please update the two tables below; this helps both with
 coordination and with getting the code merged, released, and deployed :-)
 
-See you in Prague!
+See you in Yokohama!
 
 
 ## This sprint's plan
@@ -37,7 +37,7 @@ See you in Prague!
  * Address whatever is bothering you the most
  * Identify an area of code which lacks testing coverage, and write tests
  * Fix as many of the issues captured at [EnhancementIdeas](https://github.com/ietf-svn-conversion/datatracker/wiki/EnhancementIdeas) as we can.
- * Work out any remaining issues with the Facelift
+
 
 Please consider the higher priority items first. If you're looking for a short task, look for rows marked ["easy"](http://trac.tools.ietf.org/tools/ietfdb/query?status=assigned&status=new&status=reopened&keywords=~sprint+easy&group=priority&max=0&col=id&col=summary&col=keywords&col=owner&col=component&desc=1&order=id) . If there's something you hope the sprint will address that's not on that list, please enter it as a new ticket using http://tools.ietf.org/tools/ietfdb/newticket
 
@@ -47,9 +47,6 @@ It's quite all right to pick and complete multiple tasks :-)
 
 | **Who** | **Short Description** | **Related ticket numbers ** |
 | --- | --- | --- |
-| Suresh | Warn on submission if draft replaced | #1619 |
-| Joel Halpern | Remove back button from IESG Writeup page | #1671 |
-| Suresh | Notify relevant people on group delegate changes | #1310 |
 
 ## Completed code ready for merge and release
 
