@@ -12,3 +12,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Robert Sparks|rjs@nostrum.com |Yes |Yes |  |
 |Russ Housley|housley@vigilsec.com |Yes |Some |  |
 |Ryan Cross|rcross@amsl.com |Yes |Yes |  |
+|Alia Atlas| akatlas@gmail.com | Yes | not yet| |
