@@ -9,4 +9,5 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |**Name**|**Email Address**|**Familiar with python?**|**Familiar with django?**|**Comments**|
 | --- | --- | --- | --- | --- |
 |Henrik Levkowetz|henrik@levkowetz.com |Yes |Yes |  |
-|Robert Sparks|rjs@nostrum.com         |Yes |Yes |  |
+|Robert Sparks|rjs@nostrum.com |Yes |Yes |  |
+|Russ Housley|housley@vigilsec.com |Yes |Some |  |
