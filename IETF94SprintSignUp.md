@@ -13,3 +13,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Russ Housley|housley@vigilsec.com |Yes |Some |  |
 |Ryan Cross|rcross@amsl.com |Yes |Yes |  |
 |Alia Atlas| akatlas@gmail.com | Yes | not yet| |
+|Bartosz Balazinski| bartosz.balazinski@interdigital.com | Some | Some | |
