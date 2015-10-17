@@ -15,3 +15,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Alia Atlas| akatlas@gmail.com | Yes | not yet| |
 |Bartosz Balazinski| bartosz.balazinski@interdigital.com | Some | Some | |
 |Tero Kivinen| kivinen@iki.fi | Some | Some | |
+|Suresh Krishnan|suresh.krishnan@ericsson.com |Yes|A bit|Some vegetarian food would be good|
