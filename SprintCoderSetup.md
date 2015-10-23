@@ -6,7 +6,7 @@
  * Python 2.7
  * [pip](https://pypi.python.org/pypi/pip)
  * Subversion
- * Mysql 5.x (optional)
+ * Mysql 5.x with development package (libmysqlclient-dev in debian and mysql-devel in centos)
  * For idnits: gawk (not nawk)
 
 ## Workflow
