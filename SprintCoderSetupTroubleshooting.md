@@ -1,5 +1,14 @@
 Please add to this list as you diagnose issues with your initial setup to save the next person retracing your path.
 
+
+
+== django.core.exceptions.ImproperlyConfigured: Error loading either pysqlite2 or sqlite3 modules (tried in that order): No module named '_sqlite3'==
+
+Solution: Install python development and sqlite development packages and recompile Python 2.7.
+
+Reason: The sqlite module got moved into the Python 2.7 standard library at some point, but not all Python 2.7 builds seem to include it by default.
+
+
 ## Lots of tests fail with 403 != 200 or 302 != 200 assertions - it appears that login is failing
 
 You might have copied a settings_local.py file forward from an older version that was built for Django 1.2.
