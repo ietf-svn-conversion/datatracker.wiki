@@ -35,6 +35,8 @@ Each sprint participant will get their own branch to work in.  The workflow is r
     $ pip install -r requirements.txt
    ```
 
+ * Follow the instructions at the link in "Setting up a local database" below.  Note that the remote database (zinfandel) is not currently working so you must create a local dump of the database before proceeding.
+
  * **Run the test suite** before making any other changes! You should have no failures. If you
    do, you are probably missing a dependency, and you won't be able to check the work you are about
    to do. See "Run the tests" below.
