@@ -56,7 +56,7 @@ $ gunzip < ietf_utf8.sql.gz | sed -e 's/ENGINE=MyISAM/ENGINE=InnoDB/' | mysql --
     
 
 
-    The Django settings needed to use the database on `grenache.tools.ietf.org`
+    The Django settings needed to use the database on `zinfandel.tools.ietf.org`
     is as follows (this is also described on the [SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintCoderSetup) page):
 ```
 DATABASES = {
@@ -65,11 +65,11 @@ DATABASES = {
         'ENGINE': 'django.db.backends.mysql',
         'USER': 'django_readonly',
         'PASSWORD': '??????', # Contact henrik@levkowetz.com to get the password
-        'HOST': 'grenache.tools.ietf.org'
+        'HOST': 'zinfandel.tools.ietf.org'
     },
 }
 
-# Since the grenache database above is read-only, you also need to have a
+# Since the zinfandel database above is read-only, you also need to have a
 # different session backend:
 SESSION_ENGINE = "django.contrib.sessions.backends.cache"
 
