@@ -242,6 +242,8 @@ If you are running on Windows (and Cygwin is highly recommended in general), the
 Before doing anything else, while your current directory is the one above the ietf directory, make sure that
 ```
  $ ietf/manage.py test --settings=settings_sqlitetest
+ or
+ $ ietf/manage.py test --settings=settings_sqlitetest -v 3    # for more verbose output
 ```
 runs to completion and reports no errors.
 If you see any errors or failures, you probably have a configuration problem or are missing a required python module.
