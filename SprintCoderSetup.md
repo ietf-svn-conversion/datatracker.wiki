@@ -25,7 +25,7 @@ Each sprint participant will get their own branch to work in.  The workflow is r
     $ svn co http://svn.tools.ietf.org/svn/tools/ietfdb/personal/<<yourname>>/<<version>>
    ```
 
- * Add a settings_local.py (described below at "Provide your local settings")
+ * Add a settings_local.py (described below at "Provide your local settings").  Set the value of ARCHIVE_PATH in that file to the place you want to store files used by the tool. (In the example below, we assume ARCHIVE_PATH = '/a').
 
  * (*Optional*) Set up a python virtual sandbox, see below at "Using a virtual python environment".
 
@@ -35,7 +35,13 @@ Each sprint participant will get their own branch to work in.  The workflow is r
     $ pip install -r requirements.txt
    ```
 
+ * Follow the directions in "Getting a copy of the files the datatracker uses" below to put a copy of the needed files in sub-directories of /a.
+
  * Follow the instructions at the link in "Setting up a local database" below.  Note that the remote database (zinfandel) is not currently working so you must create a local dump of the database before proceeding.
+
+ * Create /a/postfix and run ./ietf/bin/generate-draft-aliases and ./ietf/bin/generate-wg-aliases .
+
+ * Download a copy of idnits from http://tools.ietf.org/tools/idnits/ and tar -xvf to /a.
 
  * **Run the test suite** before making any other changes! You should have no failures. If you
    do, you are probably missing a dependency, and you won't be able to check the work you are about
@@ -83,21 +89,34 @@ There also is a jabber room at codesprint@jabber.ietf.org.
 Create a file named settings_local.py in the ietf directory of your SVN checkout and put these lines in it:
 
 ```
+# configuration to use local copy of database
 DATABASES = {
     'default': {
         'NAME': 'ietf_utf8',
         'ENGINE': 'django.db.backends.mysql',
         'USER': 'django',
-        'PASSWORD': '??????', # Contact henrik@levkowetz.com to get the password
-        'HOST': 'zinfandel.tools.ietf.org'
+        'PASSWORD': 'selectapassword',
+        'HOST': '127.0.0.1'
     },
 }
+
+# Since the remote database is currently not working (10/27/15), 
+# this section is commented out.
+#DATABASES = {
+#    'default': {
+#        'NAME': 'ietf_utf8',
+#        'ENGINE': 'django.db.backends.mysql',
+#        'USER': 'django',
+#        'PASSWORD': '??????', # Contact henrik@levkowetz.com to get the password
+#        'HOST': 'zinfandel.tools.ietf.org'
+#    },
+#}
 
 # Since the zinfandel database above is read-only, you also need to have a
 # different session backend in order to avoid exceptions due to attempts
 # to save session data to the readonly database:
 # NOTE: you should omit this if you are using a local database
-SESSION_ENGINE = "django.contrib.sessions.backends.cached_db"
+# SESSION_ENGINE = "django.contrib.sessions.backends.cached_db"
 
 CACHES = {
     'default': {
@@ -131,7 +150,7 @@ EMAIL_HOST_PASSWORD = None
 # You can get a local copy of idnits using the download link at
 # http://tools.ietf.org/tools/idnits/
 
-ARCHIVE_PATH = '<local path to where you want to keep the files below>'
+ARCHIVE_PATH # '<local path to where you want to keep the files below>'  # for example '/a'
 INTERNET_DRAFT_PATH = '%s/devsync/ietf-ftp/internet-drafts' % ARCHIVE_PATH
 INTERNET_DRAFT_ARCHIVE_DIR = INTERNET_DRAFT_PATH
 IDSUBMIT_REPOSITORY_PATH = INTERNET_DRAFT_PATH
@@ -145,8 +164,9 @@ CHARTER_PATH = '%s/devsync/ietf-ftp/charter/' % ARCHIVE_PATH
 STATUS_CHANGE_PATH = '%s/devsync/ietf-ftp/status-changes/' % ARCHIVE_PATH
 CONFLICT_REVIEW_PATH = '%s/devsync/ietf-ftp/conflict-reviews' % ARCHIVE_PATH
 NOMCOM_PUBLIC_KEYS_DIR = '%s/nomcom_keys/public_keys' % ARCHIVE_PATH
-IDSUBMIT_IDNITS_BINARY = '<path to a local copy of idnits>'
-
+IDSUBMIT_IDNITS_BINARY =  '%s/idnits-2.13.02/idnits' % ARCHIVE_PATH # Change to another location of idnits as needed
+DRAFT_ALIASES_PATH = "%s/postfix/draft-aliases" % ARCHIVE_PATH
+DRAFT_VIRTUAL_PATH = "%s/postfix/draft-virtual" % ARCHIVE_PATH
 ```
 
 (There will already be a settings.py file in that directory that will import
