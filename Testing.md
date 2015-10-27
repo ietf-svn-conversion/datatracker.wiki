@@ -89,8 +89,8 @@ Test coverage data:
 
 Once you've run the full test suite, raw data for the code coverage will be written
 to a file `.coverage` in the root of your working copy, and html pages showing
-per-file line-by-line coverage will be available under `/static/coverage/` in
-your development server.  For an example, see https://datatracker.ietf.org/static/coverage/ .
+per-file line-by-line coverage will be available under `/static/coverage/index.html` in
+your development server.
 
 ### Coverage Changes
 
@@ -145,7 +145,7 @@ https://trac.tools.ietf.org:8010/ .
 Python which is very configurable and extensible, and is in use by many
 software projects: [[BuildBot](http://trac.buildbot.net/wiki/SuccessStories)(https://github.com/ietf-svn-conversion/datatracker/wiki/BuildBot) showcases].
 
-(The datatracker project has also used buidbot earlier, during the intensive
+(The datatracker project has also used buildbot earlier, during the intensive
 skunkworks project to rewrite the public datatracker from Perl to Python/Django,
 but it has been offline for some years, triggered by BuildBot version changes
 and changes in our test suite.)
