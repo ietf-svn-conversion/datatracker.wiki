@@ -1,5 +1,11 @@
 # Authentication and Authorization
 
+The content of this page has been commented out as it was badly out of date.  Adding a description of the
+current Authentication/Authorization setup (Django with a email roundtrip for email validation) would be
+welcome.
+
+<!--
+
 This page describes how authentication and authorization works
 currently (as of January 2010).
 
@@ -180,3 +186,6 @@ Those *Set can be represented as hash table using the value returned
 by SELECT as key and list of Roles as a value, i.e. in pseudo perl
 code: `map { push(@{$GroupSet{$_], $Role); } (SELECT ...)`
 
+
+
+-->
