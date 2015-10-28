@@ -8,6 +8,11 @@ Solution: Install python development and sqlite development packages (via yum or
 
 Reason: The sqlite module got moved into the Python 2.7 standard library at some point, but not all Python 2.7 builds seem to include it by default.
 
+The script at 
+https://gist.github.com/cbowers/bdc67fe1d2417b138846
+may help resolve this issue.  In addition to installing virtualenv, it does a fresh compile of Python 2.7 with the appropriate libraries to avoid this issue.
+
+
 
 ## Lots of tests fail with 403 != 200 or 302 != 200 assertions - it appears that login is failing
 
