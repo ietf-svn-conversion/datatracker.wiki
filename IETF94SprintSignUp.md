@@ -17,3 +17,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Tero Kivinen| kivinen@iki.fi | Some | Some | |
 |Suresh Krishnan|suresh.krishnan@ericsson.com |Yes|A bit|Some vegetarian food would be good|
 |Jim Schaad|ietf@augustcellars.com|Yes|Some||
+|Ben Campbell|ben@nostrum.com|Rusty|Some|Mainly there as a testing resource. May be in and out.|
