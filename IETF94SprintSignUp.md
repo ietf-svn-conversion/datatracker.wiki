@@ -18,3 +18,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Suresh Krishnan|suresh.krishnan@ericsson.com |Yes|A bit|Some vegetarian food would be good|
 |Jim Schaad|ietf@augustcellars.com|Yes|Some||
 |Ben Campbell|ben@nostrum.com|Rusty|Some|Mainly there as a testing resource. May be in and out.|
+|Jari Arkko|jari.arkko@piuha.net|nope, sorry|nope, and still surviving, somehow|timesharing between sprint and hackathon|
