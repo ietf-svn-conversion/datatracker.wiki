@@ -12,7 +12,7 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Robert Sparks|rjs@nostrum.com |Yes |Yes |  |
 |Russ Housley|housley@vigilsec.com |Yes |Some |  |
 |Ryan Cross|rcross@amsl.com |Yes |Yes |  |
-|Alia Atlas| akatlas@gmail.com | Yes | not yet| |
+|Alia Atlas| akatlas@gmail.com | Yes | not yet| timesharing with hackathon |
 |Bartosz Balazinski| bartosz.balazinski@interdigital.com | Some | Some | |
 |Tero Kivinen| kivinen@iki.fi | Some | Some | |
 |Suresh Krishnan|suresh.krishnan@ericsson.com |Yes|A bit|Some vegetarian food would be good|
