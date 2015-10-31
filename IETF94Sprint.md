@@ -53,6 +53,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | **Who** | **Short Description** | **Related ticket numbers ** |
 | --- | --- | --- |
 | Russ | IRTF Chair and WG Chair can add comments to doc history | 1702, 1801 |
+| Jari | Attempting to fix stats tools that have been broken down for some reason | |
 
 ## Completed code ready for merge and release
 
