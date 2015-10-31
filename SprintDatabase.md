@@ -24,7 +24,7 @@ $ mysqladmin -u root -p create ietf_utf8 charset 'utf8'
 $ mysql -u root -p ietf_utf8
 GRANT ALL PRIVILEGES ON ietf_utf8.* TO django@localhost IDENTIFIED BY 'selectapassword';
  ```
- 4. Download the database dump. The dump can be downloaded from ​http://trac.tools.ietf.org/tools/ietf_utf8.sql.gz .  Please don't download it too often -- it's updated every hour, but if you're working against a local server, you probably don't need to update it more often than once every day or week.
+ 4. Download the database dump. The dump can be downloaded from ​https://www.ietf.org/lib/dt/sprint/ietf_utf8.sql.gz .  Please don't download it too often -- it's updated every hour, but if you're working against a local server, you probably don't need to update it more often than once every day or week.
 
  In the database dump, all passwords have been set to 'password', overwriting the live datatracker information.
  5. Install the database dump:
