@@ -56,6 +56,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | Russ | Pull non-active I-Ds from www.ietf.org instead of tools.ietf.org | 1831 |
 | Jari | Attempting to fix stats tools that have been broken down for some reason | |
 | RjS  | Text agenda failures | 1062 |
+| Suresh | Unapproved milestone handling | 1818 |
 
 ## Completed code ready for merge and release
 
