@@ -67,7 +67,13 @@ Steps
    Note the IP address ``0.0.0.0`` used to make the dev server bind
    to all addresses.  The internal port 8000 has been mapped to port
    8000 externally, too.  In order to find the IP address of the
-   VirtualBox, run ``$ boot2docker ip`` or equivalent.
+   VirtualBox, run ``$ boot2docker ip`` or equivalent *outside* the
+   virtual environment:
+
+      /Users/coder $ boot2docker ip
+      192.168.59.103
+      
+      /Users/coder $ open -a Safari http://192.168.59.103:8000/
 
 
 ..  _Docker: https://www.docker.com/
