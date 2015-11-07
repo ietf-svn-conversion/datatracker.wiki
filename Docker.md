@@ -30,38 +30,51 @@ Steps
    November 2015, boot2docker has worked much better for me than
    Docker Engine.  YMMV.
 
+   Boot2docker can self-upgrade and provides up-to-date docker server
+   and clients.  Run update after you install::
+
+      ~ $ boot2docker upgrade
+
 2. Check out your datatracker branch as usual, in a suitable directory.
-   We'll assume ``~/src/dt/`` here, and assume you are ``coder``::
+   We'll assume ``~/src/dt/`` here, and assume you are ``'coder'``::
 
       ~/src/dt/ $ svn co https://svn.tools.ietf.org/svn/tools/ietfdb/personal/coder/6.8.2.dev0
 
-3. In the checked out working copy, you'll find a ``data/`` directory
+3. In the checked-out working copy, you'll find a ``data/`` directory
    at the top level.  Fetch down a pre-built copy of the datatracker
-   database, place it in this directory and unpack it::
+   database, place it in this directory, unpack it, and fix permissions::
 
       ~/src/dt/6.8.2.dev0/data/ $ wget https://www.ietf.org/lib/dt/sprint/ietf_utf8.bin.tar.bz2 .
       ~/src/dt/6.8.2.dev0/data/ $ tar xjf ietf_utf8.bin.tar.bz2
+      ~/src/dt/6.8.2.dev0/data/ $ chmod -R go+rwX mysql
 
-4. In the checked out working copy, you'll also find a ``docker/``
+4. In the checked-out working copy, you'll also find a ``docker/``
    directory at the top level.  It contains a Dockerfile which can
-   be used to build a docker image, but we will be using a prebuilt
-   image::
+   be used to build a docker image, but that doesn't concern us at
+   the moment.  We will be using a wrapper script, ``'run'``, to
+   run a pre-built docker image fetched from the docker hub::
 
       ~/src/dt/6.8.2.dev0/docker/ $ ./run
 
    This will pull down the latest docker datatracker image, start it
    up with appropriate settings, map the internal ``/var/lib/mysql/``
-   directory to the ``data/mysql/`` directory we placed the database
-   in, set up a python virtualenv for you, install some dependencies,
-   and drop you in a bash shell.
+   directory to the external ``data/mysql/`` directory where we placed
+   the database, set up a python virtualenv for you, install some
+   dependencies, and drop you in a bash shell where you can run the
+   datatracker.
 
-5. You are now free to run the tests **in the virtual environment**::
+5. Make sure that all requirements are installed::
 
-      (datatracker) $ ietf/manage.py test --settings=settings_sqlitetest
+      (virtual) $ cd ~/src/dt/6.8.2.dev0
+      (virtual) $ pip install -r requirements.txt
+
+6. You are now ready to run the tests::
+
+      (virtual) $ ietf/manage.py test --settings=settings_sqlitetest
 
    and then start the dev server::
 
-      (datatracker) $ ietf/manage.py runserver 0.0.0.0:8000
+      (virtual) $ ietf/manage.py runserver 0.0.0.0:8000
 
    Note the IP address ``0.0.0.0`` used to make the dev server bind
    to all addresses.  The internal port 8000 has been mapped to port
