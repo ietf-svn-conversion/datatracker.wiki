@@ -55,7 +55,7 @@ Steps
    in, set up a python virtualenv for you, install some dependencies,
    and drop you in a bash shell.
 
-5. You are now free to run the tests **in the virtual environment** ::
+5. You are now free to run the tests **in the virtual environment**::
 
       (datatracker) $ ietf/manage.py test --settings=settings_sqlitetest
 
