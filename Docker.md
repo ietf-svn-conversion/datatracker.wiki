@@ -30,8 +30,8 @@ Steps
    November 2015, boot2docker has worked much better for me than
    Docker Engine.  YMMV.
 
-2. Check out your datatracker branch in a suitable directory.  We'll
-   assume ``~/src/dt/`` here, and assume you are ``coder``::
+2. Check out your datatracker branch as usual, in a suitable directory.
+   We'll assume ``~/src/dt/`` here, and assume you are ``coder``::
 
       ~/src/dt/ $ svn co https://svn.tools.ietf.org/svn/tools/ietfdb/personal/coder/6.8.2.dev0
 
