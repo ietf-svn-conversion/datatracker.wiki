@@ -68,7 +68,7 @@ Steps
    to all addresses.  The internal port 8000 has been mapped to port
    8000 externally, too.  In order to find the IP address of the
    VirtualBox, run ``$ boot2docker ip`` or equivalent *outside* the
-   virtual environment:
+   virtual environment::
 
       /Users/coder $ boot2docker ip
       192.168.59.103
