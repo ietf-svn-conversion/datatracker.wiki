@@ -70,18 +70,6 @@ Steps
    VirtualBox, run `` $ boot2docker ip`` or equivalent.
 
 
-
-
-
-
-
-
-
-
-
-
-
-
 ..  _Docker: https://www.docker.com/
 ..  _`Official installers`: https://docs.docker.com/engine/installation/
 ..  _boot2docker: http://boot2docker.io/
