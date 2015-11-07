@@ -55,14 +55,13 @@ Steps
    in, set up a python virtualenv for you, install some dependencies,
    and drop you in a bash shell.
 
-5. You are now free to run the tests::
+5. You are now free to run the tests **in the virtual environment** ::
 
-      ~/src/dt/6.8.2.dev0/ $ ietf/manage.py test --settings=settings_sqlitetest
+      (datatracker) $ ietf/manage.py test --settings=settings_sqlitetest
 
    and the dev server::
 
-
-      ~/src/dt/6.8.2.dev0/ $ ietf/manage.py runserver 0.0.0.0:8000
+      (datatracker) $ ietf/manage.py runserver 0.0.0.0:8000
 
    Note the IP address ``0.0.0.0`` used to make the dev server bind
    to all addresses.  The internal port 8000 has been mapped to port
