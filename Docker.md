@@ -15,20 +15,20 @@ get started with datatracker development.
 Steps
 =====
 
-1. Set up Docker on your preferred platform.  `Official installers`_
+1. Set up Docker on your preferred platform.  Official installers
    exist for many Linux flavours, OS X, Windows and Cloud services.
 
    Docker containers require the services of an underlying Linux API,
    which means that on OS X and Windows, these have to be provided
    by a virtual machine which runs a minimal Linux image.  The virtual
-   machine used is VirtualBox_, and the official installer provides an
-   image named Docker Machine.
+   machine used is commonly VirtualBox, although at least one
+   unofficial VM image and controller (boot2docker_) also supports
+   Parallels, XenServer and VMWare.
 
-   Another option is boot2docker_, which is deprecated as of end 2015,
-   but has worked well for me, something I unfortunately cannot say for
-   the Docker Machine as of November 2015.  It seems to me as if boot2docker
-   has been deprecated before the Docker Machine was quite ready for
-   prime time.
+   The primary installers available is the unofficial boot2docker_ and
+   the official `Docker Engine`_.  I've tried both, and at this time,
+   November 2015, boot2docker has worked much better for me than
+   Docker Engine.  YMMV.
 
 2. Check out your datatracker branch in a suitable directory.  We'll
    assume ``~/src/dt/`` here, and assume you are ``coder``::
@@ -76,7 +76,7 @@ Steps
 
 
 ..  _Docker: https://www.docker.com/
-..  _`Official installers`: https://docs.docker.com/engine/installation/
+..  _`Docker Engine`: https://docs.docker.com/engine/installation/
 ..  _boot2docker: http://boot2docker.io/
 ..  _VirtualBox: https://www.virtualbox.org/
 
