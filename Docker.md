@@ -69,10 +69,10 @@ Steps
    VirtualBox, run ``$ boot2docker ip`` or equivalent *outside* the
    virtual environment::
 
-      /Users/coder $ boot2docker ip
+      ~/src/dt/6.8.2.dev0/ $ boot2docker ip
       192.168.59.103
-      
-      /Users/coder $ open -a Safari http://192.168.59.103:8000/
+
+      ~/src/dt/6.8.2.dev0/ $ open http://192.168.59.103:8000/
 
 
 ..  _Docker: https://www.docker.com/
