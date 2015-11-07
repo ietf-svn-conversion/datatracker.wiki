@@ -59,7 +59,7 @@ Steps
 
       (datatracker) $ ietf/manage.py test --settings=settings_sqlitetest
 
-   and the dev server::
+   and then start the dev server::
 
       (datatracker) $ ietf/manage.py runserver 0.0.0.0:8000
 
