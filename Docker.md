@@ -4,8 +4,9 @@
 Intro
 =====
 
-Docker_ is a set of tools which lets you package software together with its
-dependencies in lightweight containers, and run it in isolated virtual environments.
+Docker_ is a toolkit which lets you package software together with its
+dependencies in lightweight containers, and run it in isolated virtual
+environments.
 
 During and just after IETF-94 I've spent quite a bit of time setting up a docker
 image which provides the dependencies needed to run the datatracker, and it's now
@@ -44,7 +45,7 @@ Steps
    at the top level.  Fetch down a pre-built copy of the datatracker
    database, place it in this directory, unpack it, and fix permissions::
 
-      ~/src/dt/6.8.2.dev0/data/ $ wget https://www.ietf.org/lib/dt/sprint/ietf_utf8.bin.tar.bz2 .
+      ~/src/dt/6.8.2.dev0/data/ $ wget https://www.ietf.org/lib/dt/sprint/ietf_utf8.bin.tar.bz2
       ~/src/dt/6.8.2.dev0/data/ $ tar xjf ietf_utf8.bin.tar.bz2
       ~/src/dt/6.8.2.dev0/data/ $ chmod -R go+rwX mysql
 
