@@ -51,9 +51,9 @@ Steps
 
 4. In the checked-out working copy, you'll also find a ``docker/``
    directory at the top level.  It contains a Dockerfile which can
-   be used to build a docker image, but that doesn't concern us at
-   the moment.  We will be using a wrapper script, ``'run'``, to
-   run a pre-built docker image fetched from the docker hub::
+   be used to build a docker image (but that doesn't concern us at
+   the moment) and a wrapper script named ``'run'``.  We will be using
+   the wrapper run a pre-built docker image fetched from the docker hub::
 
       ~/src/dt/6.8.2.dev0/docker/ $ ./run
 
@@ -63,11 +63,6 @@ Steps
    the database, set up a python virtualenv for you, install some
    dependencies, and drop you in a bash shell where you can run the
    datatracker.
-
-5. Make sure that all requirements are installed::
-
-      (virtual) $ cd ~/src/dt/6.8.2.dev0
-      (virtual) $ pip install -r requirements.txt
 
 6. You are now ready to run the tests::
 
