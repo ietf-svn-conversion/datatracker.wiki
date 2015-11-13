@@ -1,7 +1,4 @@
-```
-#!rst
-
-:code-block:`TOC:Docker,depth=3`
+```rst
 
 ==============================================###### Datatracker Development in a Docker Container (beta)==============================================
 
@@ -32,8 +29,9 @@ Steps
    unofficial VM image and controller (boot2docker_) also supports
    Parallels, XenServer and VMWare.
 
-   Please follow the Docker installations all the way through to running
-   the ``hello-world`` example in a terminal window (`` $ docker run hello-world``).
+   Please follow the Docker installations all the way through to 
+   successfully running the ``hello-world`` example in a terminal
+   window ( ``$ docker run hello-world``).
 
 
 2. Check out your datatracker branch as usual, in a suitable directory.
@@ -45,8 +43,8 @@ Steps
    and a ``data/`` directory at the top level.  We're first going to set
    up a copy of the MySQL database files under the ``data/`` directory.
 
-   There is a command in the ``docker/`` directory, ``setupdb`` will do
-   this for you, or you can do it manyally.
+   There is a command in the ``docker/`` directory, ``setupdb`` which will
+   do this for you, or you can do it manually.
 
    Either run::
 
@@ -61,16 +59,14 @@ Steps
       ~/src/dt/6.8.2.dev0/data/ $ chmod -R go+rwX mysql
 
 
-4. In the checked-out working copy, you'll also find a ``docker/``
-   directory at the top level.  It contains a Dockerfile which can
-   be used to build a docker image (but that doesn't concern us at
-   the moment) and a wrapper script named ``'run'``.  We will be using
-   the wrapper run a pre-built docker image fetched from the docker hub::
+4. In the ``docker/`` directory you'll also find a wrapper script named
+    ``'run'``.  We will be using the wrapper to run a pre-built docker
+   image fetched from the docker hub::
 
-      ~/src/dt/6.8.2.dev0/docker/ $ ./run
+      ~/src/dt/6.8.2.dev0/ $ docker/run
 
-   This will pull down the latest docker datatracker image, start it
-   up with appropriate settings, map the internal ``/var/lib/mysql/``
+   This will pull down the latest docker ietf/datatracker-environment image,
+   start it up with appropriate settings, map the internal ``/var/lib/mysql/``
    directory to the external ``data/mysql/`` directory where we placed
    the database, set up a python virtualenv for you, install some
    dependencies, and drop you in a bash shell where you can run the
@@ -87,10 +83,10 @@ Steps
    Note the IP address ``0.0.0.0`` used to make the dev server bind
    to all addresses.  The internal port 8000 has been mapped to port
    8000 externally, too.  In order to find the IP address of the
-   VirtualBox, run ``'$ boot2docker ip'`` or equivalent *outside* the
-   virtual environment::
+   VirtualBox, run ``'$ docker-machine ip'`` *outside* the virtual
+   environment::
 
-      ~/src/dt/6.8.2.dev0/ $ boot2docker ip
+      ~/src/dt/6.8.2.dev0/ $ docker-machine ip
       192.168.59.103
 
       ~/src/dt/6.8.2.dev0/ $ open http://192.168.59.103:8000/
@@ -98,9 +94,8 @@ Steps
 
 ..  _Docker: https://www.docker.com/
 ..  _`List of Installation Instructions`: https://docs.docker.com/v1.8/installation/
-..  _`Docker Engine`: https://docs.docker.com/engine/installation/
-..  _boot2docker: http://boot2docker.io/
 ..  _VirtualBox: https://www.virtualbox.org/
+
 
 
 ```
