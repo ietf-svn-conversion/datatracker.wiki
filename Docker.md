@@ -18,6 +18,7 @@ Steps
 
 1. Set up Docker on your preferred platform.  Official installers
    exist for many Linux flavours, OS X, Windows and Cloud services.
+   Here's the full `List of Installation Instructions`_.
 
    Docker containers require the services of an underlying Linux API,
    which means that on OS X and Windows, these have to be provided
@@ -26,15 +27,9 @@ Steps
    unofficial VM image and controller (boot2docker_) also supports
    Parallels, XenServer and VMWare.
 
-   The primary installers available is the unofficial boot2docker_ and
-   the official `Docker Engine`_.  I've tried both, and at this time,
-   November 2015, boot2docker has worked much better for me than
-   Docker Engine.  YMMV.
+   Please follow the Docker installations all the way through to running
+   the ``hello-world`` example in a terminal window (`` $ docker run hello-world``).
 
-   Boot2docker can self-upgrade and provides up-to-date docker server
-   and clients.  Run update after you install::
-
-      ~ $ boot2docker upgrade
 
 2. Check out your datatracker branch as usual, in a suitable directory.
    We'll assume ``~/src/dt/`` here, and assume you are ``'coder'``::
@@ -85,6 +80,7 @@ Steps
 
 
 ..  _Docker: https://www.docker.com/
+..  _`List of Installation Instructions`: https://docs.docker.com/v1.8/installation/
 ..  _`Docker Engine`: https://docs.docker.com/engine/installation/
 ..  _boot2docker: http://boot2docker.io/
 ..  _VirtualBox: https://www.virtualbox.org/
