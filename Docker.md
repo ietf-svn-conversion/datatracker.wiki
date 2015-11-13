@@ -1,5 +1,10 @@
-```rst
+```
+#!rst
+
+:code-block:`TOC:Docker,depth=3`
+
 ==============================================###### Datatracker Development in a Docker Container (beta)==============================================
+
 
 Intro
 =====
@@ -36,13 +41,25 @@ Steps
 
       ~/src/dt/ $ svn co https://svn.tools.ietf.org/svn/tools/ietfdb/personal/coder/6.8.2.dev0
 
-3. In the checked-out working copy, you'll find a ``data/`` directory
-   at the top level.  Fetch down a pre-built copy of the datatracker
-   database, place it in this directory, unpack it, and fix permissions::
+3. In the checked-out working copy, you'll find a ``docker/`` directory
+   and a ``data/`` directory at the top level.  We're first going to set
+   up a copy of the MySQL database files under the ``data/`` directory.
 
+   There is a command in the ``docker/`` directory, ``setupdb`` will do
+   this for you, or you can do it manyally.
+
+   Either run::
+
+      ~/src/dt/6.8.2.dev0/ $ docker/setupdb
+
+   or do this step-by-step: fetch down a pre-built copy of the datatracker
+   database, place it in the ``data`` directory, unpack it, and fix permissions:
+
+      ~/src/dt/6.8.2.dev0/ $ cd data
       ~/src/dt/6.8.2.dev0/data/ $ wget https://www.ietf.org/lib/dt/sprint/ietf_utf8.bin.tar.bz2
       ~/src/dt/6.8.2.dev0/data/ $ tar xjf ietf_utf8.bin.tar.bz2
       ~/src/dt/6.8.2.dev0/data/ $ chmod -R go+rwX mysql
+
 
 4. In the checked-out working copy, you'll also find a ``docker/``
    directory at the top level.  It contains a Dockerfile which can
@@ -84,7 +101,6 @@ Steps
 ..  _`Docker Engine`: https://docs.docker.com/engine/installation/
 ..  _boot2docker: http://boot2docker.io/
 ..  _VirtualBox: https://www.virtualbox.org/
-
 
 
 ```
