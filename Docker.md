@@ -25,9 +25,10 @@ Steps
    Docker containers require the services of an underlying Linux API,
    which means that on OS X and Windows, these have to be provided
    by a virtual machine which runs a minimal Linux image.  The virtual
-   machine used is commonly VirtualBox, although at least one
-   unofficial VM image and controller (boot2docker_) also supports
-   Parallels, XenServer and VMWare.
+   machine used on non-Linux platforms is commonly VirtualBox.  On Linux
+   kernels with version 3.8 or later, no virtual machine is needed, as
+   the docker images can be fully supported with the native kernel
+   services.
 
    Please follow the Docker installations all the way through to 
    successfully running the ``hello-world`` example in a terminal
@@ -60,7 +61,7 @@ Steps
 
 
 4. In the ``docker/`` directory you'll also find a wrapper script named
-    ``'run'``.  We will be using the wrapper to run a pre-built docker
+   ``'run'``.  We will be using the wrapper to run a pre-built docker
    image fetched from the docker hub::
 
       ~/src/dt/6.8.2.dev0/ $ docker/run
