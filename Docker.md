@@ -52,7 +52,7 @@ Steps
       ~/src/dt/6.8.2.dev0/ $ docker/setupdb
 
    or do this step-by-step: fetch down a pre-built copy of the datatracker
-   database, place it in the ``data`` directory, unpack it, and fix permissions:
+   database, place it in the ``data`` directory, unpack it, and fix permissions::
 
       ~/src/dt/6.8.2.dev0/ $ cd data
       ~/src/dt/6.8.2.dev0/data/ $ wget https://www.ietf.org/lib/dt/sprint/ietf_utf8.bin.tar.bz2
