@@ -15,9 +15,9 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 ## Next in Queue
 | Integrating YANG testing into the submission tool |
 | --- |
-|| Schema related changes (floorplan, document tags, external "related links" for groups)
+| Schema related changes (floorplan, document tags, external "related links" for groups) |
+| IESG requested enhancements |
 | refactored community app |
-| --- |
 | Integrating group tracker creation/management into the datatracker |
 | Issue tracker glue code |
 | Performance research and optimization (probably a transition to PostgreSQL |  |
