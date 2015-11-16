@@ -7,15 +7,17 @@ For recent releases see http://datatracker.ietf.org/release/
 There will be occasional bug-fix releases, as needed, in addition to what's shown here.
 
 ## Imminent
-| Oct    | Improvements to when and where the tracker sends email |
+
+| Dec    | nomcom improvements |
 | --- | --- |
-| Oct    | ScheduledSession, meeting cutoffs, floorplan, and possibly document tags schema change |
-| Oct    | Refactoring of saving document state (Better capturing of History objects and related Events) |
+
 
 ## Next in Queue
-| Linking to latest document version, refactored community app |
-| --- |
 | Integrating YANG testing into the submission tool |
+| --- |
+|| Schema related changes (floorplan, document tags, group related links)
+| refactored community app |
+| --- |
 | Integrating group tracker creation/management into the datatracker |  |
 
 
