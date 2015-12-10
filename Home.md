@@ -39,9 +39,7 @@ on several fronts:
 
 A series of code sprints have been held, and will continue to be held:
 
- * **IETF 94**: The [IETF94Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF94Sprint#) will be held the Saturday before IETF 94 in Yokohame. 
-   Please sign up on the [IETF94SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF94SprintSignUp#) page.
-
+ * **IETF 94**: The [IETF94Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF94Sprint#) was held Saturday before IETF 94 in Yokohama. 
  * **IETF 93**: The [IETF93Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF93Sprint#) was held Saturday before IETF 93 in Prague. 
  * **IETF 92**: The [IETF92Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF92Sprint#) was held Saturday before IETF 92 in Dallas. 
  * **IETF 91**: The [IETF91Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF91Sprint#) was held Saturday before IETF 91 in Honolulu.  
