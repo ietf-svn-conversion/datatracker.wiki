@@ -20,6 +20,7 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 | refactored community app |
 | Integrating group tracker creation/management into the datatracker |
 | Issue tracker glue code |
+| Glue code to generate htmlized drafts and RFCs for www.ietf.org |
 | Performance research and optimization (probably a transition to PostgreSQL |  |
 
 
