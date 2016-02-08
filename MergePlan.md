@@ -10,7 +10,7 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 
 | Feb    | Integrating YANG testing into the submission tool |
 | --- | --- |
-| Feb    | Meetings tab, RFC Editor Note management |
+
 
 
 ## Next in Queue
