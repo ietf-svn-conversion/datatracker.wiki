@@ -1,9 +1,5 @@
 # IETF95 Code Sprint
 
-```
-#!html
-<h1 style="text-align:center;color:orange;background-color:black;">🎃 on Halloween! 🎃 </h1>
-```
 
 ## Sprint Goals
 
@@ -52,11 +48,7 @@ It's quite all right to pick and complete multiple tasks :-)
 
 | **Who** | **Short Description** | **Related ticket numbers ** |
 | --- | --- | --- |
-| Russ | IRTF Chair and WG Chair can add comments to doc history | #1702, #1801 |
-| Russ | Pull non-active I-Ds from www.ietf.org instead of tools.ietf.org | #1831 |
-| Jari | Attempting to fix stats tools that have been broken down for some reason | |
-| RjS  | Text agenda failures | #1062 |
-| Suresh | Unapproved milestone handling | #1818 |
+|           |                         |                               |
 
 ## Completed code ready for merge and release
 
