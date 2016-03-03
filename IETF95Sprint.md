@@ -3,7 +3,7 @@
 
 ## Sprint Goals
 
-The IETF 95 Code Sprint in Yokohama will, as always, let you work on fixing
+The IETF 95 Code Sprint in Buenos Aires will, as always, let you work on fixing
 those things about the datatracker which you most urgently desire to
 do something about.
 
