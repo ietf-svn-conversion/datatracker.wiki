@@ -76,13 +76,80 @@ Steps
 5. (For Sprint95 at least): There are a few steps to finish setting up the virtual environment and the filesystem::
 
        (virtual) $ pip install --upgrade -r requirements.txt
-       (virtual) $ ietf/bin/generate-wg-aliases
-       (virtual) $ ietf/bin/generate-draft-aliases       
-       TODO::
-       describe how to get an idnits binary local
-       provide a simple settings_local that sets the right paths to the needed filesystem objects
-       describe how to fetch the necessary filesystem objects
 
+   You will either want to manually create the directories for holding the things the datatracker will look for in the filesytem, or use rsync to get a copy. To manually create the structure, and fill things in as you need them (this is fastest)::
+
+       (virtual) $ mkdir data/developers
+       (virtual) $ mkdir data/developers/ietf-ftp
+       (virtual) $ mkdir data/developers/ietf-ftp/internet-drafts
+       (virtual) $ mkdir data/developers/ietf-ftp/rfc
+       (virtual) $ mkdir data/developers/ietf-ftp/charter
+       (virtual) $ mkdir data/developers/ietf-ftp/status-changes
+       (virtual) $ mkdir data/developers/ietf-ftp/conflict-reviews
+       (virtual) $ mkdir data/developers/www6s
+       (virtual) $ mkdir data/developers/www6s/staging
+       (virtual) $ mkdir data/developers/www6s/wg-descriptions
+       (virtual) $ mkdir data/developers/www6s/proceedings
+       (virtual) $ mkdir data/developers/www6/
+       (virtual) $ mkdir data/developers/www6/iesg
+       (virtual) $ mkdir data/developers/www6/iesg/evaluation
+
+   Alternatively, to use rsync to create the structure and get the current files (warning - this takes about 3 Gb) ::
+
+       (virtual) $ rsync rsync.ietf.org::developers data/developers/
+
+   In either case, you will also need to create a place for the datatracker to put newly generated nomcom keys::
+
+       (virtual) $ mkdir data/nomcom_keys
+       (virtual) $ mkdir data/nomcom_keys/public_keys
+       
+   Place the following in ietf/settings_local.py::
+
+       SECRET_KEY = 'jzv$o93h_lzw4a0%0oz-5t5lk+ai=3f8x@uo*9ahu8w4i300o6'
+
+       DATABASES = {
+           'default': {
+               'NAME': 'ietf_utf8',
+               'ENGINE': 'django.db.backends.mysql',
+               'USER': 'django',
+               'PASSWORD': 'RkTkDPFnKpko',
+               },
+           }
+
+       DATABASE_TEST_OPTIONS = {
+           'init_command': 'SET storage_engine=InnoDB',
+           }
+
+       IDSUBMIT_IDNITS_BINARY = "/usr/local/bin/idnits"
+
+       ARCHIVE_PATH = './data/developers'
+       INTERNET_DRAFT_PATH = '%s/ietf-ftp/internet-drafts' % ARCHIVE_PATH
+       INTERNET_DRAFT_ARCHIVE_DIR = INTERNET_DRAFT_PATH
+       IDSUBMIT_REPOSITORY_PATH = INTERNET_DRAFT_PATH
+       IDSUBMIT_STAGING_PATH = '%s/www6s/staging/'% ARCHIVE_PATH
+       RFC_PATH = '%s/ietf-ftp/rfc/' % ARCHIVE_PATH
+       IESG_WG_EVALUATION_DIR = '%s/www6/iesg/evaluation' % ARCHIVE_PATH
+       IETFWG_DESCRIPTIONS_PATH = '%s/www6s/wg-descriptions'  % ARCHIVE_PATH 
+       IPR_DOCUMENT_PATH = '%s/ietf-ftp/ietf/IPR' % ARCHIVE_PATH
+       DOCUMENT_PATH_PATTERN = '%s/ietf-ftp/{doc.type_id}/' % ARCHIVE_PATH
+       AGENDA_PATH = '%s/www6s/proceedings' % ARCHIVE_PATH
+       AGENDA_PATH_PATTERN = AGENDA_PATH + '/%(meeting)s/agenda/%(wg)s.%(ext)s'
+       CHARTER_PATH = '%s/ietf-ftp/charter/' % ARCHIVE_PATH
+       STATUS_CHANGE_PATH = '%s/ietf-ftp/status-changes/' % ARCHIVE_PATH
+       CONFLICT_REVIEW_PATH = '%s/ietf-ftp/conflict-reviews' % ARCHIVE_PATH
+       NOMCOM_PUBLIC_KEYS_DIR = '/%s/nomcom_keys/public_keys/' % ARCHIVE_PATH
+
+   Depending on what you are going to work with, you may later need to obtain the dot and pyang binaries and tell the datatracker where they are by adding this to your setting_local.py (paths here are examples only)::
+
+       DOT_BINARY = '/opt/local/bin/dot'
+       UNFLATTEN_BINARY= '/opt/local/bin/unflatten'
+       PS2PDF_BINARY = '/opt/local/bin/ps2pdf'
+       IDSUBMIT_PYANG_COMMAND = '/opt/local/Library/Frameworks/Python.framework/Versions/2.7/bin/pyang -p %(workdir)s --verbose --ietf  %(model)s' 
+
+   Finally, generate the draft and group alias files::
+
+       (virtual) $ ietf/bin/generate-wg-aliases
+       (virtual) $ ietf/bin/generate-draft-aliases
 
 6. You are now ready to run the tests::
 
