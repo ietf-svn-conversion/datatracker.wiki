@@ -73,11 +73,15 @@ Steps
    dependencies, and drop you in a bash shell where you can run the
    datatracker.
 
-5. (For Sprint95 at least): There are a few steps to finish setting up the virtual environment and the filesystem.
+5. (For Sprint95 at least): There are a few steps to finish setting up the virtual environment and the filesystem::
 
-      (virtual) $ pip install -r requirements.txt
-      (virtual) $ ietf/bin/generate-wg-aliases
-      (virtual) $ ietf/bin/generate-draft-aliases
+       (virtual) $ pip install -r requirements.txt
+       (virtual) $ ietf/bin/generate-wg-aliases
+       (virtual) $ ietf/bin/generate-draft-aliases       
+       TODO::
+       describe how to get an idnits binary local
+       provide a simple settings_local that sets the right paths to the needed filesystem objects
+       describe how to fetch the necessary filesystem objects
 
 
 6. You are now ready to run the tests::
