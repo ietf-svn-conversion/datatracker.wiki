@@ -12,3 +12,5 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Robert Sparks|rjs@nostrum.com |Yes |Yes |  |
 |Bartosz Balazinski|bartosz.balazinski@interdigital.com |A bit |A bit |  |
 |Tero Kivinen|kivinen@iki.fi |A bit |A bit |Arriving late, my plane lands 09:41  |
+|Russ Housley|housley@vigilsec.com|Yes|Yes| |
+
