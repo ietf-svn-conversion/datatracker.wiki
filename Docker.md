@@ -125,6 +125,7 @@ Steps
        ARCHIVE_PATH = './data/developers'
        INTERNET_DRAFT_PATH = '%s/ietf-ftp/internet-drafts' % ARCHIVE_PATH
        INTERNET_DRAFT_ARCHIVE_DIR = INTERNET_DRAFT_PATH
+       INTERNET_ALL_DRAFTS_ARCHIVE_DIR = INTERNET_DRAFT_PATH
        IDSUBMIT_REPOSITORY_PATH = INTERNET_DRAFT_PATH
        IDSUBMIT_STAGING_PATH = '%s/www6s/staging/'% ARCHIVE_PATH
        RFC_PATH = '%s/ietf-ftp/rfc/' % ARCHIVE_PATH
@@ -138,6 +139,8 @@ Steps
        STATUS_CHANGE_PATH = '%s/ietf-ftp/status-changes/' % ARCHIVE_PATH
        CONFLICT_REVIEW_PATH = '%s/ietf-ftp/conflict-reviews' % ARCHIVE_PATH
        NOMCOM_PUBLIC_KEYS_DIR = '/%s/nomcom_keys/public_keys/' % ARCHIVE_PATH
+
+   Note that this forces the draft repository and draft archive to be the same directory. Feel free to separate them if you are already keeping a full copy of the draft archive separately (or want to mirror it into data from rsync.ietf.org::id-archive (about 6Gb)).
 
    Depending on what you are going to work with, you may later need to obtain the dot and pyang binaries and tell the datatracker where they are by adding this to your setting_local.py (paths here are examples only)::
 
