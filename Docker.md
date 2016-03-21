@@ -36,9 +36,9 @@ Steps
 
 
 2. Check out your datatracker branch as usual, in a suitable directory.
-   We'll assume ``~/src/dt/`` here, and assume you are ``'coder'``::
+   We'll assume ``~/src/dt/`` here, and assume you are ``'coder'`` and the current release is ``'6.17.1.dev0``'::
 
-      ~/src/dt/ $ svn co https://svn.tools.ietf.org/svn/tools/ietfdb/personal/coder/6.8.2.dev0
+      ~/src/dt/ $ svn co https://svn.tools.ietf.org/svn/tools/ietfdb/personal/coder/6.17.1.dev0
 
 3. In the checked-out working copy, you'll find a ``docker/`` directory
    and a ``data/`` directory at the top level.  We're first going to set
