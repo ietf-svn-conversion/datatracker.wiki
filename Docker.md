@@ -75,7 +75,7 @@ Steps
 
 5. (For Sprint95 at least): There are a few steps to finish setting up the virtual environment and the filesystem::
 
-       (virtual) $ pip install -r requirements.txt
+       (virtual) $ pip install --upgrade -r requirements.txt
        (virtual) $ ietf/bin/generate-wg-aliases
        (virtual) $ ietf/bin/generate-draft-aliases       
        TODO::
