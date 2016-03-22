@@ -14,3 +14,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Tero Kivinen|kivinen@iki.fi |A bit |A bit |Arriving late, my plane lands 09:41  |
 |Russ Housley|housley@vigilsec.com|Yes|Yes| |
 |Ryan Cross|rcross@amsl.com|Yes|Yes| |
+|Tom Pusateri|pusateri@bangj.com|Yes|Yes| |
