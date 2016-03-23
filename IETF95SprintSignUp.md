@@ -15,3 +15,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Russ Housley|housley@vigilsec.com|Yes|Yes| |
 |Ryan Cross|rcross@amsl.com|Yes|Yes| |
 |Tom Pusateri|pusateri@bangj.com|Yes|Yes| |
+|Pete Resnick|presnick@qti.qualcomm.com|Barely|Barely| |
