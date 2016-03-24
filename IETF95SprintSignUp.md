@@ -16,3 +16,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Ryan Cross|rcross@amsl.com|Yes|Yes| |
 |Tom Pusateri|pusateri@bangj.com|Yes|Yes| |
 |Pete Resnick|presnick@qti.qualcomm.com|Barely|Barely| |
+|Stephen Farrell|stephen.farrell@cs.tcd.ie|Less than Pete|Less than Pate|Flight lands 8am Sat. May be snoozing in corner|
