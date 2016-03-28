@@ -18,3 +18,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Pete Resnick|presnick@qti.qualcomm.com|Barely|Barely| |
 |Stephen Farrell|stephen.farrell@cs.tcd.ie|Less than Pete|Less than Pate|Flight lands 8am Sat. May be snoozing in corner|
 |Ben Campbell|ben@nostrum.com|some but rusty|less|Mainly there to help test. May be in and out.|
+|Jim Schaad|ietf@augustcellarscom|Yes|Some|Planning on xml2rfc work mainly.|
