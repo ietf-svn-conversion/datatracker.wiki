@@ -77,7 +77,7 @@ Steps
 
        (virtual) $ pip install --upgrade -r requirements.txt
    
-   Then make sure the migrations have all been run against the database:
+   Then make sure the migrations have all been run against the database::
 
        (virtual) $ ietf/manage.py migrate
 
