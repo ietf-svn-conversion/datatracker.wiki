@@ -8,9 +8,8 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 
 ## Imminent
 
-| Mar    | Integrating YANG testing into the submission tool |
+| Apr | Integrating group tracker creation/management into the datatracker |
 | --- | --- |
-| Mar/Apr | Integrating group tracker creation/management into the datatracker |
 
 
 ## Next in Queue
