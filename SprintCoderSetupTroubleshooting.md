@@ -44,3 +44,26 @@ CACHES = {
    }
 }
 ```
+
+
+## Error in ietf.meeting.tests_views.SessionDetailsTests
+
+If you run tests and get following error:
+
+```
+FAIL: test_add_session_drafts (ietf.meeting.tests_views.SessionDetailsTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/kivinen/ietf/tools/codesprint/sprint-2016-ba/6.18.2.dev0/ietf/meeting/tests_views.py", line 376, in test_add_session_drafts
+    self.assertTrue(q('form .alert-danger:contains("Already linked:")'))
+AssertionError: [] is not true
+
+----------------------------------------------------------------------
+```
+
+This is caused by too old PyQuery.py module. Upgrade the PyQuery module, by giving --upgrade to the pip:
+
+```
+sudo apt-get install libxml2-dev libxslt-dev
+sudo pip install --upgrade 'pyquery>=1.2.5'
+```
