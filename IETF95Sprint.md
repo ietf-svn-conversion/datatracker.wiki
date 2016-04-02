@@ -49,6 +49,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | **Who** | **Short Description** | **Related ticket numbers ** |
 | --- | --- | --- |
 | Suresh    | Initial approval nits   |   #1462                       |
+| Stephen F.| default Consensus IETF  |   #1403 |
 |           |                         |                               |
 
 ## Completed code ready for merge and release
