@@ -77,7 +77,6 @@ If you have time to take on larger tasks between sprints, look through the full 
 
  * A working knowledge of python and/or web design
 
- * Learn the basic concepts of Django 1.7, e.g., work through [the excellent tutorial](http://docs.djangoproject.com/en/1.6/intro/tutorial01/).
+ * Learn the basic concepts of Django 1.7, e.g., work through [the excellent tutorial](https://docs.djangoproject.com/en/1.7/intro/).
 
  * Bring a laptop with Python 2.7, Subversion and (optionally) Mysql (5.x) installed, and be ready to check out a branch of the IETF web site from the tools svn server. (Some hints on preparing mac laptops are at [MacSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/MacSetup), hints for Debian 1.7 at [DebianWheezySetup](https://github.com/ietf-svn-conversion/datatracker/wiki/DebianWheezySetup))
-
