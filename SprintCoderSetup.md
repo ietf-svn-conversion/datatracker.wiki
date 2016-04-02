@@ -1,5 +1,7 @@
 # Sprint Coder Setup
 
+*** This page provides instructions for setting up a development environment directly on your hardware. If you are interested in getting running quickly, consider following the instructions at [http://trac.tools.ietf.org/tools/ietfdb/wiki/Docker](http://trac.tools.ietf.org/tools/ietfdb/wiki/Docker) instead. ***
+
 ## Prerequisites
 
  * 64-bit operating system
