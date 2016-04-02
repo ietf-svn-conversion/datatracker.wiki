@@ -24,3 +24,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 | Jari Arkko | jari.arkko@piuha.net|-|-|will be shuffling between the hackathon and the sprint; will work on recovering the stats process at arkko.com|
 |Suresh Krishnan|suresh.krishnan@ericsson.com |Yes|A bit||
 |Greg Wood|wood@isoc.org |A bit|No||
+|Anurag Bhargava|anurag_nc@yahoo.com |A bit|No||
