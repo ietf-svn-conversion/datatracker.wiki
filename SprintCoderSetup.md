@@ -156,6 +156,7 @@ ARCHIVE_PATH # '<local path to where you want to keep the files below>'  # for e
 INTERNET_DRAFT_PATH = '%s/devsync/ietf-ftp/internet-drafts' % ARCHIVE_PATH
 INTERNET_DRAFT_ARCHIVE_DIR = INTERNET_DRAFT_PATH
 IDSUBMIT_REPOSITORY_PATH = INTERNET_DRAFT_PATH
+IDSUBMIT_STAGING_PATH = "%s/devsync/www6s/staging/" % ARCHIVE_PATH
 RFC_PATH = '%s/devsync/ietf-ftp/rfc/' % ARCHIVE_PATH
 IESG_WG_EVALUATION_DIR = '%s/devsync/www6/iesg/evaluation' % ARCHIVE_PATH
 IETFWG_DESCRIPTIONS_PATH = '%s/devsync/www6s/wg-descriptions'  % ARCHIVE_PATH
