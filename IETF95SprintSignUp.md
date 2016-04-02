@@ -25,4 +25,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Suresh Krishnan|suresh.krishnan@ericsson.com |Yes|A bit||
 |Greg Wood|wood@isoc.org |A bit|No||
 |Anurag Bhargava|anurag_nc@yahoo.com |A bit|No||
-|Qun Wu|sunseawq@gmail.com ||||
+|Qin Wu|sunseawq@gmail.com |Yes|No||
