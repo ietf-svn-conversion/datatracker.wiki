@@ -51,6 +51,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | Suresh    | Initial approval nits   |   #1462                       |
 | Stephen F.| default Consensus IETF  |   #1403                       |
 | Kivinen   | ICS for overlapping sessions   | #1522                  |
+| Anurag B. | Validating Email for notify  | #839                     |
 
 ## Completed code ready for merge and release
 
@@ -64,6 +65,7 @@ For sprint work on other things than the datatracker, please fill in the followi
 
 | **Who** | **Notes** |  |
 | --- | --- | --- |
+
 
 ## Wishlist (for this sprint or future sprints)
 
