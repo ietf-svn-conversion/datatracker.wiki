@@ -3,7 +3,7 @@
 
 ## Sprint Goals
 
-The IETF 96 Code Sprint in Buenos Aires will, as always, let you work on fixing
+The IETF 96 Code Sprint in Berlin will, as always, let you work on fixing
 those things about the datatracker which you most urgently desire to
 do something about.
 
@@ -13,7 +13,7 @@ The Sprint will be run according to the [IETFSprintHowto](https://github.com/iet
 
 If you plan to participate, please sign up on the [IETF96SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF96SprintSignUp#) page.
 
-This sprint will take place from 9:30 to 18:00 in meeting room Pacara B (Hilton Buenos Aires, 5th floor).
+This sprint will take place from 9:30 to 18:00 in meeting room <TBD>.
 The coding will end 18:00 on the dot, with dinner afterwards.
 The meeting rooms map will help you find the way here: http://www.ietf.org/meeting/96/floor-plans.pdf
 
@@ -30,7 +30,7 @@ see the [SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/wi
 During the sprint, please update the two tables below; this helps both with
 coordination and with getting the code merged, released, and deployed :-)
 
-See you in Yokohama!
+See you in Berlin!
 
 
 ## This sprint's plan
@@ -48,10 +48,6 @@ It's quite all right to pick and complete multiple tasks :-)
 
 | **Who** | **Short Description** | **Related ticket numbers ** |
 | --- | --- | --- |
-| Suresh    | Initial approval nits   |   #1462                       |
-| Stephen F.| default Consensus IETF  |   #1403                       |
-| Kivinen   | ICS for overlapping sessions   | #1522                  |
-| Anurag B. | Validating Email for notify  | #839                     |
 
 ## Completed code ready for merge and release
 
