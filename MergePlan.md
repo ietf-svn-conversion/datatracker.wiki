@@ -8,23 +8,24 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 
 ## Imminent
 
-| Apr | Integrating group tracker creation/management into the datatracker |
+| May/Jun | Integrating group tracker creation/management into the datatracker |
 | --- | --- |
+| May/Jun | Person biographies and photos |
 
 
 ## Next in Queue
-| Schema related changes (floorplan, document tags, external "related links" for groups) |
+| Additional working group states |
 | --- |
+| Schema related changes (floorplan, document tags, external "related links" for groups) |
+| Interim meeting management |
 | htmlized views of drafts and RFCs |
 | Upgrade to Django 1.8/1.9 |
 | Transistion to PostgreSQL |
 | Performance research and optimization |  |
 
 ## Will integrate into Queue when development projects complete
-| Refactored Community App |
-| --- |
-| Interim meeting management |
 | Manual Post Tracking |
+| --- |
 | Review Tracking |
 
 
