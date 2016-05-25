@@ -34,6 +34,11 @@ on several fronts:
    specification drafts, see [DatatrackerDrafts](https://github.com/ietf-svn-conversion/datatracker/wiki/DatatrackerDrafts); which are then implemented by
    wiki:Contractors.
 
+## Other Tools
+
+Other tools than the database, standalone or otherwise, are listed on https://tools.ietf.org/.
+The IETF has no requirements on a tool's licence, but sometimes has [LicensingPreferences](https://github.com/ietf-svn-conversion/datatracker/wiki/LicensingPreferences).
+
 
 ## Code Sprints
 
