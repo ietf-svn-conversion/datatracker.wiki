@@ -155,6 +155,73 @@ coding efforts that must be followed:
    functional bugs, typos or template changes.
    
 
+## Dependencies
+
+If the code produced as part of the project has dependencies on Python library
+modules outside of the standard Python library, those modules should be known
+to the ["pip"](https://pip.pypa.io/en/stable/) (Package Installer for Python)
+tool, and should be captured in the standard
+[requirements file format](https://pip.pypa.io/en/stable/user_guide/#requirements-files)
+for pip, in a file named "requirements.txt".  This file should be made part of
+the deliverable, in the revision control repository.  It should be placed at
+top level in the delivered repository branch.
+
+If the code has dependencies on OS level packages, the project manager must be
+consulted to make sure such dependencies are acceptable.
+
+## Packaging
+
+If the project deliverable is a Python tool that is to be distributed to and
+installed by end users, it should be packaged as a python package according to
+the ["Python Packaging User Guide"](https://packaging.python.org/en/latest/),
+and uploaded to the ["Python Package Index"](https://pypi.python.org/pypi) (PyPI).
+The web-page ["Distributing Python Modules"](https://docs.python.org/2/distributing/)
+provides an introduction to the packaging guide and the package index.
+
+If the project deliverable is intended for a single or small number of server
+installations, such as is the case for a web project or database front-ends,
+it should be possible to install a version the project by simply checking it
+out from the code repository and running packaged setup scripts (provided of
+course that the appropriate web-server configuration has been set up).
+
+## Deployment
+
+
+For stand-alone user-installed tools, deployment should normally be possible
+by simply using the "pip" tool to install the package.  Assuming the package
+name is `foobaz`, the command to download the packaged code from PyPI
+and install it would be
+```
+  $ pip install foobaz
+```
+For server-installed projects, installation in a virtual python environment,
+a ["virtualenv"](https://virtualenv.pypa.io/en/stable/), is strongly preferred.
+This isolates the specific versions of the project's dependencies from other
+projects, and makes it easy to install up-to-date requirements from the
+specification in the "requirements.txt" file.
+
+
+## Server Deployment Example
+
+As an example of how a project could follow the guidelines above, here is a
+brief list of the actual actions done to deploy a new version of the IETF
+datatracker (A Django project, using the Django `manage.py` management
+command):
+
+   * Check out the release from repository in a version-named directory
+   * Run `virtualenv`" on the top directory
+   * Activate the environment
+   * Run `pip install --upgrade -r requirements.txt`
+   * Run (if needed) `.../manage.py collectstatic`
+   * Run `.../manage.py migrate`
+   * Run `.../manage.py check`
+   * Symlink the version-named directory to the name served by apache
+   * Reload Apache
+
+(The [datatracker INSTALL file](https://svn.tools.ietf.org/svn/tools/ietfdb/trunk/INSTALL)
+gives more detailed information.)
+
+
 ## Current License
 
 This is the Simplified BSD Licence:
