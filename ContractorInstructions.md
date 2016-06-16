@@ -171,6 +171,14 @@ consulted to make sure such dependencies are acceptable.
 
 ## Packaging
 
+If the project deliverable is intended for a single or small number of server
+installations, such as is the case for a web project or database front-ends,
+it should be possible to install a version the project by simply checking it
+out from the code repository and running packaged setup scripts (provided of
+course that the appropriate web-server configuration has been set up).  See
+the [#ServerDeploymentExample Server Deployment Example] below.
+
+
 If the project deliverable is a Python tool that is to be distributed to and
 installed by end users, it should be packaged as a python package according to
 the ["Python Packaging User Guide"](https://packaging.python.org/en/latest/),
@@ -178,11 +186,6 @@ and uploaded to the ["Python Package Index"](https://pypi.python.org/pypi) (PyPI
 The web-page ["Distributing Python Modules"](https://docs.python.org/2/distributing/)
 provides an introduction to the packaging guide and the package index.
 
-If the project deliverable is intended for a single or small number of server
-installations, such as is the case for a web project or database front-ends,
-it should be possible to install a version the project by simply checking it
-out from the code repository and running packaged setup scripts (provided of
-course that the appropriate web-server configuration has been set up).
 
 ## Deployment
 
