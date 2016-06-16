@@ -8,10 +8,10 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 
 ## Imminent
 
-| !Jun | Modified account creation (to address creation of spam accounts) |
+| Jun | Modified account creation (to address creation of spam accounts) |
 | --- | --- |
-| !Jun | Interim meeting management improvements |
-| !Jun | Integrating group tracker creation/management into the datatracker |
+| Jun | Interim meeting management improvements |
+| Jun | Integrating group tracker creation/management into the datatracker |
 
 
 ## Next in Queue
