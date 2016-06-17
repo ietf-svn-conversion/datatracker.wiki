@@ -12,3 +12,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Robert Sparks|rjs@nostrum.com |Yes |Yes |  |
 |Russ Housley|housley@vigilsec.com|Yes |Getting better |  |
 |Tero Kivinen|kivinen@iki.fi|Somewhat |Somewhat |  |
+| Bartosz Balazinski|bartosz.balazinski@interdigital.com|A bit| A bit |  |
