@@ -8,16 +8,15 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 
 ## Imminent
 
-| Jun | Modified account creation (to address creation of spam accounts) |
+| Jun | Basic floor plan support |
 | --- | --- |
-| Jun | Interim meeting management improvements |
-| Jun | Integrating group tracker creation/management into the datatracker |
+| Jul | Integrating group tracker creation/management into the datatracker |
 
 
 ## Next in Queue
 | Additional working group states |
 | --- |
-| Schema related changes (floorplan, document tags, external "related links" for groups) |
+| Schema related changes (document tags, external "related links" for groups) |
 | htmlized views of drafts and RFCs |
 | Upgrade to Django 1.8/1.9 |
 | Transition to PostgreSQL |
