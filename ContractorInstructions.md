@@ -95,6 +95,7 @@ To make things go smoothly, there are some practices which are common in team
 coding efforts that must be followed:
 
  * `>>> import this`
+(Run this in your python interpreter!)
 
  * Follow the coding style in the piece of code you are working on.  Don't
    re-format code you're not working on to fit your preferred style.  As a
