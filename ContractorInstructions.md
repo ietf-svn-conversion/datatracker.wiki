@@ -15,8 +15,8 @@
 
  * The repository for development shall be the repository set
    up for the project by the IETF's Project Manager (or equivalent).  For
-   instance, here is the repository for the IESG tracker conversion project:
-   http://svn.tools.ietf.org/svn/tools/ietfdb/branch/iola/iesg-tracker/.
+   instance, here is the repository for the datatracker:
+   https://trac.tools.ietf.org/tools/ietfdb/browser/
 
  * Best Current Practice for repository commits should be followed, which
    means that commits should be done for each completed functional change and
