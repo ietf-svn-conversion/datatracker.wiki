@@ -8,7 +8,7 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 
 ## Imminent
 
-| Jun | Basic floor plan support |
+| Jul | Basic floor plan support |
 | --- | --- |
 | Jul | Integrating group tracker creation/management into the datatracker |
 
