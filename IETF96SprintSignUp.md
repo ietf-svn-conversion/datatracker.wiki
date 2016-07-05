@@ -15,4 +15,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 | Bartosz Balazinski|bartosz.balazinski@interdigital.com|A bit| A bit |  |
 |Jim Schaad|ietf@augustcellars.com|Yes|Somewhat|Planning on xml2rfc work|
 |Glen Barney|glen@amsl.com|Yes|Yes|Will be present to support|
-
+|Ryan Cross|rcross@amsl.com|Yes |Yes |  |
