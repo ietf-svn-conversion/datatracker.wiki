@@ -2,7 +2,7 @@
 
 Please add yourself to this list if you will be coming to the [code sprint before IETF 96 ](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF96Sprint#). 
 
-(You need to log in first in order to edit this page, in case you don't see any *Edit* button below.  Do that by clicking the "Login" button in the upper-right corner of this page.)
+(You need to log in first in order to edit this page, in case you don't see any *Edit* button below.  Do that by clicking the "Login" link in the upper-right corner of this page.)
 
 We're expecting that you'll have your laptop - if that's not the case, please note so in the comments.
 
