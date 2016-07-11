@@ -17,3 +17,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Glen Barney|glen@amsl.com|Yes|Yes|Will be present to support|
 |Ryan Cross|rcross@amsl.com|Yes |Yes |  |
 |Tony Hansen|tony@att.com|Yes|Yes|working remotely on xml2rfc.ietf.org website|
+|Tom Pusateri|pusateri@bangj.com|Yes |Yes | Plane arrives 10:55 |
