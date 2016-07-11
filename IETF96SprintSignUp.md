@@ -18,3 +18,5 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Ryan Cross|rcross@amsl.com|Yes |Yes |  |
 |Tony Hansen|tony@att.com|Yes|Yes|working remotely on xml2rfc.ietf.org website|
 |Tom Pusateri|pusateri@bangj.com|Yes |Yes | Plane arrives 10:55 |
+|Ben Campbell|ben@nostrum.com|sort of|sort of|
+Primarily there as IESG tools liaison. Happy to test for people. May be in and out.|
