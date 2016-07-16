@@ -23,3 +23,4 @@ Primarily there as IESG tools liaison. Happy to test for people. May be in and o
 |Suresh Krishnan|suresh.krishnan@ericsson.com |Yes|A bit||
 | --- | --- | --- | --- |
 |Pete Resnick|presnick@qti.qualcomm.com|Barely|Barely|Sorry for the late add|
+|Jari Arkko|jari.arkkok@piuha.net|Nope|Nope|Sorry for the late add. Working some statistics tool bug fixes.|
