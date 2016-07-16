@@ -22,3 +22,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 Primarily there as IESG tools liaison. Happy to test for people. May be in and out.|
 |Suresh Krishnan|suresh.krishnan@ericsson.com |Yes|A bit||
 | --- | --- | --- | --- |
+|Pete Resnick|presnick@qti.qualcomm.com|Barely|Barely|Sorry for the late add|
