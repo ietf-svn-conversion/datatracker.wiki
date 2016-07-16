@@ -50,8 +50,9 @@ It's quite all right to pick and complete multiple tasks :-)
 
 | **Who** | **Short Description** | **Related ticket numbers ** |
 | --- | --- | --- |
-| Suresh | | #1971 |
-| Suresh | | #1648 |
+| Suresh | | 1971 |
+| Suresh | | 1648 |
+| Pete | Generate message to Secretary and IESG when AD changes to "Approved" state | 796 |
 ## Completed code ready for merge and release
 
 When you are ready to commit code which is ready form merge and release,
