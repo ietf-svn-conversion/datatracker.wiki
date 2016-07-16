@@ -50,7 +50,7 @@ It's quite all right to pick and complete multiple tasks :-)
 
 | **Who** | **Short Description** | **Related ticket numbers ** |
 | --- | --- | --- |
-
+| Suresh | | #1971 |
 ## Completed code ready for merge and release
 
 When you are ready to commit code which is ready form merge and release,
