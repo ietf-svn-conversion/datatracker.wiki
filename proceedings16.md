@@ -5,3 +5,5 @@ Need Intro materials section - most looks to be generated - one is provided by t
 Need to get recordings and blue sheets onto the the proceedings (modified materials view)
 
 Need to update draft and either submit or put contents here
+
+Start with /meeting/96/proceedings (work out access permissions) - copy? of materials templates to start with, then evolve them. Watch for opportunities for reuse instead of copy as much as possible.
