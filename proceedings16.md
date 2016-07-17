@@ -11,3 +11,6 @@ Need to get recordings and blue sheets onto the the proceedings (modified materi
 Need to update draft and either submit or put contents here
 
 Create bootstrap version of materials upload page, https://datatracker.ietf.org/secr/proceedings/96/6lo/.  Ultimately it will be accessed from the Upload Edit Materials link on the session page, https://datatracker.ietf.org/meeting/96/session/rtcweb/.  This will facilitate the move to supporting attaching materials to specific sessions, rather than by group
+
+Reference:
+draft-sparks-genarea-proceedings-materials-00
