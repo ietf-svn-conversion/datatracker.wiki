@@ -1,5 +1,7 @@
 ### Notes for evolving meeting materials and proceedings management 2016
 
+Need Intro materials section - most looks to be generated - one is provided by the secreatariat/Jari - may look for opportunities to automate even that. Until automated, need a convenient way to upload (maybe use reStructuredText? Maybe use DbTemplates?)
+
 Need to get recordings and blue sheets onto the the proceedings (modified materials view)
 
 Need to update draft and either submit or put contents here
