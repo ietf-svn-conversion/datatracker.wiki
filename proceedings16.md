@@ -3,6 +3,11 @@
 Robert - Start with /meeting/96/proceedings (work out access permissions) - copy? of materials templates to start with, then evolve them. Watch for opportunities for reuse instead of copy as much as possible.
 
 Ryan - once proceedings page is up add Introduction section and contents
+* Acknowledgements: editable DBTemplate, see nomcom/2016/private
+* IETF Overview: DBTemplate & historical roles
+* Progress Report: on the fly??
+* Agenda: link
+* Attendees: import or dbtemplate
 
 Need Intro materials section - most looks to be generated - one is provided by the secreatariat/Jari - may look for opportunities to automate even that. Until automated, need a convenient way to upload (maybe use reStructuredText? Maybe use DbTemplates?)
 
