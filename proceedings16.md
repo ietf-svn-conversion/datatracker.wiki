@@ -19,5 +19,4 @@ Create bootstrap version of materials upload page, https://datatracker.ietf.org/
 
 ?? Jabber Logs, Mail Archives https://www.ietf.org/proceedings/95/httpbis.html
 
-Reference:
-draft-sparks-genarea-proceedings-materials-00 <-- shouldn't be a link
+Reference: !draft-sparks-genarea-proceedings-materials-00 
