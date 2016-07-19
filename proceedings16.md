@@ -1,6 +1,6 @@
 ### Notes for evolving meeting materials and proceedings management 2016
 
-Robert - Start with /meeting/96/proceedings (work out access permissions) - copy? of materials templates to start with, then evolve them. Watch for opportunities for reuse instead of copy as much as possible.
+(Done) : Robert - Start with /meeting/96/proceedings (work out access permissions) - copy? of materials templates to start with, then evolve them. Watch for opportunities for reuse instead of copy as much as possible.
 
 Ryan - once proceedings page is up add Introduction section and contents
 * Acknowledgements: editable DBTemplate, see nomcom/2016/private
