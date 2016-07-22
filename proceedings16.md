@@ -9,10 +9,13 @@ Ryan - once proceedings page is up add Introduction section and contents
 * Agenda: link
 * Attendees: import or dbtemplate
 
+Load bluesheets for recent N meetings into the datatracker
 
-Need to get recordings and blue sheets onto the the proceedings (modified materials view)
+Modify the bluesheet uploader to put the bluesheets in the datatracker (where should these land on disk)?
 
-Need to ensure the links to the group goto the right grouphistory object.
+Put recordings and blue sheets onto the the proceedings (modified materials view)
+
+Ensure the links to the group goto the right grouphistory object.
 
 Create bootstrap version of materials upload page, https://datatracker.ietf.org/secr/proceedings/96/6lo/.  Ultimately it will be accessed from the Upload Edit Materials link on the session page, https://datatracker.ietf.org/meeting/96/session/rtcweb/.  This will facilitate the move to supporting attaching materials to specific sessions, rather than by group
 
