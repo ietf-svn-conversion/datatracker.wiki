@@ -9,14 +9,14 @@ Ryan - once proceedings page is up add Introduction section and contents
 * Agenda: link
 * Attendees: import or dbtemplate
 
-Need Intro materials section - most looks to be generated - one is provided by the secreatariat/Jari - may look for opportunities to automate even that. Until automated, need a convenient way to upload (maybe use reStructuredText? Maybe use DbTemplates?)
 
 Need to get recordings and blue sheets onto the the proceedings (modified materials view)
 
-Need to update draft and either submit or put contents here
+Need to ensure the links to the group goto the right grouphistory object.
 
 Create bootstrap version of materials upload page, https://datatracker.ietf.org/secr/proceedings/96/6lo/.  Ultimately it will be accessed from the Upload Edit Materials link on the session page, https://datatracker.ietf.org/meeting/96/session/rtcweb/.  This will facilitate the move to supporting attaching materials to specific sessions, rather than by group
 
-?? Jabber Logs, Mail Archives https://www.ietf.org/proceedings/95/httpbis.html
+Should we include Jabber Logs, Mail Archives https://www.ietf.org/proceedings/95/httpbis.html. No - this material is available from the charter page for the group
 
+Need to update draft and either submit or put contents here
 Reference: !draft-sparks-genarea-proceedings-materials-00 
