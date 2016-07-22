@@ -18,7 +18,7 @@ get started with datatracker development.
 Steps
 =====
 
-1. Set up Docker on your preferred platform.  Official installers
+#. Set up Docker on your preferred platform.  Official installers
    exist for many Linux flavours, OS X, Windows and Cloud services.
    Here's the full `List of Installation Instructions`_.
 
@@ -34,17 +34,23 @@ Steps
    successfully running the ``hello-world`` example in a terminal
    window ( ``$ docker run hello-world``).
 
-   For Mac OS X: The DockerToolbox setup will create a ``default`` Docker VirtualBox virtual machine with 2048MB of RAM. This is currently not sufficient to run the migrations in Step 5. In order to fix this, open the memory settings for the ``default`` VM in VirtualBox, and increase available RAM. 4096MB is sufficient, less might work but not yet tested.
+   For Mac OS X: The DockerToolbox setup will create a ``default`` Docker
+   VirtualBox virtual machine with 2048MB of RAM. This is currently not
+   sufficient to run the migrations in Step 5. In order to fix this, open
+   the memory settings for the ``default`` VM in VirtualBox, and increase
+   available RAM. 4096MB is sufficient, less might work but not yet tested.
 
 
-2. Check out your datatracker branch as usual, in a suitable directory.
+#. Check out your datatracker branch as usual, in a suitable directory.
    We'll assume ``~/src/dt/`` here, and assume you are ``'coder'`` and the current release is ``'6.18.1.dev0``'::
 
       ~/src/dt/ $ svn co https://svn.tools.ietf.org/svn/tools/ietfdb/personal/coder/6.18.1.dev0
 
-  If your host machine uses a locale in which dates may contain UTF-8 characters, the ``ietf/__init__.py`` file may contain characters with a non-ASCII encoding. To fix this, ``export LC_ALL=C`` before checkout.
+   If your host machine uses a locale in which dates may contain UTF-8
+   characters, the ``ietf/__init__.py`` file may contain characters with
+   a non-ASCII encoding. To fix this, ``export LC_ALL=C`` before checkout.
 
-3. In the checked-out working copy, you'll find a ``docker/`` directory
+#. In the checked-out working copy, you'll find a ``docker/`` directory
    and a ``data/`` directory at the top level.  We're first going to set
    up a copy of the MySQL database files under the ``data/`` directory.
 
@@ -64,7 +70,7 @@ Steps
       ~/src/dt/6.8.2.dev0/data/ $ chmod -R go+rwX mysql
 
 
-4. In the ``docker/`` directory you'll also find a wrapper script named
+#. In the ``docker/`` directory you'll also find a wrapper script named
    ``'run'``.  We will be using the wrapper to run a pre-built docker
    image fetched from the docker hub::
 
@@ -77,7 +83,22 @@ Steps
    dependencies, and drop you in a bash shell where you can run the
    datatracker.
 
-5. (Updated for 6.18.1 - see the page history for older releases). Start by making sure you have fresh and current copies of the dependencies::
+
+#. When you get to this point, and also every time you return to the docker image after
+   some time has elapsed, it is recommended that you download and load the latest database
+   dump.  The ``docker/setupdb`` step above gives you a basic copy of the database, but
+   that copy isn't updated as often as the dayly snapshots.  To download and load the
+   latest daily snapshot, run::
+
+       (virtual) $ docker/updatedb
+
+   This command will take some time to run; it will first download the latest available
+   daily snapshot, and then load that into the database.  It should take between 5 and
+   10 minutes in total, if you have decent connectivity, and are running on reasonably
+   new hardware (this statement has a timestamp of 2016).
+
+
+#. (Updated for 6.18.1 - see the page history for older releases). Start by making sure you have fresh and current copies of the dependencies::
 
        (virtual) $ pip install --upgrade -r requirements.txt
    
@@ -85,7 +106,7 @@ Steps
 
        (virtual) $ ietf/manage.py migrate
 
-6. You are now ready to run the tests::
+#. You are now ready to run the tests::
 
       (virtual) $ ietf/manage.py test --settings=settings_sqlitetest
 
@@ -104,7 +125,7 @@ Steps
 
       ~/src/dt/6.8.2.dev0/ $ open http://192.168.59.103:8000/
 
-7. The container has empty directories to hold the files the datatracker uses. You'll find them under data/developers. You can put files in the directories individually if and when you need them. (For instance, you can put drafts in data/developers/ietf-ftp/internet-drafts one at a time to see them displayed on the document's main page in your test instance - otherwise, you'll simply get a "cannot read" message.) Alternatively, you can  use rsync to get all of the current files (warning - this takes about 3 Gb) ::
+#. The container has empty directories to hold the files the datatracker uses. You'll find them under data/developers. You can put files in the directories individually if and when you need them. (For instance, you can put drafts in data/developers/ietf-ftp/internet-drafts one at a time to see them displayed on the document's main page in your test instance - otherwise, you'll simply get a "cannot read" message.) Alternatively, you can  use rsync to get all of the current files (warning - this takes about 3 Gb) ::
 
        (virtual) $ rsync rsync.ietf.org::developers data/developers/ # but only if you have the space and time
 
