@@ -18,6 +18,12 @@ Ensure the links to the group goto the right grouphistory object.
 
 Create bootstrap version of materials upload page, https://datatracker.ietf.org/secr/proceedings/96/6lo/.  Ultimately it will be accessed from the Upload Edit Materials link on the session page, https://datatracker.ietf.org/meeting/96/session/rtcweb/.  This will facilitate the move to supporting attaching materials to specific sessions, rather than by group
 
+Add a "proceedings finalized" bit to Meeting. Add a "finalize meeting" button to the proceedings page when viewed as secretariat. When pressed, set the finalized bit, and modify the sessionpresentation objects for drafts as described in the below draft. The warning badges (like "no minutes") should not appear when the finalized bit is set.
+
+Add "proceedings due dates" to Meeting similar to the submission cutoff dates. Make sure the secr meeting edit form is updated to allow manipulating them.
+
+Allow for groups with multiple sessions to have an agenda per session and minutes per session.
+
 Need to update draft and either submit or put contents here
 
 Reference: !draft-sparks-genarea-proceedings-materials-00 
@@ -29,6 +35,10 @@ Reference: !draft-sparks-genarea-proceedings-materials-00
 (Done) : Load bluesheets for recent N meetings into the datatracker (migration created to load 95 and 96).
 
 (Done) : Put recordings and blue sheets onto the the proceedings 
+
+### Open Questions
+
+Should bluesheets be Documents? We don't revise them, they don't have authors. The work already done proves that we can make it _work_ if they are Documents, but is there a better way to model them?
 
 ### Answered Questions
 
