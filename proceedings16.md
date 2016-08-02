@@ -1,6 +1,7 @@
 ### Notes for evolving meeting materials and proceedings management 2016
 
-(Done) : Robert - Start with /meeting/96/proceedings (work out access permissions) - copy? of materials templates to start with, then evolve them. Watch for opportunities for reuse instead of copy as much as possible.
+### Identified outstanding tasks
+
 
 Ryan - once proceedings page is up add Introduction section and contents
 * Acknowledgements: editable DBTemplate, see nomcom/2016/private
@@ -9,17 +10,26 @@ Ryan - once proceedings page is up add Introduction section and contents
 * Agenda: link
 * Attendees: import or dbtemplate
 
-Load bluesheets for recent N meetings into the datatracker
 
-Modify the bluesheet uploader to put the bluesheets in the datatracker (where should these land on disk)?
 
-Put recordings and blue sheets onto the the proceedings (modified materials view)
+Modify the bluesheet uploader to create bluesheet document objects and associate them with sessions. Form needs to allow uploader to select a session. Creation logic can be taken from the migration for 95 and 96 above.
 
 Ensure the links to the group goto the right grouphistory object.
 
 Create bootstrap version of materials upload page, https://datatracker.ietf.org/secr/proceedings/96/6lo/.  Ultimately it will be accessed from the Upload Edit Materials link on the session page, https://datatracker.ietf.org/meeting/96/session/rtcweb/.  This will facilitate the move to supporting attaching materials to specific sessions, rather than by group
 
-Should we include Jabber Logs, Mail Archives https://www.ietf.org/proceedings/95/httpbis.html. No - this material is available from the charter page for the group
-
 Need to update draft and either submit or put contents here
+
 Reference: !draft-sparks-genarea-proceedings-materials-00 
+
+### Completed tasks
+
+(Done) : Robert - Start with /meeting/96/proceedings (work out access permissions) - copy? of materials templates to start with, then evolve them. Watch for opportunities for reuse instead of copy as much as possible.
+
+(Done) : Load bluesheets for recent N meetings into the datatracker (migration created to load 95 and 96).
+
+(Done) : Put recordings and blue sheets onto the the proceedings 
+
+### Answered Questions
+
+Should we include Jabber Logs, Mail Archives https://www.ietf.org/proceedings/95/httpbis.html. No - this material is available from the charter page for the group
