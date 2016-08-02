@@ -24,9 +24,7 @@ Add "proceedings due dates" to Meeting similar to the submission cutoff dates. M
 
 Allow for groups with multiple sessions to have an agenda per session and minutes per session.
 
-Need to update draft and either submit or put contents here
-
-Reference: !draft-sparks-genarea-proceedings-materials-00 
+Reference: http://www.nostrum.com/~rjsparks/draft-sparks-genarea-proceedings-materials-pre00.txt
 
 ### Completed tasks
 
