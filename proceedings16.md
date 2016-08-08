@@ -18,8 +18,6 @@ Ensure the links to the group goto the right grouphistory object.
 
 Create bootstrap version of materials upload page, https://datatracker.ietf.org/secr/proceedings/96/6lo/.  Ultimately it will be accessed from the Upload Edit Materials link on the session page, https://datatracker.ietf.org/meeting/96/session/rtcweb/.  This will facilitate the move to supporting attaching materials to specific sessions, rather than by group
 
-Add a "proceedings finalized" bit to Meeting. Add a "finalize meeting" button to the proceedings page when viewed as secretariat. When pressed, set the finalized bit, and modify the sessionpresentation objects for drafts as described in the below draft. The warning badges (like "no minutes") should not appear when the finalized bit is set.
-
 Put status updates on the proceedings
 
 Add a section for groups that didn't meet.
@@ -39,6 +37,8 @@ Reference: http://www.nostrum.com/~rjsparks/draft-sparks-genarea-proceedings-mat
 (Done) : Put recordings and blue sheets onto the the proceedings 
 
 (Done) Add "proceedings due dates" to Meeting similar to the submission cutoff dates. Make sure the secr meeting edit form is updated to allow manipulating them.
+
+(Done) Add a "proceedings finalized" bit to Meeting. Add a "finalize meeting" button to the proceedings page when viewed as secretariat. When pressed, set the finalized bit, and modify the sessionpresentation objects for drafts as described in the below draft. The warning badges (like "no minutes") should not appear when the finalized bit is set.
 
 ### Open Questions
 
