@@ -20,7 +20,11 @@ Create bootstrap version of materials upload page, https://datatracker.ietf.org/
 
 Add a "proceedings finalized" bit to Meeting. Add a "finalize meeting" button to the proceedings page when viewed as secretariat. When pressed, set the finalized bit, and modify the sessionpresentation objects for drafts as described in the below draft. The warning badges (like "no minutes") should not appear when the finalized bit is set.
 
-Add "proceedings due dates" to Meeting similar to the submission cutoff dates. Make sure the secr meeting edit form is updated to allow manipulating them.
+Put status updates on the proceedings
+
+Add a section for groups that didn't meet.
+
+Put area groups on the proceedings page.
 
 Allow for groups with multiple sessions to have an agenda per session and minutes per session.
 
@@ -33,6 +37,8 @@ Reference: http://www.nostrum.com/~rjsparks/draft-sparks-genarea-proceedings-mat
 (Done) : Load bluesheets for recent N meetings into the datatracker (migration created to load 95 and 96).
 
 (Done) : Put recordings and blue sheets onto the the proceedings 
+
+(Done) Add "proceedings due dates" to Meeting similar to the submission cutoff dates. Make sure the secr meeting edit form is updated to allow manipulating them.
 
 ### Open Questions
 
