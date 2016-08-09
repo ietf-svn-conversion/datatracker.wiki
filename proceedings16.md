@@ -16,8 +16,6 @@ Ensure the links to the group goto the right grouphistory object.
 
 Create bootstrap version of materials upload page, https://datatracker.ietf.org/secr/proceedings/96/6lo/.  Ultimately it will be accessed from the Upload Edit Materials link on the session page, https://datatracker.ietf.org/meeting/96/session/rtcweb/.  This will facilitate the move to supporting attaching materials to specific sessions, rather than by group
 
-Put status updates on the proceedings
-
 Add a section for groups that didn't meet.
 
 Put area groups on the proceedings page.
@@ -41,6 +39,8 @@ Reference: http://www.nostrum.com/~rjsparks/draft-sparks-genarea-proceedings-mat
 (Done) : Ryan - once proceedings page is up add Introduction
 
 (Done) : Ryan - Acknowledgements: TextField on meeting
+
+(Done) : Put status updates on the proceedings
 
 ### Open Questions
 
