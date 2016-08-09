@@ -3,13 +3,11 @@
 ### Identified outstanding tasks
 
 
-Ryan - once proceedings page is up add Introduction section and contents
-* Acknowledgements: editable DBTemplate, see nomcom/2016/private
+Ryan - Introduction section contents
 * IETF Overview: DBTemplate & historical roles
 * Progress Report: on the fly??
 * Agenda: link
 * Attendees: import or dbtemplate
-
 
 
 Modify the bluesheet uploader to create bluesheet document objects and associate them with sessions. Form needs to allow uploader to select a session. Creation logic can be taken from the migration for 95 and 96 above.
@@ -39,6 +37,10 @@ Reference: http://www.nostrum.com/~rjsparks/draft-sparks-genarea-proceedings-mat
 (Done) Add "proceedings due dates" to Meeting similar to the submission cutoff dates. Make sure the secr meeting edit form is updated to allow manipulating them.
 
 (Done) Add a "proceedings finalized" bit to Meeting. Add a "finalize meeting" button to the proceedings page when viewed as secretariat. When pressed, set the finalized bit, and modify the sessionpresentation objects for drafts as described in the below draft. The warning badges (like "no minutes") should not appear when the finalized bit is set.
+
+(Done) : Ryan - once proceedings page is up add Introduction
+
+(Done) : Ryan - Acknowledgements: TextField on meeting
 
 ### Open Questions
 
