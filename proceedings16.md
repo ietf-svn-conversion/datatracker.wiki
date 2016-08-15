@@ -9,9 +9,6 @@ Ryan - Introduction section contents
 * Agenda: link
 * Attendees: import or dbtemplate
 
-
-Modify the bluesheet uploader to create bluesheet document objects and associate them with sessions. Form needs to allow uploader to select a session. Creation logic can be taken from the migration for 95 and 96 above.
-
 Ensure the links to the group goto the right grouphistory object.
 
 Create bootstrap version of materials upload page, https://datatracker.ietf.org/secr/proceedings/96/6lo/.  Ultimately it will be accessed from the Upload Edit Materials link on the session page, https://datatracker.ietf.org/meeting/96/session/rtcweb/.  This will facilitate the move to supporting attaching materials to specific sessions, rather than by group
@@ -41,6 +38,8 @@ Reference: http://www.nostrum.com/~rjsparks/draft-sparks-genarea-proceedings-mat
 (Done) : Ryan - Acknowledgements: TextField on meeting
 
 (Done) : Put status updates on the proceedings
+
+(Done): Modify the bluesheet uploader to create bluesheet document objects and associate them with sessions. Form needs to allow uploader to select a session. Creation logic can be taken from the migration for 95 and 96 above.
 
 ### Open Questions
 
