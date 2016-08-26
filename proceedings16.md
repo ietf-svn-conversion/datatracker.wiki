@@ -4,10 +4,14 @@
 
 
 Ryan - Introduction section contents
-* IETF Overview: DBTemplate & historical roles
+
 * Progress Report: on the fly??
 * Agenda: link
 * Attendees: import or dbtemplate
+
+Update IETF Overview template to use historical roles
+
+M Richards suggested having links on each group proceedings page to previous / next meeting
 
 Ensure the links to the group goto the right grouphistory object.
 
@@ -40,6 +44,8 @@ Reference: http://www.nostrum.com/~rjsparks/draft-sparks-genarea-proceedings-mat
 (Done) : Put status updates on the proceedings
 
 (Done): Modify the bluesheet uploader to create bluesheet document objects and associate them with sessions. Form needs to allow uploader to select a session. Creation logic can be taken from the migration for 95 and 96 above.
+
+(Done): IETF Overview.  Initial implementation with static template complete.  Next step add historical roles.
 
 ### Open Questions
 
