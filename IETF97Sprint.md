@@ -3,7 +3,7 @@
 
 ## Sprint Goals
 
-The IETF 97 Code Sprint in Berlin will, as always, let you work on fixing
+The IETF 97 Code Sprint in Seoul will, as always, let you work on fixing
 those things about the datatracker which you most urgently desire to
 do something about.
 
@@ -13,11 +13,10 @@ The Sprint will be run according to the [IETFSprintHowto](https://github.com/iet
 
 If you plan to participate, please sign up on the [IETF97SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF97SprintSignUp#) page.
 
-This sprint will take place from 9:30 to 18:00 in meeting room 
-[Koepenick I/II](https://datatracker.ietf.org/meeting/97/floor-plan?room=koepenick-i-ii).
+This sprint will take place from 9:30 to 18:00 in meeting room <TBD>.
 
 The coding will end 18:00 on the dot, with dinner afterwards.
-The meeting rooms map will help you find the way here: http://www.ietf.org/meeting/97/floor-plans.pdf
+The meeting rooms map will help you find the way here: <TBD>
 
 We have the mailing list "codesprints@ietf.org" to help with coordination and
 for use during the event. Please make sure you're subscribed before the event
@@ -32,7 +31,7 @@ see the [SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/wi
 During the sprint, please update the two tables below; this helps both with
 coordination and with getting the code merged, released, and deployed :-)
 
-See you in Berlin!
+See you in Seoul!
 
 
 ## This sprint's plan
@@ -50,10 +49,7 @@ It's quite all right to pick and complete multiple tasks :-)
 
 | **Who** | **Short Description** | **Related ticket numbers ** |
 | --- | --- | --- |
-| Suresh | | 1971 |
-| Suresh | | 1648 |
-| Pete | Generate message to Secretary and IESG when AD changes to "Approved" state | 797 |
-| Ben  | Make it easy to see what stream published RFCs came from in search results and summary forms | 764 |
+|           |                         |                               |
 
 
 ## Completed code ready for merge and release
