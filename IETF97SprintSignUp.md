@@ -11,17 +11,5 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Henrik Levkowetz|henrik@levkowetz.com | Yes | Yes | Yes | Yes | M |  |
 |Robert Sparks|rjs@nostrum.com |Yes | Yes | Yes | Yes | 3XL |  |
 |Russ Housley|housley@vigilsec.com|Yes |Getting better |  |  |  |  |
-|Tero Kivinen|kivinen@iki.fi|Somewhat |Somewhat |  |  |  |  |
-| Bartosz Balazinski|bartosz.balazinski@interdigital.com|A bit| A bit |  |  |  |  |
-|Jim Schaad|ietf@augustcellars.com|Yes|Somewhat|  |  |  |Planning on xml2rfc work|
-|Glen Barney|glen@amsl.com|Yes|Yes|  |  |  |Will be present to support|
-|Ryan Cross|rcross@amsl.com|Yes |Yes |  |  |  |  |
-|Tony Hansen|tony@att.com|Yes|Yes|  |  |  |working remotely on xml2rfc.ietf.org website|
-|Tom Pusateri|pusateri@bangj.com|Yes |Yes |  |  |  | Plane arrives 10:55 |
-|Ben Campbell|ben@nostrum.com|sort of|sort of|  |  |  |
-Primarily there as IESG tools liaison. Happy to test for people. May be in and out.|
-|Suresh Krishnan|suresh.krishnan@ericsson.com |Yes|A bit| |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|Pete Resnick|presnick@qti.qualcomm.com|Barely|Barely|  |  |  |Sorry for the late add|
-|Jari Arkko|jari.arkkok@piuha.net|Nope|Nope|  |  |  |Sorry for the late add. Working some statistics tool bug fixes.|
+
 
