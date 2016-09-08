@@ -8,22 +8,22 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 
 ## Imminent
 
-| Jul | Integrating group tracker creation/management into the datatracker |
+| Sep | improved Manual Post management |
 | --- | --- |
+| Sep | WG Wiki Glue |
+| Sep | Proceedings and Materials Management |
+| Oct | Review Tracking |
 
 ## Next in Queue
-| Additional working group states |
-| --- |
+
 | Schema related changes (document tags, external "related links" for groups) |
-| htmlized views of drafts and RFCs |
+| --- |
+| Additional working group states |
 | Upgrade to Django 1.8/1.9 |
 | Transition to PostgreSQL |
+| htmlized views of drafts and RFCs |
 | Performance research and optimization |  |
 
-## Will integrate into Queue when development projects complete
-| Manual Post Tracking |
-| --- |
-| Review Tracking |
 
 
    
