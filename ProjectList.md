@@ -32,5 +32,5 @@ Delivered projects are expected to be merged to trunk roughly according to the [
 | IPR Disclosure	| AMS | *Completed*			| [SoW](http://iaoc.ietf.org/documents/IPR-SOW-04.pdf)	   | rcross@amsl.com	|  [iprtools](https://github.com/ietf-svn-conversion/datatracker/tree/branch/amsl/iprtools) |            |          |
 | Liaison Extension       | AMS       | *Completed*                 | [SoW](http://iaoc.ietf.org/documents/liaison-sow-04.pdf) | rcross@amsl.com  |     |
 |                         |           |                               |                                                         |                  |   |   |   |
-| Manual Post Management  | Spherical Cow | *Completed* | [SoW](http://www.nostrum.com/~rjsparks/pmsow/manualpost-sow-00.pdf) | mdouglass@bedework.com | [manualpost](https://github.com/ietf-svn-conversion/datatracker/tree/branch/scow/track-manual-id-posts-6.31.1.dev0)  |   |   |
+| Manual Post Management  | Spherical Cow | *Delivered* | [SoW](http://www.nostrum.com/~rjsparks/pmsow/manualpost-sow-00.pdf) | mdouglass@bedework.com | [manualpost](https://github.com/ietf-svn-conversion/datatracker/tree/branch/scow/track-manual-id-posts-6.31.1.dev0)  |   |   |
 
