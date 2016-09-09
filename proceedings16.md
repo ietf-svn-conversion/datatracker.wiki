@@ -7,7 +7,7 @@ Ryan - Introduction section contents
 
 * Progress Report: on the fly??
 * Agenda: link
-* Attendees: import or dbtemplate
+* Attendees: import or dbtemplate.  UPDATE: Matt has implemented an export from registration
 
 Update IETF Overview template to use historical roles
 
