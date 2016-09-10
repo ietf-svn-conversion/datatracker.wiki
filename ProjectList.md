@@ -5,7 +5,7 @@
 
 | **Project**	| **Contr.** | **Status**	| **Date** | **Spec**                                                           |**Contact**		|**Code**                                                    |**Issues**|
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Review Tracker       | IOLA         | In Progress  | **Date** | [SoW](http://www.nostrum.com/~rjsparks/pmsow/review-tracker-sow-00.pdf) | olau@iola.dk       | [review-tracker](https://github.com/ietf-svn-conversion/datatracker/tree/branch/iola/review-tracker-1f7d4870a8ec57daf2f42a1619f61432bace8858)  |   |
+| Review Tracker       | IOLA         | In Progress  | - | [SoW](http://www.nostrum.com/~rjsparks/pmsow/review-tracker-sow-00.pdf) | olau@iola.dk       | [review-tracker](https://github.com/ietf-svn-conversion/datatracker/tree/branch/iola/review-tracker-1f7d4870a8ec57daf2f42a1619f61432bace8858)  |   |
 
 
 Delivered projects are expected to be merged to trunk roughly according to the [MergePlan](https://github.com/ietf-svn-conversion/datatracker/wiki/MergePlan)
