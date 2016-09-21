@@ -17,7 +17,7 @@ Ensure the links to the group goto the right grouphistory object.
 
 Add a section for groups that didn't meet.
 
-Put area groups on the proceedings page.
+
 
 
 
@@ -48,6 +48,8 @@ Reference: http://www.nostrum.com/~rjsparks/draft-sparks-genarea-proceedings-mat
 (Done): Create bootstrap version of materials upload page, https://datatracker.ietf.org/secr/proceedings/96/6lo/.  Ultimately it will be accessed from the Upload Edit Materials link on the session page, https://datatracker.ietf.org/meeting/96/session/rtcweb/.  This will facilitate the move to supporting attaching materials to specific sessions, rather than by group
 
 (Done): Allow for groups with multiple sessions to have an agenda per session and minutes per session.
+
+(Nothing to do): Put area groups on the proceedings page. (They're already there - just not in their own section, which is ok.)
 
 ### Open Questions
 
