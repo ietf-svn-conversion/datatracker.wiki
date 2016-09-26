@@ -8,10 +8,8 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 
 ## Imminent
 
-| Sep | improved Manual Post management |
+| Oct | WG Wiki Glue |
 | --- | --- |
-| Sep | WG Wiki Glue |
-| Sep | Proceedings and Materials Management |
 | Oct | Review Tracking |
 
 ## Next in Queue
