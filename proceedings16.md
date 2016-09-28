@@ -4,10 +4,7 @@
 
 
 Ryan - Introduction section contents
-
-* Progress Report: on the fly??
 * Agenda: link
-* Attendees: import or dbtemplate.  UPDATE: Matt has implemented an export from registration
 
 Update IETF Overview template to use historical roles
 
@@ -50,6 +47,10 @@ Reference: http://www.nostrum.com/~rjsparks/draft-sparks-genarea-proceedings-mat
 (Done): Allow for groups with multiple sessions to have an agenda per session and minutes per session.
 
 (Nothing to do): Put area groups on the proceedings page. (They're already there - just not in their own section, which is ok.)
+
+(Done): Ryan  Introduction Progress Report.  Optimized to run on demand (2-4 seconds)
+
+(Done): Ryan  Introduction Attendees: import to dbtemplate.  UPDATE: Matt has implemented an export from registration
 
 ### Open Questions
 
