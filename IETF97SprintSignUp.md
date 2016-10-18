@@ -13,5 +13,5 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Russ Housley|housley@vigilsec.com|Yes |Getting better | Yes | Yes | XXL |  |
 |Tero Kivinen|kivinen@iki.fi|Somewhat|Somewhat| Yes | Yes | XXL | |
 |Jari Arkko|jari.arkko@piuha.net|Uh... how hard could it be?|No way| Yes | No | L | |
-
+|Ryan Cross|rcross@amsl.com| Yes | Yes | Yes | Yes | M |  |
 
