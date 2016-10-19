@@ -14,4 +14,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Tero Kivinen|kivinen@iki.fi|Somewhat|Somewhat| Yes | Yes | XXL | |
 |Jari Arkko|jari.arkko@piuha.net|Uh... how hard could it be?|No way| Yes | No | L | |
 |Ryan Cross|rcross@amsl.com| Yes | Yes | Yes | Yes | M |  |
-
+|Lars Eggert|lars@netapp.com| Yes | Yes | Yes | Yes | L |   |
