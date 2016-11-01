@@ -16,3 +16,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Ryan Cross|rcross@amsl.com| Yes | Yes | Yes | Yes | M |  |
 |Lars Eggert|lars@netapp.com| Yes | Yes | Yes | Yes | L |   |
 |Jean Mahoney|mahoney@nostrum.com|snek|I know it was named after a jazz guitarist|Yes|Yes|No, thank you |Can test UIs|
+|Pete Resnick|presnick@qti.qualcomm.com|Barely|Barely|Yes|Yes|XL| |
