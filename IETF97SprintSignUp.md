@@ -17,3 +17,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Lars Eggert|lars@netapp.com| Yes | Yes | Yes | Yes | L |   |
 |Jean Mahoney|mahoney@nostrum.com|snek|I know it was named after a jazz guitarist|Yes|Yes|No, thank you |Can test UIs|
 |Pete Resnick|presnick@qti.qualcomm.com|Barely|Barely|Yes|Yes|XL| |
+|Adam Roach|adam@nostrum.com|Passibly|Passibly|Yes|Yes|XL|I plan to re-do the horrible javascript atrocity that I checked into the tree so long ago :)|
