@@ -8,9 +8,9 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 
 ## Imminent
 
-| Oct | WG Wiki Glue |
+| Nov | WG Wiki Glue |
 | --- | --- |
-| Oct | Review Tracking |
+| Nov | Review Tracking |
 
 ## Next in Queue
 
