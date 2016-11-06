@@ -19,3 +19,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Pete Resnick|presnick@qti.qualcomm.com|Barely|Barely|Yes|Yes|XL| |
 |Adam Roach|adam@nostrum.com|Passibly|Passibly|Yes|Yes|XL|I plan to re-do the horrible javascript atrocity that I checked into the tree so long ago :)|
 |Ben Campbell|ben@nostrum.com|rusty|really rusty|Yes|Yes|XXL|Available to test stuff. At least partly there as IESG Tools Liaison.|
+|Shibendu Debbarma|shibendu@gmail.com|Yes|somewhat|Yes|Yes|XL| I will attend|
