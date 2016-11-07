@@ -8,9 +8,9 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 
 ## Imminent
 
-| Nov | Review Tracking        |
-| --- | --- |
 | Nov | IETF 97 Sprint         |
+| --- | --- |
+| Nov | Review Tracking        |
 | Nov | Upgrade to Django 1.8  |
 
 ## Next in Queue
