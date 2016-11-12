@@ -34,12 +34,6 @@ Steps
    successfully running the ``hello-world`` example in a terminal
    window ( ``$ docker run hello-world``).
 
-   For Mac OS X: The DockerToolbox setup will create a ``default`` Docker
-   VirtualBox virtual machine with 2048MB of RAM. This is currently not
-   sufficient to run the migrations in Step 5. In order to fix this, open
-   the memory settings for the ``default`` VM in VirtualBox, and increase
-   available RAM. 4096MB is sufficient, less might work but not yet tested.
-
 
 #. Check out your datatracker branch as usual, in a suitable directory.
    We'll assume ``~/src/dt/`` here, and assume you are ``'coder'`` and the current release is ``'6.18.1.dev0``'::
