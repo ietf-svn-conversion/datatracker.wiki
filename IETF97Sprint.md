@@ -49,6 +49,7 @@ It's quite all right to pick and complete multiple tasks :-)
 
 | **Who** | **Short Description** | **Related ticket numbers ** |
 | --- | --- | --- |
+| Jari          |  arkko.com author statistics revival (bring server up, update screen scraping to work again)    |    -                           |
 |           |                         |                               |
 
 
