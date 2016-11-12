@@ -220,8 +220,8 @@ install it as usual, for instance with `pip`:
    ```
     $ pip install virtualenv
     $ cd <<version>>
-    $ virtualenv .
-    $ source bin/activate
+    $ virtualenv env
+    $ source env/bin/activate
    ```
 If you want to read more, there's the [virtualenv documentation](https://virtualenv.pypa.io/en/latest/).
 
