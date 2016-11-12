@@ -140,7 +140,7 @@ Steps
 
 
 ..  _Docker: https://www.docker.com/
-..  _`List of Installation Instructions`: https://docs.docker.com/v1.8/installation/
+..  _`List of Installation Instructions`: https://www.docker.com/products/overview#/install_the_platform
 ..  _VirtualBox: https://www.virtualbox.org/
 
 
