@@ -21,4 +21,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Ben Campbell|ben@nostrum.com|rusty|really rusty|Yes|Yes|XXL|Available to test stuff. At least partly there as IESG Tools Liaison.|
 |Shibendu Debbarma|shibendu@gmail.com|Yes|somewhat|Yes|Yes|XL| I will attend|
 |Suresh Krishnan|suresh.krishnan@ericsson.com| Yes | A bit | Yes | Unsure | L/XL | Vegetarian |
-|Dave Allan     |david.i.allan@ericsson.com  |some | No     | Yes    | Unsure  |   L  | none |
+|Dave Allan     |david.i.allan@ericsson.com  |some | No     | Yes    | Unsure  |   L  | Newbie |
