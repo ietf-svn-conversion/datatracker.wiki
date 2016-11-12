@@ -199,6 +199,8 @@ The suggested settings_local configuration for local files above is crafted to u
 
 Note that this set of files is large. As of Mar 2014, it will take about 3Gb.
 
+In addition to that the tests requires that devsync/www6s/proceedings/ directory existis, you do not need to download the them all, just make sure the directory exists.
+
 If you need local copies of the past proceedings (if you're working on the proceedings pages for example),
 you can get them with
 ```
