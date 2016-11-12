@@ -49,9 +49,8 @@ It's quite all right to pick and complete multiple tasks :-)
 
 | **Who** | **Short Description** | **Related ticket numbers ** |
 | --- | --- | --- |
-| Jari          |  arkko.com author statistics revival (bring server up, update screen scraping to work again)    |    -                           |
-|           |                         |                               |
-
+| Jari      |  arkko.com author statistics revival (bring server up, update screen scraping to work again)  |    -  |
+| Jean | cleaning up an ambiguous dialog box on canceling a submission | 1404 |
 
 ## Completed code ready for merge and release
 
