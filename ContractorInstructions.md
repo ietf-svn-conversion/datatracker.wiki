@@ -265,7 +265,7 @@ datatracker (A Django project, using the Django `manage.py` management
 command):
 
    * Check out the release from repository in a version-named directory
-   * Run `virtualenv`" on the top directory
+   * Run `virtualenv env`" in the top directory
    * Activate the environment
    * Run `pip install --upgrade -r requirements.txt`
    * Run (if needed) `.../manage.py collectstatic`
