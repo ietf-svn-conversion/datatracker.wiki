@@ -1,6 +1,8 @@
 # Sprint Coder Setup
 
-*** This page provides instructions for setting up a development environment directly on your hardware. If you are interested in getting running quickly, consider following the instructions at [http://trac.tools.ietf.org/tools/ietfdb/wiki/Docker](http://trac.tools.ietf.org/tools/ietfdb/wiki/Docker) instead. ***
+** This page provides instructions for setting up a development environment directly on your
+hardware. If you are interested in getting up and running quickly, consider following the
+instructions at [Docker](https://github.com/ietf-svn-conversion/datatracker/wiki/Docker#) instead. This is now the recommended way to set up.**
 
 ## Prerequisites
 
