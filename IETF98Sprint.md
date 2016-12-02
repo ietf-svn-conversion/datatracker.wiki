@@ -3,7 +3,7 @@
 
 ## Sprint Goals
 
-The IETF 98 Code Sprint in Seoul will, as always, let you work on fixing
+The IETF 98 Code Sprint in Chicago will, as always, let you work on fixing
 those things about the datatracker which you most urgently desire to
 do something about.
 
@@ -16,7 +16,8 @@ If you plan to participate, please sign up on the [IETF98SprintSignUp](https://g
 This sprint will take place from 9:30 to 18:00 in meeting room Park Studio.
 
 The coding will end 18:00 on the dot, with dinner afterwards.
-The meeting rooms map will help you find the way here: https://www.ietf.org/meeting/98/floor-plans.pdf
+The meeting rooms map will help you find the way here: 
+https://datatracker.ietf.org/meeting/98/floor-plan
 
 We have the mailing list "codesprints@ietf.org" to help with coordination and
 for use during the event. Please make sure you're subscribed before the event
@@ -49,8 +50,8 @@ It's quite all right to pick and complete multiple tasks :-)
 
 | **Who** | **Short Description** | **Related ticket numbers ** |
 | --- | --- | --- |
-| Jari      |  arkko.com author statistics revival (bring server up, update screen scraping to work again)  |    -  |
-| Jean | cleaning up an ambiguous dialog box on canceling a submission | 1404 |
+|           |                         |                               |
+
 
 ## Completed code ready for merge and release
 
