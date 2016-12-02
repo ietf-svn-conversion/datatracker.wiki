@@ -1,6 +1,6 @@
 ```rst
 
-==============================================###### Datatracker Development in a Docker Container (beta)==============================================
+==============================================###### Datatracker Development in a Docker Container==============================================
 
 
 Intro
@@ -110,9 +110,16 @@ Steps
 
    Note the IP address ``0.0.0.0`` used to make the dev server bind
    to all addresses.  The internal port 8000 has been mapped to port
-   8000 externally, too.  In order to find the IP address of the
-   VirtualBox, run ``'$ docker-machine ip'`` *outside* the virtual
-   environment::
+   8000 externally, too.  If you are using a recent native Docker for
+   Mac or Docker for Windows install, you will find the datatracker
+   on localhost:8000::
+
+      ~/src/dt/6.8.2.dev0/ $ open http://localhost:8000/
+
+   If you are running an older install of Docker,
+   you may have to find the IP address of the VirtualBox which provides
+   the virtual environment.  If so, run ``'$ docker-machine ip'`` *outside*
+   the virtual environment::
 
       ~/src/dt/6.8.2.dev0/ $ docker-machine ip
       192.168.59.103
