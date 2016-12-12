@@ -8,26 +8,19 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 
 ## Imminent
 
-| Nov | IETF 97 Sprint         |
+| Dec | Upgrade to Django 1.8  |
 | --- | --- |
-| Nov | Review Tracking        |
-| Nov | Upgrade to Django 1.8  |
+| Dec | Upgrade to Django 1.9|
 
 ## Next in Queue
 
-| Upgrade to Django 1.9/1.10 |
+| Upgrade to Django 1.10 |
 | --- |
-| Document author records cleanup |
-| Submission events cleanup |
-| Schema related changes (document tags, external "related links" for groups) |
-| Additional working group states |
-| Revisit Yang module checks.  Additional checking, nightly updates, and more. |
-| Revisit photo uploads: Add photo upload for people with roles, and more |
-| Revisit floorplans: Add room coordinate input tool (javascript), and more. |
-| Add support for IAB Programs |
-| Performance analysis and optimisations. |
-| Htmlization library breakout, and use in datatracker rendering. |
+| Batch of cleanup and schema changes |
+| HTMLization of document views |
+| IAB programs |
 
+More detail on these items (and current thinking on what comes after them is captured at <https://trac.tools.ietf.org/tools/ietfdb/browser/trunk/PLAN>
 
 
    
