@@ -10,7 +10,7 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 
 | Dec | Upgrade to Django 1.8  |
 | --- | --- |
-| Dec | Upgrade to Django 1.9|
+| Dec | Upgrade to Django 1.9 |
 
 ## Next in Queue
 
