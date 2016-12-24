@@ -13,4 +13,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Russ Housley    |housley@vigilsec.com | Yes | Getting better | Yes | Yes | XXL |  |
 |Scott Mansfield |scott.mansfield@ericsson.com | Yes | No | Yes | Yes | XL |  |
 |Dave Allan |david.i.allan@ericsson.com | WIP | WIP | Yes | Yes | L |  |
-|Peter Yee |peter@akayla.com | WIP | WIP | Yes | Yes | L |  |
+|Peter Yee |peter@akayla.com | WIP | No | Yes | Yes | L |  |
