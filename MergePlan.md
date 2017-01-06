@@ -8,15 +8,15 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 
 ## Imminent
 
-| Dec | Upgrade to Django 1.8  |
+
+| Jan | Upgrade to Django 1.9 |
 | --- | --- |
-| Dec | Upgrade to Django 1.9 |
+| Jan | Upgrade to Django 1.10 |
 
 ## Next in Queue
 
-| Upgrade to Django 1.10 |
-| --- |
 | Batch of cleanup and schema changes |
+| --- |
 | HTMLization of document views |
 | IAB programs |
 
