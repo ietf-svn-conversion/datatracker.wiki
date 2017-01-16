@@ -15,6 +15,11 @@ image which provides the dependencies needed to run the datatracker, and it's no
 available for beta testing.  Hopefully this should make it substantially easier to
 get started with datatracker development.
 
+The docker image is available from 
+https://hub.docker.com/r/ietf/datatracker-environment/,
+but there are still preliminary steps needed to set up the database -- just pulling the image
+won't get you a complete working datatracker environment.  Here are the steps:
+
 Steps
 =====
 
