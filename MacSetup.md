@@ -5,8 +5,8 @@ The list assumes a new install of Lion. If you have set up any of these componen
 * Install XCode, and the command line tools optional package
 * Install MacPorts
 * port install subversion
-* port install mysql55 and mysql55-server
-* create /etc/my.cnf (macports location: /opt/local/etc/mysql55/my.cnf) and put the following in it. Remember the default_storage_engine line - it may change soon.
+* port install mysql56 and mysql56-server
+* create /etc/my.cnf (macports location: /opt/local/etc/mysql56/my.cnf) and put the following in it. Remember the default_storage_engine line - it may change soon.
 ```
 [mysqld]
 max_allowed_packet=16M
@@ -15,15 +15,15 @@ wait_timeout=604800
 interactive_timeout=604800
 default_storage_engine=MyISAM
 ```
-* Follow the instructions printed during the install of mysql55-server to create the initial mysql database, and start the server. As of this edit, those steps should be:
+* Follow the instructions printed during the install of mysql56-server to create the initial mysql database, and start the server. As of this edit, those steps should be:
 ```
-/opt/local/lib/mysql55/bin/mysql_install_db --user=mysql
-port load mysql55-server 
+/opt/local/lib/mysql56/bin/mysql_install_db --user=mysql
+port load mysql56-server 
 ```
 * port install mysql_select
-* port select --set mysql mysql55 
+* port select --set mysql mysql56
 * port install python27
-* port install py27-mysql +mysql55
+* port install py27-mysql +mysql56
 * port install py27-pip
 * port install py27-pyflakes
 * port install py27-cssselect
