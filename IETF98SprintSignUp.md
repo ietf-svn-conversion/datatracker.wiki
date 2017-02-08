@@ -15,3 +15,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Dave Allan |david.i.allan@ericsson.com | WIP | WIP | Yes | Yes | L |  |
 |Peter Yee |peter@akayla.com | WIP | No | Yes | Yes | L |  |
 |Lars Eggert |lars@netapp.com | Sorta | Sorta | Yes | Yes | don't need one |  |
+|Tero Kivinen|kivinen@iki.fi | Somewhat | Somewhat | Yes | Yes | XXL | |
