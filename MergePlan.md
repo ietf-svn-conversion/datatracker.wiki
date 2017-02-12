@@ -9,18 +9,18 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 ## Imminent
 
 
-| Jan | Upgrade to Django 1.9 |
+| Feb | Upgrade to Django 1.10 |
 | --- | --- |
-| Jan | Upgrade to Django 1.10 |
+| Feb | Batch of cleanup and schema changes |
 
 ## Next in Queue
 
-| Batch of cleanup and schema changes |
-| --- |
 | HTMLization of document views |
+| --- |
 | IAB programs |
 
 More detail on these items (and current thinking on what comes after them is captured at <https://trac.tools.ietf.org/tools/ietfdb/browser/trunk/PLAN>
+
 
 
    
