@@ -13,7 +13,7 @@ The Sprint will be run according to the [IETFSprintHowto](https://github.com/iet
 
 If you plan to participate, please sign up on the [IETF98SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF98SprintSignUp#) page.
 
-This sprint will take place from 9:30 to 18:00 in meeting room Park Studio.
+This sprint will take place from 9:30 to 18:00 in meeting room Vevey 3.
 
 The coding will end 18:00 on the dot, with dinner afterwards.
 The meeting rooms map will help you find the way here: 
@@ -32,7 +32,7 @@ see the [[SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/w
 During the sprint, please update the two tables below; this helps both with
 coordination and with getting the code merged, released, and deployed :-)
 
-See you in Seoul!
+See you in Chicago!
 
 
 ## This sprint's plan
