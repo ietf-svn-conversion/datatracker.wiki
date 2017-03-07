@@ -15,5 +15,16 @@ Build the initial text converter, then go on with the 2to3 converter, preptool, 
 * RFClint
 * XML Diff
 
-## Timeline
+## Planning Timeline (subject to change)
 
+|2017|Mid April    |text converter to v2 |
+| --- | --- | --- |
+|    |Mid April    |svgcheck |
+|    |End April    |v2 to v3 converter |
+|    |Mid May      |rfclint |
+|    |Mid June     |preptool |
+|    |End August   |v3 to text (xml2rfc) |
+|    |Early October|xml diff |
+|2018|Mid January  |text converter to v3 and idnits |
+|    |Early April  |v3 to html (xml2rfc) |
+|    |Mid April    |v3 to pdf (xml2rfc) |
