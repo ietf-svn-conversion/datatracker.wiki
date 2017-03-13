@@ -9,15 +9,20 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 ## Imminent
 
 
-| Feb | Upgrade to Django 1.10 |
+| Mar | HTMLization of document views |
 | --- | --- |
-| Feb | Batch of cleanup and schema changes |
+| Mar | Improved YANG extraction and checking |
+| Apr | Move Downref registry into the datatracker |
+| Apr | Recent Ballots page for IESG |
 
 ## Next in Queue
 
-| HTMLization of document views |
+| Structural improvements to email handling |
 | --- |
-| IAB programs |
+| API for Meetecho to associate recordings with sessions |
+| Improvements to floorplans and photo uploads |
+| Migration to Python 3.0 |
+
 
 More detail on these items (and current thinking on what comes after them is captured at <https://trac.tools.ietf.org/tools/ietfdb/browser/trunk/PLAN>
 
