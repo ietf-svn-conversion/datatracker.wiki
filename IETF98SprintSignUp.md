@@ -18,3 +18,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Tero Kivinen|kivinen@iki.fi | Somewhat | Somewhat | Yes | Yes | XL | |
 |Ryan Cross|rcross@amsl.com| Yes | Yes            | Yes | Yes | M   |  |
 |Ben Campbell|ben@nostrum.com|Rusty|really rusty|Yes|Yes|XXL|Mainly there as IESG tools liaison. Happy to help test stuff. Might even code something.|
+|Jean Mahoney|mahoney@nostrum.com| No | No | Yes | Yes | don't need one |Willing to test |
