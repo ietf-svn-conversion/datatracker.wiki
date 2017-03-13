@@ -11,7 +11,7 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 
 | Mar | HTMLization of document views |
 | --- | --- |
-| Mar | Improved YANG extraction and checking |
+| Apr | Improved YANG extraction and checking |
 | Apr | Move Downref registry into the datatracker |
 | Apr | Recent Ballots page for IESG |
 
