@@ -43,9 +43,9 @@ Steps
 
 
 #. Check out your datatracker branch as usual, in a suitable directory.
-   We'll assume ``~/src/dt/`` here, and assume you are ``'coder'`` and the current release is ``'6.18.1.dev0``'::
+   We'll assume ``~/src/dt/`` here, and assume you are ``'coder'`` and the current release is ``'6.48.1.dev0``'::
 
-      ~/src/dt/ $ svn co https://svn.tools.ietf.org/svn/tools/ietfdb/personal/coder/6.18.1.dev0
+      ~/src/dt/ $ svn co https://svn.tools.ietf.org/svn/tools/ietfdb/personal/coder/6.48.1.dev0
 
    If your host machine uses a locale in which dates may contain UTF-8
    characters, the ``ietf/__init__.py`` file may contain characters with
@@ -60,22 +60,22 @@ Steps
 
    Either run::
 
-      ~/src/dt/6.8.2.dev0/ $ docker/setupdb
+      ~/src/dt/6.48.1.dev0/ $ docker/setupdb
 
    or do this step-by-step: fetch down a pre-built copy of the datatracker
    database, place it in the ``data`` directory, unpack it, and fix permissions::
 
-      ~/src/dt/6.8.2.dev0/ $ cd data
-      ~/src/dt/6.8.2.dev0/data/ $ wget https://www.ietf.org/lib/dt/sprint/ietf_utf8.bin.tar.bz2
-      ~/src/dt/6.8.2.dev0/data/ $ tar xjf ietf_utf8.bin.tar.bz2
-      ~/src/dt/6.8.2.dev0/data/ $ chmod -R go+rwX mysql
+      ~/src/dt/6.48.1.dev0/ $ cd data
+      ~/src/dt/6.48.1.dev0/data/ $ wget https://www.ietf.org/lib/dt/sprint/ietf_utf8.bin.tar.bz2
+      ~/src/dt/6.48.1.dev0/data/ $ tar xjf ietf_utf8.bin.tar.bz2
+      ~/src/dt/6.48.1.dev0/data/ $ chmod -R go+rwX mysql
 
 
 #. In the ``docker/`` directory you'll also find a wrapper script named
    ``'run'``.  We will be using the wrapper to run a pre-built docker
    image fetched from the docker hub::
 
-      ~/src/dt/6.8.2.dev0/ $ docker/run
+      ~/src/dt/6.48.1.dev0/ $ docker/run
 
    This will pull down the latest docker ietf/datatracker-environment image,
    start it up with appropriate settings, map the internal ``/var/lib/mysql/``
