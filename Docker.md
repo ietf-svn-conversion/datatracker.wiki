@@ -20,8 +20,10 @@ https://hub.docker.com/r/ietf/datatracker-environment/,
 but there are still preliminary steps needed to set up the database -- just pulling the image
 won't get you a complete working datatracker environment.  Here are the steps:
 
-Steps (last verified to be correct for 6.48.1.dev0)
+Steps 
 =====
+
+(verified to be correct for 6.48.1.dev0)
 
 #. Set up Docker on your preferred platform.  Official installers
    exist for many Linux flavours, OS X, Windows and Cloud services.
