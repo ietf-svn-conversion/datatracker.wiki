@@ -20,7 +20,7 @@ https://hub.docker.com/r/ietf/datatracker-environment/,
 but there are still preliminary steps needed to set up the database -- just pulling the image
 won't get you a complete working datatracker environment.  Here are the steps:
 
-Steps
+Steps (last verified to be correct for 6.48.1.dev0)
 =====
 
 #. Set up Docker on your preferred platform.  Official installers
@@ -83,10 +83,14 @@ Steps
    datatracker.
 
 
+#. Start by making sure you have fresh and current copies of the dependencies::
+
+       (virtual) $ pip install --upgrade -r requirements.txt
+
 #. When you get to this point, and also every time you return to the docker image after
    some time has elapsed, it is recommended that you download and load the latest database
    dump.  The ``docker/setupdb`` step above gives you a basic copy of the database, but
-   that copy isn't updated as often as the dayly snapshots.  To download and load the
+   that copy isn't updated as often as the daily snapshots.  To download and load the
    latest daily snapshot, run::
 
        (virtual) $ docker/updatedb
@@ -94,14 +98,13 @@ Steps
    This command will take some time to run; it will first download the latest available
    daily snapshot, and then load that into the database.  It should take between 5 and
    10 minutes in total, if you have decent connectivity, and are running on reasonably
-   new hardware (this statement has a timestamp of 2016).
+   new hardware (this statement has a timestamp of Mar-2017).
 
+#. (Temporary workaround) If it does not already exist, create the following directory::
 
-#. (Updated for 6.18.1 - see the page history for older releases). Start by making sure you have fresh and current copies of the dependencies::
-
-       (virtual) $ pip install --upgrade -r requirements.txt
+       (virtual) $ mkdir test/data/proceedings
    
-   Then make sure the migrations have all been run against the database::
+#. Make sure the migrations have all been run against the database::
 
        (virtual) $ ietf/manage.py migrate
 
