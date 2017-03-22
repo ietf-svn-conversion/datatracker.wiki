@@ -21,3 +21,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Jean Mahoney|mahoney@nostrum.com| No | No | Yes | Yes | don't need one |Willing to test |
 |Christian O'Flaherty|oflaherty@isoc.org|roughly|roughly|No|No|L|will attend hackathon too|
 |Pete Resnick|presnick@qti.qualcomm.com|A bit|A bit|Yes|Probably|XL| |
+|Alia Atlas|akatlas@gmail.com|rusty but yes|just tutorial|no|no|don't need one| |
