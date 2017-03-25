@@ -138,7 +138,7 @@ Steps
 
 #. The container has empty directories to hold the files the datatracker uses. You'll find them under data/developers. You can put files in the directories individually if and when you need them. (For instance, you can put drafts in data/developers/ietf-ftp/internet-drafts one at a time to see them displayed on the document's main page in your test instance - otherwise, you'll simply get a "cannot read" message.) Alternatively, you can  use rsync to get all of the current files (warning - this takes about 3 Gb) ::
 
-       (virtual) $ rsync rsync.ietf.org::developers data/developers/ # but only if you have the space and time
+       (virtual) $ rsync -avz rsync.ietf.org::developers/ data/developers/ # but only if you have the space and time
 
    Note that the settings_local.py this container provides forces the draft repository and draft archive to be the same directory. Feel free to separate them if you are already keeping a full copy of the draft archive separately (or want to mirror it into data from rsync.ietf.org::id-archive (about 6Gb)).
 
