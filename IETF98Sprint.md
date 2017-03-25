@@ -48,9 +48,9 @@ Please consider the higher priority items first. If you're looking for a short t
 Please fill in the following table when you've picked a task for the sprint.
 It's quite all right to pick and complete multiple tasks :-)
 
-| **Who** | **Short Description** | **Related ticket numbers ** |
+| **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
-|           |                         |                               |
+| Jean      | Review Request e-mail Should Include Requester and ID Name  | 2144                          |
 
 
 ## Completed code ready for merge and release
