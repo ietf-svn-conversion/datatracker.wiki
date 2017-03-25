@@ -6,9 +6,8 @@ Please add yourself to this list if you will be coming to the [code sprint befor
 
 We're expecting that you'll have your laptop - if that's not the case, please note so in the comments.
 
-|**Name**|**Email Address**|**Familiar with python?**|**Familiar with django?**|**Lunch?**|**Dinner?**|**T-shirt size**|**Comments**|
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|Henrik Levkowetz|henrik@levkowetz.com | Yes | Yes            | Yes | Yes | M   |  |
+|**Name**|**Email Address**|**Familiar with python?**|**Familiar with django?**|**Lunch?**|**Dinner?**|''Yz.com | Yes | Yes            | Yes | Yes | M   |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |Robert Sparks   |rjs@nostrum.com      | Yes | Yes            | Yes | Yes | 3XL |  |
 |Russ Housley    |housley@vigilsec.com | Yes | Getting better | Yes | Yes | XXL |  |
 |Scott Mansfield |scott.mansfield@ericsson.com | Yes | No | Yes | Yes | XL |  |
@@ -23,3 +22,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Pete Resnick|presnick@qti.qualcomm.com|A bit|A bit|Yes|Probably|XL| |
 |Alia Atlas|akatlas@gmail.com|rusty but yes|just tutorial|no|no|don't need one| |
 |Tom Pusateri|pusateri@bangj.com | Yes | Yes            | Yes | Yes | L   |  iPhone/iPad app Maps & Calendars |
+|Barbara Stark|bs7652@att.com|Yes|No|No|No| | |
