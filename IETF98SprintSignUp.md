@@ -23,3 +23,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Pete Resnick|presnick@qti.qualcomm.com|A bit|A bit|Yes|Probably|XL| |
 |Alia Atlas|akatlas@gmail.com|rusty but yes|just tutorial|no|no|don't need one| |
 |Tom Pusateri|pusateri@bangj.com | Yes | Yes            | Yes | Yes | L   |  iPhone/iPad app Maps & Calendars |
+|Sue Hares|shares@ndzh.com | No  | No | No | No | No |I would like to do testing|
