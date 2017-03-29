@@ -32,10 +32,11 @@ Steps
    Docker containers require the services of an underlying Linux API,
    which means that on OS X and Windows, these have to be provided
    by a virtual machine which runs a minimal Linux image.  The virtual
-   machine used on non-Linux platforms is commonly VirtualBox.  On Linux
+   machine used on non-Linux platforms is docker-machine.  On Linux
    kernels with version 3.8 or later, no virtual machine is needed, as
    the docker images can be fully supported with the native kernel
-   services.
+   services.  Trying to install a virtual machine to run Docker on
+   a Linux host will make everything more complicated; so don't.
 
    Please follow the Docker installations all the way through to 
    successfully running the ``hello-world`` example in a terminal
