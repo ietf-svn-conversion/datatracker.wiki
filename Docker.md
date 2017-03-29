@@ -38,6 +38,14 @@ Steps
    services.  Trying to install a virtual machine to run Docker on
    a Linux host will make everything more complicated; so don't.
 
+   * Note on Debian installation:  The following worked for me on
+     a Debian 3.16 box:
+
+     - $ sudo apt-get install docker.io
+     - $ sudo usermod -a -G docker $LOGNAME
+     - (exit shell and log in again to make new group membership active)
+     - $ docker run hello-world
+
    Please follow the Docker installations all the way through to 
    successfully running the ``hello-world`` example in a terminal
    window ( ``$ docker run hello-world``).
