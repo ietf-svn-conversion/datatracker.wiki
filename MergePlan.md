@@ -8,10 +8,8 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 
 ## Imminent
 
-
-| Mar | HTMLization of document views |
-| --- | --- |
 | Apr | Improved YANG extraction and checking |
+| --- | --- |
 | Apr | Move Downref registry into the datatracker |
 | Apr | Recent Ballots page for IESG |
 
