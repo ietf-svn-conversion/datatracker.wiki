@@ -8,9 +8,9 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 
 ## Imminent
 
-| Apr | Improved YANG extraction and checking |
-| --- | --- |
 | Apr | Move Downref registry into the datatracker |
+| --- | --- |
+| Apr | Improved YANG extraction and checking |
 | Apr | Recent Ballots page for IESG |
 
 ## Next in Queue
