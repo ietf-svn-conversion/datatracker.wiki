@@ -5,9 +5,8 @@
 
 | **Project**	| **Contr.** | **Status**	| **Date** | **Spec**                                                           |**Contact**		|**Code**                                                    |**Issues**|
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Review Tracker       | IOLA         | In Progress  | - | [SoW](http://www.nostrum.com/~rjsparks/pmsow/review-tracker-sow-00.pdf) | olau@iola.dk       | [review-tracker](https://github.com/ietf-svn-conversion/datatracker/tree/branch/iola/review-tracker-1f7d4870a8ec57daf2f42a1619f61432bace8858)  |   |
-| Mail Archive Improvements | AMS         | In Progress  | - |  RFC7842 | rcross@amsl.com    | [mailarch](https://trac.tools.ietf.org/tools/ietfdb/browser/mailarch)  |   |
-| Author Stats         | IOLA         | To be started  | - |  RFC7760 | olau@iola.dk      |   |   |
+| Mail Archive Improvements | AMS         | Nearing completion  | - |  RFC7842 | rcross@amsl.com    | [mailarch](https://trac.tools.ietf.org/tools/ietfdb/browser/mailarch)  |   |
+| Author Stats         | IOLA         | Nearing completion  | - |  RFC7760 | olau@iola.dk      |   |   |
 
 Delivered projects are expected to be merged to trunk roughly according to the [MergePlan](https://github.com/ietf-svn-conversion/datatracker/wiki/MergePlan)
 
@@ -33,6 +32,7 @@ Delivered projects are expected to be merged to trunk roughly according to the [
 | IPR Disclosure       |AMS           |*Completed* | 2014-12-12 | [SoW](http://iaoc.ietf.org/documents/IPR-SOW-04.pdf)                  |rcross@amsl.com       | [iprtools](https://github.com/ietf-svn-conversion/datatracker/tree/branch/amsl/iprtools)                       |    |
 | Liaison Extension    |AMS           |*Completed* | 2015-10-09 | [SoW](http://iaoc.ietf.org/documents/liaison-sow-04.pdf)              |rcross@amsl.com       |                                                              |  |
 | Manual draft posting |Spherical Cow |*Completed* | 2016-08-31 | [SoW](http://www.nostrum.com/~rjsparks/pmsow/manualpost-sow-00.pdf)   |mdouglass@bedework.com| [manualpost](https://github.com/ietf-svn-conversion/datatracker/tree/branch/scow/track-manual-id-posts-6.31.1.dev0) |   |
+| Review Tracker       | IOLA         | In Progress  | - | [SoW](http://www.nostrum.com/~rjsparks/pmsow/review-tracker-sow-00.pdf) | olau@iola.dk       | [review-tracker](https://github.com/ietf-svn-conversion/datatracker/tree/branch/iola/review-tracker-1f7d4870a8ec57daf2f42a1619f61432bace8858)   |
 |                      |              |              |            |								      |                      |                                                              |  |
 | ...                  |              |              |            |								      |                      |                                                              |  |
 |                      |              |              |            |								      |                      |                                                              |  |
