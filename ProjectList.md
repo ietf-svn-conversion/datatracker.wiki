@@ -19,12 +19,12 @@ Delivered projects are expected to be merged to trunk roughly according to the [
 ## RFC Formatting
 | **Project**	| **Contr.** | **Status**	| **Date** | **Spec**                                                           |**Contact**		|**Code**                                                    |**Issues**|
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| RFC Formatter        |              |              |            | [SoW](http://www.nostrum.com/~rjsparks/rfced/PublicationFormatter-08.pdf) |                  |                                                              |  |
-| RFC Text Converter   |              |              |            | [SoW](http://www.nostrum.com/~rjsparks/rfced/TextSubmissionConverter-06.pdf) |               |                                                              |  |
-| idnits port/extend   |              |              |            | [SoW](http://www.nostrum.com/~rjsparks/rfced/idnits-05.pdf)           |                      |                                                              |  |
-| rfclint              |              |              |            | [SoW](http://www.nostrum.com/~rjsparks/rfced/rfclint-06.pdf)          |                      |                                                              |  |
-| svgcheck             |              |              |            | [SoW](http://www.nostrum.com/~rjsparks/rfced/svgcheck-04.pdf)         |                      |                                                              |  |
-| xmldiff              |              |              |            | [SoW](http://www.nostrum.com/~rjsparks/rfced/xmlDiff-05.pdf)          |                      |                                                              |  |
+| RFC Formatter        |   ElfTools   |   pending         |            | [SoW](http://www.nostrum.com/~rjsparks/rfced/PublicationFormatter-08.pdf) |     henrik@levkowetz.com             |                                                              |  |
+| RFC Text Converter   |   ElfTools   |   started          |            | [SoW](http://www.nostrum.com/~rjsparks/rfced/TextSubmissionConverter-06.pdf) |  henrik@levkowetz.com             |                                                              |  |
+| idnits port/extend   |  ElfTools    |   pending          |            | [SoW](http://www.nostrum.com/~rjsparks/rfced/idnits-05.pdf)           |  henrik@levkowetz.com                    |                                                              |  |
+| rfclint              |  SeanTek     |   pending          |            | [SoW](http://www.nostrum.com/~rjsparks/rfced/rfclint-06.pdf)          |  dev+ietf@seantek.com                    |                                                              |  |
+| svgcheck             |  SeanTek     |   started          |            | [SoW](http://www.nostrum.com/~rjsparks/rfced/svgcheck-04.pdf)         |  dev+ietf@seantek.com                    |                                                              |  |
+| xmldiff              |  SeanTek     |   pending          |            | [SoW](http://www.nostrum.com/~rjsparks/rfced/xmlDiff-05.pdf)          |  dev+ietf@seantek.com                    |                                                              |  |
 | -Project- | -Contr.- | -Status- | -Spec- | -Date- | -Contact- | -Code- | -Issues- |
 
 Delivered projects are expected to be deployed roughly according to the [FormatToolsPlan](https://github.com/ietf-svn-conversion/datatracker/wiki/FormatToolsPlan)
