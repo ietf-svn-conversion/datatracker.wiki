@@ -27,6 +27,8 @@ Delivered projects are expected to be merged to trunk roughly according to the [
 | xmldiff              |              |              |            | [SoW](http://www.nostrum.com/~rjsparks/rfced/xmlDiff-05.pdf)          |                      |                                                              |  |
 | -Project- | -Contr.- | -Status- | -Spec- | -Date- | -Contact- | -Code- | -Issues- |
 
+Delivered projects are expected to be deployed roughly according to the [FormatToolsPlan](https://github.com/ietf-svn-conversion/datatracker/wiki/FormatToolsPlan)
+
 ## Completed Projects
 
 | **Project**        | **Contr.** | **Status** | **Date** | **Spec**                                                           |**Contact**         |**Code**                                                    |**Issues**|
