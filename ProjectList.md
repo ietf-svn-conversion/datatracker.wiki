@@ -6,7 +6,7 @@
 | **Project**	| **Contr.** | **Status**	| **Date** | **Spec**                                                           |**Contact**		|**Code**                                                    |**Issues**|
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mail Archive Improvements | AMS         | Nearing completion  | - |  RFC7842 | rcross@amsl.com    | [mailarch](https://trac.tools.ietf.org/tools/ietfdb/browser/mailarch)  |   |
-| Author Stats         | IOLA         | Nearing completion  | - |  RFC7760 | olau@iola.dk      |   |   |
+| Author Stats         | IOLA         | Nearing completion  | - |  RFC7760 | olau@iola.dk      |  [author-stats](https://github.com/ietf-svn-conversion/datatracker/tree/branch/iola/author-stats-22c979d506b49f0d2025ae8ca2240eec342ee867)|   |
 
 Delivered projects are expected to be merged to trunk roughly according to the [MergePlan](https://github.com/ietf-svn-conversion/datatracker/wiki/MergePlan)
 
