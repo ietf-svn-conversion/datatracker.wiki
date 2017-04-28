@@ -8,15 +8,15 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 
 ## Imminent
 
-| Apr | Move Downref registry into the datatracker |
+| May | Improved YANG extraction and checking |
 | --- | --- |
-| Apr | Improved YANG extraction and checking |
-| Apr | Recent Ballots page for IESG |
+| May | Recent Ballots page for IESG |
 
 ## Next in Queue
 
-| Structural improvements to email handling |
+| API for draft submission |
 | --- |
+| Structural improvements to email handling |
 | API for Meetecho to associate recordings with sessions |
 | Improvements to floorplans and photo uploads |
 | Migration to Python 3.0 |
