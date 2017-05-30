@@ -3,7 +3,7 @@
 
 ## Sprint Goals
 
-The IETF 99 Code Sprint in Chicago will, as always, let you work on fixing
+The IETF 99 Code Sprint in Prague will, as always, let you work on fixing
 those things about the datatracker which you most urgently desire to
 do something about.
 
@@ -13,7 +13,7 @@ The Sprint will be run according to the [IETFSprintHowto](https://github.com/iet
 
 If you plan to participate, please sign up on the [IETF99SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF99SprintSignUp#) page.
 
-This sprint will take place from 9:30 to 18:00 in meeting room Vevey 3.
+This sprint will take place from 9:30 to 18:00 in meeting room <TBD>.
 
 The coding will end 18:00 on the dot, with dinner afterwards.
 The meeting rooms map will help you find the way here: 
@@ -32,7 +32,7 @@ see the [[SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/w
 During the sprint, please update the two tables below; this helps both with
 coordination and with getting the code merged, released, and deployed :-)
 
-See you in Chicago!
+See you in Prague!
 
 
 ## This sprint's plan
@@ -50,7 +50,7 @@ It's quite all right to pick and complete multiple tasks :-)
 
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
-| Jean      | Review Request e-mail Should Include Requester and ID Name  | 2144                          |
+|       |    |                           |
 
 
 ## Completed code ready for merge and release
@@ -79,7 +79,7 @@ If you have time to take on larger tasks between sprints, look through the full 
 
  * A working knowledge of python and/or web design
 
- * Learn the basic concepts of Django 1.7, e.g., work through [the excellent tutorial](https://docs.djangoproject.com/en/1.7/intro/).
+ * Learn the basic concepts of Django 1.10, e.g., work through [the excellent tutorial](https://docs.djangoproject.com/en/1.10/intro/).
 
  * Bring a laptop with Python 2.7, Subversion and (optionally) Mysql (5.x) installed, and be ready to check out a branch of the IETF web site from the tools svn server. (Some hints on preparing mac laptops are at [MacSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/MacSetup), hints for Debian 1.7 at [DebianWheezySetup](https://github.com/ietf-svn-conversion/datatracker/wiki/DebianWheezySetup))
 
