@@ -19,10 +19,10 @@ Build the initial text converter, then go on with the 2to3 converter, preptool, 
 
 |2017|Early May    |text converter to v2 |
 | --- | --- | --- |
-|    |Mid May      |v2 to v3 converter |
+|    |Mid June     |v2 to v3 converter |
 |    |End May      |svgcheck |
-|    |End June     |preptool |
 |    |Mid July     |rfclint |
+|    |End July     |preptool |
 |    |Mid September|v3 to text (xml2rfc) |
 |    |End November |xml diff |
 |2018|End January  |text converter to v3 and idnits |
