@@ -24,7 +24,7 @@ Build the initial text converter, then go on with the 2to3 converter, preptool, 
 
 |2017|Mid June     |v2 to v3 converter |
 | --- | --- | --- |
-|    |End May      |svgcheck |
+|    |End June     |svgcheck |
 |    |Mid July     |rfclint |
 |    |End July     |preptool |
 |    |Mid September|v3 to text (xml2rfc) |
