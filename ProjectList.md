@@ -5,7 +5,7 @@
 
 | **Project**	| **Contr.** | **Status**	| **Date** | **Spec**                                                           |**Contact**		|**Code**                                                    |**Issues**|
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Author Stats         | IOLA         | Nearing completion  | - |  RFC7760 | olau@iola.dk      |  [author-stats](https://github.com/ietf-svn-conversion/datatracker/tree/branch/iola/author-stats-22c979d506b49f0d2025ae8ca2240eec342ee867)|   |
+
 
 Delivered projects are expected to be merged to trunk roughly according to the [MergePlan](https://github.com/ietf-svn-conversion/datatracker/wiki/MergePlan)
 
@@ -19,8 +19,8 @@ Delivered projects are expected to be merged to trunk roughly according to the [
 ## RFC Formatting
 | **Project**	| **Contr.** | **Status**	| **Date** | **Spec**                                                           |**Contact**		|**Code**                                                    |**Issues**|
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| RFC Formatter        |   ElfTools   |   pending         |            | [SoW](http://www.nostrum.com/~rjsparks/rfced/PublicationFormatter-08.pdf) |     henrik@levkowetz.com             |                                                              |  |
-| RFC Text Converter   |   ElfTools   |   started          |            | [SoW](http://www.nostrum.com/~rjsparks/rfced/TextSubmissionConverter-06.pdf) |  henrik@levkowetz.com             |                                                              |  |
+| RFC Formatter        |   ElfTools   | v2v3 mode started |            | [SoW](http://www.nostrum.com/~rjsparks/rfced/PublicationFormatter-08.pdf) |     henrik@levkowetz.com             |                                                              |  |
+| RFC Text Converter   |   ElfTools   |   1.0.0 delivered   | 2017-05-30 | [SoW](http://www.nostrum.com/~rjsparks/rfced/TextSubmissionConverter-06.pdf) |  henrik@levkowetz.com             |                                                              |  |
 | idnits port/extend   |  ElfTools    |   pending          |            | [SoW](http://www.nostrum.com/~rjsparks/rfced/idnits-05.pdf)           |  henrik@levkowetz.com                    |                                                              |  |
 | rfclint              |  SeanTek     |   pending          |            | [SoW](http://www.nostrum.com/~rjsparks/rfced/rfclint-06.pdf)          |  dev+ietf@seantek.com                    |                                                              |  |
 | svgcheck             |  SeanTek     |   started          |            | [SoW](http://www.nostrum.com/~rjsparks/rfced/svgcheck-04.pdf)         |  dev+ietf@seantek.com                    |                                                              |  |
@@ -52,5 +52,6 @@ Delivered projects are expected to be deployed roughly according to the [FormatT
 | Liaison Extension    |AMS           |*Completed* | 2015-10-09 | [SoW](http://iaoc.ietf.org/documents/liaison-sow-04.pdf)              |rcross@amsl.com       |                                                              |  |
 | Manual draft posting |Spherical Cow |*Completed* | 2016-08-31 | [SoW](http://www.nostrum.com/~rjsparks/pmsow/manualpost-sow-00.pdf)   |mdouglass@bedework.com| [manualpost](https://github.com/ietf-svn-conversion/datatracker/tree/branch/scow/track-manual-id-posts-6.31.1.dev0) |   |
 | Review Tracker       | IOLA         | *Completed*  | 2016-11-30 | [SoW](http://www.nostrum.com/~rjsparks/pmsow/review-tracker-sow-00.pdf) | olau@iola.dk       | [review-tracker](https://github.com/ietf-svn-conversion/datatracker/tree/branch/iola/review-tracker-8f497af6e67af6c40145526e70cf6ed7d175c9f4)   | {33} |
+| Author Stats         | IOLA         | *Completed*  | 2017-06-08 |  RFC7760 | olau@iola.dk      |[author-stats](https://github.com/ietf-svn-conversion/datatracker/tree/branch/iola/author-stats-22c979d506b49f0d2025ae8ca2240eec342ee867)|   |
 | -Project- | -Contr.- | -Status- | -Spec- | -Date- | -Contact- | -Code- | -Issues- |
 
