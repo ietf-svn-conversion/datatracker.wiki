@@ -8,9 +8,9 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 
 ## Imminent
 
-| May | Improved YANG extraction and checking |
+| Jun | Improved YANG extraction and checking |
 | --- | --- |
-| May | Recent Ballots page for IESG |
+| Jun | Recent Ballots page for IESG |
 
 ## Next in Queue
 
