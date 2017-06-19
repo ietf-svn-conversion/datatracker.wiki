@@ -13,3 +13,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Russ Housley    |housley@vigilsec.com | Yes | Getting better | Yes | Yes | XXL |  |
 |Tero Kivinen    |kivinen@iki.fi       | Somewhat | Somewhat  | Yes | Yes | XXL |  |
 |Adarsh B U      |adarsh.umesh@smartron.com| Yes  | Somewhat  | Yes | Yes | XXL |  |
+|Peter Yee        |peter@akayla.com       | Somewhat | Somewhat  | Yes | Yes | L |  |
