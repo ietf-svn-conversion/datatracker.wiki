@@ -15,3 +15,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Adarsh B U      |adarsh.umesh@smartron.com| Yes  | Somewhat  | Yes | Yes | XXL |  |
 |Peter Yee        |peter@akayla.com       | Somewhat | Somewhat  | Yes | Yes | L |  |
 |Ryan Cross|rcross@amsl.com| Yes | Yes            | Yes | Yes | M   |  |
+|Pete Resnick|presnick@qti.qualcomm.com|I'm learning|I'm learning|Yes|Yes|XL||
