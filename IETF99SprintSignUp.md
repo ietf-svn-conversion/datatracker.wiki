@@ -17,3 +17,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Ryan Cross|rcross@amsl.com| Yes | Yes            | Yes | Yes | M   |  |
 |Pete Resnick|presnick@qti.qualcomm.com|I'm learning|I'm learning|Yes|Yes|XL||
 |Ali Mohammadi|alireza.mohammadi@icann.org|Yes|Yes|Yes|Yes|L||
+|Christian O'Flaherty|oflaherty@isoc.org|Yes|Yes|No|No|L||
