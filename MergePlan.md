@@ -8,9 +8,8 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 
 ## Imminent
 
-| Jun | Improved YANG extraction and checking |
-| --- | --- |
 | Jun | Recent Ballots page for IESG |
+| --- | --- |
 
 ## Next in Queue
 
@@ -19,6 +18,7 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 | Structural improvements to email handling |
 | API for Meetecho to associate recordings with sessions |
 | Improvements to floorplans and photo uploads |
+| Upgrade Django to version 1.11 |
 | Migration to Python 3.0 |
 
 
