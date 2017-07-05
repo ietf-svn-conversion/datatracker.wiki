@@ -8,7 +8,7 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 
 ## Imminent
 
-| Jun | Recent Ballots page for IESG |
+| Jul | Recent Ballots page for IESG |
 | --- | --- |
 
 ## Next in Queue
