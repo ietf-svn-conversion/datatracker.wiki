@@ -98,10 +98,12 @@ Steps
 
        (virtual) $ pip install --upgrade -r requirements.txt
 
-#. When you get to this point, and also every time you return to the docker image after
-   some time has elapsed, it is recommended that you download and load the latest database
-   dump.  The ``docker/setupdb`` step above gives you a basic copy of the database, but
-   that copy isn't updated as often as the daily snapshots.  To download and load the
+#. (Optional) When you get to this point, and also every time you return to 
+   the docker image after some time has elapsed, you may want to download and
+   load the latest database dump.  The ``docker/setupdb`` step gives you a
+   basic copy of the database, but that copy isn't updated as often as the daily
+   snapshots.  During Sprint Saturdays that copy is usually fresh enough, but
+   otherwise you should consider updating it.  To download and load the
    latest daily snapshot, run::
 
        (virtual) $ docker/updatedb
@@ -110,10 +112,6 @@ Steps
    daily snapshot, and then load that into the database.  It should take between 5 and
    10 minutes in total, if you have decent connectivity, and are running on reasonably
    new hardware (this statement has a timestamp of Mar-2017).
-
-#. (Temporary workaround) If it does not already exist, create the following directory::
-
-       (virtual) $ mkdir test/data/proceedings
    
 #. Make sure the migrations have all been run against the database::
 
@@ -127,6 +125,10 @@ Steps
 
       (virtual) $ ietf/manage.py runserver 0.0.0.0:8000
 
+   or you can run this in a separate terminal window::
+
+      ~/src/dt/6.48.1.dev0/ $ docker/devserver
+     
    Note the IP address ``0.0.0.0`` used to make the dev server bind
    to all addresses.  The internal port 8000 has been mapped to port
    8000 externally, too.  If you are using a recent native Docker for
