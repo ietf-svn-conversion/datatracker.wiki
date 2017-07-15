@@ -22,3 +22,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Jean Mahoney|mahoney@nostrum.com|snek|I'll go through the tutorial this time|Yes|Yes| no, thanks | |
 |Jari Arkko|jari.arkko@piuha.net|no|no|no|no|  | minor stats updates |
 |Seth Birkholz|sbirkholz@amsl.com|yes|yes|no|no|  ||
+|Adam Roach|adam@nostrum.com|yes|yes|-|-|-|
