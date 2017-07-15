@@ -65,6 +65,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | Peter Yee | Allow ADs to manage meeting materials                       |            2213               |
 | RjS | Include drafts associated with sessions when building session pdfs and tarballs | 2036 |
 |  Jean     |  Fixing annoying differences in generated ID-Action emails  |            1519               |
+| RjS | Better timestamps on newrevisiondocevent when uploading materials | 2039 |
 
 
 When you are ready to commit code which is ready form merge and release,
