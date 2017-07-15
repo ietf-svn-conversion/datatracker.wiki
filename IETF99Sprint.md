@@ -50,7 +50,7 @@ It's quite all right to pick and complete multiple tasks :-)
 
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
-|       |    |                           |
+|    Jean   |  Fixing annoying differences in generated ID-Action emails  |            1519               |
 
 
 ## Completed code ready for merge and release
