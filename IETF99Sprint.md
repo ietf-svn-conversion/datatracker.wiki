@@ -50,10 +50,7 @@ It's quite all right to pick and complete multiple tasks :-)
 
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
-
 |  Russ     |  Update the IPR pages for RFC 8179                          |            2309               |
-| --- | --- | --- |
-| Ali          |  Add "last updated" timestamps on meeting materials page |            1644               |
 | Dave Allan   |  Group status not allowed to be empty                    |            2183               |
 | Seth Birkholz   |  Send mail when a new shepherd is set                 |            1309               |
 
@@ -67,6 +64,7 @@ It's quite all right to pick and complete multiple tasks :-)
 |  Jean     |  Fixing annoying differences in generated ID-Action emails  |            1519               |
 | RjS | Better timestamps on newrevisiondocevent when uploading materials | 2039 |
 | DIA | Null WG status or ambiguous source of status not allowed, all changes to ietf/group/forms.py      | 2183 |
+| Ali          |  Add "last updated" timestamps on meeting materials page |            1644               |
 
 
 When you are ready to commit code which is ready form merge and release,
