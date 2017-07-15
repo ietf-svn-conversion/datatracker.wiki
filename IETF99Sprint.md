@@ -52,10 +52,10 @@ It's quite all right to pick and complete multiple tasks :-)
 | --- | --- | --- |
 |  Jean     |  Fixing annoying differences in generated ID-Action emails  |            1519               |
 |  Russ     |  Update the IPR pages for RFC 8179                          |            2309               |
-| Ali          |  Add "last updated" timestamps on meeting materials page |            1644            |
+| Ali          |  Add "last updated" timestamps on meeting materials page |            1644               |
 | Dave Allan   |  Group status not allowed to be empty                    |            2183               |
-| Seth Birkholz   |  Send mail when a new shepherd is set                    |            1309               |
-| RjS| Fix links for editing titles of agendas, etc. | 2317 |
+| Seth Birkholz   |  Send mail when a new shepherd is set                 |            1309               |
+| RjS             | Fix links for editing titles of agendas, etc.         |            2317               |
 
 ## Completed code ready for merge and release
 |  RjS      |  Don't 500 when deleting and then uploading new minutes     |            2286               |
