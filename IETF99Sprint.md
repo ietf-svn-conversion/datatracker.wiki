@@ -50,8 +50,9 @@ It's quite all right to pick and complete multiple tasks :-)
 
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
-|  Jean     |  Fixing annoying differences in generated ID-Action emails  |            1519               |
+
 |  Russ     |  Update the IPR pages for RFC 8179                          |            2309               |
+| --- | --- | --- |
 | Ali          |  Add "last updated" timestamps on meeting materials page |            1644               |
 | Dave Allan   |  Group status not allowed to be empty                    |            2183               |
 | Seth Birkholz   |  Send mail when a new shepherd is set                 |            1309               |
@@ -63,6 +64,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | RjS             | Fix links for editing titles of agendas, etc.         |            2317               |
 | Peter Yee | Allow ADs to manage meeting materials                       |            2213               |
 | RjS | Include drafts associated with sessions when building session pdfs and tarballs | 2036 |
+|  Jean     |  Fixing annoying differences in generated ID-Action emails  |            1519               |
 
 
 When you are ready to commit code which is ready form merge and release,
