@@ -62,6 +62,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | --- | --- | --- |
 | RjS             | Fix links for editing titles of agendas, etc.         |            2317               |
 | Peter Yee | Allow ADs to manage meeting materials                       |            2213               |
+| RjS | Include drafts associated with sessions when building session pdfs and tarballs | 2036 |
 
 
 When you are ready to commit code which is ready form merge and release,
