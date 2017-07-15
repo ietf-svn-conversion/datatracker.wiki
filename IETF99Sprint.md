@@ -66,6 +66,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | RjS | Better timestamps on newrevisiondocevent when uploading materials | 2039 |
 | DIA | Null WG status or ambiguous source of status not allowed, all changes to ietf/group/forms.py      | 2183 |
 | Ali          |  Add "last updated" timestamps on meeting materials page |            1644               |
+| Ali | Request for better punctuation on state change messages |            1545            |
 
 
 When you are ready to commit code which is ready form merge and release,
