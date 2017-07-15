@@ -66,6 +66,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | RjS | Include drafts associated with sessions when building session pdfs and tarballs | 2036 |
 |  Jean     |  Fixing annoying differences in generated ID-Action emails  |            1519               |
 | RjS | Better timestamps on newrevisiondocevent when uploading materials | 2039 |
+| DIA | Null WG status or text block AND .TXT file input not allowed      | 2183 |
 
 
 When you are ready to commit code which is ready form merge and release,
