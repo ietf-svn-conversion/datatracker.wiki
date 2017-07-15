@@ -51,11 +51,12 @@ It's quite all right to pick and complete multiple tasks :-)
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
 |  Jean     |  Fixing annoying differences in generated ID-Action emails  |            1519               |
-|  RjS      |  Don't 500 when deleting and then uploading new minutes     |            2286               |
 |  Russ     |  Update the IPR pages for RFC 8179                          |            2309               |
 
 
 ## Completed code ready for merge and release
+|  RjS      |  Don't 500 when deleting and then uploading new minutes     |            2286               |
+| --- | --- | --- |
 
 When you are ready to commit code which is ready form merge and release,
 please use the phrase `Commit ready for merge` in your commit message, if
