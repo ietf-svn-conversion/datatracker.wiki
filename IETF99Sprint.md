@@ -55,6 +55,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | Ali          |  Add "last updated" timestamps on meeting materials page |            1644               |
 | Dave Allan   |  Group status not allowed to be empty                    |            2183               |
 | Seth Birkholz   |  Send mail when a new shepherd is set                 |            1309               |
+| Peter Yee | Allow ADs to manage meeting materials                       |            2213               |
 
 
 ## Completed code ready for merge and release
