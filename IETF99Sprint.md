@@ -52,7 +52,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | --- | --- | --- |
 |  Jean     |  Fixing annoying differences in generated ID-Action emails  |            1519               |
 |  Russ     |  Update the IPR pages for RFC 8179                          |            2309               |
-| Ali | Normalize agenda pages | 809 |
+| Ali          |  Normalize agenda pages |            809            |
 
 
 ## Completed code ready for merge and release
