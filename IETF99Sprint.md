@@ -54,6 +54,7 @@ It's quite all right to pick and complete multiple tasks :-)
 |  Russ     |  Update the IPR pages for RFC 8179                          |            2309               |
 | Ali          |  Add "last updated" timestamps on meeting materials page |            1644            |
 | Dave Allan   |  Group status not allowed to be empty                    |            2183               |
+| Seth Birkholz   |  Send mail when a new shepherd is set                    |            1309               |
 
 ## Completed code ready for merge and release
 |  RjS      |  Don't 500 when deleting and then uploading new minutes     |            2286               |
