@@ -55,13 +55,14 @@ It's quite all right to pick and complete multiple tasks :-)
 | Ali          |  Add "last updated" timestamps on meeting materials page |            1644               |
 | Dave Allan   |  Group status not allowed to be empty                    |            2183               |
 | Seth Birkholz   |  Send mail when a new shepherd is set                 |            1309               |
-| Peter Yee | Allow ADs to manage meeting materials                       |            2213               |
 
 
 ## Completed code ready for merge and release
 |  RjS      |  Don't 500 when deleting and then uploading new minutes     |            2286               |
 | --- | --- | --- |
 | RjS             | Fix links for editing titles of agendas, etc.         |            2317               |
+| Peter Yee | Allow ADs to manage meeting materials                       |            2213               |
+
 
 When you are ready to commit code which is ready form merge and release,
 please use the phrase `Commit ready for merge` in your commit message, if
