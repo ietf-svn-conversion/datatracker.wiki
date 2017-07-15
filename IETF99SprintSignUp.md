@@ -20,3 +20,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Christian O'Flaherty|oflaherty@isoc.org|Yes|Yes|No|No|L||
 |Dave Allan|david.i.allan@ericsson.com|I'm learning|I'm learning|Yes|no|L|My laptop will not support environment, planning to find alternative upstream method|
 |Jean Mahoney|mahoney@nostrum.com|snek|I'll go through the tutorial this time|Yes|Yes| no, thanks | |
+|Jari Arkko|jari.arkko@piuha.net|no|no|no|no|  | minor stats updates |
