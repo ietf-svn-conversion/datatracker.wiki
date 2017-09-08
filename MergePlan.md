@@ -8,18 +8,19 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 
 ## Imminent
 
-| Jul | Recent Ballots page for IESG |
+| Sep | API for draft submission |
 | --- | --- |
+| Sep | Recent Ballots page for IESG |
 
 ## Next in Queue
 
-| API for draft submission |
+| Improvements to htmlized document views |
 | --- |
 | Structural improvements to email handling |
 | API for Meetecho to associate recordings with sessions |
 | Improvements to floorplans and photo uploads |
-| Upgrade Django to version 1.11 |
-| Migration to Python 3.0 |
+| Improvements to the review tool |
+| Improvements to the nomcom tool |
 
 
 More detail on these items (and current thinking on what comes after them is captured at <https://trac.tools.ietf.org/tools/ietfdb/browser/trunk/PLAN>
