@@ -19,12 +19,12 @@ Build the initial text converter, then go on with the 2to3 converter, preptool, 
 | 2017 | text converter to v2 |
 | --- | --- |
 | 2017 | v2 to v3 converter |
+| 2017 | text converter to v3 |
 
 ## Planning Timeline (subject to change)
 
 |2017|September      |preptool |
 | --- | --- | --- |
-|    |September      |text converter to v3 |
 |    |October        |v3 to text (xml2rfc) |
 |    |November(*)    |svgcheck |
 |2018|End January    |idnits |
