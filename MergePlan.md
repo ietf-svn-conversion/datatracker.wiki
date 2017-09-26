@@ -8,9 +8,8 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 
 ## Imminent
 
-| Sep | API for draft submission |
-| --- | --- |
 | Sep | 'Additional URLs' for documents, including repository links |
+| --- | --- |
 | Sep | Recent Ballots page for IESG |
 
 ## Next in Queue
