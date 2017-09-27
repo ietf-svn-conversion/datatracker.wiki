@@ -8,15 +8,14 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 
 ## Imminent
 
-| Sep | 'Additional URLs' for documents, including repository links |
-| --- | --- |
 | Sep | Recent Ballots page for IESG |
+| --- | --- |
+| Oct | Improvements to htmlized document views |
 
 ## Next in Queue
 
 | Structural improvements to email handling |
 | --- |
-| Improvements to htmlized document views |
 | API for Meetecho to associate recordings with sessions |
 | Improvements to floorplans and photo uploads |
 | Improvements to the review tool |
