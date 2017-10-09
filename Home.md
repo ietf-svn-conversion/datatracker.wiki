@@ -32,7 +32,7 @@ on several fronts:
 
  * Major Functionality enhancements are accomplished by first developing
    specification drafts, see [DatatrackerDrafts](https://github.com/ietf-svn-conversion/datatracker/wiki/DatatrackerDrafts); which are then implemented by
-   wiki:Contractors.
+   contractors.  (If you are a contractor, please check the [ContractorInstructions](https://github.com/ietf-svn-conversion/datatracker/wiki/ContractorInstructions).
 
 ## Other Tools
 
@@ -44,7 +44,8 @@ The IETF has no requirements on a tool's licence, but sometimes has [LicensingPr
 
 A series of code sprints have been held, and will continue to be held:
 
- * **IETF 99**: The [IETF99Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF99Sprint#) will be held Saturday before IETF 99 in Prague.
+ * **IETF 100**: The [IETF100Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF100Sprint#) will be held Saturday before IETF 100 in Singapore.
+ * **IETF 99**: The [IETF99Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF99Sprint#) was held Saturday before IETF 99 in Prague.
  * **IETF 98**: The [IETF98Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF98Sprint#) was held Saturday before IETF 98 in Chicago.
  * **IETF 97**: The [IETF97Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF97Sprint#) was held Saturday before IETF 97 in Seoul.
  * **IETF 96**: The [IETF96Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF96Sprint#) was held Saturday before IETF 96 in Berlin.
