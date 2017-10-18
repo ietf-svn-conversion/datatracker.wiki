@@ -1,6 +1,6 @@
 [[TOC]]
 
-# Instructions for IETF Software Development Contractors
+# Instructions for IETF Contractors (Software Development)
 
 *Last modified: [[LastModified]]*
 
