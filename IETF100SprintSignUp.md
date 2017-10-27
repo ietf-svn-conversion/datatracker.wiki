@@ -13,3 +13,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Tero Kivinen    |kivinen@iki.fi       | Somewhat | Somewhat | Yes | Yes | XXL |   |
 |Eric Wong    |factset02@yandex.com      | Somewhat | Not so much | Yes | Yes | XL | No laptop  |
 |David Allan    |david.i.allan@ericsson.com     | Somewhat |Somewhat| Yes | No | L |   |
+|Ryan Cross|rcross@amsl.com| Yes | Yes            | Yes | Yes | M   |  |
