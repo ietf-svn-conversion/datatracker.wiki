@@ -9,7 +9,6 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |**Name**|**Email Address**|**Familiar with python?**|**Familiar with django?**|**Lunch?**|**Dinner?**|**T-Shirt size**|**Comments**|
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |Henrik Levkowetz|henrik@levkowetzz.com| Yes | Yes            | Yes | Yes | M   |  |
-|Russ Housley    |housley@vigilsec.com | Yes | Getting better | Yes | Yes | XXL |  |
 |Tero Kivinen    |kivinen@iki.fi       | Somewhat | Somewhat | Yes | Yes | XXL |   |
 |Eric Wong    |factset02@yandex.com      | Somewhat | Not so much | Yes | Yes | XL | No laptop  |
 |David Allan    |david.i.allan@ericsson.com     | Somewhat |Somewhat| Yes | No | L |   |
