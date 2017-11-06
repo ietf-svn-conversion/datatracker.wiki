@@ -8,9 +8,8 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 
 ## Imminent
 
-| Oct | Recent Ballots page for IESG |
-| --- | --- |
 | Nov | Add an API to post ballot comments |
+| --- | --- |
 | Nov | Add sanitization of uploaded html documents |
 
 
