@@ -55,8 +55,8 @@ It's quite all right to pick and complete multiple tasks :-)
 ## Completed code ready for merge and release
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
-| Kivinen       | Moved email open assignment summary to main page.  |   14356                    |
-|        |      |                           |
+| Kivinen   | Moved email open assignment summary to main page.           |   2091                        |
+| Kivinen   | Fixed save-continue to work on review assignments.          |   2383                        |
 
 
 When you are ready to commit code which is ready form merge and release,
