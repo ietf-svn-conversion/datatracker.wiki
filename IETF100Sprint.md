@@ -49,7 +49,9 @@ It's quite all right to pick and complete multiple tasks :-)
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
 |   Ben    |  empty search in navbar should go to front page|  1832  |
-
+|  Suresh  | Ballot issuance without IESG evaluation | #2109 |
+|  Suresh  | Publication requests to go to WG mailing list | #2045 |
+  
 ## Completed code ready for merge and release
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
