@@ -32,8 +32,6 @@ see the [[SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/w
 During the sprint, please update the two tables below; this helps both with
 coordination and with getting the code merged, released, and deployed :-)
 
-See you in Prague!
-
 
 ## This sprint's plan
 
