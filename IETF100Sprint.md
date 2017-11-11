@@ -57,6 +57,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | --- | --- | --- |
 | Kivinen   | Moved email open assignment summary to main page.           |  #2091                        |
 | Kivinen   | Fixed save-continue to work on review assignments.          |  #2383                        |
+| Kivinen   | Added closed date column to closed review list.             |  #2150                        |
 
 
 When you are ready to commit code which is ready form merge and release,
