@@ -14,4 +14,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |David Allan    |david.i.allan@ericsson.com     | Somewhat |Somewhat| Yes | No | L |   |
 |Ryan Cross|rcross@amsl.com| Yes | Yes            | Yes | Yes | M   |  |
 |Jari Arkko|jari.arkko@piuha.net| No | No            | Yes | No | L   |  |
-| Suresh Krishnan | suresh@kaloom.com | Yes | A bit | Maybe | No | L|
+| Suresh Krishnan | suresh@kaloom.com | Yes | A bit | Maybe | No | L  |
