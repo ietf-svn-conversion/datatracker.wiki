@@ -15,3 +15,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Ryan Cross|rcross@amsl.com| Yes | Yes            | Yes | Yes | M   |  |
 |Jari Arkko|jari.arkko@piuha.net| No | No            | Yes | No | L   |  |
 | Suresh Krishnan | suresh@kaloom.com | Yes | A bit | Maybe | No | L  | |
+| Ben Campbell | ben@nostrum.com | rusty | some | Yes | Yes | XXL | |
