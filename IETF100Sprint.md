@@ -55,6 +55,7 @@ It's quite all right to pick and complete multiple tasks :-)
 ## Completed code ready for merge and release
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
+| Kivinen       | Moved email open assignment summary to main page.  |   14356                    |
 |        |      |                           |
 
 
