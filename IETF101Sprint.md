@@ -3,7 +3,7 @@
 
 ## Sprint Goals
 
-The IETF 101 Code Sprint in Singapore will, as always, let you work on fixing
+The IETF 101 Code Sprint in London will, as always, let you work on fixing
 those things about the datatracker which you most urgently desire to
 do something about.
 
@@ -13,7 +13,7 @@ The Sprint will be run according to the [IETFSprintHowto](https://github.com/iet
 
 If you plan to participate, please sign up on the [IETF101SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF101SprintSignUp#) page.
 
-This sprint will take place from 9:30 to 18:00 in meeting room [Ord](https://datatracker.ietf.org/meeting/101/floor-plan#ord).
+This sprint will take place from 9:30 to 18:00 in meeting room [TBD](https://datatracker.ietf.org/meeting/101/floor-plan#tbd).
 
 The coding will end 18:00 on the dot, with dinner afterwards.
 The meeting rooms map will help you find the way here: 
@@ -48,16 +48,10 @@ It's quite all right to pick and complete multiple tasks :-)
 
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
-|   Ben    |  empty search in navbar should go to front page|  1832  |
-|  Suresh  | Ballot issuance without IESG evaluation | #2109 |
-|  Suresh  | Publication requests to go to WG mailing list | #2045 |
   
 ## Completed code ready for merge and release
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
-| Kivinen   | Moved email open assignment summary to main page.           |  #2091                        |
-| Kivinen   | Fixed save-continue to work on review assignments.          |  #2383                        |
-| Kivinen   | Added closed date column to closed review list.             |  #2150                        |
 
 
 When you are ready to commit code which is ready form merge and release,
