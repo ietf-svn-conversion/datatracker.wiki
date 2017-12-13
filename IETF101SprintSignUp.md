@@ -8,11 +8,5 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 
 |**Name**|**Email Address**|**Familiar with python?**|**Familiar with django?**|**Lunch?**|**Dinner?**|**T-Shirt size**|**Comments**|
 | --- | --- | --- | --- | --- | --- | --- | --- |
-|Henrik Levkowetz|henrik@levkowetzz.com| Yes | Yes            | Yes | Yes | M   |  |
-|Tero Kivinen    |kivinen@iki.fi       | Somewhat | Somewhat | Yes | Yes | XXL |   |
-|Eric Wong    |factset02@yandex.com      | Somewhat | Not so much | Yes | Yes | XL | No laptop  |
-|David Allan    |david.i.allan@ericsson.com     | Somewhat |Somewhat| Yes | No | L |   |
-|Ryan Cross|rcross@amsl.com| Yes | Yes            | Yes | Yes | M   |  |
-|Jari Arkko|jari.arkko@piuha.net| No | No            | Yes | No | L   |  |
-| Suresh Krishnan | suresh@kaloom.com | Yes | A bit | Maybe | No | L  | |
-| Ben Campbell | ben@nostrum.com | rusty | some | Yes | Yes | XXL | |
+|Henrik Levkowetz|henrik@levkowetz.com| Yes | Yes            | Yes | Yes | M   |  |
+
