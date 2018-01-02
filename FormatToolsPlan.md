@@ -18,7 +18,9 @@ Build the initial text converter, then go on with the 2to3 converter, preptool, 
 #### Strategy
 
 Phase 1: Most RFClint functionality, svgchecker, xmldiff (outputting a basic html file)
+
 Phase 2: add interactive aspell to rfclint, xmldiff (advanced html file output), issue fixes
+
 Phase 3: issue fixes
 
 
