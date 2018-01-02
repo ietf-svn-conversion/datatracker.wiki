@@ -23,12 +23,12 @@ Build the initial text converter, then go on with the 2to3 converter, preptool, 
 
 ## Planning Timeline (subject to change)
 
-|2017|September      |preptool |
+|2018|End January    |preptool |
 | --- | --- | --- |
-|    |October        |v3 to text (xml2rfc) |
-|    |November(*)    |svgcheck |
-|2018|End January    |idnits |
-|    |February(*)    |rfclint |
+|    |End February   |v3 to text (xml2rfc) |
+|    |End March      |idnits |
 |    |Mid April      |v3 to html (xml2rfc) |
 |    |Early May      |v3 to pdf (xml2rfc) |
-|    |May(*)         |xml diff |
+|    |(*)    |rfclint |
+|    |(*)    |svgcheck |
+|    |(*)    |xml diff |
