@@ -8,22 +8,21 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 
 ## Imminent
 
-| Jan | Update IPR Disclosure pages (#2411, #2412, #2413, #2414) |
+| Feb | Upgrade to Django 1.11 |
 | --- | --- |
-| Jan | Upgrade to Django 1.11 |
-| Jan | Add sanitization of uploaded html documents |
+| Feb | Add sanitization of uploaded html documents |
 
 
 ## Next in Queue
 
-
-| API for Meetecho to associate recordings with sessions |
+| Improvements to the review tool |
 | --- |
+| API for Meetecho to associate recordings with sessions |
 | Test suite improvements to reduce randomness in coverage results |
+| Reworked UI and refactored backend for the secretariat meeting scheduling tool |
 | Structural improvements to email handling |
 | Improvements to floorplans and photo uploads |
-| Improvements to the review tool |
-| Improvements to the nomcom tool |
+| Add Nomcom eligibility checks and ability to volunteer to the datatracker |
 
 
 More detail on these items (and current thinking on what comes after them is captured at <https://trac.tools.ietf.org/tools/ietfdb/browser/trunk/PLAN>
