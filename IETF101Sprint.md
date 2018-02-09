@@ -3,7 +3,7 @@
 
 ## Sprint Goals
 
-The IETF 101 Code Sprint in London will, as always, let you work on fixing
+The IETF 101 Code Sprint on 17 March in London will, as always, let you work on fixing
 those things about the datatracker which you most urgently desire to
 do something about.
 
