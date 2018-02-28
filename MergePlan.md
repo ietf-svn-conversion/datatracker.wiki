@@ -8,9 +8,8 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 
 ## Imminent
 
-| Feb | Upgrade to Django 1.11 |
+| Mar | Add sanitization of uploaded html documents |
 | --- | --- |
-| Feb | Add sanitization of uploaded html documents |
 
 
 ## Next in Queue
