@@ -3,7 +3,7 @@
 The code repository (which you can browse using the 'Browse Source' menu entry
 above) is available through SVN.  Anybody can check out the code, but only
 the designated committers (currently *Bill Fenner*, *Henrik Levkowetz*,
-and *Pasi Eronen*) can check in code on trunk/.
+and *Robert Sparks*) can check in code on trunk/.
 
 The currently deployed code on http://datatracker.ietf.org/ is available as the
 latest numbered tag under [tags/](https://github.com/ietf-svn-conversion/datatracker/tags); new work is done either
