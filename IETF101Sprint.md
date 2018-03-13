@@ -13,7 +13,7 @@ The Sprint will be run according to the [IETFSprintHowto](https://github.com/iet
 
 If you plan to participate, please sign up on the [IETF101SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF101SprintSignUp#) page.
 
-This sprint will take place from 9:30 to 18:00 in meeting room [TBD](https://datatracker.ietf.org/meeting/101/floor-plan#tbd).
+This sprint will take place from 9:30 to 18:00 in meeting room [Cadogan/Berkeley](https://datatracker.ietf.org/meeting/101/floor-plan?room=cadogan-berkeley).
 
 The coding will end 18:00 on the dot, with dinner afterwards.
 The meeting rooms map will help you find the way here: 
