@@ -13,3 +13,5 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Russ Housley    |housley@vigilsec.com | Yes | Getting better | Yes | Yes | XXL |  |
 |Tero Kivinen    |kivinen@iki.fi       | Somewhat | Somewhat  | Yes | Yes | XXL |  |
 |Jim Schaad      |ietf@augustcellars.com | Yes | No           | No  | No  | XXL | I expect to split time w/ the hackathon |
+|Jari Arkko      |jari.arkko@piuha.net | No | No           | No  | No  | XL | I expect to split time w/ the hackathon |
+
