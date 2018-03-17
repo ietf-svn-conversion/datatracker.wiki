@@ -42,6 +42,9 @@ won't get you a complete working datatracker environment.  Here are the steps:
    successfully running the `hello-world` example in a terminal
    window ( `$ docker run hello-world`).
 
+ * Install or verify subversion.  You will need subversion 1.8.0 or later
+   on your platform in order to check out the repository.
+
  * Check your email for a notification about the personal branch that has
    been created for you to work in. The personal branches are created based
    on your signup on the the sprint signup page. If you signed up ahead
