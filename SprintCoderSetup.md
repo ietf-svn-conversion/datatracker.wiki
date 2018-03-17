@@ -42,7 +42,7 @@ won't get you a complete working datatracker environment.  Here are the steps:
    successfully running the `hello-world` example in a terminal
    window ( `$ docker run hello-world`).
 
- * Install or verify subversion.  You will need subversion 1.8.0 or later
+ * Install or verify `subversion`.  You will need subversion 1.8.0 or later
    on your platform in order to check out the repository.
 
  * Check your email for a notification about the personal branch that has
