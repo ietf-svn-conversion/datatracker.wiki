@@ -8,15 +8,14 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 
 ## Imminent
 
-| Mar | Add sanitization of uploaded html documents |
+| Apr | Improvements to the review tool |
 | --- | --- |
-
 
 ## Next in Queue
 
-| Improvements to the review tool |
+| Refactoring of how group features are handled.  Groups (WGs, RGs, Teams, Directorates) have different datatracker features.  Rationalize the handling of these. |
 | --- |
-| API for Meetecho to associate recordings with sessions |
+| Changes to address requirements of the EU General Data Protection Regulation |
 | Test suite improvements to reduce randomness in coverage results |
 | Reworked UI and refactored backend for the secretariat meeting scheduling tool |
 | Structural improvements to email handling |
