@@ -183,7 +183,7 @@ won't get you a complete working datatracker environment.  Here are the steps:
 
  * **Run the test suite** to make sure that it still passes.
    ```
-   v42.42/ $ ietf/manage.py test --settings=settings_sqlitetest
+       (virtual) $ ietf/manage.py test --settings=settings_sqlitetest
    ```
 
 
@@ -194,7 +194,6 @@ won't get you a complete working datatracker environment.  Here are the steps:
    also described in [[CodeRepository](https://github.com/ietf-svn-conversion/datatracker/wiki/CodeRepository#requestingamergetotrunk)(https://github.com/ietf-svn-conversion/datatracker/wiki/CodeRepository)].  Some examples:
 
    ```
-  
       svn commit ietf/foo/bar.py -m "Changed to use the right fozboz function instead of frooboz.\
         Fixes issue #42.  Commit ready for merge."
 
