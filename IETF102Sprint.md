@@ -3,7 +3,7 @@
 
 ## Sprint Goals
 
-The IETF 102 Code Sprint on 17 March in London will, as always, let you work on fixing
+The IETF 102 Code Sprint on 17 March in Montreal will, as always, let you work on fixing
 those things about the datatracker which you most urgently desire to
 do something about.
 
@@ -13,7 +13,7 @@ The Sprint will be run according to the [IETFSprintHowto](https://github.com/iet
 
 If you plan to participate, please sign up on the [IETF102SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF102SprintSignUp#) page.
 
-This sprint will take place from 9:30 to 18:00 in meeting room [Cadogan/Berkeley](https://datatracker.ietf.org/meeting/102/floor-plan?room=cadogan-berkeley).
+This sprint will take place from 9:30 to 18:00 in meeting room [TBD](https://datatracker.ietf.org/meeting/102/floor-plan?room=sprint).
 
 The coding will end 18:00 on the dot, with dinner afterwards.
 The meeting rooms map will help you find the way here: 
