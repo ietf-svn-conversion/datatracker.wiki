@@ -1,0 +1,18 @@
+# IETF 102 Code Sprint Signup
+
+Please add yourself to this list if you will be coming to the [code sprint before IETF 102 ](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF102Sprint#). 
+
+(You need to log in first in order to edit this page, in case you don't see any *Edit* button below.  Do that by clicking the "Login" link in the upper-right corner of this page.)
+
+We're expecting that you'll have your laptop - if that's not the case, please note so in the comments.
+
+|**Name**|**Email Address**|**Familiar with python?**|**Familiar with django?**|**Lunch?**|**Dinner?**|**T-Shirt size**|**Comments**|
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|Robert Sparks   |rjs@nostrum.com      | Yes | Yes            | Yes | Yes | 3XL |  |
+|Henrik Levkowetz|henrik@levkowetz.com | Yes | Yes            | Yes | Yes | M   |  |
+|Russ Housley    |housley@vigilsec.com | Yes | Getting better | Yes | Yes | XXL |  |
+|Tero Kivinen    |kivinen@iki.fi       | Somewhat | Somewhat  | Yes | Yes | XXL |  |
+|Jim Schaad      |ietf@augustcellars.com | Yes | No           | No  | No  | XXL | I expect to split time w/ the hackathon |
+|Jari Arkko      |jari.arkko@piuha.net | Somewhat | No           | Yes  | No  | L | I expect to split time w/ the hackathon |
+
+
