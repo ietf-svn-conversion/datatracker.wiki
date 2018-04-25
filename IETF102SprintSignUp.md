@@ -10,7 +10,7 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |Robert Sparks   |rjs@nostrum.com      | Yes | Yes            | Yes | Yes | 3XL |  |
 |Henrik Levkowetz|henrik@levkowetz.com | Yes | Yes            | Yes | Yes | M   |  |
-|Russ Housley    |housley@vigilsec.com | Yes | Getting better | Yes | Yes | XXL |  |
+|Russ Housley    |housley@vigilsec.com | Yes | Getting better | Yes | Yes | XL  |  |
 
 
 
