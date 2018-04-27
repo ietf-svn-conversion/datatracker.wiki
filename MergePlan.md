@@ -8,9 +8,9 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 
 ## Imminent
 
-| Apr | Improvements to the review tool |
-| --- | --- |
 | May | GDPR compliance changes |
+| --- | --- |
+| May | Improvements to the review tool |
 
 ## Next in Queue
 
