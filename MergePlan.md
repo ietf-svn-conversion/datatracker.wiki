@@ -8,15 +8,15 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 
 ## Imminent
 
-| May | GDPR compliance changes |
+| May | Changes to address requirements of the EU General Data Protection Regulation |
 | --- | --- |
 | May | Improvements to the review tool |
 
 ## Next in Queue
 
-| Refactoring of how group features are handled.  Groups (WGs, RGs, Teams, Directorates) have different datatracker features.  Rationalize the handling of these. |
+| Refactoring of how group features are handled.  Groups (WGs, RGs, Teams, Directorates) have different datatracker features.  Reorganize the handling of these. |
 | --- |
-| Changes to address requirements of the EU General Data Protection Regulation |
+| Polish the htmlization pages, making the style identical with tools.ietf.org |
 | Test suite improvements to reduce randomness in coverage results |
 | Reworked UI and refactored backend for the secretariat meeting scheduling tool |
 | Structural improvements to email handling |
