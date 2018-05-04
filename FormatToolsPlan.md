@@ -38,10 +38,10 @@ Phase 3: issue fixes
 |    |February       |svgcheck |
 |    |February       |xml diff phase 1 |
 |    |February       |rfclint phase 1 |
-|    |End April      |v3 to text (xml2rfc) |
+|    |Early May      |v3 to text (xml2rfc) |
 |    |May            |rfclint phase 2 |
 |    |May            |xmldiff phase 2 |
-|    |End May        |idnits |
+|    |Early June     |idnits |
 |    |June           |final delivery rfclint, xmldiff, svgcheck |
 |    |End June       |v3 to html (xml2rfc) |
 |    |Early July     |v3 to pdf (xml2rfc) |
