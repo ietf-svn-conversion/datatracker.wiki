@@ -27,17 +27,17 @@ Phase 3: issue fixes
 ## Released
 | 2017 | text converter to v2 |
 | --- | --- |
-| 2017 | v2 to v3 converter |
-| 2017 | text converter to v3 |
+|  | v2 to v3 converter |
+|  | text converter to v3 |
 | 2018 | preptool (though improvements are anticipated as the other tools advance) |
+| | svgcheck |
+| | xml diff phase 1 |
+| | rfclint phase 1 |
 
 ## Planning Timeline (subject to change)
 
 |2018|
 | --- |
-|    |February       |svgcheck |
-|    |February       |xml diff phase 1 |
-|    |February       |rfclint phase 1 |
 |    |Early May      |v3 to text (xml2rfc) |
 |    |May            |rfclint phase 2 |
 |    |May            |xmldiff phase 2 |
