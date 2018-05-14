@@ -8,7 +8,7 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 
 |**Name**|**Email Address**|**Familiar with python?**|**Familiar with django?**|**Lunch?**|**Dinner?**|**T-Shirt size**|**Comments**|
 | --- | --- | --- | --- | --- | --- | --- | --- |
-|Robert Sparks   |rjs@nostrum.com      | Yes | Yes            | Yes | Yes | 3XL |  |
+|Robert Sparks   |rjs@nostrum.com      | Yes | Yes            | Yes | Yes | XL |  |
 |Henrik Levkowetz|henrik@levkowetz.com | Yes | Yes            | Yes | Yes | M   |  |
 |Russ Housley    |housley@vigilsec.com | Yes | Getting better | Yes | Yes | XL  |  |
 |Peter Yee       |peter@akayla.com     | Yes | Slightly       | Yes | Yes | L   |  |
