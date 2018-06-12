@@ -38,7 +38,7 @@ Phase 3: issue fixes
 
 |2018|
 | --- |
-|    |Early June      |v3 to text (xml2rfc) |
+|    |Middle June    |v3 to text (xml2rfc) |
 |    |May            |rfclint phase 2 |
 |    |May            |xmldiff phase 2 |
 |    |Early July     |idnits |
