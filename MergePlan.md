@@ -8,9 +8,9 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 
 ## Imminent
 
-| May | Changes to address requirements of the EU General Data Protection Regulation |
+| Jun | Remaining refinements to EU General Data Protection Regulation related changes |
 | --- | --- |
-| May | Improvements to the review tool |
+| Jul | Improvements to the review tool |
 
 ## Next in Queue
 
