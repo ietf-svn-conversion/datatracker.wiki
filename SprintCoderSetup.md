@@ -23,21 +23,7 @@ won't get you a complete working datatracker environment.  Here are the steps:
    
 
 
-   Docker containers require the services of an underlying Linux API,
-   which means that on OS X and Windows, these have to be provided
-   by a virtual machine which runs a minimal Linux image.  The virtual
-   machine used on non-Linux platforms is docker-machine.  On Linux
-   kernels with version 3.8 or later, no virtual machine is needed, as
-   the docker images can be fully supported with the native kernel
-   services.  Trying to install a virtual machine to run Docker on
-   a Linux host will make everything more complicated; so don't.
-    * Note on Debian installation:  The following worked for me on
-      a Debian 3.16 box:
-       - $ sudo apt-get install docker.io
-       - $ sudo usermod -a -G docker $LOGNAME
-       - (exit shell and log in again to make new group membership active)
-       - $ docker run hello-world
-   Please follow the Docker installations all the way through to 
+   Please follow the Docker installation all the way through to 
    successfully running the `hello-world` example in a terminal
    window ( `$ docker run hello-world`).
 
