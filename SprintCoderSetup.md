@@ -19,8 +19,7 @@ won't get you a complete working datatracker environment.  Here are the steps:
 ## Setup Steps
 
  * Set up Docker on your preferred platform.  Official installers
-   exist for many Linux flavours, OS X, Windows and Cloud services.
-   Here's the full [List of Installation Instructions](https://www.docker.com/products/overview#/install_the_platform).
+   exist for many Linux flavours, OS X, Windows and Cloud services, and can be found at the [Docker Store](https://store.docker.com/search?offering=community&type=edition). The free version (CE, Community Edition) is fine.
    
 
 
