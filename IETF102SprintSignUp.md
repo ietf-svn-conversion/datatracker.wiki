@@ -14,3 +14,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Peter Yee       |peter@akayla.com     | Yes | Slightly       | Yes | Yes | L   |  |
 |Jim Fenton      |fenton@bluepopcorn.net | Yes | Somewhat     | Yes | Yes | L   |  |
 |Tero Kivinen    |kivinen@iki.fi       | Somewhat | Somewhat  | Yes | Yes | XL  |  |
+|Jean Mahoney    |mahoney@nostrum.com  | Meh      | Somewhat  | Yes | Yes |     |  |
