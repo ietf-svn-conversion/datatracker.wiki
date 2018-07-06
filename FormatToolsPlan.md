@@ -33,15 +33,17 @@ Phase 3: issue fixes
 | | svgcheck |
 | | xml diff phase 1 |
 | | rfclint phase 1 |
+| | xmldiff phase 2 |
+
+
 
 ## Planning Timeline (subject to change)
 
 |2018|
 | --- |
-|    |Middle June    |v3 to text (xml2rfc) |
-|    |June           |rfclint phase 2 |
-|    |June           |xmldiff phase 2 |
-|    |Middle July    |idnits |
+|    |July           |v3 to text (xml2rfc) |
+|    |July           |rfclint phase 2 |
 |    |July           |final delivery rfclint, xmldiff, svgcheck |
-|    |Early Aug      |v3 to html (xml2rfc) |
-|    |End Aug        |v3 to pdf (xml2rfc) |
+|    |Aug            |idnits |
+|    |Aug            |v3 to html (xml2rfc) |
+|    |Aug            |v3 to pdf (xml2rfc) |
