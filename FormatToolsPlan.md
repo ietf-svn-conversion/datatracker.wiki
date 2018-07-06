@@ -45,5 +45,5 @@ Phase 3: issue fixes
 |    |July           |rfclint phase 2 |
 |    |July           |final delivery rfclint, xmldiff, svgcheck |
 |    |Aug            |idnits |
-|    |Aug            |v3 to html (xml2rfc) |
-|    |Aug            |v3 to pdf (xml2rfc) |
+|    |Sep            |v3 to html (xml2rfc) |
+|    |Oct            |v3 to pdf (xml2rfc) |
