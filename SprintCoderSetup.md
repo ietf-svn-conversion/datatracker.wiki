@@ -84,6 +84,8 @@ won't get you a complete working datatracker environment.  Here are the steps:
    ```
        (virtual) $ pip install --upgrade -r requirements.txt
    ```
+   Note: An older version of pip is used (9.0.1). You can ignore the 
+   recommendation to upgrade.
 
  * (Optional) When you get to this point, and also every time you return to 
    the docker image after some time has elapsed, you may want to download and
