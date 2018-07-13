@@ -17,3 +17,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Jean Mahoney    |mahoney@nostrum.com  | Meh      | Somewhat  | Yes | Yes |     |  |
 |Jari Arkko    |jari.arkko@piuha.net | Nope      | Nope  | Yes | Yes |  XL   |  |
 |Ryan Cross|rcross@amsl.com | Yes | Yes            | Yes | Yes | M   |  |
+|Christian O'Flaherty|oflaherty@isoc.org | Yes | Somewhat | No | No | M   | I'll be arriving on Saturday Afternoon  |
