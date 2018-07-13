@@ -16,3 +16,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Tero Kivinen    |kivinen@iki.fi       | Somewhat | Somewhat  | Yes | Yes | XL  |  |
 |Jean Mahoney    |mahoney@nostrum.com  | Meh      | Somewhat  | Yes | Yes |     |  |
 |Jari Arkko    |jari.arkko@piuha.net | Nope      | Nope  | Yes | Yes |  XL   |  |
+|Ryan Cross|rcross@amsl.com | Yes | Yes            | Yes | Yes | M   |  |
