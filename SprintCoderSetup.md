@@ -106,6 +106,7 @@ won't get you a complete working datatracker environment.  Here are the steps:
    ```
        (virtual) $ ietf/manage.py migrate
    ```
+   This step may throw some warning messages about not being to apply patches, but those can be ignored (will be fixed in the next version of the docker image).
 
  * You are now ready to run the tests:
    ```
