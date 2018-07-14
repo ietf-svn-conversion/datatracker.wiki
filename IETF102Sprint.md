@@ -62,6 +62,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | Ryan | Tests for secr.drafts are flawed | 2480 |
 | Ryan | Fix ordering of meeting select in secr/meetings | 2539 |
 | Ryan | Remove duplicate functionality in secr/drafts | 2540 |
+| Kivinen | Prefill the review version number when completing review. | 2125 |
 
 
 
