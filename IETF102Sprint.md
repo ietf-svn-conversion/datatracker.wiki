@@ -3,7 +3,7 @@
 
 ## Sprint Goals
 
-The IETF 102 Code Sprint on 17 March in Montreal will, as always, let you work on fixing
+The IETF 102 Code Sprint on 14 July in Montreal will, as always, let you work on fixing
 those things about the datatracker which you most urgently desire to
 do something about.
 
@@ -48,7 +48,6 @@ It's quite all right to pick and complete multiple tasks :-)
 
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
-| Jari | Bug fixes to statistics tools at arkko.com + cleanup of various mistakenly labelled author names | - |
 | Jean | Search box text clarity wrt meaning of 'name' | 1159 |
 | Jean | Textual nit in interim confirmation email     | 2522 |  |
 | Ryan | Give secretariat the ability to cancel non-working group sessions | 2537 |
@@ -72,6 +71,7 @@ For sprint work on other things than the datatracker, please fill in the followi
 
 | **Who** | **Notes** |  |
 | --- | --- | --- |
+| Jari' | In May, I had done a cleanup of the Arkko.com statistics tools due to GDPR. This removed some abilities... putting recognition of companies in to replace some of it |  |
 
 
 ## Wishlist (for this sprint or future sprints)
