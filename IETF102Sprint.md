@@ -49,6 +49,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
 | Ryan | Change tests to not require internet access | 2485 |
+| Ben | Allow newline separated addresses in To contacts in new liaison | 2525 |
 
 ## Completed code ready for merge and release
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
