@@ -53,6 +53,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | Jean | Textual nit in interim confirmation email     | 2522 |  |
 | Ryan | Give secretariat the ability to cancel non-working group sessions | 2537 |
 | Ryan | Add important dates link to proceedings | 2538 |
+| Ryan | Tests for secr.drafts are flawed | 2480 |
 
 ## Completed code ready for merge and release
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
