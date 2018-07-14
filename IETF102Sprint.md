@@ -65,7 +65,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | Ryan | Remove duplicate functionality in secr/drafts | 2540 |
 | Kivinen | Prefill the review version number when completing review. | 2125 |
 | Ben | Allow newline separated addresses in To contacts in new liaison | 2525 |
-
+| Kivinen | Ugly hack to fix the sorting issue in tablesorter for columns starting with numbers but having other characters too. | 2089, 2151 |
 
 
 When you are ready to commit code which is ready form merge and release,
