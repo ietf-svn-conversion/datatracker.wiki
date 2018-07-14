@@ -57,9 +57,8 @@ It's quite all right to pick and complete multiple tasks :-)
 | Kivinen   | Made review_content non mandatory when using Link format when completing review.  | 2520 |
 | Jean      | Search box text clarity wrt meaning of 'name' | 1159 |
 | Jean      | Textual nit in interim confirmation email     | 2522 |  |
-| Ryan || Give secretariat the ability to cancel non-working group sessions || 2537 ||
+| Ryan | Give secretariat the ability to cancel non-working group sessions | 2537 |
 | Ryan | Add important dates link to proceedings | 2538 |
-| --- | --- | --- |
 | Ryan | Tests for secr.drafts are flawed | 2480 |
 | Ryan | Fix ordering of meeting select in secr/meetings | 2539 |
 | Ryan | Remove duplicate functionality in secr/drafts | 2540 |
