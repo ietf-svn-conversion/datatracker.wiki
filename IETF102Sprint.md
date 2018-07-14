@@ -59,6 +59,8 @@ It's quite all right to pick and complete multiple tasks :-)
 ## Completed code ready for merge and release
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
+| Kivinen   | Added review request date to the top and draft version dates to tooltips.  | 2218 |
+| Kivinen   | Made review_content non mandatory when using Link format when completing review.  | 2520 |
 
 
 When you are ready to commit code which is ready form merge and release,
