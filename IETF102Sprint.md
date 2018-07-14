@@ -55,6 +55,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | Ryan | Add important dates link to proceedings | 2538 |
 | Ryan | Tests for secr.drafts are flawed | 2480 |
 | Ryan | Fix ordering of meeting select in secr/meetings | 2539 |
+| Ryan | Remove duplicate functionality in secr/drafts | 2540 |
 
 ## Completed code ready for merge and release
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
