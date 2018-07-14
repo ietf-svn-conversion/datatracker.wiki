@@ -48,8 +48,6 @@ It's quite all right to pick and complete multiple tasks :-)
 
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
-| Jean | Search box text clarity wrt meaning of 'name' | 1159 |
-| Jean | Textual nit in interim confirmation email     | 2522 |  |
 | Ryan | Give secretariat the ability to cancel non-working group sessions | 2537 |
 | Ryan | Add important dates link to proceedings | 2538 |
 | Ryan | Tests for secr.drafts are flawed | 2480 |
@@ -61,6 +59,9 @@ It's quite all right to pick and complete multiple tasks :-)
 | --- | --- | --- |
 | Kivinen   | Added review request date to the top and draft version dates to tooltips.  | 2218 |
 | Kivinen   | Made review_content non mandatory when using Link format when completing review.  | 2520 |
+| Jean      | Search box text clarity wrt meaning of 'name' | 1159 |
+| Jean      | Textual nit in interim confirmation email     | 2522 |  |
+
 
 
 When you are ready to commit code which is ready form merge and release,
