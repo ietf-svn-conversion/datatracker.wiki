@@ -40,9 +40,9 @@ won't get you a complete working datatracker environment.  Here are the steps:
    your personal branch. 
 
  * Check out your datatracker branch as usual, in a suitable directory.
-   We'll assume `~/src/dt/` here, and assume you are `'coder'` and the current release is `'6.48.1.dev0`':
+   We'll assume `~/src/dt/` here, and assume you are `'coder'` and the current release is `'6.81.4.dev0`':
    ```
-      ~/src/dt/ $ svn co https://svn.tools.ietf.org/svn/tools/ietfdb/personal/coder/6.48.1.dev0
+      ~/src/dt/ $ svn co https://svn.tools.ietf.org/svn/tools/ietfdb/personal/coder/6.81.4.dev0
    ```
    If your host machine uses a locale in which dates may contain UTF-8
    characters, the `ietf/__init__.py` file may contain characters with
@@ -55,22 +55,22 @@ won't get you a complete working datatracker environment.  Here are the steps:
    do this for you, or you can do it manually.
    Either run:
    ```
-      ~/src/dt/6.48.1.dev0/ $ docker/setupdb
+      ~/src/dt/6.81.4.dev0/ $ docker/setupdb
    ```
    or do this step-by-step: fetch down a pre-built copy of the datatracker
    database, place it in the `data` directory, unpack it, and fix permissions:
    ```
-      ~/src/dt/6.48.1.dev0/ $ cd data
-      ~/src/dt/6.48.1.dev0/data/ $ wget https://www.ietf.org/lib/dt/sprint/ietf_utf8.bin.tar.bz2
-      ~/src/dt/6.48.1.dev0/data/ $ tar xjf ietf_utf8.bin.tar.bz2
-      ~/src/dt/6.48.1.dev0/data/ $ chmod -R go+rwX mysql
+      ~/src/dt/6.81.4.dev0/ $ cd data
+      ~/src/dt/6.81.4.dev0/data/ $ wget https://www.ietf.org/lib/dt/sprint/ietf_utf8.bin.tar.bz2
+      ~/src/dt/6.81.4.dev0/data/ $ tar xjf ietf_utf8.bin.tar.bz2
+      ~/src/dt/6.81.4.dev0/data/ $ chmod -R go+rwX mysql
    ```
 
  * In the `docker/` directory you'll also find a wrapper script named
    `'run'`.  We will be using the wrapper to run a pre-built docker
    image fetched from the docker hub:
    ```
-      ~/src/dt/6.48.1.dev0/ $ docker/run
+      ~/src/dt/6.81.4.dev0/ $ docker/run
    ```
    This will pull down the latest docker ietf/datatracker-environment image,
    start it up with appropriate settings, map the internal `/var/lib/mysql/`
@@ -112,13 +112,13 @@ won't get you a complete working datatracker environment.  Here are the steps:
    ```
       (virtual) $ ietf/manage.py test --settings=settings_sqlitetest
    ```
-   and then start the dev server:
+ * Then start the dev server:
    ```
       (virtual) $ ietf/manage.py runserver 0.0.0.0:8000
    ```
    or you can run this in a separate terminal window:
    ```
-      ~/src/dt/6.48.1.dev0/ $ docker/devserver
+      ~/src/dt/6.81.4.dev0/ $ docker/devserver
    ```
    Note the IP address `0.0.0.0` used to make the dev server bind
    to all addresses.  The internal port 8000 has been mapped to port
@@ -126,18 +126,27 @@ won't get you a complete working datatracker environment.  Here are the steps:
    Mac or Docker for Windows install, you will find the datatracker
    on localhost:8000:
    ```
-      ~/src/dt/6.8.2.dev0/ $ open http://localhost:8000/
+      ~/src/dt/6.81.4.dev0/ $ open http://localhost:8000/
    ```
    If you are running an older install of Docker,
    you may have to find the IP address of the VirtualBox which provides
    the virtual environment.  If so, run `'$ docker-machine ip'` *outside*
    the virtual environment:
    ```
-      ~/src/dt/6.8.2.dev0/ $ docker-machine ip
+      ~/src/dt/6.81.4.dev0/ $ docker-machine ip
       192.168.59.103
 
-      ~/src/dt/6.8.2.dev0/ $ open http://192.168.59.103:8000/
+      ~/src/dt/6.81.4.dev0/ $ open http://192.168.59.103:8000/
    ```
+
+ * (Optional) Your local version of Datatracker does not actually send 
+   email messages. If you are testing email functionality, you can see what
+   would have been sent by running the following in a separate terminal 
+   window:
+   ```
+      ~/src/dt/6.81.4.dev0/ $ docker/mailserver
+   ```
+   Any emails generated will print to the terminal window. 
 
  * The container has empty directories to hold the files the datatracker uses. You'll find them under data/developers. You can put files in the directories individually if and when you need them. (For instance, you can put drafts in data/developers/ietf-ftp/internet-drafts one at a time to see them displayed on the document's main page in your test instance - otherwise, you'll simply get a "cannot read" message.) Alternatively, you can  use rsync to get all of the current files (warning - this takes about 3 Gb):
    ```
