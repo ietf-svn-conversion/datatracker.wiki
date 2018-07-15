@@ -27,7 +27,7 @@ starts. More info on the list is available at
 There is also a jabber room at xmpp:codesprint@jabber.ietf.org?join
 
 For information on setting up your environment, code checkout and commit, etc.,
-see the [[SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/Docker#)(https://github.com/ietf-svn-conversion/datatracker/wiki/SprintCoderSetup) with Docker] page.
+see the [SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintCoderSetup#) page.
 
 During the sprint, please update the two tables below; this helps both with
 coordination and with getting the code merged, released, and deployed :-)
