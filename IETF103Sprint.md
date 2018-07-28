@@ -3,7 +3,7 @@
 
 ## Sprint Goals
 
-The IETF 103 Code Sprint on 14 July in Montreal will, as always, let you work on fixing
+The IETF 103 Code Sprint on 14 July in Bankok will, as always, let you work on fixing
 those things about the datatracker which you most urgently desire to
 do something about.
 
@@ -13,7 +13,7 @@ The Sprint will be run according to the [IETFSprintHowto](https://github.com/iet
 
 If you plan to participate, please sign up on the [IETF103SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF103SprintSignUp#) page.
 
-This sprint will take place from 9:30 to 18:00 in meeting room [Sherbrooke Mansfield](https://datatracker.ietf.org/meeting/103/floor-plan?room=sherbrooke-mansfield).
+This sprint will take place from 9:30 to 18:00 in meeting room [TBD](https://datatracker.ietf.org/meeting/103/floor-plan?room=TBD).
 
 The coding will end 18:00 on the dot, with dinner afterwards.
 The meeting rooms map will help you find the way here: 
@@ -53,21 +53,7 @@ It's quite all right to pick and complete multiple tasks :-)
 ## Completed code ready for merge and release
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
-| Kivinen   | Added review request date to the top and draft version dates to tooltips.  | 2218 |
-| Kivinen   | Made review_content non mandatory when using Link format when completing review.  | 2520 |
-| Jean      | Search box text clarity wrt meaning of 'name' | 1159 |
-| Jean      | Textual nit in interim confirmation email     | 2522 |  |
-| Jean      | Friendlier anchors on /wg | 1481 |
-| Ryan | Give secretariat the ability to cancel non-working group sessions | 2537 |
-| Ryan | Add important dates link to proceedings | 2538 |
-| Ryan | Tests for secr.drafts are flawed | 2480 |
-| Ryan | Fix ordering of meeting select in secr/meetings | 2539 |
-| Ryan | Remove duplicate functionality in secr/drafts | 2540 |
-| Kivinen | Prefill the review version number when completing review. | 2125 |
-| Ben | Allow newline separated addresses in To contacts in new liaison | 2525 |
-| Kivinen | Ugly hack to fix the sorting issue in tablesorter for columns starting with numbers but having other characters too. | 2089, 2151 |
-| Peter   | Allow a reviewer to add a comment to an unavailability period | 2146 |
-| Peter   | Add navigation to Nomcom feedback summary | 2431 |
+
 
 
 When you are ready to commit code which is ready form merge and release,
@@ -80,7 +66,6 @@ For sprint work on other things than the datatracker, please fill in the followi
 
 | **Who** | **Notes** |  |
 | --- | --- | --- |
-| Jari' | In May, I had done a cleanup of the Arkko.com statistics tools due to GDPR. This removed some abilities... putting recognition of companies in to replace some of it |  |
 
 
 ## Wishlist (for this sprint or future sprints)
