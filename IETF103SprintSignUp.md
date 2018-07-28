@@ -11,11 +11,3 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Robert Sparks   |rjs@nostrum.com      | Yes | Yes            | Yes | Yes | XL |  |
 |Henrik Levkowetz|henrik@levkowetz.com | Yes | Yes            | Yes | Yes | M   |  |
 |Russ Housley    |housley@vigilsec.com | Yes | Getting better | Yes | Yes | XL  |  |
-|Peter Yee       |peter@akayla.com     | Yes | Slightly       | Yes | Yes | L   |  |
-|Jim Fenton      |fenton@bluepopcorn.net | Yes | Somewhat     | Yes | Yes | L   |  |
-|Tero Kivinen    |kivinen@iki.fi       | Somewhat | Somewhat  | Yes | Yes | XL  |  |
-|Jean Mahoney    |mahoney@nostrum.com  | Meh      | Somewhat  | Yes | Yes |     |  |
-|Jari Arkko    |jari.arkko@piuha.net | Nope      | Nope  | Yes | Yes |  XL   |  |
-|Ryan Cross|rcross@amsl.com | Yes | Yes            | Yes | Yes | M   |  |
-|Christian O'Flaherty|oflaherty@isoc.org | Yes | Somewhat | No | No | M   | I'll be arriving on Saturday Afternoon  |
-
