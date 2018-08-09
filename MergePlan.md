@@ -8,10 +8,10 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 
 ## Imminent
 
-| Jul | Final refinements to EU General Data Protection Regulation related changes |
+| Sep | Final refinements to EU General Data Protection Regulation related changes |
 | --- | --- |
-| Jul | Improvements to group feature models to allow better control over the agenda presentation, and to allow materials to be better handled for non RG/WG groups |
-| Aug | Improvements to the review tool |
+| Sep | Improvements to group feature models to allow better control over the agenda presentation, and to allow materials to be better handled for non RG/WG groups |
+| Oct | Improvements to the review tool |
 
 ## Next in Queue
 
