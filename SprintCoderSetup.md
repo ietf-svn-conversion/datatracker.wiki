@@ -79,6 +79,9 @@ won't get you a complete working datatracker environment.  Here are the steps:
    dependencies, and drop you in a bash shell where you can run the
    datatracker.
 
+ * Note that the new shell in the virtual machine is started in your home
+   directory. Change directory (cd) to your checked out copy of the datatracker
+   source.
 
  * Start by making sure you have fresh and current copies of the dependencies:
    ```
