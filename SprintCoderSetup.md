@@ -83,7 +83,7 @@ won't get you a complete working datatracker environment.  Here are the steps:
    directory. Change directory (cd) to your checked out copy of the datatracker
    source.
    ```
-       cd <wherever you checked out your working copy to>
+       (virtual) $ cd <wherever you checked out your working copy to>
    ```
 
  * Start by making sure you have fresh and current copies of the dependencies:
