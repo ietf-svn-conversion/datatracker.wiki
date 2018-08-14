@@ -126,6 +126,9 @@ won't get you a complete working datatracker environment.  Here are the steps:
    ```
       ~/src/dt/6.81.4.dev0/ $ docker/devserver
    ```
+   '''This, and the mailserver command have an issue - if you use ctrl-C to stop the server, it only disconnects 
+   from the virtual machine - the command it has run is still running, and you need to go into a shell in the 
+   virtual machine to stop it.'''
    Note the IP address `0.0.0.0` used to make the dev server bind
    to all addresses.  The internal port 8000 has been mapped to port
    8000 externally, too.  If you are using a recent native Docker for
