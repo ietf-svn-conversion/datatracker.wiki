@@ -82,6 +82,9 @@ won't get you a complete working datatracker environment.  Here are the steps:
  * Note that the new shell in the virtual machine is started in your home
    directory. Change directory (cd) to your checked out copy of the datatracker
    source.
+   ```
+       cd <wherever you checked out your working copy to>
+   ```
 
  * Start by making sure you have fresh and current copies of the dependencies:
    ```
