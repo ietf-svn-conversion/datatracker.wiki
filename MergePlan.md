@@ -15,9 +15,8 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 
 ## Next in Queue
 
-| Refactoring of how group features are handled.  Groups (WGs, RGs, Teams, Directorates) have different datatracker features.  Reorganize the handling of these. |
-| --- |
 | Polish the htmlization pages, making the style identical with tools.ietf.org |
+| --- |
 | Test suite improvements to reduce randomness in coverage results |
 | Reworked UI and refactored backend for the secretariat meeting scheduling tool |
 | Structural improvements to email handling |
