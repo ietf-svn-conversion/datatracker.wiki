@@ -9,22 +9,13 @@
 
 Delivered projects are expected to be merged to trunk roughly according to the [MergePlan](https://github.com/ietf-svn-conversion/datatracker/wiki/MergePlan)
 
-## Mail Archive
 
-| **Project**	| **Contr.** | **Status**	| **Date** | **Spec**                                                           |**Contact**		|**Code**                                                    |**Issues**|
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Mail Archive Improvements | AMS         | Nearing completion  | - |  RFC7842 | rcross@amsl.com    | [mailarch](https://trac.tools.ietf.org/tools/ietfdb/browser/mailarch)  |   |
-| -Project- | -Contr.- | -Status- | -Spec- | -Date- | -Contact- | -Code- | -Issues- |
-
-## RFC Formatting
+## RFC Formatting **PAGE WORK IN PROGRESS**- these need to be separated into actual deliverables. Some are already complete.
 | **Project**	| **Contr.** | **Status**	| **Date** | **Spec**                                                           |**Contact**		|**Code**                                                    |**Issues**|
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | RFC Formatter        |   ElfTools   | v2v3 mode started |            | [SoW](http://www.nostrum.com/~rjsparks/rfced/PublicationFormatter-08.pdf) |     henrik@levkowetz.com             |                                                              |  |
 | RFC Text Converter   |   ElfTools   |   1.0.0 delivered   | 2017-05-30 | [SoW](http://www.nostrum.com/~rjsparks/rfced/TextSubmissionConverter-06.pdf) |  henrik@levkowetz.com             |                                                              |  |
 | idnits port/extend   |  ElfTools    |   pending          |            | [SoW](http://www.nostrum.com/~rjsparks/rfced/idnits-05.pdf)           |  henrik@levkowetz.com                    |                                                              |  |
-| rfclint              |  SeanTek     |   pending          |            | [SoW](http://www.nostrum.com/~rjsparks/rfced/rfclint-06.pdf)          |  dev+ietf@seantek.com                    |                                                              |  |
-| svgcheck             |  SeanTek     |   started          |            | [SoW](http://www.nostrum.com/~rjsparks/rfced/svgcheck-04.pdf)         |  dev+ietf@seantek.com                    |                                                              |  |
-| xmldiff              |  SeanTek     |   pending          |            | [SoW](http://www.nostrum.com/~rjsparks/rfced/xmlDiff-05.pdf)          |  dev+ietf@seantek.com                    |                                                              |  |
 | -Project- | -Contr.- | -Status- | -Spec- | -Date- | -Contact- | -Code- | -Issues- |
 
 Delivered projects are expected to be deployed roughly according to the [FormatToolsPlan](https://github.com/ietf-svn-conversion/datatracker/wiki/FormatToolsPlan)
@@ -53,5 +44,9 @@ Delivered projects are expected to be deployed roughly according to the [FormatT
 | Manual draft posting |Spherical Cow |*Completed* | 2016-08-31 | [SoW](http://www.nostrum.com/~rjsparks/pmsow/manualpost-sow-00.pdf)   |mdouglass@bedework.com| [manualpost](https://github.com/ietf-svn-conversion/datatracker/tree/branch/scow/track-manual-id-posts-6.31.1.dev0) |   |
 | Review Tracker       | IOLA         | *Completed*  | 2016-11-30 | [SoW](http://www.nostrum.com/~rjsparks/pmsow/review-tracker-sow-00.pdf) | olau@iola.dk       | [review-tracker](https://github.com/ietf-svn-conversion/datatracker/tree/branch/iola/review-tracker-8f497af6e67af6c40145526e70cf6ed7d175c9f4)   | {33} |
 | Author Stats         | IOLA         | *Completed*  | 2017-06-08 |  RFC7760 | olau@iola.dk      |[author-stats](https://github.com/ietf-svn-conversion/datatracker/tree/branch/iola/author-stats-22c979d506b49f0d2025ae8ca2240eec342ee867)|   |
+| Mail Archive Improvements | AMS         | *Completed*  | 2017-05 |  RFC7842 | rcross@amsl.com    | [mailarch](https://trac.tools.ietf.org/tools/ietfdb/browser/mailarch)  |   |
+| rfclint              |  Soaring Hawk     |   *Completed*          |      2018-08      | [SoW](http://www.nostrum.com/~rjsparks/rfced/rfclint-06.pdf)          |  ietf@augustcellars.com                    |  https://trac.tools.ietf.org/tools/ietfdb/browser/#branch/hawk                                                            |  |
+| svgcheck             |  Soaring Hawk     |   *Completed*          |   2018-08         | [SoW](http://www.nostrum.com/~rjsparks/rfced/svgcheck-04.pdf)         |  ietf@augustcellars.com                    |  https://trac.tools.ietf.org/tools/ietfdb/browser/#branch/hawk                                                            |  |
+| xmldiff              |  Soaring Hawj     |   *Completed*          |   2018-08         | [SoW](http://www.nostrum.com/~rjsparks/rfced/xmlDiff-05.pdf)          |  ietf@augustcellars.com                    |  https://trac.tools.ietf.org/tools/ietfdb/browser/#branch/hawk                                                            |  |
 | -Project- | -Contr.- | -Status- | -Spec- | -Date- | -Contact- | -Code- | -Issues- |
 
