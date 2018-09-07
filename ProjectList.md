@@ -48,5 +48,5 @@ Delivered projects are expected to be deployed roughly according to the [FormatT
 | rfclint              |  Soaring Hawk     |   *Completed*          |      2018-08      | [SoW](http://www.nostrum.com/~rjsparks/rfced/rfclint-06.pdf)          |  ietf@augustcellars.com                    |  https://trac.tools.ietf.org/tools/ietfdb/browser/#branch/hawk                                                            |  |
 | svgcheck             |  Soaring Hawk     |   *Completed*          |   2018-08         | [SoW](http://www.nostrum.com/~rjsparks/rfced/svgcheck-04.pdf)         |  ietf@augustcellars.com                    |  https://trac.tools.ietf.org/tools/ietfdb/browser/#branch/hawk                                                            |  |
 | xmldiff              |  Soaring Hawj     |   *Completed*          |   2018-08         | [SoW](http://www.nostrum.com/~rjsparks/rfced/xmlDiff-05.pdf)          |  ietf@augustcellars.com                    |  https://trac.tools.ietf.org/tools/ietfdb/browser/#branch/hawk                                                            |  |
-| -Project- | -Contr.- | -Status- | -Spec- | -Date- | -Contact- | -Code- | -Issues- |
+| -Project- | -Contr.- | -Status- | -Date- | -Spec- | -Contact- | -Code- | -Issues- |
 
