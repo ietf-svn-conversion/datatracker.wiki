@@ -13,8 +13,8 @@ Delivered projects are expected to be merged to trunk roughly according to the [
 ## RFC Formatting **PAGE WORK IN PROGRESS**- these need to be separated into actual deliverables. Some are already complete.
 | **Project**	| **Contr.** | **Status**	| **Date** | **Spec**                                                           |**Contact**		|**Code**                                                    |**Issues**|
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| RFC Formatter        |   ElfTools   | v2v3 mode started |            | [SoW](http://www.nostrum.com/~rjsparks/rfced/PublicationFormatter-08.pdf) |     henrik@levkowetz.com             |                                                              |  |
-| idnits port/extend   |  ElfTools    |   pending          |            | [SoW](http://www.nostrum.com/~rjsparks/rfced/idnits-05.pdf)           |  henrik@levkowetz.com                    |                                                              |  |
+| RFC Formatter        |   ElfTools   | [[FormatToolsPlan](https://trac.tools.ietf.org/tools/ietfdb/wiki/FormatToolsPlan)(https://github.com/ietf-svn-conversion/datatracker/wiki/FormatToolsPlan)] |            | [SoW](http://www.nostrum.com/~rjsparks/rfced/PublicationFormatter-08.pdf) |     henrik@levkowetz.com             |                                                              |  |
+| idnits port/extend   |  ElfTools    | [[FormatToolsPlan](https://trac.tools.ietf.org/tools/ietfdb/wiki/FormatToolsPlan)(https://github.com/ietf-svn-conversion/datatracker/wiki/FormatToolsPlan)] |            | [SoW](http://www.nostrum.com/~rjsparks/rfced/idnits-05.pdf)           |  henrik@levkowetz.com                    |                                                              |  |
 | -Project- | -Contr.- | -Status- | -Spec- | -Date- | -Contact- | -Code- | -Issues- |
 
 Delivered projects are expected to be deployed roughly according to the [FormatToolsPlan](https://github.com/ietf-svn-conversion/datatracker/wiki/FormatToolsPlan)
