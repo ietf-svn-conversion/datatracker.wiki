@@ -15,3 +15,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Tero Kivinen    |kivinen@iki.fi       | Somewhat | Somewhat | Yes | Yes | XXL |    |  |
 |Scott Mansfield |scott.mansfield@ericsson.com  | Yes | Somewhat | Yes | Yes | L |    |
 |Peter Yee |peter@akayla.com  | Yes | Somewhat | Yes | Yes | L |    |  |
+|Rich Salz|rsalz@akamai.com | Yes | barely | Yes | ? | XL | |
