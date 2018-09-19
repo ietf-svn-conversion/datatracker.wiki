@@ -8,11 +8,12 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 
 |**Name**|**Email Address**|**Familiar with python?**|**Familiar with django?**|**Lunch?**|**Dinner?**|**T-Shirt size**|**Comments**|
 | --- | --- | --- | --- | --- | --- | --- | --- |
-|Robert Sparks   |rjs@nostrum.com      | Yes | Yes            | Yes | Yes | XL |  |
-|Henrik Levkowetz|henrik@levkowetz.com | Yes | Yes            | Yes | Yes | M   |  |
-|Russ Housley    |housley@vigilsec.com | Yes | Getting better | Yes | Yes | XL  |  |
-| John Levine |johnl@taugh.com| Yes | Yes | Yes | ? | XL | |
-|Tero Kivinen    |kivinen@iki.fi       | Somewhat | Somewhat | Yes | Yes | XXL |    |  |
-|Scott Mansfield |scott.mansfield@ericsson.com  | Yes | Somewhat | Yes | Yes | L |    |
-|Peter Yee |peter@akayla.com  | Yes | Somewhat | Yes | Yes | L |    |  |
-|Rich Salz|rsalz@akamai.com | Yes | barely | Yes | ? | XL | |
+|Robert Sparks   |rjs@nostrum.com       | Yes         | Yes      | Yes | Yes | XL  |  |
+|Henrik Levkowetz|henrik@levkowetz.com  | Yes         | Yes      | Yes | Yes | M   |  |
+|Russ Housley    |housley@vigilsec.com  | Yes  | Getting better  | Yes | Yes | XL  |  |
+|John Levine     |johnl@taugh.com       | Yes         | Yes      | Yes | ?   | XL  |  |
+|Tero Kivinen    |kivinen@iki.fi        | Somewhat    | Somewhat | Yes | Yes | XXL |  |  |
+|Scott Mansfield |scott.mansfield@ericsson.com  | Yes | Somewhat | Yes | Yes | L   |  |
+|Peter Yee       |peter@akayla.com      | Yes         | Somewhat | Yes | Yes | L   |  |  |
+|Rich Salz       |rsalz@akamai.com      | Yes         | barely   | Yes | ?   | XL  |  |
+|Jean Mahoney    |mahoney@nostrum.com   | somewhat    | somewhat | Yes | Yes |     |  |
