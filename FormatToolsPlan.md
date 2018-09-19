@@ -44,6 +44,6 @@ Phase 3: issue fixes
 
 |2018|
 | --- |
-|    |Oct            |idnits |
-|    |Nov            |v3 to html (xml2rfc) |
+|    |Oct            |v3 to html (xml2rfc) |
+|    |Nov            |idnits |
 |    |Dec            |v3 to pdf (xml2rfc) |
