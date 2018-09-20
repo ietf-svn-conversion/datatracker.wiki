@@ -10,7 +10,7 @@
 Delivered projects are expected to be merged to trunk roughly according to the [MergePlan](https://github.com/ietf-svn-conversion/datatracker/wiki/MergePlan)
 
 
-## RFC Formatting **PAGE WORK IN PROGRESS**- these need to be separated into actual deliverables. Some are already complete.
+## RFC Formatting
 | **Project**	| **Contr.** | **Status**	| **Date** | **Spec**                                                           |**Contact**		|**Code**                                                    |**Issues**|
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | RFC Formatter        |   ElfTools   | [[FormatToolsPlan](https://trac.tools.ietf.org/tools/ietfdb/wiki/FormatToolsPlan)(https://github.com/ietf-svn-conversion/datatracker/wiki/FormatToolsPlan)] |            | [SoW](http://www.nostrum.com/~rjsparks/rfced/PublicationFormatter-08.pdf) |     henrik@levkowetz.com             |                                                              |  |
