@@ -8,16 +8,15 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 
 ## Imminent
 
-| Sep | Improvements to group feature models to allow better control over the agenda presentation, and to allow materials to be better handled for non RG/WG groups |
+| Oct | Improvements to group feature models to allow better control over the agenda presentation, and to allow materials to be better handled for non RG/WG groups |
 | --- | --- |
-| Oct | Improvements to the review tool |
+| Nov | Improvements to the review tool |
+| Nov | Polish the htmlization pages, making the style identical with tools.ietf.org |
 
 ## Next in Queue
 
-| Polish the htmlization pages, making the style identical with tools.ietf.org |
-| --- |
 | Test suite improvements to reduce randomness in coverage results |
-| Reworked UI and refactored backend for the secretariat meeting scheduling tool |
+| --- |
 | Structural improvements to email handling |
 | Improvements to floorplans and photo uploads |
 | Add Nomcom eligibility checks and ability to volunteer to the datatracker |
