@@ -16,7 +16,6 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Scott Mansfield |scott.mansfield@ericsson.com  | Yes | Somewhat | Yes | Yes | L   |  |
 |Peter Yee       |peter@akayla.com      | Yes         | Somewhat | Yes | Yes | L   |  |  |
 |Rich Salz       |rsalz@akamai.com      | Yes         | barely   | Yes | ?   | XL  |  |
-|Jean Mahoney    |mahoney@nostrum.com   | somewhat    | somewhat | Yes | Yes |     |  |
 |Syed M. Sajjad  |abuammarhashmi@gmail.com |yes       |somewhat  | Yes | Yes | M   |  |  |
 |Harish Chowdhary|harish@nixi.in | Somewhat           | somewhat |Yes  | Yes | L   |  |
 |Ryan Cross|rcross@amsl.com  | Yes         | Yes      | Yes | Yes | M   |  |
