@@ -49,6 +49,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
 | Jean Mahoney | "Ballot issued" emails use future tense for events in the past | 2482 |
+| Robert Sparks | Let review teams opt in to poking a responsible AD when unhappy reviews are submitted | 2544 |
 
 ## Completed code ready for merge and release
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
