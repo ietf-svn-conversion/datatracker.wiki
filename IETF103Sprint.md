@@ -55,6 +55,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
 | Robert Sparks | Let review teams opt in to poking a responsible AD when unhappy reviews are submitted | 2544 |
+| Robert Sparks | Let a reviewer indicate that an AD should give this review early attention | 2553 |
 
 
 When you are ready to commit code which is ready form merge and release,
