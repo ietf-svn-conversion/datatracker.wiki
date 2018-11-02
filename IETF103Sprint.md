@@ -48,6 +48,7 @@ It's quite all right to pick and complete multiple tasks :-)
 
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
+| Jean Mahoney | "Ballot issued" emails use future tense for events in the past | 2482 |
 
 ## Completed code ready for merge and release
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
