@@ -48,7 +48,6 @@ It's quite all right to pick and complete multiple tasks :-)
 
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
-| Jari Arkko | For the personal RFC/draft lists produced by authorstats, order the lists by RFC number               | - |
 
 
 
@@ -72,6 +71,7 @@ It's quite all right to pick and complete multiple tasks :-)
 
 
 
+
 When you are ready to commit code which is ready form merge and release,
 please use the phrase `Commit ready for merge` in your commit message, if
 all related changes are contained in one commit, or `Branch ready for merge`
@@ -82,6 +82,7 @@ For sprint work on other things than the datatracker, please fill in the followi
 
 | **Who** | **Notes** |  |
 | --- | --- | --- |
+| Jari Arkko | For the personal RFC/draft lists produced by authorstats, order the lists by RFC number. Works now, tested and in operation!               |
 
 
 ## Wishlist (for this sprint or future sprints)
