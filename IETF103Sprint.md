@@ -50,6 +50,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | --- | --- | --- |
 | Jari Arkko | For the personal RFC/draft lists produced by authorstats, order the lists by RFC number               | - |
 | Jean Mahoney | The title value for the session requests page is referencing a bad variable | 2608 |
+| Jean Mahoney | Main /person view says incorrect things if there's more than one person with the same name | 2616 |
 
 
 ## Completed code ready for merge and release
