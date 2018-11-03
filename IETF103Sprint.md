@@ -63,6 +63,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | Jean Mahoney  | The title value for the session requests page is referencing a bad variable | 2608 |
 | Jean Mahoney  | Main /person view says incorrect things if there's more than one person with the same name | 2616 |
 | Jean Mahoney  | Broken link on interim request page                           | 2564 |
+| Robert Sparks | Clearly show cancelled sessions on the week-view part of the agenda page | 2619 |
 
 
 
