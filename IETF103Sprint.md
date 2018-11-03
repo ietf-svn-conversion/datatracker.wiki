@@ -48,7 +48,6 @@ It's quite all right to pick and complete multiple tasks :-)
 
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
-| Jean Mahoney | "Ballot issued" emails use future tense for events in the past | 2482 |
 | Robert Sparks | Issues with returning to Bof from Bof Concluded               | 2597 |
 
 
@@ -57,6 +56,8 @@ It's quite all right to pick and complete multiple tasks :-)
 | --- | --- | --- |
 | Robert Sparks | Let review teams opt in to poking a responsible AD when unhappy reviews are submitted | 2544 |
 | Robert Sparks | Let a reviewer indicate that an AD should give this review early attention | 2553 |
+| Jean Mahoney  | "Ballot issued" emails use future tense for events in the past | 2482 |
+
 
 
 When you are ready to commit code which is ready form merge and release,
