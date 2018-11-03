@@ -55,7 +55,7 @@ won't get you a complete working datatracker environment.  Here are the steps:
    do this for you, or you can do it manually.
    Either run:
    ```
-      ~/src/dt/6.81.4.dev0/ $ docker/setupdb
+      ~/src/dt/6.81.4.dev0/ $ ./docker/setupdb
    ```
    or do this step-by-step: fetch down a pre-built copy of the datatracker
    database, place it in the `data` directory, unpack it, and fix permissions:
@@ -70,7 +70,7 @@ won't get you a complete working datatracker environment.  Here are the steps:
    `'run'`.  We will be using the wrapper to run a pre-built docker
    image fetched from the docker hub:
    ```
-      ~/src/dt/6.81.4.dev0/ $ docker/run
+      ~/src/dt/6.81.4.dev0/ $ ./docker/run
    ```
    This will pull down the latest docker ietf/datatracker-environment image,
    start it up with appropriate settings, map the internal `/var/lib/mysql/`
@@ -101,7 +101,7 @@ won't get you a complete working datatracker environment.  Here are the steps:
    otherwise you should consider updating it.  To download and load the
    latest daily snapshot, run:
    ```
-       (virtual) $ docker/updatedb
+       (virtual) $ ./docker/updatedb
    ```
    This command will take some time to run; it will first download the latest available
    daily snapshot, and then load that into the database.  It should take between 5 and
@@ -110,21 +110,21 @@ won't get you a complete working datatracker environment.  Here are the steps:
    
  * Make sure the migrations have all been run against the database:
    ```
-       (virtual) $ ietf/manage.py migrate
+       (virtual) $ ./ietf/manage.py migrate
    ```
    This step may throw some warning messages about not being to apply patches, but those can be ignored (will be fixed in the next version of the docker image).
 
  * You are now ready to run the tests:
    ```
-      (virtual) $ ietf/manage.py test --settings=settings_sqlitetest
+      (virtual) $ ./ietf/manage.py test --settings=settings_sqlitetest
    ```
  * Then start the dev server:
    ```
-      (virtual) $ ietf/manage.py runserver 0.0.0.0:8000
+      (virtual) $ ./ietf/manage.py runserver 0.0.0.0:8000
    ```
    or you can run this in a separate terminal window:
    ```
-      ~/src/dt/6.81.4.dev0/ $ docker/devserver
+      ~/src/dt/6.81.4.dev0/ $ ./docker/devserver
    ```
    '''This, and the mailserver command have an issue - if you use ctrl-C to stop the server, it only disconnects 
    from the virtual machine - the command it has run is still running, and you need to go into a shell in the 
@@ -153,7 +153,7 @@ won't get you a complete working datatracker environment.  Here are the steps:
    would have been sent by running the following in a separate terminal 
    window:
    ```
-      ~/src/dt/6.81.4.dev0/ $ docker/mailserver
+      ~/src/dt/6.81.4.dev0/ $ ./docker/mailserver
    ```
    Any emails generated will print to the terminal window. 
 
@@ -189,7 +189,7 @@ won't get you a complete working datatracker environment.  Here are the steps:
 
  * **Run the test suite** to make sure that it still passes.
    ```
-       (virtual) $ ietf/manage.py test --settings=settings_sqlitetest
+       (virtual) $ ./ietf/manage.py test --settings=settings_sqlitetest
    ```
 
 
@@ -215,19 +215,18 @@ There also is a jabber room at codesprint@jabber.ietf.org.
 
 ## **RUN THE TESTS**
 
-Before doing anything else, while your current directory is the one above the ietf directory, make sure that
+Before doing anything else, while your current directory is the one above the ietf directory, make sure that one of the following commands runs to completion without errors:
 ```
- $ ietf/manage.py test --settings=settings_sqlitetest
+ $ ./ietf/manage.py test --settings=settings_sqlitetest
  or
- $ ietf/manage.py test --settings=settings_sqlitetest -v 3    # for more verbose output
+ $ ./ietf/manage.py test --settings=settings_sqlitetest -v 3    # for more verbose output
 ```
-runs to completion and reports no errors.
 If you see any errors or failures, you probably have a configuration problem or are missing a required python module.
 If it's not obvious what to do to correct the problem, please ask for help. The [Troubleshooting](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintCoderSetupTroubleshooting#) page may provide some hints. Once you resolve the problem, consider adding a new hint on that page.
 
 A specific subset of test cases containing a failure can be re-run without re-running all of the test cases using (for example):
 ```
- $ ietf/manage.py test --settings=settings_sqlitetest -v 3 ietf.submit.tests.SubmitTests
+ $ ./ietf/manage.py test --settings=settings_sqlitetest -v 3 ietf.submit.tests.SubmitTests
 ```
 
 ## Running the local development server
