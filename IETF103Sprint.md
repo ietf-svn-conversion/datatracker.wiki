@@ -49,6 +49,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
 | Jari Arkko | For the personal RFC/draft lists produced by authorstats, order the lists by RFC number               | - |
+| Jean Mahoney | The title value for the session requests page is referencing a bad variable | 2608 |
 
 
 ## Completed code ready for merge and release
