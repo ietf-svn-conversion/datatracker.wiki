@@ -49,7 +49,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
 | Jari Arkko | For the personal RFC/draft lists produced by authorstats, order the lists by RFC number               | - |
-| Robert Sparks | Email the RFC Editor if RFC Editor notes change after a draft was approved | 2440 |
+
 
 
 
@@ -65,6 +65,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | Jean Mahoney  | Main /person view says incorrect things if there's more than one person with the same name | 2616 |
 | Jean Mahoney  | Broken link on interim request page                           | 2564 |
 | Robert Sparks | Clearly show cancelled sessions on the week-view part of the agenda page | 2619 |
+| Robert Sparks | Email the RFC Editor if RFC Editor notes change after a draft was approved | 2440 |
 
 
 
