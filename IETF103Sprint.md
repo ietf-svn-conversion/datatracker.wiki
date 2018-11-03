@@ -67,6 +67,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | Robert Sparks | Clearly show cancelled sessions on the week-view part of the agenda page | 2619 |
 | Robert Sparks | Email the RFC Editor if RFC Editor notes change after a draft was approved | 2440 |
 | Tero Kivinen  | The review assignment should also show the already assigned review requests | 2131 |
+| Peter Yee     | Minor article disagreement in NomCom feedback text | 2621 |
 
 
 
