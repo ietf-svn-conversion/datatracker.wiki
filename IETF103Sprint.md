@@ -68,6 +68,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | Robert Sparks | Email the RFC Editor if RFC Editor notes change after a draft was approved | 2440 |
 | Tero Kivinen  | The review assignment should also show the already assigned review requests | 2131 |
 | Peter Yee     | Minor article disagreement in NomCom feedback text | 2621 |
+| Tero Kivinen  | Added easier to detect error message when search returns 0 results.  | 2126 |
 
 
 
