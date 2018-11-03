@@ -49,6 +49,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
 | Robert Sparks | Issues with returning to Bof from Bof Concluded               | 2597 |
+| Jari Arkko | For the personal RFC/draft lists produced by authorstats, order the lists by RFC number               | - |
 
 
 ## Completed code ready for merge and release
