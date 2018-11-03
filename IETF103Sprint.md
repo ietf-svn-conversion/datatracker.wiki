@@ -49,7 +49,6 @@ It's quite all right to pick and complete multiple tasks :-)
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
 | Jari Arkko | For the personal RFC/draft lists produced by authorstats, order the lists by RFC number               | - |
-| Jean Mahoney |https://datatracker.ietf.org/rg/ does not show "proposed" RGs| 1497|
 
 
 ## Completed code ready for merge and release
