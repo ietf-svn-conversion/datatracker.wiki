@@ -49,7 +49,6 @@ It's quite all right to pick and complete multiple tasks :-)
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
 | Jari Arkko | For the personal RFC/draft lists produced by authorstats, order the lists by RFC number               | - |
-| Jean Mahoney | Broken link on interim request page | 2564 |
 
 
 
@@ -63,6 +62,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | Robert Sparks | Avoid issues with the Document Admin modelform                | 2524 |
 | Jean Mahoney  | The title value for the session requests page is referencing a bad variable | 2608 |
 | Jean Mahoney  | Main /person view says incorrect things if there's more than one person with the same name | 2616 |
+| Jean Mahoney  | Broken link on interim request page                           | 2564 |
 
 
 
