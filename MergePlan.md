@@ -8,10 +8,10 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 
 ## Imminent
 
-| Oct | Improvements to group feature models to allow better control over the agenda presentation, and to allow materials to be better handled for non RG/WG groups |
+| Nov | Improvements to group feature models to allow better control over the agenda presentation, and to allow materials to be better handled for non RG/WG groups |
 | --- | --- |
-| Nov | Improvements to the review tool |
-| Nov | Polish the htmlization pages, making the style identical with tools.ietf.org |
+| Dec | Improvements to the review tool |
+| Dec | Polish the htmlization pages, making the style identical with tools.ietf.org |
 
 ## Next in Queue
 
