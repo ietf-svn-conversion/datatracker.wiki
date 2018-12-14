@@ -48,27 +48,14 @@ It's quite all right to pick and complete multiple tasks :-)
 
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
-
+|           |                                                             |                               |
 
 
 
 ## Completed code ready for merge and release
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
-| Robert Sparks | Let review teams opt in to poking a responsible AD when unhappy reviews are submitted | 2544 |
-| Robert Sparks | Let a reviewer indicate that an AD should give this review early attention | 2553 |
-| Jean Mahoney  | "Ballot issued" emails use future tense for events in the past | 2482 |
-| Robert Sparks | Issues with returning to Bof from Bof Concluded               | 2597 |
-| Robert Sparks | Avoid issues with the Document Admin modelform                | 2524 |
-| Jean Mahoney  | The title value for the session requests page is referencing a bad variable | 2608 |
-| Jean Mahoney  | Main /person view says incorrect things if there's more than one person with the same name | 2616 |
-| Jean Mahoney  | Broken link on interim request page                           | 2564 |
-| Robert Sparks | Clearly show cancelled sessions on the week-view part of the agenda page | 2619 |
-| Robert Sparks | Email the RFC Editor if RFC Editor notes change after a draft was approved | 2440 |
-| Tero Kivinen  | The review assignment should also show the already assigned review requests | 2131 |
-| Peter Yee     | Minor article disagreement in NomCom feedback text | 2621 |
-| Tero Kivinen  | Added easier to detect error message when search returns 0 results.  | 2126 |
-
+|           |                                                             |                               |
 
 
 
@@ -82,7 +69,7 @@ For sprint work on other things than the datatracker, please fill in the followi
 
 | **Who** | **Notes** |  |
 | --- | --- | --- |
-| Jari Arkko | For the personal RFC/draft lists produced by authorstats, order the lists by RFC number. Works now, tested and in operation!               |
+|           |             |
 
 
 ## Wishlist (for this sprint or future sprints)
