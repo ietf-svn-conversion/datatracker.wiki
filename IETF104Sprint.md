@@ -3,7 +3,7 @@
 
 ## Sprint Goals
 
-The IETF 104 Code Sprint on 3 November in Bangkok will, as always, let you work on fixing
+The IETF 104 Code Sprint on 3 November in Prague will, as always, let you work on fixing
 those things about the datatracker which you most urgently desire to
 do something about.
 
