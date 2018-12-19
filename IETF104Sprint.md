@@ -3,7 +3,7 @@
 
 ## Sprint Goals
 
-The IETF 104 Code Sprint on 3 November in Prague will, as always, let you work on fixing
+The IETF 104 Code Sprint on 23 March in Prague will, as always, let you work on fixing
 those things about the datatracker which you most urgently desire to
 do something about.
 
@@ -13,7 +13,7 @@ The Sprint will be run according to the [IETFSprintHowto](https://github.com/iet
 
 If you plan to participate, please sign up on the [IETF104SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF104SprintSignUp#) page.
 
-This sprint will take place from 9:30 to 18:00 in meeting room [Apartment 1](https://datatracker.ietf.org/meeting/104/floor-plan?room=apartment-1).
+This sprint will take place from 9:30 to 18:00 with the location TBD.
 
 The coding will end 18:00 on the dot, with dinner afterwards.
 The meeting rooms map will help you find the way here: 
