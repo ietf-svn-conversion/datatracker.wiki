@@ -11,4 +11,5 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Robert Sparks   |rjs@nostrum.com       | Yes         | Yes      | Yes | Yes | XL  |  |
 |Henrik Levkowetz|henrik@levkowetz.com  | Yes         | Yes      | Yes | Yes | M   |  |
 |Russ Housley    |housley@vigilsec.com  | Yes  | Getting better  | Yes | Yes | XL  |  |
+|Tero Kivinen    |kivinen@iki.fi        | Somewhat    | Somewhat | Yes | Yes | XXL |  |
 
