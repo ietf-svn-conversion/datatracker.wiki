@@ -38,12 +38,6 @@ Phase 3: issue fixes
 | | rfclint phase 2 |
 | | final delivery rfclint, xmldiff, svgcheck |
 | | v3 to html (xml2rfc) |
+| | v3 to pdf (xml2rfc) |
+| | idnits |
 
-
-
-## Planning Timeline (subject to change)
-
-|2018|
-| --- |
-|    |Nov            |idnits |
-|    |Dec            |v3 to pdf (xml2rfc) |
