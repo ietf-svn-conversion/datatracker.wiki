@@ -8,18 +8,20 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 
 ## Imminent
 
-| Nov | Improvements to group feature models to allow better control over the agenda presentation, and to allow materials to be better handled for non RG/WG groups |
+| Jan | Improvements to group feature models to allow better control over the agenda presentation, and to allow materials to be better handled for non RG/WG groups |
 | --- | --- |
-| Dec | Improvements to the review tool |
-| Dec | Polish the htmlization pages, making the style identical with tools.ietf.org |
+| Jan | Stop spoofing From when sending email from the datatracker |
+| Jan | Improve rfc-editor rfc-index.xml sync to capture changes to aliases (such as BCPs) |
+| Jan | Polish the htmlization pages, making the style identical with tools.ietf.org |
+| Feb | Improvements to the review tool |
 
 ## Next in Queue
 
-| Test suite improvements to reduce randomness in coverage results |
+| Ensure all file I/O is handling UTF-8 correctly |
 | --- |
-| Structural improvements to email handling |
-| Improvements to floorplans and photo uploads |
-| Add Nomcom eligibility checks and ability to volunteer to the datatracker |
+| Make more use of django pagination |
+| Switch from Bower to Yarn |
+| Transition to Python 3 |
 
 
 More detail on these items (and current thinking on what comes after them is captured at <https://trac.tools.ietf.org/tools/ietfdb/browser/trunk/PLAN>
