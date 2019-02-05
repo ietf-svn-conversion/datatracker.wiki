@@ -8,8 +8,8 @@
 
 ## Reporting
 
- * Weekly reports are required.  A report template will be sent out each
-   Friday.  Please fill in and return even if nothing has happened.
+ * Weekly reports are required. Please send an email update weekly even
+   if nothing happened.
 
 ## Repository Commits
 
@@ -21,17 +21,8 @@
  * Best Current Practice for repository commits should be followed, which
    means that commits should be done for each completed functional change and
    bugfix, with commit messages indicating what has been fixed.  If a bug
-   has been fixed, that should be indicated as 'Fixes bug #42' or similar
-   as described in [SvnTracHooks](https://github.com/ietf-svn-conversion/datatracker/wiki/SvnTracHooks).
-
- * When there's a new datatracker release, please merge your current development
-   branch to a new branch copied off the new release.  Doing this ensures
-   that you get the chance to make sure your changes are merged correctly
-   to the current codebase, and also makes life easier for the guy who is
-   eventually going to merge your project into trunk.  (If don't do this,
-   and trunk and your development branch diverges too much, it's quite
-   likely that some of your beautiful code will be lost or mangled in the
-   final merge to trunk).
+   has been fixed, that should be indicated as 'Fixes bug #42' or similar.
+   For projects using svn/trac, see [SvnTracHooks](https://github.com/ietf-svn-conversion/datatracker/wiki/SvnTracHooks).
 
  * Progress will be monitored through this repository. Commits should be
    frequent and regular. Commits and merges must not introduce artifacts
@@ -44,10 +35,20 @@
    a series of several interim commits where there are failing tests, please
    stop and focus on bringing things back to a passing state.
 
+ * For projects with multiple contributors (particularly the datatracker)
+   When there's a new release, please merge your current development
+   branch to a new branch copied off the new release.  Doing this ensures
+   that you get the chance to make sure your changes are merged correctly
+   to the current codebase, and also makes life easier for the guy who is
+   eventually going to merge your project into trunk.  (If don't do this,
+   and trunk and your development branch diverges too much, it's quite
+   likely that some of your beautiful code will be lost or mangled in the
+   final merge to trunk).
+
 ## Issue Tracking
 
- * A Trac instance will be set up for each project, or an existing Trac
-   instance will be set up with a specific 'component' for the project.
+ * An appropriate issue tracker will be established for each project
+   by the IETF's Project Manager (or equivalent).
 
  * The project documentation (and web pages, if the project creates such)
    should provide a URL / Link to the issue tracker to make it easy to
@@ -55,8 +56,9 @@
 
  * Users should be expected to report issues in the issue tracker.
 
- * Developers should close issues when handled (this is most easily done
-   using the [SvnTracHooks](https://github.com/ietf-svn-conversion/datatracker/wiki/SvnTracHooks) when committing a fix).
+ * Developers should close issues when handled. (For projects using
+   svn/trac this is most easily done using the [SvnTracHooks](https://github.com/ietf-svn-conversion/datatracker/wiki/SvnTracHooks) when committing 
+   a fix).
 
 ## Required Files
 
@@ -90,7 +92,8 @@
 
 ## Coding Practices
 
-Multiple contractors and a bunch of individuals are working on this code.
+Even for new projecgs, assume multiple contractors and a bunch of individuals
+will be working concurrently on the code.
 To make things go smoothly, there are some practices which are common in team
 coding efforts that must be followed:
 
