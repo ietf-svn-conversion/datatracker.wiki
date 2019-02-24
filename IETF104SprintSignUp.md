@@ -15,3 +15,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Ryan Cross |rcross@amsl.com  | Yes         | Yes      | Yes | Yes | M   |  |
 |Magnus Westerlund |magnus.westerlund@ericsson.com  | Yes  | Not Really | Yes | Yes | XL |  |
 |Jean Mahoney    |mahoney@nostrum.com   | Somewhat    |Somewhat  | Yes|  Yes |  |  |
+|Jim Fenton      |fenton@bluepopcorn.net | Yes        |Somewhat  | Yes | No  | XL  |  |
