@@ -14,6 +14,7 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Tero Kivinen    |kivinen@iki.fi        | Somewhat    | Somewhat | Yes | Yes | XXL |  |
 |Ryan Cross |rcross@amsl.com  | Yes         | Yes      | Yes | Yes | M   |  |
 |Magnus Westerlund |magnus.westerlund@ericsson.com  | Yes  | Not Really | Yes | Yes | XL |  |
-|Jean Mahoney    |mahoney@nostrum.com   | Somewhat    |Somewhat  | Yes|  Yes |  |  |
+|Jean Mahoney    |mahoney@nostrum.com   | Somewhat    |Somewhat  | Yes |  Yes |  |  |
 |Jim Fenton      |fenton@bluepopcorn.net | Yes        |Somewhat  | Yes | No  | XL  |  |
 |Peter Yee|peter@akayla.com| Yes        |Somewhat  | Yes | No  | L  |  |
+|Kent Watsen|kent+ietf@watsen.net| Yes        |Not really (bottle/flask yes)  | Yes | Yes  | L  | I may need a laptop |
