@@ -16,3 +16,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Magnus Westerlund |magnus.westerlund@ericsson.com  | Yes  | Not Really | Yes | Yes | XL |  |
 |Jean Mahoney    |mahoney@nostrum.com   | Somewhat    |Somewhat  | Yes|  Yes |  |  |
 |Jim Fenton      |fenton@bluepopcorn.net | Yes        |Somewhat  | Yes | No  | XL  |  |
+|Peter Yee|peter@akayla.com| Yes        |Somewhat  | Yes | No  | L  |  |
