@@ -8,7 +8,7 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 
 ## Imminent
 
-| Feb | Stop spoofing From when sending email from the datatracker |
+| Mar | Stop spoofing From when sending email from the datatracker |
 | --- | --- |
 | Mar | Improve rfc-editor rfc-index.xml sync to capture changes to aliases (such as BCPs) |
 | Mar | Polish the htmlization pages, making the style identical with tools.ietf.org |
