@@ -52,12 +52,14 @@ It's quite all right to pick and complete multiple tasks :-)
 | Jean | Color coded ballot positions | https://trac.tools.ietf.org/tools/ietfdb/ticket/886|
 | Jim | Move old nomcom announcements into the database | https://trac.tools.ietf.org/tools/ietfdb/ticket/2686 |
 | Ryan | Break scheduling bug | https://trac.tools.ietf.org/tools/ietfdb/ticket/2699 |
+| Russ | Add downref list to telechat package | |
 
 
 
 ## Completed code ready for merge and release
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
+| Russ      | Add downref list to Secretariat telechat pages              |                               |
 |           |                                                             |                               |
 
 
