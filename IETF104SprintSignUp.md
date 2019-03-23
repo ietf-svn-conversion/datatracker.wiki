@@ -19,3 +19,5 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Peter Yee|peter@akayla.com| Yes        |Somewhat  | Yes | No  | L  |  |
 |Kent Watsen|kent+ietf@watsen.net| Yes        |Not really (bottle/flask yes)  | Yes | Yes  | L  | I may need a laptop |
 |Regina König|koenig_regina@arcor.de|somewhat|somewhat|yes|yes|L|I need a laptop |
+|Jari Arkko|jari.arkko@piuha.net| No        |No  | No | No  | L  | Severely time restricted this time, also doing a Hackathon project  |
+
