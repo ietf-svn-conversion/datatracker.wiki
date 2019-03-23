@@ -56,13 +56,13 @@ It's quite all right to pick and complete multiple tasks :-)
 | Jean | Improve the usability of the Replaces entry field | https://trac.tools.ietf.org/tools/ietfdb/ticket/1375 |
 
 
-
 ## Completed code ready for merge and release
+
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
 | Russ      | Add downref list to Secretariat telechat pages              |                               |
 | Jean | Improve the usability of the Replaces entry field | https://trac.tools.ietf.org/tools/ietfdb/ticket/1375 |
-
+| Kivinen | Reviewer list changes to allow team secretary to configure how many days and how many items to show. |    |
 
 
 When you are ready to commit code which is ready form merge and release,
