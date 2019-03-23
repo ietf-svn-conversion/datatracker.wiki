@@ -61,7 +61,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
 | Russ      | Add downref list to Secretariat telechat pages              |                               |
-|           |                                                             |                               |
+| Jean | Improve the usability of the Replaces entry field | https://trac.tools.ietf.org/tools/ietfdb/ticket/1375 |
 
 
 
