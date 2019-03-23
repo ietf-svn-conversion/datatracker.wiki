@@ -49,7 +49,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
 | Magnus    | Implement alternative Review Team Reviewer sorting algorithm. | https://tools.ietf.org/tools/ietfdb/ticket/2656  |
-|           |                                                             |                               |
+| Jean | Color coded ballot positions | https://trac.tools.ietf.org/tools/ietfdb/ticket/886|
 
 
 
