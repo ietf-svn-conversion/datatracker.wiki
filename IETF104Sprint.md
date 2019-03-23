@@ -50,7 +50,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | --- | --- | --- |
 | Magnus    | Implement alternative Review Team Reviewer sorting algorithm. | https://tools.ietf.org/tools/ietfdb/ticket/2656  |
 | Jean | Color coded ballot positions | https://trac.tools.ietf.org/tools/ietfdb/ticket/886|
-
+| Jim | Move old nomcom announcements into the database | https://trac.tools.ietf.org/tools/ietfdb/ticket/2686 |
 
 
 
