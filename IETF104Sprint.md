@@ -49,8 +49,9 @@ It's quite all right to pick and complete multiple tasks :-)
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
 | Jean | Color coded ballot positions | https://trac.tools.ietf.org/tools/ietfdb/ticket/886 |
-| Jim | Move old nomcom announcements into the database | https://trac.tools.ietf.org/tools/ietfdb/ticket/2686 |
+||
 | Ryan | Break scheduling bug | https://trac.tools.ietf.org/tools/ietfdb/ticket/2699 |
+| --- | --- | --- |
 | Russ | Add downref list to telechat package | |
 | Jean | Improve the usability of the Replaces entry field | https://trac.tools.ietf.org/tools/ietfdb/ticket/1375 |
 
@@ -63,7 +64,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | Jean | Improve the usability of the Replaces entry field | https://trac.tools.ietf.org/tools/ietfdb/ticket/1375 |
 | Kivinen | Reviewer list changes to allow team secretary to configure how many days and how many items to show. |    |
 | Magnus    | Implemented additional columns and sorting on Review Team reviewers page | https://tools.ietf.org/tools/ietfdb/ticket/2656  |
-
+| Jim | Move old nomcom announcements into the database | https://trac.tools.ietf.org/tools/ietfdb/ticket/2686  |
 
 When you are ready to commit code which is ready form merge and release,
 please use the phrase `Commit ready for merge` in your commit message, if
