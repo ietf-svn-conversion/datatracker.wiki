@@ -53,6 +53,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | Ryan | Break scheduling bug | https://trac.tools.ietf.org/tools/ietfdb/ticket/2699 |
 | --- | --- | --- |
 | Russ | Add downref list to telechat package | |
+| Russ | Tests for adding downref list to telechat package | |
 | Jean | Improve the usability of the Replaces entry field | https://trac.tools.ietf.org/tools/ietfdb/ticket/1375 |
 
 
