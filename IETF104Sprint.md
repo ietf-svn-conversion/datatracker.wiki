@@ -54,7 +54,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | --- | --- | --- |
 | Russ | Add downref list to telechat package | |
 | Russ | Tests for downref list in telechat package | |
-| Russ | Checkboxes to approve downref in ballot | |
+| Russ | Allow Secretariat to handle downrefs when they approve a document | |
 | Jean | Improve the usability of the Replaces entry field | https://trac.tools.ietf.org/tools/ietfdb/ticket/1375 |
 
 
@@ -64,7 +64,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | --- | --- | --- |
 | Russ      | Add downref list to Secretariat telechat pages              |                               |
 | Russ | Tests for downref list in telechat package | |
-| Russ | Checkboxes to approve downref in ballot | |
+| Russ | Allow Secretariat to handle downrefs when they approve a document | |
 | Jean | Improve the usability of the Replaces entry field | https://trac.tools.ietf.org/tools/ietfdb/ticket/1375 |
 | Kivinen | Reviewer list changes to allow team secretary to configure how many days and how many items to show. |    |
 | Magnus    | Implemented additional columns and sorting on Review Team reviewers page | https://tools.ietf.org/tools/ietfdb/ticket/2656  |
