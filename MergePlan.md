@@ -8,16 +8,17 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 
 ## Imminent
 
-| Mar | Stop spoofing From when sending email from the datatracker |
+
+| Apr | Refactor models to allow BCPs that are comprised of more than one RFC to be appropriately represented. (was Improve rfc-editor rfc-index.xml sync to capture changes to aliases (such as BCPs)) |
 | --- | --- |
-| Mar | Improve rfc-editor rfc-index.xml sync to capture changes to aliases (such as BCPs) |
-| Mar | Polish the htmlization pages, making the style identical with tools.ietf.org |
-| Apr | Improvements to the review tool |
+| Apr | Transition to Python 3 |
+
 
 ## Next in Queue
 
-| Transition to Python 3 |
+| Polish the htmlization pages, making the style identical with tools.ietf.org |
 | --- |
+| Improvements to the Review tool |
 | Ensure all file I/O is handling UTF-8 correctly |
 | Make more use of django pagination |
 | Switch from Bower to Yarn |
