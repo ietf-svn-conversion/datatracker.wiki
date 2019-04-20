@@ -3,9 +3,9 @@
 
 ## Sprint Goals
 
-The IETF 105 Code Sprint on 23 March in Prague will, as always, let you work on fixing
-those things about the datatracker which you most urgently desire to
-do something about.
+The IETF 105 Code Sprint on 20 July in Montreal will, as always, let
+you work on fixing those things about the datatracker which you most
+urgently desire to do something about.
 
 ## Sprint Participation
 
@@ -48,27 +48,15 @@ It's quite all right to pick and complete multiple tasks :-)
 
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
-| Jean | Color coded ballot positions | https://trac.tools.ietf.org/tools/ietfdb/ticket/886 |
-||
-| Ryan | Break scheduling bug | https://trac.tools.ietf.org/tools/ietfdb/ticket/2699 |
-| --- | --- | --- |
-| Russ | Add downref list to telechat package | |
-| Russ | Tests for downref list in telechat package | |
-| Russ | Allow Secretariat to handle downrefs when they approve a document | |
-| Jean | Improve the usability of the Replaces entry field | https://trac.tools.ietf.org/tools/ietfdb/ticket/1375 |
+|           |                                                             |                               |
+
 
 
 ## Completed code ready for merge and release
 
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
-| Russ      | Add downref list to Secretariat telechat pages              |                               |
-| Russ | Tests for downref list in telechat package | |
-| Russ | Allow Secretariat to handle downrefs when they approve a document | |
-| Jean | Improve the usability of the Replaces entry field | https://trac.tools.ietf.org/tools/ietfdb/ticket/1375 |
-| Kivinen | Reviewer list changes to allow team secretary to configure how many days and how many items to show. |    |
-| Magnus    | Implemented additional columns and sorting on Review Team reviewers page | https://tools.ietf.org/tools/ietfdb/ticket/2656  |
-| Jim | Move old nomcom announcements into the database | https://trac.tools.ietf.org/tools/ietfdb/ticket/2686  |
+|           |                                                             |                               |
 
 When you are ready to commit code which is ready form merge and release,
 please use the phrase `Commit ready for merge` in your commit message, if
@@ -95,10 +83,9 @@ If you have time to take on larger tasks between sprints, look through the full 
 
  * A working knowledge of python and/or web design
 
- * Learn the basic concepts of Django 1.10, e.g., work through [the excellent tutorial](https://docs.djangoproject.com/en/1.10/intro/).
+ * Learn the basic concepts of Django 1.11, e.g., work through [the excellent tutorial](https://docs.djangoproject.com/en/1.11/intro/).
 
- * Bring a laptop ready to be set up with (or better, already setup with) a development environment. See [SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintCoderSetup).
-
+ * Bring a laptop ready to be set up with (or better, already setup with) a development environment. See [SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintCoderSetup).  These days, this implies a laptop that is able to run Docker.
 
 
 
