@@ -11,16 +11,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Robert Sparks   |rjs@nostrum.com       | Yes         | Yes      | Yes | Yes | XL  |  |
 |Henrik Levkowetz|henrik@levkowetz.com  | Yes         | Yes      | Yes | Yes | M   |  |
 |Russ Housley    |housley@vigilsec.com  | Yes  | Getting better  | Yes | Yes | XL  |  |
-|Tero Kivinen    |kivinen@iki.fi        | Somewhat    | Somewhat | Yes | Yes | XXL |  |
-|Ryan Cross |rcross@amsl.com  | Yes         | Yes      | Yes | Yes | M   |  |
-|Magnus Westerlund |magnus.westerlund@ericsson.com  | Yes  | Not Really | Yes | Yes | XL |  |
-|Jean Mahoney    |mahoney@nostrum.com   | Somewhat    |Somewhat  | Yes |  Yes |  |  |
-|Jim Fenton      |fenton@bluepopcorn.net | Yes        |Somewhat  | Yes | No  | XL  |  |
-|Peter Yee|peter@akayla.com| Yes        |Somewhat  | Yes | No  | L  |  |
-|Kent Watsen|kent+ietf@watsen.net| Yes        |Not really (bottle/flask yes)  | Yes | Yes  | L  | I may need a laptop |
-|Regina König|koenig_regina@arcor.de|somewhat|somewhat|yes|yes|L|I need a laptop |
-|Jari Arkko|jari.arkko@piuha.net| No        |No  | No | No  | L  | Severely time restricted this time, also doing a Hackathon project  |
-|Ted Hardie|ted.ietf@gmail.com| Yes        |No  | No | No  | L  |  Mostly setting up for MD work  |
-|Luc André Burdet|laburdet@gmail.com| Yes        |No  | No | No  |  |   |
-
 
