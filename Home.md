@@ -44,7 +44,8 @@ The IETF has no requirements on a tool's licence, but sometimes has [LicensingPr
 
 A series of code sprints have been held, and will continue to be held:
 
- * **IETF 103**: The [IETF104Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF104Sprint#) will be held Saturday before IETF 104 in Prague.
+ * **IETF 105**: The [IETF105Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF105Sprint#) will be held Saturday before IETF 105 in Montreal.
+ * **IETF 104**: The [IETF104Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF104Sprint#) was held Saturday before IETF 104 in Prague.
  * **IETF 103**: The [IETF103Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF103Sprint#) was held Saturday before IETF 103 in Bankok.
  * **IETF 102**: The [IETF102Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF102Sprint#) was held Saturday before IETF 102 in Montreal.
  * **IETF 101**: The [IETF101Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF101Sprint#) was held Saturday before IETF 101 in London.
