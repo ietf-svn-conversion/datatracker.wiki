@@ -12,3 +12,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Henrik Levkowetz|henrik@levkowetz.com  | Yes         | Yes      | Yes | Yes | M   |  |
 |Russ Housley    |housley@vigilsec.com  | Yes  | Getting better  | Yes | Yes | XL  |  |
 |Mark Nottingham  |mnot@mnot.net  | Yes | sort of | Yes | No | n/a | |  |
+|Tero Kivinen    |kivinen@iki.fi        | Somewhat    | Somewhat | Yes | Yes | XL  |  |
