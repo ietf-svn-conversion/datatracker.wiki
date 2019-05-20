@@ -9,9 +9,9 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 ## Imminent
 
 
-| Apr | Refactor models to allow BCPs that are comprised of more than one RFC to be appropriately represented. (was Improve rfc-editor rfc-index.xml sync to capture changes to aliases (such as BCPs)) |
+| May | Refactor models to allow BCPs that are comprised of more than one RFC to be appropriately represented. (was Improve rfc-editor rfc-index.xml sync to capture changes to aliases (such as BCPs)) |
 | --- | --- |
-| Apr | Transition to Python 3 |
+| May | Transition to Python 3 |
 
 
 ## Next in Queue
