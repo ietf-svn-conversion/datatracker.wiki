@@ -13,3 +13,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Russ Housley    |housley@vigilsec.com  | Yes  | Getting better  | Yes | Yes | XL  |  |
 |Mark Nottingham  |mnot@mnot.net  | Yes | sort of | Yes | No | n/a | |  |
 |Tero Kivinen    |kivinen@iki.fi        | Somewhat    | Somewhat | Yes | Yes | XL  |  |
+|Jim Fenton      |fenton@bluepopcorn.net | Yes | Somewhat | Yes | Yes | L | |
