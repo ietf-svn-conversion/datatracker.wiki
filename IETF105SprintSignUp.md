@@ -15,3 +15,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Tero Kivinen    |kivinen@iki.fi        | Somewhat    | Somewhat | Yes | Yes | XL  |  |
 |Jim Fenton      |fenton@bluepopcorn.net | Yes | Somewhat | Yes | Yes | L | |
 |Jean Mahoney    |mahoney@nostrum.com   | Somewhat    | Somewhat | Yes | Yes | n/a  |  |
+|Ryan Hoffman    |ryan.hoffman@telus.com   | yes | no | Yes | Yes | M  |  |
