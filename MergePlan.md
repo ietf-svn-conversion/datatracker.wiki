@@ -8,16 +8,15 @@ There will be occasional bug-fix releases, as needed, in addition to what's show
 
 ## Imminent
 
-
-| Jun | Refactor models to allow BCPs that are comprised of more than one RFC to be appropriately represented. (was Improve rfc-editor rfc-index.xml sync to capture changes to aliases (such as BCPs)) |
+| Jul | Transition to Python 3 |
 | --- | --- |
-| Jun | Transition to Python 3 |
 
 
 ## Next in Queue
-
-| Polish the htmlization pages, making the style identical with tools.ietf.org |
+| Change the draft submission form to require email addresses for all authors for self-service draft submission |
 | --- |
+| Simplify submission if submitter is logged into the datatracker, skipping the email verification step |
+| Polish the htmlization pages, making the style identical with tools.ietf.org |
 | Improvements to the Review tool |
 | Ensure all file I/O is handling UTF-8 correctly |
 | Make more use of django pagination |
