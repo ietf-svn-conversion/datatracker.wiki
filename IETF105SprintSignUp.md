@@ -20,3 +20,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Ryan Cross|rcross@amsl.com  | Yes         | Yes      | Yes | Yes | M   |  |
 |Ben Kaduk       |kaduk@mit.edu         | Yes         | No       | Yes | Yes | XL  |  |
 |Greg Wood       |wood@isoc.org        | Slightly         | No       | Yes | No| n/a  |  |
+|Jari Arkko       |jari@arkko.com        | Nooooo!!         | Nope       | No | No| L  |  |
