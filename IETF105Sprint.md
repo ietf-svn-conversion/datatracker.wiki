@@ -13,7 +13,7 @@ The Sprint will be run according to the [IETFSprintHowto](https://github.com/iet
 
 If you plan to participate, please sign up on the [IETF105SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF105SprintSignUp#) page.
 
-This sprint will take place from 9:30 to 18:00 with the location TBD.
+This sprint will take place from 9:30 to 18:00 in the [Rue Mansfield room](https://datatracker.ietf.org/meeting/105/floor-plan?room=mansfield#2nd-floor).
 
 The coding will end 18:00 on the dot, with dinner afterwards.
 The meeting rooms map will help you find the way here: 
@@ -86,7 +86,6 @@ If you have time to take on larger tasks between sprints, look through the full 
  * Learn the basic concepts of Django 1.11, e.g., work through [the excellent tutorial](https://docs.djangoproject.com/en/1.11/intro/).
 
  * Bring a laptop ready to be set up with (or better, already setup with) a development environment. See [SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintCoderSetup).  These days, this implies a laptop that is able to run Docker.
-
 
 
 
