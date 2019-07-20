@@ -49,6 +49,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
 | Jim Fenton | Closing note for WGs                                       |  2725                         |
+| Jean Mahoney | Code Sprint wiki pages refactoring                       | |
 
 
 
