@@ -50,6 +50,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | --- | --- | --- |
 | Jim Fenton | Closing note for WGs                                       |  2725                         |
 | Jean Mahoney | Code Sprint wiki pages refactoring                       | |
+| Jari Arkko | Periodic statistics tools cleanup to reduce the number of unrecognised authors                       | |
 
 
 
