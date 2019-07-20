@@ -18,3 +18,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Ryan Hoffman    |ryan.hoffman@telus.com   | yes | no | Yes | Yes | M  |  |
 |Tom Pusateri    |pusateri@bangj.com   | yes | yes | Yes | Yes | M  | iOS app |
 |Ryan Cross|rcross@amsl.com  | Yes         | Yes      | Yes | Yes | M   |  |
+|Ben Kaduk       |kaduk@mit.edu         | Yes         | No       | Yes | Yes | XL  |  |
