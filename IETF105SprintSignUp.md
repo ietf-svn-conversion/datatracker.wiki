@@ -19,3 +19,4 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Tom Pusateri    |pusateri@bangj.com   | yes | yes | Yes | Yes | M  | iOS app |
 |Ryan Cross|rcross@amsl.com  | Yes         | Yes      | Yes | Yes | M   |  |
 |Ben Kaduk       |kaduk@mit.edu         | Yes         | No       | Yes | Yes | XL  |  |
+|Greg Wood       |wood@isoc.org        | Yes         | No       | Yes | No| M  |  |
