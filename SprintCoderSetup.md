@@ -54,15 +54,14 @@ Datatracker code is kept in a Subversion repository. If you need a primer on Sub
 
 ## Set Up a Copy of the Database
 
- * We're first going to set
-   up a copy of the MySQL database files under the `data/` directory.
-   There is a command in the `docker/` directory, `setupdb` which will
-   do this for you, or you can do it manually.
-   Either run:
+Set up a copy of the MySQL database files under the `data/` directory. There are two methods:
+
+ * Either run (the easy way):
    ```
       ~/src/dt/6.81.4.dev0/ $ ./docker/setupdb
    ```
-   or do this step-by-step: fetch down a pre-built copy of the datatracker
+
+ * Or do it step-by-step: fetch down a pre-built copy of the Datatracker
    database, place it in the `data` directory, unpack it, and fix permissions:
    ```
       ~/src/dt/6.81.4.dev0/ $ cd data
