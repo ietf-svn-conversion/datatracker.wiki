@@ -161,6 +161,11 @@ won't get you a complete working datatracker environment.  Here are the steps:
       ~/src/dt/6.81.4.dev0/ $ open http://192.168.59.103:8000/
    ```
 
+ * You can sign into the Datatracker with any valid username using the 
+   password 'password'. Signing out will allow you to sign in with a 
+   different username. Trying your new code out as people with different 
+   roles will help find issues early.
+
  * (Optional) Your local version of Datatracker does not actually send 
    email messages. If you are testing email functionality, you can see what
    would have been sent by running the following in a separate terminal 
@@ -219,10 +224,3 @@ won't get you a complete working datatracker environment.  Here are the steps:
       svn commit ietf/baz.py -m "Partially addresses issue #43, removing redundant code. Also related to #44."
    ```
 
-
-## Running the local development server
-```
- $ python manage.py runserver
-```
-
-You can sign in with any valid username using the password 'password'. Signing out will allow you to sign in with a different username. Trying your new code out as people with different roles will help find issues early.
