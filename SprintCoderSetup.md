@@ -227,7 +227,7 @@ You can now start working on Datatracker code.
     - something you miss in the datatracker, and would like to add
     - fixing a bug that irks you in particular
     - fixing a bug or implementing an idea from the curated list of [EnhancementIdeas](https://github.com/ietf-svn-conversion/datatracker/wiki/EnhancementIdeas)
-   Once you have picked something, please add it to the table on the sprint wiki page (e.g., IETF87Sprint)
+   Once you have picked something, please add it to the table on the sprint wiki page (e.g., IETF105Sprint)
    so that other people will know not to pick the same thing to work on, or will know to contact you
    in order to cooperate on it.
 
