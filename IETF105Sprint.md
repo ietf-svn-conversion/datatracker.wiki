@@ -12,7 +12,7 @@ urgently desire to fix.
 
 Do you have:
 
- * A desire to fix Datatracker bugs, implement Datatracker [EnhancementIdeas](https://github.com/ietf-svn-conversion/datatracker/wiki/EnhancementIdeas), and/or identify areas of code that lack testing coverage and write tests for those areas?
+ * A desire to fix Datatracker [bugs](https://trac.tools.ietf.org/tools/ietfdb/query?status=assigned&status=new&status=reopened&keywords=~sprint+easy&group=priority&max=0&col=id&col=summary&col=keywords&col=owner&col=component&desc=1&order=id), implement Datatracker [EnhancementIdeas](https://github.com/ietf-svn-conversion/datatracker/wiki/EnhancementIdeas), and/or identify areas of code that lack testing coverage and write tests for those areas?
 
  * A working knowledge of python and/or web design?
 
