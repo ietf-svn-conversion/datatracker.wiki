@@ -114,10 +114,23 @@ won't get you a complete working datatracker environment.  Here are the steps:
    ```
    This step may throw some warning messages about not being to apply patches, but those can be ignored (will be fixed in the next version of the docker image).
 
- * You are now ready to run the tests:
+ * You are now ready to run the tests. Make sure that one of the following commands runs to completion without errors:
    ```
       (virtual) $ ./ietf/manage.py test --settings=settings_sqlitetest
+      or
+      (virtual) $ ./ietf/manage.py test --settings=settings_sqlitetest -v 3   # for more verbose output
    ```
+   If you see any errors or failures, you probably have a configuration problem or are missing a required python module.
+   If it's not obvious what to do to correct the problem, please ask for help. The [Troubleshooting](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintCoderSetupTroubleshooting#) page may provide some hints. Once you resolve the problem, consider adding a new hint on that page. For help with running the tests, type:
+   ```
+     (virtual) $ ./ietf/manage.py test --help
+   ```
+   A specific subset of test cases containing a failure can be re-run without re-running all of the test cases using (for example):
+   ```
+     (virtual) $ ./ietf/manage.py test --settings=settings_sqlitetest -v 3 ietf.submit.tests.SubmitTests
+   ```
+
+
  * Then start the dev server:
    ```
       (virtual) $ ./ietf/manage.py runserver 0.0.0.0:8000
@@ -213,21 +226,6 @@ We have the mailing list "codesprints@ietf.org" to help with coordination and fo
 There also is a jabber room at codesprint@jabber.ietf.org.
 
 
-## **RUN THE TESTS**
-
-Before doing anything else, while your current directory is the one above the ietf directory, make sure that one of the following commands runs to completion without errors:
-```
- $ ./ietf/manage.py test --settings=settings_sqlitetest
- or
- $ ./ietf/manage.py test --settings=settings_sqlitetest -v 3    # for more verbose output
-```
-If you see any errors or failures, you probably have a configuration problem or are missing a required python module.
-If it's not obvious what to do to correct the problem, please ask for help. The [Troubleshooting](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintCoderSetupTroubleshooting#) page may provide some hints. Once you resolve the problem, consider adding a new hint on that page.
-
-A specific subset of test cases containing a failure can be re-run without re-running all of the test cases using (for example):
-```
- $ ./ietf/manage.py test --settings=settings_sqlitetest -v 3 ietf.submit.tests.SubmitTests
-```
 
 ## Running the local development server
 ```
