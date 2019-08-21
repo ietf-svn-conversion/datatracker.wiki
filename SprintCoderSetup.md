@@ -11,11 +11,6 @@ Native setup is however not the recommended way to set up for sprint coding. **
 dependencies in lightweight containers, and run it in isolated virtual
 environments.
 
-The docker image is available from 
-https://hub.docker.com/r/ietf/datatracker-environment/,
-but there are still preliminary steps needed to set up the database -- just pulling the image
-won't get you a complete working datatracker environment.  Here are the steps:
-
 ## Setup Steps
 
  * Set up Docker on your preferred platform.  Official installers
@@ -72,7 +67,8 @@ won't get you a complete working datatracker environment.  Here are the steps:
    ```
       ~/src/dt/6.81.4.dev0/ $ ./docker/run
    ```
-   This will pull down the latest docker ietf/datatracker-environment image,
+   This will pull down the latest docker ietf/datatracker-environment image
+   from https://hub.docker.com/r/ietf/datatracker-environment/,
    start it up with appropriate settings, map the internal `/var/lib/mysql/`
    directory to the external `data/mysql/` directory where we placed
    the database, set up a python virtualenv for you, install some
