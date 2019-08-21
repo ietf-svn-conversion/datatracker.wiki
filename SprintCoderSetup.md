@@ -219,13 +219,6 @@ won't get you a complete working datatracker environment.  Here are the steps:
       svn commit ietf/baz.py -m "Partially addresses issue #43, removing redundant code. Also related to #44."
    ```
 
-## Jabber and Email   
-   
-We have the mailing list "codesprints@ietf.org" to help with coordination and for use during the event. Please make sure you're subscribed before the event starts. More info on the list is available at [https://www.ietf.org/mailman/listinfo/codesprints](https://www.ietf.org/mailman/listinfo/codesprints).
-
-There also is a jabber room at codesprint@jabber.ietf.org.
-
-
 
 ## Running the local development server
 ```
