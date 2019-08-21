@@ -1,18 +1,14 @@
 # Sprint Coder Setup
 
-** This page provides instructions for setting up a development environment using [Docker](https://docker.io/).
-If you need to set the environment locally, check out [NativeSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/NativeSetup).
-Native setup is however not the recommended way to set up for sprint coding. **
+## Introduction
 
-
-## Intro
-
-[Docker](https://docker.io/) is a toolkit which lets you package software together with its
-dependencies in lightweight containers, and run it in isolated virtual
-environments.
+** This page provides instructions for setting up a development environment using the container platform, [Docker](https://docker.io/), which allows a quicker and easier way of getting started for the Code Sprint.  If you need to set the environment locally (for bigger, longer-term projects regarding Datatracker), check out [NativeSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/NativeSetup). Native setup is NOT recommended for Sprint setups. **
 
 
 ## Install Docker
+
+[Docker](https://docker.io/) is a toolkit which lets you package software together with its
+dependencies in lightweight containers, and run it in isolated virtual environments. This is really helpful for Code Sprint participants because they don't have to chase down all the dependencies in order to get started working on the Datatracker. 
 
  * Set up Docker on your preferred platform.  Official installers
    exist for many Linux flavours, OS X, Windows and Cloud services, and can be found at the [Docker Store](https://store.docker.com/search?offering=community&type=edition). The free version (CE, Community Edition) is fine.
