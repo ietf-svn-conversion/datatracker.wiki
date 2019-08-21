@@ -11,7 +11,8 @@ Native setup is however not the recommended way to set up for sprint coding. **
 dependencies in lightweight containers, and run it in isolated virtual
 environments.
 
-## Setup Steps
+
+## Install Docker
 
  * Set up Docker on your preferred platform.  Official installers
    exist for many Linux flavours, OS X, Windows and Cloud services, and can be found at the [Docker Store](https://store.docker.com/search?offering=community&type=edition). The free version (CE, Community Edition) is fine.
@@ -21,6 +22,9 @@ environments.
    Please follow the Docker installation all the way through to 
    successfully running the `hello-world` example in a terminal
    window ( `$ docker run hello-world`).
+
+
+## Check Out Your Code Branch
 
  * Install or verify `subversion`.  You will need subversion 1.8.0 or later
    on your platform in order to check out the repository.
@@ -43,6 +47,9 @@ environments.
    characters, the `ietf/__init__.py` file may contain characters with
    a non-ASCII encoding. To fix this, `export LC_ALL=C` before checkout.
 
+
+## Set Up a Copy of the Database
+
  * In the checked-out working copy, you'll find a `docker/` directory
    and a `data/` directory at the top level.  We're first going to set
    up a copy of the MySQL database files under the `data/` directory.
@@ -60,6 +67,9 @@ environments.
       ~/src/dt/6.81.4.dev0/data/ $ tar xjf ietf_utf8.bin.tar.bz2
       ~/src/dt/6.81.4.dev0/data/ $ chmod -R go+rwX mysql
    ```
+
+
+## Set Up the Docker Image
 
  * In the `docker/` directory you'll also find a wrapper script named
    `'run'`.  We will be using the wrapper to run a pre-built docker
@@ -110,6 +120,9 @@ environments.
    ```
    This step may throw some warning messages about not being to apply patches, but those can be ignored (will be fixed in the next version of the docker image).
 
+
+## **RUN THE TESTS** 
+
  * You are now ready to run the tests. Make sure that one of the following commands runs to completion without errors:
    ```
       (virtual) $ ./ietf/manage.py test --settings=settings_sqlitetest
@@ -126,6 +139,8 @@ environments.
      (virtual) $ ./ietf/manage.py test --settings=settings_sqlitetest -v 3 ietf.submit.tests.SubmitTests
    ```
 
+
+## Start the Development Server
 
  * Then start the dev server:
    ```
@@ -162,6 +177,9 @@ environments.
    different username. Trying your new code out as people with different 
    roles will help find issues early.
 
+
+## (Optional) Run the mailserver
+
  * (Optional) Your local version of Datatracker does not actually send 
    email messages. If you are testing email functionality, you can see what
    would have been sent by running the following in a separate terminal 
@@ -170,6 +188,9 @@ environments.
       ~/src/dt/6.81.4.dev0/ $ ./docker/mailserver
    ```
    Any emails generated will print to the terminal window. 
+
+
+## Manually Edit or rsync Datatracker Data Directories 
 
  * The container has empty directories to hold the files the datatracker uses. You'll find them under data/developers. You can put files in the directories individually if and when you need them. (For instance, you can put drafts in data/developers/ietf-ftp/internet-drafts one at a time to see them displayed on the document's main page in your test instance - otherwise, you'll simply get a "cannot read" message.) Alternatively, you can  use rsync to get all of the current files (warning - this takes about 3 Gb):
    ```
@@ -186,6 +207,11 @@ environments.
        SUBMIT_PYANG_COMMAND = ('/opt/local/Library/Frameworks/Python.framework/Versions/2.7/bin/pyang'
                                  '-p %(workdir)s --verbose --ietf  %(model)s' )
    ```
+
+
+## Setup Complete
+
+You can now start working on Datatracker code. 
 
 
 ## Workflow
