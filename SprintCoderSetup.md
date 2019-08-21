@@ -21,33 +21,40 @@ dependencies in lightweight containers, and run it in isolated virtual environme
 
 
 ## Check Out Your Code Branch
+Datatracker code is kept in a Subversion repository. If you need a primer on Subversion, here is an [online reference](http://svnbook.red-bean.com/).
 
- * Install or verify `subversion`.  You will need subversion 1.8.0 or later
-   on your platform in order to check out the repository.
+ * You will need Subversion 1.8.0 or later on your platform in order to check out 
+   the repository. 
 
- * Check your email for a notification about the personal branch that has
-   been created for you to work in. The personal branches are created based
-   on your signup on the the sprint signup page. If you signed up ahead
-   of time, you probably received an email notification during the week
-   leading up to the code sprint; if you just popped in without prior
-   signup, please let the people running the sprint know so that they can
-   push the button on the script that reads the signup page and creates
-   your personal branch. 
+ * Check your email for a notification about the personal branch that has been  
+   created for you to work in. 
+   
 
- * Check out your datatracker branch as usual, in a suitable directory.
-   We'll assume `~/src/dt/` here, and assume you are `'coder'` and the current release is `'6.81.4.dev0`':
+
+   Your personal branch is created based on your signup on the the Sprint Signup 
+   page. If you signed up ahead of time, you will receive an email notification 
+   about a week before the Code Sprint; if you join just before or during the 
+   Code Sprint, add your name to the Sprint Signup page, and then let the people 
+   running the Sprint know so that they can run a script that reads the Sprint 
+   Signup page and creates your personal branch. 
+
+ * (Optional) If your host machine uses a locale in which dates may contain 
+   UTF-8 characters, the `ietf/__init__.py` file may contain characters with 
+   a non-ASCII encoding. To fix this, `export LC_ALL=C` before checkout.
+
+ * Check out your Datatracker branch in a suitable directory. 
+   We'll assume `~/src/dt/` here, and assume you are `'coder'` and 
+   the current release is `'6.81.4.dev0`':
    ```
       ~/src/dt/ $ svn co https://svn.tools.ietf.org/svn/tools/ietfdb/personal/coder/6.81.4.dev0
    ```
-   If your host machine uses a locale in which dates may contain UTF-8
-   characters, the `ietf/__init__.py` file may contain characters with
-   a non-ASCII encoding. To fix this, `export LC_ALL=C` before checkout.
+   In the checked-out working copy, you'll find a `docker/` directory and 
+   a `data/` directory at the top level. 
 
 
 ## Set Up a Copy of the Database
 
- * In the checked-out working copy, you'll find a `docker/` directory
-   and a `data/` directory at the top level.  We're first going to set
+ * We're first going to set
    up a copy of the MySQL database files under the `data/` directory.
    There is a command in the `docker/` directory, `setupdb` which will
    do this for you, or you can do it manually.
