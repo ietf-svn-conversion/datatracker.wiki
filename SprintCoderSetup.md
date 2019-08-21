@@ -21,6 +21,7 @@ dependencies in lightweight containers, and run it in isolated virtual environme
 
 
 ## Check Out Your Code Branch
+
 Datatracker code is kept in a Subversion repository. If you need a primer on Subversion, here is an [online reference](http://svnbook.red-bean.com/).
 
  * You will need Subversion 1.8.0 or later on your platform in order to check out 
@@ -73,28 +74,24 @@ Set up a copy of the MySQL database files under the `data/` directory. There are
 
 ## Set Up the Docker Image
 
- * In the `docker/` directory you'll also find a wrapper script named
-   `'run'`.  We will be using the wrapper to run a pre-built docker
-   image fetched from the docker hub:
+ * In the `docker/` directory there is a wrapper script named
+   `'run'`.  Use the script to run a pre-built Docker
+   image fetched from the Docker hub:
    ```
       ~/src/dt/6.81.4.dev0/ $ ./docker/run
    ```
-   This will pull down the latest docker ietf/datatracker-environment image
-   from https://hub.docker.com/r/ietf/datatracker-environment/,
-   start it up with appropriate settings, map the internal `/var/lib/mysql/`
-   directory to the external `data/mysql/` directory where we placed
-   the database, set up a python virtualenv for you, install some
-   dependencies, and drop you in a bash shell where you can run the
-   datatracker.
+   This script pulls down the latest Docker ietf/datatracker-environment image from https://hub.docker.com/r/ietf/datatracker-environment/; starts the image with appropriate settings; maps the internal `/var/lib/mysql/` directory to the external `data/mysql/` directory where we placed the database; sets up a python virtualenv for you; installs some dependencies; and drops you in a bash shell where you can run the Datatracker. 
+   
 
- * Note that the new shell in the virtual machine is started in your home
-   directory. Change directory (cd) to your checked out copy of the datatracker
-   source.
+
+   Note that the new shell in the virtual machine is started in your home directory. 
+
+ * Change directory (cd) to your checked-out copy of the Datatracker source.
    ```
        (virtual) $ cd <wherever you checked out your working copy to>
    ```
 
- * Start by making sure you have fresh and current copies of the dependencies:
+ * Ensure that you have fresh and current copies of the dependencies:
    ```
        (virtual) $ pip install --upgrade -r requirements.txt
    ```
