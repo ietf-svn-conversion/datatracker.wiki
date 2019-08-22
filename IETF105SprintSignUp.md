@@ -21,3 +21,7 @@ We're expecting that you'll have your laptop - if that's not the case, please no
 |Ben Kaduk       |kaduk@mit.edu         | Yes         | No       | Yes | Yes | XL  |  |
 |Greg Wood       |wood@isoc.org        | Slightly         | No       | Yes | No| n/a  |  |
 |Jari Arkko       |jari@arkko.com        | Nooooo!!         | Nope       | No | No| L  |  |
+
+
+Please subscribe to the mailing list "codesprints@ietf.org" before the Code Sprint starts. This mailing list is for help with coordination and for use during the Code Sprint. More info on the list is available at
+[https://www.ietf.org/mailman/listinfo/codesprints](https://www.ietf.org/mailman/listinfo/codesprints).
