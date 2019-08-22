@@ -1,15 +1,15 @@
-# IETF Sprint HowTo
+# IETF Sprint HowTo for Sprint Organizers
 
-The following writeup attempts to capture what has been successful in *running*
-IETF Code Sprints.  See [SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintCoderSetup) for a writeup of how to participate in
-a Code Sprint.
+This page contains notes on how to *run* a successful IETF Code Sprint. 
 
- 1. Create a Code Sprint description page (e.g., [IETF77Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF77Sprint#)) which gives
+If you are a Code Sprint participant, please see [SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintCoderSetup) for information on environment setup and workflow.
+
+ 1. Create a Code Sprint description page (e.g., [IETF105Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF105Sprint#)) that gives
     an overview of what's planned for the sprint.
- 1. Create a Code Sprint Signup page (e.g., [IETF77SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF77SprintSignUp#) which lets
-    people sign up for the sprint -- that provides participant commitment and
+ 1. Create a Code Sprint Signup page (e.g., [IETF105SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF105SprintSignUp#) that lets
+    people sign up for the sprint and also provides participant commitment and
     advance info for the sprint organizers.
- 1. Write Setup Information (e.g., [SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintCoderSetup), [SprintDatabase](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintDatabase)) which lets
+ 1. Write Setup Information (e.g., [SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintCoderSetup), [SprintDatabase](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintDatabase)) that lets
     the participants set up their environment ahead of time or at the sprint
     start.
  1. Announce the sprint on the IETF mailing list and announcement list (normally
@@ -22,11 +22,11 @@ a Code Sprint.
     [mksprintbranch](https://github.com/ietf-svn-conversion/datatracker/tree/sprint/mksprintbranch) script can be used to facilitate
     this.
  1. As people pick tasks, have them update the code sprint plan (e.g.,
-    [the IETF 77 Sprint Plan](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF77Sprint#thissprintsplan)) with their task.
+    [the IETF 105 Sprint Plan](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF105Sprint#whos-workingon-what)) with their tasks.
  1. As people complete tasks to the point where the code is ready to be merged,
     have them update the completed code table in the sprint description with the
     relevant information (as in 
-    [the IETF 77 Sprint Completed Code](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF77Sprint#completedcodereadyformergeandrelease)).
+    [the IETF 105 Sprint Completed Code](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF105Sprint#completed-code-readyfor-mergeand-release)).
  1. As soon as some code is ready to merge, do a brief code review, do the merge,
     and note the relevant information in the completed code table.  Release all
     merged code during the day.
