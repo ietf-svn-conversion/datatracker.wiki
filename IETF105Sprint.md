@@ -84,7 +84,7 @@ For sprint work on other things than the datatracker, please fill in the followi
 
 | **Who** | **Notes** |  |
 | --- | --- | --- |
-|           |             |
+| Jean Mahoney  | wiki edits/refactoring |
 
 
 ## Wishlist (for This Sprint or Future Sprints)
