@@ -36,7 +36,7 @@ https://datatracker.ietf.org/meeting/105/floor-plan
 
 ## This Code Sprint's Plan
 
-If you're looking for a short task to work on, look for rows marked ["easy"](http://trac.tools.ietf.org/tools/ietfdb/query?status=assigned&status=new&status=reopened&keywords=~sprint+easy&group=priority&max=0&col=id&col=summary&col=keywords&col=owner&col=component&desc=1&order=id). Please consider the higher priority items first. 
+If you're looking for a short task to work on, look for rows marked ["easy" in this query of Datatracker tickets](http://trac.tools.ietf.org/tools/ietfdb/query?status=assigned&status=new&status=reopened&keywords=~sprint+easy&group=priority&max=0&col=id&col=summary&col=keywords&col=owner&col=component&desc=1&order=id). Please consider the higher priority items first. 
 
 If there's something you hope the sprint will address that's not on that list, please enter it as a new ticket using http://tools.ietf.org/tools/ietfdb/newticket
 
