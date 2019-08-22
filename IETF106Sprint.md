@@ -20,14 +20,14 @@ Do you have:
 
  * A laptop ready to be set up (or better, already setup) with a development environment? See [SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintCoderSetup) for information on setting up your environment, checking out and committing code, etc.
 
-Are you available on 20 July 2019 from 9:30 to 18:00?
+Are you available on the Saturday before IETF 106 from 9:30 to 18:00?
 
 If so, please sign up on the [IETF106SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF106SprintSignUp#) page.
 
 
 ## Venue
 
-This sprint will take place in the [Rue Mansfield room](https://datatracker.ietf.org/meeting/106/floor-plan?room=mansfield#2nd-floor).
+This sprint will take place in the [TBD Room](https://datatracker.ietf.org/meeting/106/floor-plan?room=).
 
 The coding will end 18:00 on the dot, with dinner afterwards.
 The meeting rooms map will help you find the way here: 
@@ -60,9 +60,7 @@ It's quite all right to pick and complete multiple tasks :-)
 
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
-| Jim Fenton | Closing note for WGs                                       |  2725                         |
-| Jean Mahoney | Code Sprint wiki pages refactoring                       | |
-| Jari Arkko | Periodic statistics tools cleanup to reduce the number of unrecognised authors    | |
+|           |                                                             |                               |
 
 
 ### Completed Code Ready for Merge and Release
