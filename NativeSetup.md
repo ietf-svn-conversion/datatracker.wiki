@@ -2,7 +2,8 @@
 
 ** This page provides instructions for setting up a development environment directly on your
 hardware. If you are interested in getting up and running quickly, consider following the
-instructions at [Docker](https://github.com/ietf-svn-conversion/datatracker/wiki/Docker#) instead. This is now the recommended way to set up.**
+instructions at [SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintCoderSetup#) instead. [SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintCoderSetup#) is now the recommended 
+way to set up.**
 
 ## Prerequisites
 
@@ -15,14 +16,9 @@ instructions at [Docker](https://github.com/ietf-svn-conversion/datatracker/wiki
 
 ## Workflow
 
-Each sprint participant will get their own branch to work in.  The workflow is roughly as follows:
+The workflow is roughly as follows:
 
- * Check your email for a notification about the personal branch that has been created for you to
-   work in.  The personal branches are created based on your signup on the the sprint signup page.
-   If you signed up ahead of time, you probably received an email notification during the week
-   leading up to the code sprint; if you just popped in without prior signup, please let the
-   people running the sprint know so that they can push the button on the script that reads the
-   signup page and creates your personal branch.
+ * Check your email for a notification about the personal branch that has been created for you.
 
  * Check out your personal branch.  You'll do something like this:
    ```
@@ -43,7 +39,7 @@ Each sprint participant will get their own branch to work in.  The workflow is r
 
  * Follow the instructions at the link in "Setting up a local database" below.  Note that the remote database (zinfandel) is not currently working so you must create a local dump of the database before proceeding.
 
- * Create /a/postfix and run ./ietf/bin/generate-draft-aliases and ./ietf/bin/generate-wg-aliases .
+ * Create /a/postfix and run ./ietf/bin/generate-draft-aliases and ./ietf/bin/generate-wg-aliases.
 
  * Download a copy of idnits from http://tools.ietf.org/tools/idnits/ and tar -xvf to /a.
 
@@ -55,11 +51,8 @@ Each sprint participant will get their own branch to work in.  The workflow is r
     - something you miss in the datatracker, and would like to add
     - fixing a bug that irks you in particular
     - fixing a bug or implementing an idea from the curated list of [EnhancementIdeas](https://github.com/ietf-svn-conversion/datatracker/wiki/EnhancementIdeas)
-   Once you have picked something, please add it to the table on the sprint wiki page (e.g., IETF87Sprint)
-   so that other people will know not to pick the same thing to work on, or will know to contact you
-   in order to cooperate on it.
 
- * Do the coding. Talk with your fellow sprinters about what you're doing. Ask for advice as needed. Whenever possible,
+ * Do the coding. Ask for advice as needed. Whenever possible,
    please add tests to cover the code you've added.
 
  * **Run the test suite** to make sure that it still passes.
@@ -75,18 +68,12 @@ Each sprint participant will get their own branch to work in.  The workflow is r
    also described in [[CodeRepository](https://github.com/ietf-svn-conversion/datatracker/wiki/CodeRepository#requestingamergetotrunk)(https://github.com/ietf-svn-conversion/datatracker/wiki/CodeRepository)].  Some examples:
 
    ```
-  
       svn commit ietf/foo/bar.py -m "Changed to use the right fozboz function instead of frooboz.\
         Fixes issue #42.  Commit ready for merge."
 
       svn commit ietf/baz.py -m "Partially addresses issue #43, removing redundant code. Also related to #44."
    ```
 
-## Jabber and Email   
-   
-We have the mailing list "codesprints@ietf.org" to help with coordination and for use during the event. Please make sure you're subscribed before the event starts. More info on the list is available at [https://www.ietf.org/mailman/listinfo/codesprints](https://www.ietf.org/mailman/listinfo/codesprints).
-
-There also is a jabber room at codesprint@jabber.ietf.org.
 
 ## Provide your local settings
 
@@ -183,10 +170,10 @@ development when using a remote database backend.)
 See the [SprintDatabase](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintDatabase) page. Remember to update your DATABASES dictionary in 
 settings_local.py
 
-## Getting a copy of the files the datatracker uses
+## Getting a copy of the files the Datatracker uses
 
-In addition to the database, the datatracker looks in the local filesystem
-for things like drafts, rfcs, ipr disclosures, and proceedings. If you don't
+In addition to the database, the Datatracker looks in the local filesystem
+for things like drafts, RFCs, IPR disclosures, and proceedings. If you don't
 have these files, you will see something like "Unable to open <somefile>" when
 looking at a draft's main page for example. You can easily get a copy of these
 files using 
@@ -201,7 +188,7 @@ The suggested settings_local configuration for local files above is crafted to u
 
 Note that this set of files is large. As of Mar 2014, it will take about 3Gb.
 
-In addition to that the tests requires that devsync/www6s/proceedings/ directory existis, you do not need to download the them all, just make sure the directory exists.
+In addition to that, the tests require that devsync/www6s/proceedings/ directory exists. You do not need to download the them all, just make sure the directory exists.
 
 If you need local copies of the past proceedings (if you're working on the proceedings pages for example),
 you can get them with
@@ -229,7 +216,7 @@ If you want to read more, there's the [virtualenv documentation](https://virtual
 
 ## Required Python Modules
 
-The datatracker uses a number of external library models, in addition
+The Datatracker uses a number of external library models, in addition
 to the standard python library.  These are listed in the `requirements.txt`
 file at the top of your repository checkout.  They can be installed by doing
 ```
