@@ -4,21 +4,21 @@ Please add yourself to this list if you will be coming to the [IETF 105 Code Spr
 
 If you don't see an *Edit* button below, log into the wiki by clicking the "Login" link in the upper-right corner of this page.
 
-|**Name**|**Email Address**|**Familiar with python?**|**Familiar with django?**|**Lunch?**|**Dinner?**|**T-Shirt size**|**Comments**|
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|Robert Sparks   |rjs@nostrum.com       | Yes         | Yes      | Yes | Yes | XL  |  |
-|Henrik Levkowetz|henrik@levkowetz.com  | Yes         | Yes      | Yes | Yes | M   |  |
-|Russ Housley    |housley@vigilsec.com  | Yes  | Getting better  | Yes | Yes | XL  |  |
-|Mark Nottingham  |mnot@mnot.net  | Yes | sort of | Yes | No | n/a | |  |
-|Tero Kivinen    |kivinen@iki.fi        | Somewhat    | Somewhat | Yes | Yes | XL  |  |
-|Jim Fenton      |fenton@bluepopcorn.net | Yes | Somewhat | Yes | Yes | L | |
-|Jean Mahoney    |mahoney@nostrum.com   | Somewhat    | Somewhat | Yes | Yes | n/a  |  |
-|Ryan Hoffman    |ryan.hoffman@telus.com   | yes | no | Yes | Yes | M  |  |
-|Tom Pusateri    |pusateri@bangj.com   | yes | yes | Yes | Yes | M  | iOS app |
-|Ryan Cross|rcross@amsl.com  | Yes         | Yes      | Yes | Yes | M   |  |
-|Ben Kaduk       |kaduk@mit.edu         | Yes         | No       | Yes | Yes | XL  |  |
-|Greg Wood       |wood@isoc.org        | Slightly         | No       | Yes | No| n/a  |  |
-|Jari Arkko       |jari@arkko.com        | Nooooo!!         | Nope       | No | No| L  |  |
+|**Name**|**Email Address**|**Lunch?**|**Dinner?**|**T-Shirt size**|**Comments**|
+| --- | --- | --- | --- | --- | --- |
+|Robert Sparks   |rjs@nostrum.com        | Yes | Yes | XL  |  |
+|Henrik Levkowetz|henrik@levkowetz.com   | Yes | Yes | M   |  |
+|Russ Housley    |housley@vigilsec.com   | Yes | Yes | XL  |  |
+|Mark Nottingham |mnot@mnot.net          | Yes | No  | n/a |  |  |
+|Tero Kivinen    |kivinen@iki.fi         | Yes | Yes | XL  |  |
+|Jim Fenton      |fenton@bluepopcorn.net | Yes | Yes | L   |  |
+|Jean Mahoney    |mahoney@nostrum.com    | Yes | Yes | n/a |  |
+|Ryan Hoffman    |ryan.hoffman@telus.com | Yes | Yes | M   |  |
+|Tom Pusateri    |pusateri@bangj.com     | Yes | Yes | M   | iOS app |
+|Ryan Cross      |rcross@amsl.com        | Yes | Yes | M   |  |
+|Ben Kaduk       |kaduk@mit.edu          | Yes | Yes | XL  |  |
+|Greg Wood       |wood@isoc.org          | Yes | No  | n/a |  |
+|Jari Arkko      |jari@arkko.com         | No  | No  | L   |  |
 
 
 Please subscribe to the mailing list "codesprints@ietf.org" before the Code Sprint starts. This mailing list is for help with coordination and for use during the Code Sprint. More info on the list is available at
