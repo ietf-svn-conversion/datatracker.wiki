@@ -2,7 +2,7 @@
 
 Please add yourself to this list if you will be coming to the [IETF 106 Code Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF106Sprint#). 
 
-If you don't see an *Edit* button below, log into the wiki by clicking the "Login" link in the upper-right corner of this page.
+If you don't see an *Edit this page* button below, log into the wiki by clicking the "Login" link in the upper-right corner of this page.
 
 |**Name**|**Email Address**|**Lunch?**|**Dinner?**|**T-Shirt size**|**Comments**|
 | --- | --- | --- | --- | --- | --- |
