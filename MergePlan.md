@@ -7,10 +7,9 @@ For recent releases see http://datatracker.ietf.org/release/
 There will be occasional bug-fix releases, as needed, in addition to what's shown here.
 
 ## Imminent
-| Change the draft submission form to require email addresses for all authors for self-service draft submission |
-| --- |
-| Simplify submission if submitter is logged into the datatracker, skipping the email verification step |
 | Polish the htmlization pages, making the style identical with tools.ietf.org |
+| --- |
+| Wrap Trac in a docker container, in preparation for transition to running the datatracker under Python 3. |
 
 
 ## Next in Queue
