@@ -11,7 +11,7 @@ If you don't see an *Edit this page* button below, log into the wiki by clicking
 |Tero Kivinen    |kivinen@iki.fi         | Yes | Yes | XL  |  |
 |Rich Salz       |rsalz@akamai.com       | Yes | Yes | XL  |  |  |
 |Ryan Cross|rcross@amsl.com   | Yes | Yes | M   |  |
-|                |                       |     |     |     |  |  |
+| Eric Wong|factset02@yandex.com|Yes|Yes|XL|  |  |
 
 
 
