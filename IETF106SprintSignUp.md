@@ -12,6 +12,7 @@ If you don't see an *Edit this page* button below, log into the wiki by clicking
 |Rich Salz       |rsalz@akamai.com       | Yes | Yes | XL  |  |  |
 |Ryan Cross|rcross@amsl.com   | Yes | Yes | M   |  |
 |Eric Wong|factset02@yandex.com|Yes|Yes|XL|  |  |
+|Valery Smyslov|valery@smyslov.net|Yes|Yes|L|  |  |
 
 
 
