@@ -74,7 +74,7 @@ A reviewer is considered skipped over, when they were earlier in the default rot
 An example:
 - the current default rotation order is `C, D, E, A, B`
 - reviewers C and D have a skip count
-- the recommended assignment order is `E, A, B, D, C`
+- the recommended assignment order is `E, A, B, C, D`
 - reviewer E is assigned
 - the skip count for reviewer C and D is decreased by one
 
@@ -87,7 +87,7 @@ A reviewer is considered skipped over, when they were earlier in the recommended
 An example:
 - the current default rotation order is `B, C, D, E, A`
 - reviewers E and A have a skip count
-- the recommended assignment order is `E, A, B, D, C`
+- the recommended assignment order is `E, A, B, C, D`
 - reviewer B is assigned
 - the skip count for reviewer E and A is decreased by one
 
@@ -102,14 +102,14 @@ For the rotate alphabetically policy, this is a bit more complex: the NextReview
 
 An example:
 - the current default rotation order is `C, D, E, A, B`, i.e. the pointer is set to C
-- the recommended assignment order is `E, A, B, D, C`
+- the recommended assignment order is `E, A, B, C, D`
 - reviewer C is assigned
 - this assignment is considered within the default rotation order
 - the NextReviewerInTeam pointer moves to D
 
 Another example:
 - the current default rotation order is `C, D, E, A, B`, i.e. the pointer is set to C
-- the recommended assignment order is `E, A, B, D, C`
+- the recommended assignment order is `E, A, B, C, D`
 - reviewer E is assigned
 - this assignment is considered out of the default rotation order - even it was according to the recommended assignment order
 - the NextReviewerInTeam pointer remains at C
