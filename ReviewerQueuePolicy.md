@@ -13,7 +13,7 @@ There are two policies that differ in their default rotation order:
 
 ## Rotate alphabetically policy
 
-In the rotate alphabetically policy, reviewers are rotated by last name. A pointer is kept on who the next reviewer should be in the NextReviewerInTeam object. For example, if the current state is:
+In the rotate alphabetically policy, reviewers are rotated by last name. A pointer is kept on who the next reviewer should be in the NextReviewerInTeam object. For example, if the current state in the database is:
 ```
 A, B, C, D, E
       ^
