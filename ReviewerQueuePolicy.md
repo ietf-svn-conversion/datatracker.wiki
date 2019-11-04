@@ -1,0 +1,116 @@
+# Reviewer queue policy in the datatracker
+
+When a secretary assigns a review, they are given a list of reviewers in a recommended order. Often they assign a review to the reviewer on the top of the list, but not always. This concept and the code behind it form the reviewer queue policy.
+
+Different teams may have different policies. Each policy has a *default rotation order*. This is the order in which reviewers are listed in the recommended assignment order, if all other things are equal.
+
+In practice, all other things are rarely equal. If a reviewer has received a previous version of a document, they should be high in the list. If they are the author of the document, they should be at the very end. Reviewers may be unavailable for some periods, and different reviewers have different preferences on how often they'd like to review a document. These considerations are reflected in the *recommended assignment order*, and these two may be different. The recommended assignment order is the order in which reviewers are shown in the dropdown when a secretary assigns a reviewer.
+
+There are two policies that differ in their default rotation order:
+* Rotate alphabetically: rotate reviewers by alphabetical last name.
+* Least recently used: order reviewers with the least recent to have assigned/accepted/completed a review at the top.
+
+
+## Rotate alphabetically policy
+
+In the rotate alphabetically policy, reviewers are rotated by last name. A pointer is kept on who the next reviewer should be in the NextReviewerInTeam object. For example, if the current state is:
+```
+A, B, C, D, E
+      ^
+```
+The default rotation order will be: `C, D, E, A, B`. If a review is assigned to C, the pointer will move to D.
+
+A reviewer may also be unavailable. If D would be unavailable, they are entirely skipped over in the pointer change when C is assigned, and it is instead assigned to E.
+
+
+## Least recently used policy
+
+In the least recently used policy, the default rotation order places the reviewers who least recently assigned/accepted/completed a review at the top. The reviewer who did that most recently is placed at the bottom.
+
+
+## Determining the recommended assignment order
+
+The recommended assignment order reflects the order in which reviewers are shown in the dropdown of reviewers, when a secretary is assigning a review.
+
+The default rotation order is one of the items used in determining the recommended assignment order for a specific review request, but there are other considerations. Each consideration applies a negative or positive score to a reviewer, and in the recommendation, the reviewer with the top cumulative score is listed first. In addition, each applied consideration may produce explanations which are visible to the secretary, to help them in making their choice.
+
+The considerations and their scoring are as follows:
+
+|**Consideration for reviewer**|**Score**|
+| --- | --- |
+| Index in the default rotation order | minus the index |
+| In unavailable period | -1 |
+| Has reviewed document before | +1 |
+| Has review wish | +1 |
+| Has connection with document | -1 |
+| Filter regex matches | -1 |
+| Needs more days between reviews (per the max interval set by the reviewer) | minus the number of days still needed |
+| Set "skip next X" in ReviewerSettings | minus the value of skip next X reviews |
+
+"Has connection with document" can mean that the reviewer:
+- is the associated Area Directory
+- has a role in the group the document belongs too
+- is shepherd of the document
+- is an author of the document
+
+In addition, information is included regarding the reviewer, if present, about:
+- the number of open reviews and their total page count
+- the number of completed, partially completed and no-response reviews, in the last year
+
+The score table shows that while there are variations, the default rotation order is one of the strongest scores.
+
+
+## Skip count
+
+Each reviewer has a skip count, which means "skip me for the next X reviews". Reviewers can set this manually, but it may also be incremented when a secretary assigns a review, by ticking "Skip next time".
+
+The skip count is decreased every time a reviewer is *skipped over*.
+A reviewer is never considered skipped over if they are in an unavailability period, i.e. their skip count is not decreased.
+
+### Option A
+
+A reviewer is considered skipped over, when they were earlier in the default rotation order than the assigned reviewer.
+
+An example:
+- the current default rotation order is `C, D, E, A, B`
+- reviewers C and D have a skip count
+- the recommended assignment order is `E, A, B, D, C`
+- reviewer E is assigned
+- the skip count for reviewer C and D is decreased by one
+
+This option means that even if a reviewer was not assigned because they are the document author, they are still considered to be skipped over.
+
+### Option B
+
+A reviewer is considered skipped over, when they were earlier in the recommended assignment order than the assigned reviewer.
+
+An example:
+- the current default rotation order is `B, C, D, E, A`
+- reviewers E and A have a skip count
+- the recommended assignment order is `E, A, B, D, C`
+- reviewer B is assigned
+- the skip count for reviewer E and A is decreased by one
+
+
+## Out of order assignments
+
+Out of order assignments are assignments that do not follow the default rotation order. This might be because the person on top of the default rotation order has a lower score because they are the document author, or because the secretary chooses a different reviewer.
+
+In the least recently used policy, out of order assignments do not require special considerations, because the default rotation order is always based on the current state of review assignments.
+
+For the rotate alphabetically policy, this is a bit more complex: the NextReviewerInTeam will only advance, if a review is assigned to the reviewer with the current NextReviewerInTeam pointer.
+
+An example:
+- the current default rotation order is `C, D, E, A, B`, i.e. the pointer is set to C
+- the recommended assignment order is `E, A, B, D, C`
+- reviewer C is assigned
+- this assignment is considered within the default rotation order
+- the NextReviewerInTeam pointer moves to D
+
+Another example:
+- the current default rotation order is `C, D, E, A, B`, i.e. the pointer is set to C
+- the recommended assignment order is `E, A, B, D, C`
+- reviewer E is assigned
+- this assignment is considered out of the default rotation order - even it was according to the recommended assignment order
+- the NextReviewerInTeam pointer remains at C
+
