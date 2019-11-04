@@ -48,7 +48,7 @@ The considerations and their scoring are as follows:
 | Set "skip next X" in ReviewerSettings | minus the value of skip next X reviews |
 
 "Has connection with document" can mean that the reviewer:
-- is the associated Area Directory
+- is the associated Area Director
 - has a role in the group the document belongs too
 - is shepherd of the document
 - is an author of the document
