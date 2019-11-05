@@ -10,6 +10,7 @@ There are two policies that differ in their default rotation order:
 * Rotate alphabetically: rotate reviewers by alphabetical last name.
 * Least recently used: order reviewers with the least recent to have assigned/accepted/completed a review at the top.
 
+The default rotation list is also included in the email drafted for current review assignment summaries.
 
 ## Rotate alphabetically policy
 
@@ -27,25 +28,24 @@ A reviewer may also be unavailable. If D would be unavailable, they are entirely
 
 In the least recently used policy, the default rotation order places the reviewers who least recently assigned/accepted/completed a review at the top. The reviewer who did that most recently is placed at the bottom.
 
-
 ## Determining the recommended assignment order
 
 The recommended assignment order reflects the order in which reviewers are shown in the dropdown of reviewers, when a secretary is assigning a review.
 
-The default rotation order is one of the items used in determining the recommended assignment order for a specific review request, but there are other considerations. Each consideration applies a negative or positive score to a reviewer, and in the recommendation, the reviewer with the top cumulative score is listed first. In addition, each applied consideration may produce explanations which are visible to the secretary, to help them in making their choice.
+The default rotation order is one of the items used in determining the recommended assignment order for a specific review request, but there are other considerations. Each consideration applies a negative or positive score to a reviewer, and in the recommendation, the reviewer with the top score is listed first. In addition, each applied consideration may produce explanations which are visible to the secretary, to help them in making their choice.
 
 The considerations and their scoring are as follows:
 
 |**Consideration for reviewer**|**Score**|
 | --- | --- |
-| Index in the default rotation order | minus the index |
-| In unavailable period | -1 |
-| Has reviewed document before | +1 |
-| Has review wish | +1 |
-| Has connection with document | -1 |
-| Filter regex matches | -1 |
+| In unavailable period | -1 if unavailable, +1 if available |
+| Has reviewed document before | +1 if reviewed before, -1 otherwise |
+| Has review wish | +1 if wish exists, -1 otherwise |
+| Has connection with document | -1 if connected, +1 otherwise |
+| Filter regex matches | -1 if match, +1 if no match |
 | Needs more days between reviews (per the max interval set by the reviewer) | minus the number of days still needed |
 | Set "skip next X" in ReviewerSettings | minus the value of skip next X reviews |
+| Index in the default rotation order | minus the index |
 
 "Has connection with document" can mean that the reviewer:
 - is the associated Area Director
@@ -57,7 +57,16 @@ In addition, information is included regarding the reviewer, if present, about:
 - the number of open reviews and their total page count
 - the number of completed, partially completed and no-response reviews, in the last year
 
-The score table shows that while there are variations, the default rotation order is one of the strongest scores.
+The scores are not added up: they are considered in the order listed. So if a reviewer has a skip_next of 10, but has reviewed the document before, they are still above someone who has not reviewed the document but has a skip_next of zero.
+
+The score table and algorithm therefore mean that having reviewed before and having a review wish have a very high impact on ordering, whereas the index in the default rotation order has an impact only if all other things are equal.
+
+
+## Unavailability
+
+[new policy] If a reviewer is unavailable, extending to at least the next 5[?] days, they are not included in the default rotation order at all. They are never part of the list, and therefore never included in the recommended assignment order. They can not be assigned to a review.
+
+[Adopting this would make the first step in the score list, scoring for unavailable/available, obsolete.]
 
 
 ## Skip count
