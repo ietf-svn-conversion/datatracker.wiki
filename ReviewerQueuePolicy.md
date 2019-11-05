@@ -64,9 +64,11 @@ The score table and algorithm therefore mean that having reviewed before and hav
 
 ## Unavailability
 
-[new policy] If a reviewer is unavailable, extending to at least the next 5[?] days, they are not included in the default rotation order at all. They are never part of the list, and therefore never included in the recommended assignment order. They can not be assigned to a review.
+[new policy] If a reviewer is unavailable, they are not included in the default rotation order at all. They are never part of the list, and therefore never included in the recommended assignment order. They can not be assigned to a review.
 
 [Adopting this would make the first step in the score list, scoring for unavailable/available, obsolete.]
+
+Note that a reviewer may be in an unavailability period with an availability of "canfinish". Those reviewers would be considered for assignments to documents they have previously reviewed.
 
 
 ## Skip count
