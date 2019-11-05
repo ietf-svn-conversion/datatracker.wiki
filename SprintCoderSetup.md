@@ -96,8 +96,10 @@ Set up a copy of the MySQL database files under the `data/` directory. There are
 
  * Ensure that you have fresh and current copies of the dependencies:
    ```
-       (virtual) $ pip install --upgrade -r requirements.txt
+       (virtual) $ pip install --upgrade -r requirements3.txt
    ```
+   **Be sure to use requirements3.txt, not requirements.txt**
+
    Note: An older version of pip is used (9.0.1). You can ignore the 
    recommendation to upgrade.
 
@@ -121,6 +123,12 @@ Set up a copy of the MySQL database files under the `data/` directory. There are
        (virtual) $ ./ietf/manage.py migrate
    ```
    This step may throw some warning messages about not being to apply patches, but those can be ignored (will be fixed in the next version of the docker image).
+   ``` 
+       If this step fails, complaining about a missing settings_local.py, then
+       (virtual) $ cp docker/settings_local.py ietf/
+       and run the migrate command above again.
+   ```
+
 
 
 ## **RUN THE TESTS** 
