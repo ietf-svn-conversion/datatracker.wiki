@@ -13,6 +13,7 @@ If you don't see an *Edit this page* button below, log into the wiki by clicking
 |Ryan Cross|rcross@amsl.com   | Yes | Yes | M   |  |
 |Eric Wong|factset02@yandex.com|Yes|Yes|XL|  |  |
 |Valery Smyslov|valery@smyslov.net|Yes|Yes|L|  |  |
+|Jari Arkko|jari.arkko@piuha.net|Yes|No|L|  |  |
 
 
 
