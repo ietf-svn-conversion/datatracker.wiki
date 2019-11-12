@@ -38,7 +38,6 @@ The considerations and their scoring are as follows:
 
 |**Consideration for reviewer**|**Score**|
 | --- | --- |
-| In unavailable period (obsoleted by "Unavailability" below) | -1 if unavailable, +1 if available |
 | Has reviewed document before | +1 if reviewed before, -1 otherwise |
 | Has review wish | +1 if wish exists, -1 otherwise |
 | Has connection with document | -1 if connected, +1 otherwise |
@@ -64,9 +63,7 @@ The score table and algorithm therefore mean that having reviewed before and hav
 
 ## Unavailability
 
-[new policy] If a reviewer is unavailable, they are not included in the default rotation order at all. They are never part of the list, and therefore never included in the recommended assignment order. They can not be assigned to a review.
-
-[Adopting this would make the first step in the score list, scoring for unavailable/available, obsolete.]
+If a reviewer is unavailable, they are not included in the default rotation order at all. They are never part of the list, and therefore never included in the recommended assignment order. They can not be assigned to a review.
 
 Note that a reviewer may be in an unavailability period with an availability of "canfinish". Those reviewers would be considered for assignments to documents they have previously reviewed.
 
