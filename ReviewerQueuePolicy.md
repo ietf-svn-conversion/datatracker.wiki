@@ -75,29 +75,23 @@ Each reviewer has a skip count, which means "skip me for the next X reviews". Re
 The skip count is decreased every time a reviewer is *skipped over*.
 A reviewer is never considered skipped over if they are in an unavailability period, i.e. their skip count is not decreased.
 
-### Option A
-
-A reviewer is considered skipped over, when they were earlier in the default rotation order than the assigned reviewer.
+A reviewer is considered skipped over, when they were earlier in the default rotation order than the assigned reviewer. Additionally, skip counts are only decreased if the assignment was in the default rotation order, after accounting for skips.
 
 An example:
 - the current default rotation order is `C, D, E, A, B`
 - reviewers C and D have a skip count
 - the recommended assignment order is `E, A, B, C, D`
 - reviewer E is assigned
-- the skip count for reviewer C and D is decreased by one
+- the assignment is considered in default rotation order, because E was the first skip_next=0 in the default rotation order
+- the skip count for C and D is decreased by one
 
-This option means that even if a reviewer was not assigned because they are the document author, they are still considered to be skipped over.
-
-### Option B
-
-A reviewer is considered skipped over, when they were earlier in the recommended assignment order than the assigned reviewer.
-
-An example:
-- the current default rotation order is `B, C, D, E, A`
-- reviewers E and A have a skip count
+Another, similar, example:
+- the current default rotation order is `C, D, E, A, B`
+- reviewer C has a skip count
 - the recommended assignment order is `E, A, B, C, D`
-- reviewer B is assigned
-- the skip count for reviewer E and A is decreased by one
+- reviewer E is assigned
+- the assignment is considered out of default rotation order, because D was the first skip_next=0 in the default rotation order (even though it may be at the end of the recommended assignment order, e.g. because D is the document author)
+- no skip counts are decreased, due to the assignment being out of default rotation order
 
 
 ## Out of order assignments
