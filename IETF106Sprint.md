@@ -60,8 +60,7 @@ It's quite all right to pick and complete multiple tasks :-)
 
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
-|           |                                                             |                               |
-
+|  Ryan Cross  |  Fix resurrect draft                                         |           #2646                |
 
 ### Completed Code Ready for Merge and Release
 
