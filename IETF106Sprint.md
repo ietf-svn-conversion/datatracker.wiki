@@ -61,14 +61,15 @@ It's quite all right to pick and complete multiple tasks :-)
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
 |  Ryan Cross  |  Fix resurrect draft                                         |           #2646                 |
-|  Jim Fenton  |  Latent issues with closing notes                        | #2779, #2781 |
+|  Jim Fenton  |  Post-closure edit of closing notes                        | #2781 |
 ||
 
 ### Completed Code Ready for Merge and Release
 
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
-|           |                                                             |                               |
+|  Jim Fenton  |  Latent issue with closing notes                        | #2779 |
+||           |                                                             |                               |
 
 When your code is ready for merge and release,
 please use one of the following phrases in your commit message:
