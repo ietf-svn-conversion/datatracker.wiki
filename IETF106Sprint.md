@@ -69,6 +69,8 @@ It's quite all right to pick and complete multiple tasks :-)
 | --- | --- | --- |
 |  Jim Fenton  |  Latent issue with closing notes                        | #2779 |
 |  Jim Fenton  |  Post-closure edit of closing notes                     | #2781 |
+|  Tero Kivinen  | Making reviewers page more compact by making some columns narrower.   |     |
+|  Tero Kivinen  | Adding new settings for secretary to limit how many items are shown on the reviewers page.  |    |
 |           |                                                             |                               |
 
 When your code is ready for merge and release,
