@@ -27,7 +27,7 @@ If so, please sign up on the [IETF106SprintSignUp](https://github.com/ietf-svn-c
 
 ## Venue
 
-This sprint will take place in the [Ord](https://datatracker.ietf.org/meeting/106/floor-plan?room=ord-blundell).
+This sprint will take place in the [Ord](https://datatracker.ietf.org/meeting/106/floor-plan?room=ord-blundell) meeting room.
 
 The coding will end 18:00 on the dot, with dinner afterwards.
 The meeting rooms map will help you find the way here: 
@@ -60,7 +60,9 @@ It's quite all right to pick and complete multiple tasks :-)
 
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
-|  Ryan Cross  |  Fix resurrect draft                                         |           #2646                |
+|  Ryan Cross  |  Fix resurrect draft                                         |           #2646                 |
+|  Jim Fenton  |  Latent issues with closing notes                        | #2779, #2781 |
+||
 
 ### Completed Code Ready for Merge and Release
 
