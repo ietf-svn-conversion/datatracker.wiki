@@ -27,7 +27,7 @@ If so, please sign up on the [IETF106SprintSignUp](https://github.com/ietf-svn-c
 
 ## Venue
 
-This sprint will take place in the [Ord](https://datatracker.ietf.org/meeting/106/floor-plan?room=Ord).
+This sprint will take place in the [Ord](https://datatracker.ietf.org/meeting/106/floor-plan?room=Ord-Blundell).
 
 The coding will end 18:00 on the dot, with dinner afterwards.
 The meeting rooms map will help you find the way here: 
