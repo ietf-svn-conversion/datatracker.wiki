@@ -83,7 +83,14 @@ Set up a copy of the MySQL database files under the `data/` directory. There are
    ```
       ~/src/dt/6.81.4.dev0/ $ ./docker/run
    ```
-   This script pulls down the latest Docker ietf/datatracker-environment image from https://hub.docker.com/r/ietf/datatracker-environment/; starts the image with appropriate settings; maps the internal `/var/lib/mysql/` directory to the external `data/mysql/` directory where we placed the database; sets up a python virtualenv for you; installs some dependencies; and drops you in a bash shell where you can run the Datatracker. You can ignore any "unknown manifest" errors as this means the image is not installed and the scripts will do that for you.
+   This script does the following:
+   * pulls down the latest Docker ietf/datatracker-environment image from https://hub.docker.com/r/ietf/datatracker-environment/;
+   * starts the image with appropriate settings;
+   * maps the internal `/var/lib/mysql/` directory to the external `data/mysql/` directory where we placed the database;
+   * sets up a python virtualenv for you;
+   * installs some dependencies; and most importantly
+   * **drops you in a bash shell where you can run the Datatracker.**
+  You can ignore any "unknown manifest" errors as this means the image is not installed and the scripts will do that for you.
    
 
 
@@ -101,7 +108,8 @@ Set up a copy of the MySQL database files under the `data/` directory. There are
    **Be sure to use requirements3.txt, not requirements.txt**
 
    Note: An older version of pip is used (9.0.1). You can ignore the 
-   recommendation to upgrade.
+   recommendation to upgrade. If you see a deprecation warning about Python 2.7, use "pip3" in the
+   command above.
 
  * (Optional) When you get to this point, and also every time you return to 
    the docker image after some time has elapsed, you may want to download and
