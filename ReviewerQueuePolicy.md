@@ -41,8 +41,9 @@ The considerations and their scoring are as follows:
 
 |**Consideration for reviewer**|**Score**|
 | --- | --- |
+| Has rejected review of document or ancestors before | -1 if rejected before, +1 otherwise |
 | Has selected "Select me next for an assignment" | +1 if selected, -1 otherwise |
-| Has reviewed document or ancestors before | +1 if reviewed before, -1 otherwise |
+| Has completed review of document or ancestors before | +1 if reviewed before, -1 otherwise |
 | Has review wish | +1 if wish exists, -1 otherwise |
 | Has connection with document | -1 if connected, +1 otherwise |
 | Filter regex matches | -1 if match, +1 if no match |
