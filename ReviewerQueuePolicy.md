@@ -75,7 +75,7 @@ Note that a reviewer may be in an unavailability period with an availability of 
 
 ## Skip count
 
-Each reviewer has a skip count, which means "skip me for the next X reviews". Reviewers can set this manually, but it may also be incremented when a secretary assigns a review, by ticking "Skip next time".
+Each reviewer has a skip count, which means "skip me for the next X reviews". Reviewer team secretaries can set this manually, but it may also be incremented when a secretary assigns a review, by ticking "Skip next time".
 
 The skip count is decreased every time a reviewer is *skipped over*.
 A reviewer is never considered skipped over if they are in an unavailability period, i.e. their skip count is not decreased.
