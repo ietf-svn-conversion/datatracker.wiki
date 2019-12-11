@@ -11,12 +11,18 @@
  * Weekly reports are required. Please send an email update weekly even
    if nothing happened.
 
-## Repository Commits
+## Repositories
 
- * The repository for development shall be the repository set
-   up for the project by the IETF's Project Manager (or equivalent).  For
-   instance, here is the repository for the datatracker:
-   https://trac.tools.ietf.org/tools/ietfdb/browser/
+ * The repository for development shall be specified by the IETF's Project
+   Manager (or equivalent). New projects will be set up in GitHub (see
+   https://github.com/ietf-tools). Under certain circumstances, such
+   as a new project that is very closely related to an existing project
+   that is already established in subversion, a new project might be set
+   up in subversion. Existing subversion projects are currently expected
+   to remain in subversion. However, we expect to provide github access
+   to those projects over time.
+
+## Repository Commits
 
  * Best Current Practice for repository commits should be followed, which
    means that commits should be done for each completed functional change and
