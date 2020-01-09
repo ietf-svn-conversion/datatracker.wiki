@@ -15,11 +15,11 @@ The following constraints are planned to be part of the business logic of the sc
 | BoFs cannot conflict with any other WGs in their area | |  |
 | BoFs cannot conflict with PRGs | |  |
 | BoFs cannot conflict with any area-wide meetings (of any area) | |  |
-| Area meetings cannot conflict with anything else in their area | The area meetings are: dispatch, gendispatch, intarea, opsarea/opsawg, rtgarea, rtgwg, saag, secdispatch, tsvarea, irtfopen. Many of these have type "area" in the database, but not all. The database will likely have to be extended to record all area meetings. |
+| Area meetings cannot conflict with anything else in their area |  |
 | Area meetings cannot conflict with other area meetings | |  |
 | WGs overseen by the same Area Director should not conflict | Some ADs also oversee WGs outside of their main area |
 
-Except where noted, this data is already available in the datatracker database.
+The area meetings are: dispatch, gendispatch, intarea, opsarea/opsawg, rtgarea, rtgwg, saag, secdispatch, tsvarea, irtfopen. Many of these have type "area" in the database, but not all. The database will likely have to be extended to record all area meetings. Except for this, all data is already available in the datatracker database.
 
 ## Per-session constraints
 
