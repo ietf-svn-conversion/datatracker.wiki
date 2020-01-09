@@ -23,7 +23,9 @@ The area meetings are: dispatch, gendispatch, intarea, opsarea/opsawg, rtgarea, 
 
 ## Per-session constraints
 
-The following constraints are to be entered by users when requesting their session. All but the first are currently communicated through free-text comments:
+Per-session constraints are entered by users when requesting their session.
+
+All but the first are currently communicated through free-text comments. The possibility of free-text comments will remain, but their usage should be very limited with the support for the constraints listed below.
 
 |**Constraint**|**Comment**|
 | --- | --- |
