@@ -35,7 +35,14 @@ All but the first are currently communicated through free-text comments. The pos
 | Adjacent session with other WG | WGs may declare they want their session to be scheduled immediately before/after another WG, same room, no break |
 | Joint meetings | Multiple WGs hosting one session together. |
 
-Joint meetings are the most complex case, and require further research on the current data model to work out exactly how to implement them. The end result should be that for a joint session, the conflicts from each WG that is part of the session should be considered. So for a joint session between dnssd and homenet, chair conflicts, technology overlaps and key persons, should be included for both WGs.# Attachments
+Joint meetings are the most complex case, and require further research on the current data model to work out exactly how to implement them. The end result should be that for a joint session, the conflicts from each WG that is part of the session should be considered. So for a joint session between dnssd and homenet, chair conflicts, technology overlaps and key persons, should be included for both WGs.
+
+## Other scheduling notes
+
+Currently processed manually:
+
+* As long as the total amount of time stays the same, unless the groups have expressed a preference otherwise, their session lengths are often swapped. For example, if a group requests two 1.5-hour sessions, they may end up with one 2-hour session and one 1-hour session if that fits in the grid better.
+* If a group requests two sessions, it’s more likely that one of them will be on Friday (Friday is generally the least popular day).# Attachments
 
 - [create-ietf-999-for-asb.py](https://raw.githubusercontent.com/ietf-tools/svntrac-converted-attachments/main/datatracker/attachments/wiki/6bb/6bb14ef748877781627fd09592d080a9597a2d27/7ce64e4055c379125b6bc9cdc8217723ac9c88d6.py)
 - [script-generator.py](https://raw.githubusercontent.com/ietf-tools/svntrac-converted-attachments/main/datatracker/attachments/wiki/6bb/6bb14ef748877781627fd09592d080a9597a2d27/d56e5f6b0caa9b598b1cbb19109a313bc58b7beb.py)
