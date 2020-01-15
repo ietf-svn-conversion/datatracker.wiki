@@ -10,6 +10,7 @@ If you don't see an *Edit this page* button below, log into the wiki by clicking
 |Russ Housley    |housley@vigilsec.com   | Yes | Yes | XL  |  |
 |Robert Sparks   |rjsparks@nostrum.com   | Yes | Yes |     |  |  |
 |Jim Fenton      |fenton@bluepopcorn.net | Yes | Yes | L   |  |  |
+|Valery Smyslov  |valery@smyslov.net     | Yes | Yes | L   |  |  |
 |                |                       |     |     |     |  |  |
 |                |                       |     |     |     |  |  |
 |                |                       |     |     |     |  |  |
