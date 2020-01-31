@@ -13,7 +13,7 @@ If you don't see an *Edit this page* button below, log into the wiki by clicking
 |Valery Smyslov  |valery@smyslov.net     | Yes | Yes | L   |  |  |
 |Tero Kivinen    |kivinen@iki.fi         | Yes | Yes | XL  |  |  |
 |Jean Mahoney    |mahoney@nostrum.com    | Yes | Yes |     |  |  |
-|                |                       |     |     |     |  |  |
+|Peter Yee       |peter@akayla.com       | Yes | Yes | L   |  |  |
 |                |                       |     |     |     |  |  |
 |                |                       |     |     |     |  |  |
 
