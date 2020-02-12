@@ -19,13 +19,13 @@ The following constraints are planned to be part of the business logic of the sc
 | Area meetings cannot conflict with other area meetings | |  |
 | WGs overseen by the same Area Director should not conflict | Some ADs also oversee WGs outside of their main area |
 
-The area meetings are: dispatch, gendispatch, intarea, opsarea/opsawg, rtgarea, rtgwg, saag, secdispatch, tsvarea, irtfopen. Many of these have type "area" in the database, but not all. The database will likely have to be extended to record all area meetings. Except for this, all data is already available in the datatracker database.
+An area meeting is any session of any group that has type set to `ag`, type set to `area`, or the `meeting_seen_as_area` flag set.
 
 ## Per-session constraints
 
 Per-session constraints are entered by users when requesting their session.
 
-All but the first are currently communicated through free-text comments. The possibility of free-text comments will remain, but their usage should be very limited with the support for the constraints listed below.
+All but the first two have previously been communicated through free-text comments. The possibility of free-text comments will remain, but their usage should be more limited with the support for the constraints listed below.
 
 |**Constraint**|**Name in DB**|**Comment**|
 | --- | --- | --- |
