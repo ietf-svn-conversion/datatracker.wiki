@@ -27,12 +27,13 @@ Per-session constraints are entered by users when requesting their session.
 
 All but the first are currently communicated through free-text comments. The possibility of free-text comments will remain, but their usage should be very limited with the support for the constraints listed below.
 
-|**Constraint**|**Comment**|
-| --- | --- |
-| Conflict with other WG, BOF or whole area | Chair conflict highest priority, technology overlap second, key person third |
-| Timeslot preference | WGs may declare mornings/afternoons of each day as "not possible" or "preferred" |
-| Timing between multiple sessions of same WG | WGs may declare they want their sessions on consecutive days, or with at least one day in between |
-| Adjacent session with other WG | WGs may declare they want their session to be scheduled immediately before/after another WG, same room, no break |
+|**Constraint**|**Name in DB**|**Comment**|
+| --- | --- | --- |
+| Conflict with other WG, BOF or whole area | conflict, conflic2, conflic3 | Chair conflict highest priority, technology overlap second, key person third |
+| Key person | bethere |  |
+| Timeslot preference | timerange | WGs may declare mornings and early or late afternoons of each day as "not possible" |
+| Timing between multiple sessions of same WG | time_relation | WGs may declare they want their sessions on consecutive days, or with at least one day in between |
+| Adjacent session with other WG | wg_adjacent | WGs may declare they want their session to be scheduled immediately before/after another WG, same room, no break |
 | Joint meetings | Multiple WGs hosting one session together. |
 
 Joint meetings are the most complex case, and require further research on the current data model to work out exactly how to implement them. The end result should be that for a joint session, the conflicts from each WG that is part of the session should be considered. So for a joint session between dnssd and homenet, chair conflicts, technology overlaps and key persons, should be included for both WGs.
