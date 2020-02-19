@@ -36,7 +36,27 @@ All but the first two have previously been communicated through free-text commen
 | Adjacent session with other WG | wg_adjacent | WGs may declare they want their session to be scheduled immediately before/after another WG, same room, no break |
 | Joint meetings | Multiple WGs hosting one session together. |
 
-Joint meetings are the most complex case, and require further research on the current data model to work out exactly how to implement them. The end result should be that for a joint session, the conflicts from each WG that is part of the session should be considered. So for a joint session between dnssd and homenet, chair conflicts, technology overlaps and key persons, should be included for both WGs.
+### Joint sessions
+
+Joint sessions are the most complex case. A session is joint when multiple WGs have one session together, in the same timeslot in the same room. For automatic scheduling, a single Session object in the database should correspond to a single session to be scheduled. There are two types of joint sessions.
+
+**Type A** applies when two WGs decide to have one joint session. They do not have any individual sessions. For type A:
+
+* One WG must make the request, listing the constraints of the entire session in their request.
+* In the one request, the other WG should be entered as "joint with".
+* For the scheduler, no special constraint logic applies: this appears as a single session with a single set of constraints.
+
+Example: *PLEASE NOTE: Combined OpsAWG / OpsAREA* (105 and 106 opsawg, no separate request made for opsarea)
+
+
+**Type B** applies when a WG decides to have one session joint with other WGs. The other WGs have sessions of their own. The WG organising the joint session may or may not have their own sessions. For type B:
+
+* The WG organising the joint session makes the request, listing their own constraints in the request.
+* In this request, the other WGs should be entered as "joint with", and the requester should specify which of their sessions (if multiple) is a joint session.
+* For the scheduler, for the joint session only, all constraints of the request, plus all constraints of all joint WGs (entered in their own requests for their regular sessions) should be considered.
+
+Example *Please note the 3rd session is for a joint session with security people handling IPSEC tunnels (I2NSF, IPSECME), IDR and BESS.* (105 idr, idr has other sessions too; i2nsf, ipsecme and bess all have a session of their own as well)
+
 
 ## Other scheduling notes
 
