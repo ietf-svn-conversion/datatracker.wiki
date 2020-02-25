@@ -46,7 +46,7 @@ Joint sessions are the most complex case. A session is joint when multiple WGs h
 * In the one request, the other WG should be entered as "joint with".
 * For the scheduler, no special constraint logic applies: this appears as a single session with a single set of constraints.
 
-Example: *PLEASE NOTE: Combined OpsAWG / OpsAREA* (105 and 106 opsawg, no separate request made for opsarea)
+Example: the request made by opsawg in IETF 105 and 106: *PLEASE NOTE: Combined OpsAWG / OpsAREA* (no separate request made for opsarea)
 
 
 **Type B** applies when a WG decides to have one session joint with other WGs. The other WGs have sessions of their own. The WG organising the joint session may or may not have their own sessions. For type B:
@@ -55,7 +55,7 @@ Example: *PLEASE NOTE: Combined OpsAWG / OpsAREA* (105 and 106 opsawg, no separa
 * In this request, the other WGs should be entered as "joint with", and the requester should specify which of their sessions (if multiple) is a joint session.
 * For the scheduler, for the joint session only, all constraints of the request, plus all constraints of all joint WGs (entered in their own requests for their regular sessions) should be considered.
 
-Example *Please note the 3rd session is for a joint session with security people handling IPSEC tunnels (I2NSF, IPSECME), IDR and BESS.* (105 idr, idr has other sessions too; i2nsf, ipsecme and bess all have a session of their own as well)
+Example: the request made by idr in IETF 106: *Please note the 3rd session is for a joint session with security people handling IPSEC tunnels (I2NSF, IPSECME), IDR and BESS.* (idr has other sessions too; i2nsf, ipsecme and bess all have a session of their own as well)
 
 
 ## Other scheduling notes
