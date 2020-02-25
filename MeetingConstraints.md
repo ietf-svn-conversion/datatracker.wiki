@@ -4,6 +4,8 @@ This page documents the constraint modelling planned for the Automatic Schedule 
 
 The constraints define where and how sessions (primarily WGs and BoFs) in meetings should be planned. Different constraints may different priorities, as a conflict-free schedule may not always be possible.
 
+To help the development of the automatic schedule builder, a script is attached to this page, `create-ietf-999-for-asb.py`, that creates an IETF 999 meeting based on IETF 106, but with almost all comments translated to database constraints. (The attached `script-generator.py` script was used to generate the initial version.)
+
 ## Business logic constraints
 
 The following constraints are planned to be part of the business logic of the scheduler, although they will use information from the database, e.g. to determine which sessions are a BoF. 
