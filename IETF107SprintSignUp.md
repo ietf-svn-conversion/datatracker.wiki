@@ -14,10 +14,10 @@ If you don't see an *Edit this page* button below, log into the wiki by clicking
 |Tero Kivinen    |kivinen@iki.fi         | Yes | Yes | XL  |  |  |
 |Jean Mahoney    |mahoney@nostrum.com    | Yes | Yes |     |  |  |
 |Peter Yee       |peter@akayla.com       | Yes | Yes | L   |  |  |
-|Ryan Cross|rcross@amsl.com   | Yes | Yes | M   |  |
-|Tom Pusateri|pusateri@bangj.com |Yes |Yes |L| iOS App |  |
-|Rich Salz|rsalz@akamai.com |yes |yes |XL | schema changes |
-|                |                       |     |     |     |  |  |
+|Ryan Cross      |rcross@amsl.com        | Yes | Yes | M   |  |
+|Tom Pusateri    |pusateri@bangj.com     | Yes | Yes | L   | iOS App |  |
+|Rich Salz       |rsalz@akamai.com       | yes | yes | XL  | schema changes |
+
 
 Please subscribe to the mailing list "codesprints@ietf.org" before the Code Sprint starts. This mailing list is for help with coordination and for use during the Code Sprint. More info on the list is available at
 [https://www.ietf.org/mailman/listinfo/codesprints](https://www.ietf.org/mailman/listinfo/codesprints).
