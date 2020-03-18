@@ -1,4 +1,14 @@
-# IETF107 Code Sprint
+# IETF107 Virtual Code Sprint
+
+## This codesprint, like the IETF 107 meeting will be virtual
+
+
+**This will be a virtual codesprint coordinated over Webex**. It will be held 
+1600-1800 UTC on Sat 21Mar.
+
+See [this page at timeanddate.com](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=3&day=21&hour=16&min=0&sec=0&p1=256&p2=70&p3=43&p4=239&p5=101) for a translation of that into a few timezones.
+
+Webex coordinates will appear hear, and be sent to the codesprints@ietf.org email list when they become available.
 
 
 ## Code Sprint Goals
@@ -20,18 +30,8 @@ Do you have:
 
  * A laptop ready to be set up (or better, already setup) with a development environment? See [SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintCoderSetup) for information on setting up your environment, checking out and committing code, etc.
 
-Are you available on the Saturday before IETF 107 from 9:30 to 18:00?
-
 If so, please sign up on the [IETF107SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF107SprintSignUp#) page.
 
-
-## Venue
-
-This sprint will take place in the [Ord](https://datatracker.ietf.org/meeting/107/floor-plan?room=ord-blundell) meeting room.
-
-The coding will end 18:00 on the dot, with dinner afterwards.
-The meeting rooms map will help you find the way here: 
-https://datatracker.ietf.org/meeting/107/floor-plan
 
 
 ## This Code Sprint's Plan
