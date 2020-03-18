@@ -1,6 +1,6 @@
 # IETF107 Virtual Code Sprint
 
-## This codesprint, like the IETF 107 meeting will be virtual
+## This codesprint, like the IETF 107 meeting, will be virtual
 
 
 **This will be a virtual codesprint coordinated over Webex**. It will be held 
