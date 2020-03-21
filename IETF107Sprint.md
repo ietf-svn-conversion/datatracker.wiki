@@ -60,7 +60,7 @@ It's quite all right to pick and complete multiple tasks :-)
 
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
-|           |                                                             |                               |
+| Jim Fenton| Links to person pages                                       | 2918                          |
 |           |                                                             |                               |
 
 ### Completed Code Ready for Merge and Release
