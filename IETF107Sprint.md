@@ -67,7 +67,7 @@ It's quite all right to pick and complete multiple tasks :-)
 
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
-|           |                                                             |                               |
+| Jean Mahoney| Nomcom name is anachronistic                              | 2860                          |
 |           |                                                             |                               |
 
 When your code is ready for merge and release,
