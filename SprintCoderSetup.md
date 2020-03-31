@@ -258,6 +258,10 @@ You can now start working on Datatracker code.
        (virtual) $ ./ietf/manage.py test --settings=settings_sqlitetest
    ```
 
+* **You can run individual tests too** while you develop by adding the path to the Class and test case as an argument.
+   ```
+       (virtual) $./ietf/manage.py test ietf.meeting.tests_views.IphoneAppJsonTests.test_iphone_app_json --settings=settings_sqlitetest
+   ```
 
  * Commit your code to your branch.  Provide a commit message which can be used in the changelog and
    announcement of what's gone into a release.  Indicate which bug your code fixes, using the syntax
