@@ -10,16 +10,16 @@ The `create_dummy_meeting` management command can be helpful for the development
 
 The following constraints are planned to be part of the business logic of the scheduler, although they will use information from the database, e.g. to determine which sessions are a BoF. 
 
-|**Constraint**|**Comment**|
-| --- | --- |
-| A single room during a single time slot can only have a single session | Absolute requirement |
-| BoFs cannot conflict with any other BoFs | |  |
-| BoFs cannot conflict with any other WGs in their area | |  |
-| BoFs cannot conflict with PRGs | |  |
-| BoFs cannot conflict with any area-wide meetings (of any area) | |  |
-| Area meetings cannot conflict with anything else in their area |  |
-| Area meetings cannot conflict with other area meetings | |  |
-| WGs overseen by the same Area Director should not conflict | Some ADs also oversee WGs outside of their main area |
+|**Constraint**|**Comment**|**Weight**|
+| --- | --- | --- |
+| A single room during a single time slot can only have a single session | | Absolute requirement  |
+| BoFs cannot conflict with any other BoFs |  |  |
+| BoFs cannot conflict with any other WGs in their area |  |  |
+| BoFs cannot conflict with PRGs |  |  |
+| BoFs cannot conflict with any area-wide meetings (of any area) |  |  |
+| Area meetings cannot conflict with anything else in their area |  |  |
+| Area meetings cannot conflict with other area meetings |  |  |
+| WGs overseen by the same Area Director should not conflict | Some ADs also oversee WGs outside of their main area |  |
 
 An area meeting is any session of any group that has type set to `ag`, type set to `area`, or the `meeting_seen_as_area` flag set.
 
@@ -31,12 +31,12 @@ All but the first two have previously been communicated through free-text commen
 
 |**Constraint**|**Name in DB**|**Comment**|
 | --- | --- | --- |
-| Conflict with other WG, BOF or whole area | conflict, conflic2, conflic3 | Chair conflict highest priority, technology overlap second, key person third |
-| Key person | bethere |  |
+| Conflict with other WG, BOF or whole area | conflict, conflic2, conflic3 | Chair conflict highest priority, technology overlap second, key person third |  |
+| Key person | bethere |  |  |
 | Timeslot preference | timerange | WGs may declare mornings and early or late afternoons of each day as "not possible" |
-| Timing between multiple sessions of same WG | time_relation | WGs may declare they want their sessions on consecutive days, or with at least one day in between |
-| Adjacent session with other WG | wg_adjacent | WGs may declare they want their session to be scheduled immediately before/after another WG, same room, no break |
-| Joint meetings | Multiple WGs hosting one session together. |
+| Timing between multiple sessions of same WG | time_relation | WGs may declare they want their sessions on consecutive days, or with at least one day in between |  |
+| Adjacent session with other WG | wg_adjacent | WGs may declare they want their session to be scheduled immediately before/after another WG, same room, no break |  |
+| Joint meetings | Multiple WGs hosting one session together. | Not applicable |
 
 ### Joint sessions
 
