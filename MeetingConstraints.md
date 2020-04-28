@@ -29,8 +29,8 @@ Per-session constraints are entered by users when requesting their session.
 
 All but the first two have previously been communicated through free-text comments. The possibility of free-text comments will remain, but their usage should be more limited with the support for the constraints listed below.
 
-|**Constraint**|**Name in DB**|**Comment**|
-| --- | --- | --- |
+|**Constraint**|**Name in DB**|**Comment**|**Weight**|
+| --- | --- | --- | --- |
 | Conflict with other WG, BOF or whole area | conflict, conflic2, conflic3 | Chair conflict highest priority, technology overlap second, key person third |  |
 | Key person | bethere |  |  |
 | Timeslot preference | timerange | WGs may declare mornings and early or late afternoons of each day as "not possible" |
