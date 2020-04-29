@@ -35,8 +35,8 @@ All but the first two have previously been communicated through free-text commen
 | Key person | bethere |  | Very strong |
 | Timeslot preference | timerange | WGs may declare mornings and early or late afternoons of each day as "not possible" | Strong |
 | Timing between multiple sessions of same WG | time_relation | WGs may declare they want their sessions on consecutive days, or with at least one day in between | Medium |
-| Adjacent session with other WG | wg_adjacent | WGs may declare they want their session to be scheduled immediately before/after another WG, same room, no break |  Medium|
-| Joint meetings | Multiple WGs hosting one session together. | Strong |
+| Adjacent session with other WG | wg_adjacent | WGs may declare they want their session to be scheduled immediately before/after another WG, same room, no break | Medium|
+| Joint meetings | Multiple WGs hosting one session together. | | Strong |
 
 ### Joint sessions
 
