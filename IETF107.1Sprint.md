@@ -1,10 +1,11 @@
-# IETF107.1 Code Sprint
+# IETF107.1 Online Code Sprint
 
 
 ## Code Sprint Goals
 
 The IETF Code Sprint will let
-you work on those things about the [IETF Datatracker](https://datatracker.ietf.org/) that you most
+you work on those things about the IETF tools, particularly the 
+[IETF Datatracker](https://datatracker.ietf.org/), that you most
 urgently desire to fix.
 
 
@@ -18,9 +19,7 @@ Do you have:
 
  * Understanding of the basic concepts of Django 1.11? Here is an [excellent tutorial](https://docs.djangoproject.com/en/1.11/intro/) if not.
 
- * A laptop ready to be set up (or better, already setup) with a development environment? See [SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintCoderSetup) for information on setting up your environment, checking out and committing code, etc.
-
-Are you available on the Saturday before IETF 107.1 from 9:30 to 18:00?
+ * A computer ready to be set up (or better, already setup) with a development environment? See [SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintCoderSetup) for information on setting up your environment, checking out and committing code, etc
 
 If so, please sign up on the [IETF107.1SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF107.1SprintSignUp#) page.
 
@@ -30,6 +29,8 @@ If so, please sign up on the [IETF107.1SprintSignUp](https://github.com/ietf-svn
 This sprint will be an online code sprint.
 
 The sprint will run from 14:00 UTC to 16:00 UTC on 19 May 2020.
+
+We'll be using Webex here: [https://ietf.webex.com/ietf/j.php?MTID=m15db59f929c4dcbfed8ba5719fcb770c](https://ietf.webex.com/ietf/j.php?MTID=m15db59f929c4dcbfed8ba5719fcb770c)
 
 
 
@@ -59,18 +60,12 @@ It's quite all right to pick and complete multiple tasks :-)
 
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
-|  Ryan Cross  |  Fix resurrect draft                                         |           #2646                 |
-||
+
 
 ### Completed Code Ready for Merge and Release
 
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
-|  Jim Fenton  |  Latent issue with closing notes                        | #2779 |
-|  Jim Fenton  |  Post-closure edit of closing notes                     | #2781 |
-|  Tero Kivinen  | Making reviewers page more compact by making some columns narrower.   |     |
-|  Tero Kivinen  | Adding new settings for secretary to limit how many items are shown on the reviewers page.  |    |
-|           |                                                             |                               |
 
 When your code is ready for merge and release,
 please use one of the following phrases in your commit message:
@@ -85,7 +80,7 @@ For sprint work on other things than the datatracker, please fill in the followi
 
 | **Who** | **Notes** |  |
 | --- | --- | --- |
-| Jean Mahoney  | wiki edits/refactoring |
+
 
 
 ## Wishlist (for This Sprint or Future Sprints)
