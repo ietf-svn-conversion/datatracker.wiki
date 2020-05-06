@@ -8,6 +8,7 @@ If you don't see an *Edit this page* button below, log into the wiki by clicking
 | --- | --- | --- |
 |Henrik Levkowetz|henrik@levkowetz.com   |  |
 |Robert Sparks   |rjsparks@nostrum.com   |  |
+|Rich Salz       |rsalz@akamai.com       |  |
  
 
 Please subscribe to the mailing list "codesprints@ietf.org" before the Code Sprint starts. This mailing list is for help with coordination and for use during the Code Sprint. More info on the list is available at
