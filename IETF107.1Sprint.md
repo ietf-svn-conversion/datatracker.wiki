@@ -27,11 +27,10 @@ If so, please sign up on the [IETF107.1SprintSignUp](https://github.com/ietf-svn
 
 ## Venue
 
-This sprint will take place in the [Ord](https://datatracker.ietf.org/meeting/107.1/floor-plan?room=ord-blundell) meeting room.
+This sprint will be an online code sprint.
 
-The coding will end 18:00 on the dot, with dinner afterwards.
-The meeting rooms map will help you find the way here: 
-https://datatracker.ietf.org/meeting/107.1/floor-plan
+The sprint will run from 14:00 UTC to 16:00 UTC on 19 May 2020.
+
 
 
 ## This Code Sprint's Plan
