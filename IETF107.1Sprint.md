@@ -60,6 +60,7 @@ It's quite all right to pick and complete multiple tasks :-)
 
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
+| **Tom Pusateri** | **Add Remote Instructions to JSON agenda**                                     | **[2955](https://tools.ietf.org/tools/ietfdb/ticket/2955)** |
 
 
 ### Completed Code Ready for Merge and Release
