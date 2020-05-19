@@ -11,6 +11,7 @@ If you don't see an *Edit this page* button below, log into the wiki by clicking
 |Rich Salz       |rsalz@akamai.com       |  |
 |Jim Fenton      |fenton@bluepopcorn.net |  |
 |Peter Yee       |peter@akayla.com       |  |
+|Tom Pusateri       |pusateri@bangj.com       |  |
 
 Please subscribe to the mailing list "codesprints@ietf.org" before the Code Sprint starts. This mailing list is for help with coordination and for use during the Code Sprint. More info on the list is available at
 [https://www.ietf.org/mailman/listinfo/codesprints](https://www.ietf.org/mailman/listinfo/codesprints).
