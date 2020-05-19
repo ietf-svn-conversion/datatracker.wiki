@@ -15,7 +15,7 @@ The tickets listed on this page are also available in a regular Trac
 
 ## Priority Tickets
 
-[[TicketQuery(format=table,group=priority,status~=new|assigned,keywords~=sprint,priority=minor|medium|major|critical|blocker)]]
+[[TicketQuery(format=table,group=priority,status~=new|accepted|assigned,keywords~=sprint,priority=minor|medium|major|critical|blocker)]]
 
 ## Completed Tickets
 
