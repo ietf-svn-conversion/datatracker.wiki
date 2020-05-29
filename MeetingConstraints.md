@@ -20,6 +20,9 @@ The following constraints are planned to be part of the business logic of the sc
 | Area meetings cannot conflict with anything else in their area |  | Strong |
 | Area meetings cannot conflict with other area meetings |  | Medium  |
 | WGs overseen by the same Area Director should not conflict | Some ADs also oversee WGs outside of their main area | Weak  |
+| Sessions should be scheduled in requested order |  | Strong |
+| Sessions should be scheduled according to requested duration and attendees | Sometimes there is no timeslot available of the requested duration, and the session must be trimmed | Very strong |
+
 
 An area meeting is any session of any group that has type set to `ag`, type set to `area`, or the `meeting_seen_as_area` flag set.
 
