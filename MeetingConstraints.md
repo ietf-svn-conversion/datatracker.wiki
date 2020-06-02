@@ -76,7 +76,7 @@ An average run of the ASB takes in the order of 10 minutes, shorter if there if 
 
 The ASB will create a schedule for each `Session` in the database for the chosen meeting, of type `regular`, status `schedw`. If the session does not have a number of attendees set, a warning is emitted and it is assumed any room fits.
 
-These sessions are planned into all `TimeSlot` objects in the database for the chosen meeting, of type `regular`, if the room capacity is set (i.e. is not `None`).
+These sessions are planned into all `TimeSlot` objects in the database for the chosen meeting, of type `regular`, if the room capacity is set (i.e. is not `None`). Timeslots on a Sunday are ignored.
 
 ### Scheduling
 
