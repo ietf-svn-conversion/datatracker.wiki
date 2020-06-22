@@ -35,13 +35,13 @@ All but the first two have previously been communicated through free-text commen
 
 |**Constraint**|**Name in DB**|**Comment**|**Weight**|
 | --- | --- | --- | --- |
-| chair conflict | conflict | a chair shouldn't have to be in two different rooms at the same time | very strong |
-| technology overlap | conflic2 | these groups have enough tech in common that many of the same experts should be able to participate in both of them. | very strong |
-| key personnel | conflic3 | There is an unnamed key person (or two) that must attend both groups. For example, a presenter known to be needed in each group | very strong |  |
+| chair conflict | conflict | a chair shouldn't have to be in two different rooms at the same time | Very strong |
+| technology overlap | conflic2 | these groups have enough tech in common that many of the same experts should be able to participate in both of them. | Very strong |
+| key personnel | conflic3 | There is an unnamed key person (or two) that must attend both groups. For example, a presenter known to be needed in each group | Very strong |  |
 | Key person | bethere | these explicitly named people need to be present, and musn't be listed as chairs or key persons for other groups at the same time | Very strong |
 | Timeslot preference | timerange | WGs may declare mornings and early or late afternoons of each day as "not possible" | Strong |
 | Timing between multiple sessions of same WG | time_relation | WGs may declare they want their sessions on consecutive days, or with at least one day in between | Medium |
-| Adjacent session with other WG | wg_adjacent | WGs may declare they want their session to be scheduled immediately before/after another WG, same room, no break | Medium|
+| Adjacent session with other WG | wg_adjacent | WGs may declare they want their session to be scheduled immediately before/after another WG, same room, no break | Medium |
 | Joint meetings | Multiple WGs hosting one session together. | | N/A |
 
 Notes:
