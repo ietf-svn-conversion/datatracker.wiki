@@ -35,12 +35,21 @@ All but the first two have previously been communicated through free-text commen
 
 |**Constraint**|**Name in DB**|**Comment**|**Weight**|
 | --- | --- | --- | --- |
-| Conflict with other WG, BOF or whole area | conflict, conflic2, conflic3 | Chair conflict highest priority, technology overlap second, key person third | Very strong, strong, very strong |
-| Key person | bethere |  | Very strong |
+| chair conflict | conflict | a chair shouldn't have to be in two different rooms at the same time | very strong |
+| technology overlap | conflic2 | these groups have enough tech in common that many of the same experts should be able to participate in both of them. | very strong |
+| key personnel | conflic3 | There is an unnamed key person (or two) that must attend both groups. For example, a presenter known to be needed in each group | very strong |  |
+| Key person | bethere | these explicitly named people need to be present, and musn't be listed as chairs or key persons for other groups at the same time | Very strong |
 | Timeslot preference | timerange | WGs may declare mornings and early or late afternoons of each day as "not possible" | Strong |
 | Timing between multiple sessions of same WG | time_relation | WGs may declare they want their sessions on consecutive days, or with at least one day in between | Medium |
 | Adjacent session with other WG | wg_adjacent | WGs may declare they want their session to be scheduled immediately before/after another WG, same room, no break | Medium|
 | Joint meetings | Multiple WGs hosting one session together. | | N/A |
+
+Notes:
+* conflict, conflict2 and conflict3 originally (before IETF105) meant the following. There are plans to restore them to their original meaning, and to create new slugs for the current use of chair, technology, and key personnel. 
+  * conflict: if these groups conflict, it's not worth either meeting
+  * conflic2: if these groups conflict, it will hurt the quality of each meeting, but it's possible to work around it.
+  * conflic3: it would be better if these groups didn't conflict, but a conflict isn't that damaging.
+* key person and key personnel overlap significantly. A future refactor should push towards explicit use of key person and remove the generic key personnel conflict type.
 
 #### Joint sessions
 
