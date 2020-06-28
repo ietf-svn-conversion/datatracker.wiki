@@ -2,18 +2,21 @@
 
 ```
 #!html
-<p style="background-color:#c0c000;">This page is for a sprint that has already finished.<p>
+<!-- <p style="background-color:#c0c000;">This page is for a sprint that has already finished.<p> -->
 ```
 
+<!--
 The sprint that follows this is at [IETF108.1Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF108.1Sprint#).
+
+-->
 
 ## This codesprint, like the IETF 108 meeting, will be virtual
 
 
 **This will be a virtual codesprint coordinated over Webex**. It will be held 
-1600-1800 UTC on Sat 21Mar.
+1600-1800 UTC on Sat July 25th.
 
-See [this page at timeanddate.com](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=3&day=21&hour=16&min=0&sec=0&p1=256&p2=70&p3=43&p4=239&p5=101) for a translation of that into a few timezones.
+See [this page at timeanddate.com](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=25&hour=16&min=0&sec=0&p1=256&p2=70&p3=43&p4=239&p5=101) for a translation of that into a few timezones.
 
 Here are the [webex coordinates](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF108SprintWebex#). These have also available on the [codesprints@ietf.org email list](https://mailarchive.ietf.org/arch/msg/codesprints/uVhZltQbhfxQDqsI-Qs5AClESO8/).
 
@@ -33,7 +36,7 @@ Do you have:
 
  * A working knowledge of python and/or web design?
 
- * Understanding of the basic concepts of Django 1.11? Here is an [excellent tutorial](https://docs.djangoproject.com/en/1.11/intro/) if not.
+ * Understanding of the basic concepts of Django 2.2? Here is an [excellent tutorial](https://docs.djangoproject.com/en/2.2/intro/) if not.
 
  * A laptop ready to be set up (or better, already setup) with a development environment? See [SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintCoderSetup) for information on setting up your environment, checking out and committing code, etc.
 
@@ -67,14 +70,13 @@ It's quite all right to pick and complete multiple tasks :-)
 
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
-| Jim Fenton| Links to person pages                                       | 2918                          |
-| Jean Mahoney| Nomcom name is anachronistic                              | 2860                          |
+|           |                                                             |                               |
+
 
 ### Completed Code Ready for Merge and Release
 
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
-| Jean Mahoney| Nomcom name is anachronistic                              | 2860                          |
 |           |                                                             |                               |
 
 When your code is ready for merge and release,
