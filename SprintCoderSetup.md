@@ -106,6 +106,13 @@ Set up a copy of the MySQL database files under the `data/` directory. There are
        (virtual) $ pip install --upgrade -r requirements.txt
    ```
 
+* **FOR IETF 108's SPRINT** you need to make these workaround steps until a new docker image can be created (at the time of this edit, this is image 45615169429a):
+   ```
+        (virtual) $ cp docker/settings_local.py ietf/settings_local.py
+        (virtual) $ mkdir data/developers/ietf-ftp/yang/catalogmod/
+   ```
+
+
  * (Optional) When you get to this point, and also every time you return to 
    the docker image after some time has elapsed, you may want to download and
    load the latest database dump.  The `docker/setupdb` step gives you a
