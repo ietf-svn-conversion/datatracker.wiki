@@ -103,13 +103,8 @@ Set up a copy of the MySQL database files under the `data/` directory. There are
 
  * Ensure that you have fresh and current copies of the dependencies:
    ```
-       (virtual) $ pip install --upgrade -r requirements3.txt
+       (virtual) $ pip install --upgrade -r requirements.txt
    ```
-   **Be sure to use requirements3.txt, not requirements.txt**
-
-   Note: An older version of pip is used (9.0.1). You can ignore the 
-   recommendation to upgrade. If you see a deprecation warning about Python 2.7, use "pip3" in the
-   command above.
 
  * (Optional) When you get to this point, and also every time you return to 
    the docker image after some time has elapsed, you may want to download and
