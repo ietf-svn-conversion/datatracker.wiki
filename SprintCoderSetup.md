@@ -130,7 +130,7 @@ Set up a copy of the MySQL database files under the `data/` directory. There are
    This command will take some time to run; it will first download the latest available
    daily snapshot, and then load that into the database.  It should take between 5 and
    10 minutes in total, if you have decent connectivity, and are running on reasonably
-   new hardware (this statement has a timestamp of Mar-2017).
+   new hardware (this statement has a timestamp of Mar-2017). ```FOR IETF 108's sprint. Don't do this, at least on image 45615169429a. It will take an hour and likely fail.```
    
  * Make sure the migrations have all been run against the database:
    ```
