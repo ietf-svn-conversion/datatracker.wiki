@@ -101,7 +101,7 @@ Set up a copy of the MySQL database files under the `data/` directory. There are
        (virtual) $ cd <wherever you checked out your working copy to>
    ```
 
- * Ensure that you have fresh and current copies of the dependencies:
+ * Ensure that you have fresh and current copies of the dependencies: (You MUST do this for image 45615169429a)
    ```
        (virtual) $ pip install --upgrade -r requirements.txt
    ```
