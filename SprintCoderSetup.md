@@ -147,6 +147,16 @@ Set up a copy of the MySQL database files under the `data/` directory. There are
 
 ## **RUN THE TESTS** 
 
+ * First, run the built-in checks:
+   ```
+      (virtual) $ ./ietf/manage.py check
+   ```
+   This will 
+
+    1) ensure that you don't have missing directories or any other obvious issues with the OS environment
+
+    2) apply any patches needed to bring library modules up to snuff.
+
  * You are now ready to run the tests. Make sure that one of the following commands runs to completion without errors:
    ```
       (virtual) $ ./ietf/manage.py test --settings=settings_sqlitetest
