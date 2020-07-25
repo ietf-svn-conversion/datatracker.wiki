@@ -70,6 +70,7 @@ It's quite all right to pick and complete multiple tasks :-)
 
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
+|   Jari    | Requested updates and bug fixes on stats tools              |  n.a.              |
 |           |                                                             |                               |
 
 
