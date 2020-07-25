@@ -71,6 +71,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
 |   Jari    | Requested updates and bug fixes on stats tools              |  n.a.              |
+| Jim Fenton | Interim change to disable chairs from editing milestone descriptions | 3036 |
 |           |                                                             |                               |
 
 
