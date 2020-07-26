@@ -67,3 +67,20 @@ This is caused by too old PyQuery.py module. Upgrade the PyQuery module, by givi
 sudo apt-get install libxml2-dev libxslt-dev
 sudo pip install --upgrade 'pyquery>=1.2.5'
 ```
+
+## Table 'ietf_utf8.name_iprdisclosurestatename' doesn't exist
+If you run into the below exception during './ietf/manage.py migrate' or start the server
+
+```
+django.db.utils.ProgrammingError: (1146, "Table 'ietf_utf8.name_iprdisclosurestatename' doesn't exist")
+
+```
+
+Try below command, then check out the code and start the process over again:
+
+```
+$ export LC_ALL=C
+```
+
+
+
