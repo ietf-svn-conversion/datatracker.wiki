@@ -76,11 +76,21 @@ django.db.utils.ProgrammingError: (1146, "Table 'ietf_utf8.name_iprdisclosuresta
 
 ```
 
-Try below command, then check out the code and start the process over again:
+Try below command:
 
 ```
 $ export LC_ALL=C
 ```
+Also add the below to the end of /home/YourUser/.bashrc file:
+
+```
+# User specific aliases and functions
+LANG=en_US.UTF-8
+export LANG
+```
+
+then check out the code and start the process over again.
+
 
 ## Failed to start database server with other permission denied
 If you see lots of permission denied messages and the database server can't be started as well, most likely SELinux makes the access to files failed, in my case, on CentOS 7. 
