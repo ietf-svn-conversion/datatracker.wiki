@@ -82,5 +82,45 @@ Try below command, then check out the code and start the process over again:
 $ export LC_ALL=C
 ```
 
+## Failed to start database server with other permission denied
+If you see lots of permission denied messages and the database server can't be started as well, most likely SELinux makes the access to files failed, in my case, on CentOS 7. 
+
+
+```
+Checking if MySQL base data exists ...
+Setting up the 'mysql' user for database file access ...
+groupadd: group 'mysqldata' already exists
+Checking if MySQL is running ...
+[info] MariaDB is stopped..
+Starting mysql ...
+[FAIL] Starting MariaDB database server: mysqld . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . failed!
+Checking if syslog is running ...
+[FAIL] rsyslogd is not running ... failed!
+Starting syslog ...
+[....] Starting enhanced syslogd: rsyslogdrsyslogd: pidfile '/run/rsyslogd.pid' and pid 514 already exist.
+If you want to run multiple instances of rsyslog, you need to specify
+different pid files for them (-i option).
+rsyslogd: run failed with error -3000 (see rsyslog.h or try https://www.rsyslog.com/e/3000 to learn what that number means)
+[ ok ady started.
+ERROR 2002 (HY000): Can't connect to local MySQL server through socket '/var/run/mysqld/mysqld.sock' (2)
+Checking if the IETF database exists at /var/lib/mysql/ ...
+Creating group entry for GID '1000' ...
+groupadd: GID '1000' already exists
+Checking that there's a virtual environment for 7.10.1.dev0 ...
+Using virtual environment at /opt/home/vagrant/7.10.1.dev0
+Activating the virtual python environment ...
+Setting up a default settings_local.py ...
+cp: cannot stat '/home/vagrant/ietf/src/7.10.1.dev0/docker/settings_local.py': Permission denied
+Creating dir /home/vagrant/ietf/src/7.10.1.dev0/test/id/
+mkdir: cannot create directory '/home/vagrant/ietf/src/7.10.1.dev0/test/id/': Permission denied
+
+```
+
+Solution:
+Add permission to your user home directory:
+```
+$ chcon -Rt svirt_sandbox_file_t /home/YourUser/
+```
+
 
 
