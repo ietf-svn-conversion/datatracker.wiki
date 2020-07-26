@@ -69,19 +69,21 @@ sudo pip install --upgrade 'pyquery>=1.2.5'
 ```
 
 ## Table 'ietf_utf8.name_iprdisclosurestatename' doesn't exist
-If you run into the below exception during './ietf/manage.py migrate' or start the server
+If you run into the below exception during './ietf/manage.py migrate' or start the server:
 
 ```
 django.db.utils.ProgrammingError: (1146, "Table 'ietf_utf8.name_iprdisclosurestatename' doesn't exist")
 
 ```
 
-Try below command:
+Make sure the two exports have been done before checking out the code.
+Firstly,
 
 ```
 $ export LC_ALL=C
 ```
-Also add the below to the end of /home/YourUser/.bashrc file:
+
+Secondly, add the below to the end of /home/YourUser/.bashrc file:
 
 ```
 # User specific aliases and functions
@@ -90,6 +92,14 @@ export LANG
 ```
 
 then check out the code and start the process over again.
+
+Note: 
+Should You use another UTF-8 locale, as indicated in the below message. 
+```
+Make sure you export LANG=en_GB.UTF-8 (or another UTF-8 locale) in your .bashrc
+```
+You should be able to see the message, after the command './docker/run' is executed. 
+
 
 
 ## Failed to start database server with other permission denied
