@@ -142,5 +142,10 @@ Add permission to your user home directory:
 $ chcon -Rt svirt_sandbox_file_t /home/YourUser/
 ```
 
+## Detailed steps on CentOS 7
+Hopefully this link is helpful.
+https://flycoolman.com/coding/python/ietf-datatracker-environment-setup/
+
+
 
 
