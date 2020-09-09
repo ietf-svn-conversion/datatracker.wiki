@@ -12,7 +12,6 @@ If you don't see an *Edit this page* button below, log into the wiki by clicking
 |Jim Fenton      |fenton@bluepopcorn.net     |  |  |
 |Ryan Cross      |rcross@amsl.com            |  |
 |Tero Kivinen    |kivinen@iki.fi             |  |
-|Peter Yee       |peter@akayla.com           |  |
 |                |                           |  |
 |                |                           |  |
 |                |                           |  |
