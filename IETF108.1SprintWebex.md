@@ -1,4 +1,4 @@
-Friday, Sep 25, 2020 2000-2200 UTC
+Friday, Oct 9, 2020 2000-2200 UTC
 https://ietf.webex.com/ietf/j.php?MTID=m212903670d2bd55b4d367e4d0ea98b39
 
 ```
