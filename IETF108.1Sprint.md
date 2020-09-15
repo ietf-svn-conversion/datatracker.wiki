@@ -14,7 +14,7 @@ The sprint that follows this is at [IETF108.1.1Sprint](https://github.com/ietf-s
 
 
 **This will be a virtual codesprint coordinated over Webex**. It will be held 
-2000-2200 UTC on Friday 25 September.
+2000-2200 UTC on Friday October 9, 2020. Note that this is a rescheduled date.
 
 See [this page at timeanddate.com](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=9&day=25&hour=20&min=0&sec=0&p1=256&p2=70&p3=43&p4=239&p5=101) for a translation of that into a few timezones.
 
