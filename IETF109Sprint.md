@@ -14,11 +14,11 @@ The sprint that follows this is at [IETF109.1Sprint](https://github.com/ietf-svn
 
 
 **This will be a virtual codesprint coordinated over Webex**. It will be held 
-1600-1800 UTC on Sat July 25th.
+1600-1800 UTC on Sat Nov 14.
 
-See [this page at timeanddate.com](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=25&hour=16&min=0&sec=0&p1=256&p2=70&p3=43&p4=239&p5=101) for a translation of that into a few timezones.
+See [this page at timeanddate.com](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=11&day=14&hour=16&min=0&sec=0&p1=256&p2=70&p3=43&p4=239&p5=101) for a translation of that into a few timezones.
 
-Here are the [webex coordinates](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF109SprintWebex#). These are also available on the [codesprints@ietf.org email list](https://mailarchive.ietf.org/arch/msg/codesprints/p-8YCAvo9QiZlQcnw6uq1b2Yhi4/).
+Here are the [webex coordinates](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF109SprintWebex#). These are also available on the [codesprints@ietf.org email list](https://mailarchive.ietf.org/arch/msg/codesprints/TBD).
 
 
 ## Code Sprint Goals
@@ -70,8 +70,6 @@ It's quite all right to pick and complete multiple tasks :-)
 
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
-|   Jari    | Requested updates and bug fixes on stats tools              |  n.a.              |
-| Jim Fenton | Interim change to disable chairs from editing milestone descriptions | 3036 |
 |           |                                                             |                               |
 
 
