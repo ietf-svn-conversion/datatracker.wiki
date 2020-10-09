@@ -9,7 +9,7 @@ If you don't see an *Edit this page* button below, log into the wiki by clicking
 |Henrik Levkowetz|henrik@levkowetz.com       |  |
 |Russ Housley    |housley@vigilsec.com       |  |
 |Robert Sparks   |rjsparks@nostrum.com       |  |
-|    |     |  |
+|Tero Kivinen    |kivinen@iki.fi             |  |
 |    |     |  |
 |    |     |  |
 |    |     |  |
