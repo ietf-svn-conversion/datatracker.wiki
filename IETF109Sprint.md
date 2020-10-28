@@ -19,7 +19,7 @@ The sprint that follows this is at [IETF109.1Sprint](https://github.com/ietf-svn
 See [this page at timeanddate.com](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=11&day=14&hour=5&min=0&sec=0&p1=256&p2=70&p3=43&p4=239&p5=101) for a translation of that into a few timezones.
 
 
-Here are the [webex coordinates](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF109SprintWebex#). These are also available on the [codesprints@ietf.org email list](https://mailarchive.ietf.org/arch/msg/codesprints/TBD).
+Here are the [webex coordinates](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF109SprintWebex#). These are also available on the [codesprints@ietf.org email list](https://mailarchive.ietf.org/arch/msg/codesprints/lGnhuAyvINCXtF_Q9WymxTmo0u0).
 
 
 ## Code Sprint Goals
