@@ -48,9 +48,9 @@ Datatracker code is kept in a Subversion repository. If you need a primer on Sub
 
  * Check out your Datatracker branch in a suitable directory. 
    We'll assume `~/src/dt/` here, and assume you are `'coder'` and 
-   the current release is `'6.81.4.dev0`':
+   the current release is `'7.22.1.dev0`':
    ```
-      ~/src/dt/ $ svn co https://svn.tools.ietf.org/svn/tools/ietfdb/personal/coder/6.81.4.dev0
+      ~/src/dt/ $ svn co https://svn.tools.ietf.org/svn/tools/ietfdb/personal/coder/7.22.1.dev0
    ```
    In the checked-out working copy, you'll find a `docker/` directory and 
    a `data/` directory at the top level. 
@@ -62,16 +62,16 @@ Set up a copy of the MySQL database files under the `data/` directory. There are
 
  * Either run (the easy way):
    ```
-      ~/src/dt/6.81.4.dev0/ $ ./docker/setupdb
+      ~/src/dt/7.22.1.dev0/ $ ./docker/setupdb
    ```
 
  * Or do it step-by-step: fetch down a pre-built copy of the Datatracker
    database, place it in the `data` directory, unpack it, and fix permissions:
    ```
-      ~/src/dt/6.81.4.dev0/ $ cd data
-      ~/src/dt/6.81.4.dev0/data/ $ wget https://www.ietf.org/lib/dt/sprint/ietf_utf8.bin.tar.bz2
-      ~/src/dt/6.81.4.dev0/data/ $ tar xjf ietf_utf8.bin.tar.bz2
-      ~/src/dt/6.81.4.dev0/data/ $ chmod -R go+rwX mysql
+      ~/src/dt/7.22.1.dev0/ $ cd data
+      ~/src/dt/7.22.1.dev0/data/ $ wget https://www.ietf.org/lib/dt/sprint/ietf_utf8.bin.tar.bz2
+      ~/src/dt/7.22.1.dev0/data/ $ tar xjf ietf_utf8.bin.tar.bz2
+      ~/src/dt/7.22.1.dev0/data/ $ chmod -R go+rwX mysql
    ```
 
 
@@ -81,7 +81,7 @@ Set up a copy of the MySQL database files under the `data/` directory. There are
    `'run'`.  Use the script to run a pre-built Docker
    image fetched from the Docker hub:
    ```
-      ~/src/dt/6.81.4.dev0/ $ ./docker/run
+      ~/src/dt/7.22.1.dev0/ $ ./docker/run
    ```
    This script does the following:
    * pulls down the latest Docker ietf/datatracker-environment image from https://hub.docker.com/r/ietf/datatracker-environment/;
@@ -101,48 +101,45 @@ Set up a copy of the MySQL database files under the `data/` directory. There are
        (virtual) $ cd <wherever you checked out your working copy to>
    ```
 
- * Ensure that you have fresh and current copies of the dependencies: (You MUST do this for image 45615169429a)
+ * Ensure your LANG environment variable is sane. If it is empty, tests will fail.
+   ```
+      (virtual) $ echo $LANG
+   ```
+  If it needs to be set or changed, be sure to put export the right value for you somewhere 
+  new bash shells will pick it up (.bashrc is a good choice)
+  ```
+      (virtual) $ echo "export LANG=en_GB.utf-8" >> .bashrc  
+  ```
+
+ * Ensure that you have fresh and current copies of the dependencies: 
    ```
        (virtual) $ pip install --upgrade -r requirements.txt
    ```
 
- * **FOR IETF 108's SPRINT** you need to make these workaround steps until a new docker image can be created (at the time of this edit, this is image 45615169429a):
-   ```
-        (virtual) $ cp docker/settings_local.py ietf/settings_local.py
-        (virtual) $ mkdir data/developers/ietf-ftp/yang/catalogmod/
-   ```
 
  * Make sure check doesn't report any critical errors. If it does, and it's not obvious how to fix it, ask for help:
    ```
        (virtual) $ ./ietf/manage.py check
    ``` 
 
- * (Optional) When you get to this point, and also every time you return to 
-   the docker image after some time has elapsed, you may want to download and
-   load the latest database dump.  The `docker/setupdb` step gives you a
+ * (Optional) **If you just ran setupdb as above at a codesprint, skip this step.**
+   Between codesprints, or later when you return to the docker image, you may want
+   to update to the latest database dump.  The `docker/setupdb` step gives you a
    basic copy of the database, but that copy isn't updated as often as the daily
    snapshots.  During Sprint Saturdays that copy is usually fresh enough, but
    otherwise you should consider updating it.  To download and load the
    latest daily snapshot, run:
    ```
-       (virtual) $ ./docker/updatedb
+       (virtual) $ ./docker/updatedb; # DON'T just paste this without reading above and below - you may cost yourself an hour that you didn't need to lose.
    ```
-   This command will take some time to run; it will first download the latest available
-   daily snapshot, and then load that into the database.  It should take between 5 and
-   10 minutes in total, if you have decent connectivity, and are running on reasonably
-   new hardware (this statement has a timestamp of Mar-2017). ```FOR IETF 108's sprint. Don't do this, at least on image 45615169429a. It will take an hour and likely fail.```
+   **This command will take an hour or more to run**; it will first download the latest available
+   daily snapshot (around 420Mb gzipped), and then load that into the database. The load part
+   is currently _very_ slow. A good sprint project might be to help figure out why.
    
  * Make sure the migrations have all been run against the database:
    ```
        (virtual) $ ./ietf/manage.py migrate
    ```
-   This step may throw some warning messages about not being to apply patches, but those can be ignored (will be fixed in the next version of the docker image).
-   ``` 
-       If this step fails, complaining about a missing settings_local.py, then
-       (virtual) $ cp docker/settings_local.py ietf/
-       and run the migrate command above again.
-   ```
-
 
 
 ## **RUN THE TESTS** 
@@ -182,7 +179,7 @@ Set up a copy of the MySQL database files under the `data/` directory. There are
    ```
    or you can run this in a separate terminal window:
    ```
-      ~/src/dt/6.81.4.dev0/ $ ./docker/devserver
+      ~/src/dt/7.22.1.dev0/ $ ./docker/devserver
    ```
    '''This, and the mailserver command have an issue - if you use ctrl-C to stop the server, it only disconnects 
    from the virtual machine - the command it has run is still running, and you need to go into a shell in the 
@@ -193,17 +190,17 @@ Set up a copy of the MySQL database files under the `data/` directory. There are
    Mac or Docker for Windows install, you will find the datatracker
    on localhost:8000:
    ```
-      ~/src/dt/6.81.4.dev0/ $ open http://localhost:8000/
+      ~/src/dt/7.22.1.dev0/ $ open http://localhost:8000/
    ```
    If you are running an older install of Docker,
    you may have to find the IP address of the VirtualBox which provides
    the virtual environment.  If so, run `'$ docker-machine ip'` *outside*
    the virtual environment:
    ```
-      ~/src/dt/6.81.4.dev0/ $ docker-machine ip
+      ~/src/dt/7.22.1.dev0/ $ docker-machine ip
       192.168.59.103
 
-      ~/src/dt/6.81.4.dev0/ $ open http://192.168.59.103:8000/
+      ~/src/dt/7.22.1.dev0/ $ open http://192.168.59.103:8000/
    ```
 
  * You can sign into the Datatracker with any valid username using the 
@@ -219,7 +216,7 @@ Set up a copy of the MySQL database files under the `data/` directory. There are
    would have been sent by running the following in a separate terminal 
    window:
    ```
-      ~/src/dt/6.81.4.dev0/ $ ./docker/mailserver
+      ~/src/dt/7.22.1.dev0/ $ ./docker/mailserver
    ```
    Any emails generated will print to the terminal window. 
 
