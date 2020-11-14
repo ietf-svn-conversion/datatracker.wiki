@@ -127,7 +127,7 @@ Set up a copy of the MySQL database files under the `data/` directory. There are
    ```
        (virtual) $ ./docker/updatedb; # DON'T just paste this without reading above and below - you may cost yourself an hour that you didn't need to lose.
    ```
-   **This command will take an hour or more to run**; it will first download the latest available
+   **This command will take at least 40 minutes to run**; it will first download the latest available
    daily snapshot (around 420Mb gzipped), and then load that into the database. The load part
    is currently _very_ slow. A good sprint project might be to help figure out why.
    
