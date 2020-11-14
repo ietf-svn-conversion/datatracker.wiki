@@ -15,13 +15,18 @@ it.
 ### Key Phrases
 
 The key phrases available are:
+
+Phrases that closes the mentioned ticket or tickets:
 ```
   Fix <ticket_spec>
   Fixes <ticket_spec>
   Fix for <ticket_spec>
   Close <ticket_spec>
   Closes <ticket_spec>
-  
+```
+
+Phrases that annotate the mentioned ticket or tickets, but don't close them:
+```
   Addresses <ticket_spec>
   Described in <ticket_spec>
   References <ticket_spec>
