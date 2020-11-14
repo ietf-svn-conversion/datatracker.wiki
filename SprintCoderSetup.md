@@ -101,15 +101,10 @@ Set up a copy of the MySQL database files under the `data/` directory. There are
        (virtual) $ cd <wherever you checked out your working copy to>
    ```
 
- * Ensure your LANG environment variable is sane. If it is empty, tests will fail.
+ * Ensure your LANG environment variable is sane. If it is empty, tests will fail. One possible value: en_GB.UTF-8
    ```
       (virtual) $ echo $LANG
    ```
-  If it needs to be set or changed, be sure to put export the right value for you somewhere 
-  new bash shells will pick it up (.bashrc is a good choice)
-  ```
-      (virtual) $ echo "export LANG=en_GB.utf-8" >> .bashrc  
-  ```
 
  * Ensure that you have fresh and current copies of the dependencies: 
    ```
