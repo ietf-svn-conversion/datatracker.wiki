@@ -68,7 +68,7 @@ can take any of the following forms:
 
   Resolve ticket #27: fix definition of idempotent
 
-  Note change for issue 157 (related to #157)
+  Note change for issue 157 (related to #177)
 
   Define http and https URI schemes: addresses #58, #128, #159
 
