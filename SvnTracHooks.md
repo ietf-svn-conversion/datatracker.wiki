@@ -53,6 +53,7 @@ can take any of the following forms:
 ```
   #<number>
   ticket <number>
+  ticket #<number>
   ticket:<number>
   issue <number>
   issue:<number>
@@ -65,14 +66,14 @@ can take any of the following forms:
 ```
   Clarify header normalization vs matching request headers (see #147)
 
-  Resolve #27: fix definition of idempotent
+  Resolve ticket #27: fix definition of idempotent
 
   Note change for issue 157 (related to #157)
 
   Define http and https URI schemes: addresses #58, #128, #159
 
   Define http and https URI schemes: addresses #58, #128, #159;
-  fixes #157: removed reference to RFC1900 use of IP addresses in URI.
+  fixes ticket #157: removed reference to RFC1900 use of IP addresses in URI.
 
   Resolve #140: rephrase note so that it becomes clear that the described ...
 ```
