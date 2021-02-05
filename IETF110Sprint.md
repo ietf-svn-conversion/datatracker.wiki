@@ -21,8 +21,7 @@ See [this page at timeanddate.com](https://www.timeanddate.com/worldclock/meetin
 
 The expectation is that any given attendee would only be around for a couple of hours. Dropping in and out is not a problem.
 
-
-<!-- Here are the [webex coordinates](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF110SprintWebex#). These are also available on the [codesprints@ietf.org email list](https://mailarchive.ietf.org/arch/msg/codesprints/lGnhuAyvINCXtF_Q9WymxTmo0u0).-->
+Here are the [webex coordinates](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF110SprintWebex#).
 
 
 ## Code Sprint Goals
