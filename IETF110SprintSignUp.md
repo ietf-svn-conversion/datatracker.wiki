@@ -12,6 +12,7 @@ If you don't see an *Edit this page* button below, log into the wiki by clicking
 |Valery Smyslov   |valery@smyslov.net       |  |
 |Jim Fenton  |fenton@bluepopcorn.net    |  |
 |Tero Kivinen  |kivinen@iki.fi     |    |
+|Peter Yee  |peter@akayla.com     |    |
 
 
 Please subscribe to the mailing list "codesprints@ietf.org" before the Code Sprint starts. This mailing list is for help with coordination and for use during the Code Sprint. More info on the list is available at
