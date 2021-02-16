@@ -9,6 +9,8 @@ If you don't see an *Edit this page* button below, log into the wiki by clicking
 |Robert Sparks   |rjsparks@nostrum.com       |  |
 |Russ Housley   |housley@vigilsec.com       |  |
 |Annajiat Alim Rasel   |annajiat@gmail.com       |  |
+|Valery Smyslov   |valery@smyslov.net       |  |
+
 
 
 Please subscribe to the mailing list "codesprints@ietf.org" before the Code Sprint starts. This mailing list is for help with coordination and for use during the Code Sprint. More info on the list is available at
