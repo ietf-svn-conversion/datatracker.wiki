@@ -73,7 +73,7 @@ It's quite all right to pick and complete multiple tasks :-)
 
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
-|           |                                                             |                               |
+| Ryan      | Merge Person special handling for ReviewerSettings          |  #3183                        |
 
 
 ### Completed Code Ready for Merge and Release
