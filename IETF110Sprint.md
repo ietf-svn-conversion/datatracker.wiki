@@ -74,6 +74,7 @@ It's quite all right to pick and complete multiple tasks :-)
 | **Who** | **Short Description**                                     | **Related ticket numbers ** |
 | --- | --- | --- |
 | Ryan      | Merge Person special handling for ReviewerSettings          |  #3183                        |
+| Jim       | "No documents match your query." isn't really accurate      | #3148                         |
 
 
 ### Completed Code Ready for Merge and Release
