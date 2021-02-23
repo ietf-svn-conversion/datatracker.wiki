@@ -108,6 +108,7 @@ Set up a copy of the MySQL database files under the `data/` directory. There are
 
  * Ensure that you have fresh and current copies of the dependencies: 
    ```
+       (virtual) $ pip install --upgrade pip      # This is needed to get rid of missing rust compiler errors
        (virtual) $ pip install --upgrade -r requirements.txt
    ```
 
