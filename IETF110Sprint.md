@@ -35,9 +35,9 @@ urgently desire to fix.
 
 Do you have:
 
- * A desire to fix Datatracker [bugs](https://trac.tools.ietf.org/tools/ietfdb/query?status=assigned&status=new&status=reopened&status=accepted&keywords=~sprint+easy&group=priority&max=0&col=id&col=summary&col=keywords&col=owner&col=component&desc=1&order=id), implement Datatracker [EnhancementIdeas](https://github.com/ietf-svn-conversion/datatracker/wiki/EnhancementIdeas), and/or identify areas of code that lack testing coverage and write tests for those areas?
+ * A desire to fix Datatracker [bugs](https://trac.ietf.org/trac/ietfdb/query?status=assigned&status=new&status=reopened&status=accepted&keywords=~sprint+easy&group=priority&max=0&col=id&col=summary&col=keywords&col=owner&col=component&desc=1&order=id), implement Datatracker [EnhancementIdeas](https://github.com/ietf-svn-conversion/datatracker/wiki/EnhancementIdeas), and/or identify areas of code that lack testing coverage and write tests for those areas?
 
- * A working knowledge of python and/or web design?
+ * A working knowledge of Python and/or web design?
 
  * Understanding of the basic concepts of Django 2.2? Here is an [excellent tutorial](https://docs.djangoproject.com/en/2.2/intro/) if not.
 
@@ -49,9 +49,9 @@ If so, please sign up on the [IETF110SprintSignUp](https://github.com/ietf-svn-c
 
 ## This Code Sprint's Plan
 
-If you're looking for a short task to work on, look for rows marked ["easy" in this query of Datatracker tickets](http://trac.tools.ietf.org/tools/ietfdb/query?status=assigned&status=new&status=reopened&status=accepted&keywords=~sprint+easy&group=priority&max=0&col=id&col=summary&col=keywords&col=owner&col=component&desc=1&order=id). Please consider the higher priority items first. 
+If you're looking for a short task to work on, look for rows marked ["easy" in this query of Datatracker tickets](http://trac.ietf.org/trac/ietfdb/query?status=assigned&status=new&status=reopened&status=accepted&keywords=~sprint+easy&group=priority&max=0&col=id&col=summary&col=keywords&col=owner&col=component&desc=1&order=id). Please consider the higher priority items first. 
 
-If there's something you hope the sprint will address that's not on that list, please enter it as a new ticket using http://tools.ietf.org/tools/ietfdb/newticket
+If there's something you hope the sprint will address that's not on that list, please enter it as a new ticket using http://trac.ietf.org/trac/ietfdb/newticket
 
 
 ## Code Sprint Coordination
@@ -102,9 +102,9 @@ For sprint work on other things than the datatracker, please fill in the followi
 
 ## Wishlist (for This Sprint or Future Sprints)
 
-See (and add to) the [EnhancementIdeas](https://github.com/ietf-svn-conversion/datatracker/wiki/EnhancementIdeas) list. To add to the list, [open a new trac ticket](http://trac.tools.ietf.org/tools/ietfdb/newticket?keywords=sprint&type=enhancement&priority=n/a&version=&component=Other).
+See (and add to) the [EnhancementIdeas](https://github.com/ietf-svn-conversion/datatracker/wiki/EnhancementIdeas) list. To add to the list, [open a new trac ticket](http://trac.ietf.org/trac/ietfdb/newticket?keywords=sprint&type=enhancement&priority=n/a&version=&component=Other).
 
-If you have time to take on larger tasks between sprints, look through the full set of open tickets at http://wiki.tools.ietf.org/tools/ietfdb/report/13 for those not marked sprint.
+If you have time to take on larger tasks between sprints, look through the full set of open tickets [here](https://trac.ietf.org/trac/ietfdb/query?status=assigned&status=new&status=reopened&keywords=~sprint&group=priority&max=0&col=id&col=summary&col=keywords&col=owner&col=component&report=13&desc=1&order=id) for those not marked *sprint*.
 
 
 ## Special Notes for Setup for _This_ Sprint
