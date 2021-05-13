@@ -50,7 +50,7 @@ Datatracker code is kept in a Subversion repository. If you need a primer on Sub
    We'll assume `~/src/dt/` here, and assume you are `'coder'` and 
    the current release is `'7.22.1.dev0`':
    ```
-      ~/src/dt/ $ svn co https://svn.tools.ietf.org/svn/tools/ietfdb/personal/coder/7.22.1.dev0
+      ~/src/dt/ $ svn co https://svn.ietf.org/svn/tools/ietfdb/personal/coder/7.22.1.dev0
    ```
    In the checked-out working copy, you'll find a `docker/` directory and 
    a `data/` directory at the top level. 
