@@ -28,20 +28,20 @@ subdirectory created, and do one of the following on the command line:
  * To check out your personal branch, you'll do something like this:
 
  ```
-   svn co http://svn.tools.ietf.org/svn/tools/ietfdb/personal/<<yourname>>/<<version>>
+   svn co http://svn.ietf.org/svn/tools/ietfdb/personal/<<yourname>>/<<version>>
  ```
 
  * To get the latest code on the maintenance branch, which is trunk/, type the following:
 
  ```
-   svn co http://svn.tools.ietf.org/svn/tools/ietfdb/trunk/
+   svn co http://svn.ietf.org/svn/tools/ietfdb/trunk/
  ```
 
  * To get a development copy of the currently deployed release, get the latest tag
  (5.4.4 here as example) under tags/dev/:
 
  ```
-   svn co http://svn.tools.ietf.org/svn/tools/ietfdb/tags/dev/5.4.4-dev0/
+   svn co http://svn.ietf.org/svn/tools/ietfdb/tags/dev/5.4.4-dev0/
  ```
 
 
