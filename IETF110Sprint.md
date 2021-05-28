@@ -2,13 +2,12 @@
 
 ```
 #!html
-<!-- <p style="background-color:#c0c000;">This page is for a sprint that has already finished.<p> -->
+<p style="background-color:#c0c000;">This page is for a sprint that has already finished.<p>
 ```
 
-<!--
+
 The sprint that follows this is at [IETF110.1Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF110.1Sprint#).
 
--->
 
 ## This codesprint, like the IETF 110 meeting, will be virtual
 
