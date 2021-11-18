@@ -56,87 +56,18 @@ Datatracker code is kept in a Subversion repository. If you need a primer on Sub
    a `data/` directory at the top level. 
 
 
-## Set Up a Copy of the Database
-
-Set up a copy of the MySQL database files under the `data/` directory. There are two methods:
-
- * Either run (the easy way):
-   ```
-      ~/src/dt/7.22.1.dev0/ $ ./docker/setupdb
-   ```
-
- * Or do it step-by-step: fetch down a pre-built copy of the Datatracker
-   database, place it in the `data` directory, unpack it, and fix permissions:
-   ```
-      ~/src/dt/7.22.1.dev0/ $ cd data
-      ~/src/dt/7.22.1.dev0/data/ $ wget https://www.ietf.org/lib/dt/sprint/ietf_utf8.bin.tar.bz2
-      ~/src/dt/7.22.1.dev0/data/ $ tar xjf ietf_utf8.bin.tar.bz2
-      ~/src/dt/7.22.1.dev0/data/ $ chmod -R go+rwX mysql
-   ```
-
-
 ## Set Up the Docker Image
 
- * In the `docker/` directory there is a wrapper script named
-   `'run'`.  Use the script to run a pre-built Docker
-   image fetched from the Docker hub:
-   ```
-      ~/src/dt/7.22.1.dev0/ $ ./docker/run
-   ```
-   This script does the following:
-   * pulls down the latest Docker ietf/datatracker-environment image from https://hub.docker.com/r/ietf/datatracker-environment/;
-   * starts the image with appropriate settings;
-   * maps the internal `/var/lib/mysql/` directory to the external `data/mysql/` directory where we placed the database;
-   * sets up a python virtualenv for you;
-   * installs some dependencies; and most importantly
-   * **drops you in a bash shell where you can run the Datatracker.**
-  You can ignore any "unknown manifest" errors as this means the image is not installed and the scripts will do that for you.
-   
+ The way we do development using docker was completely revised in late 2021. If you were familiar with the previous system
+ know that most of the commands you are familiar with have changed significantly, and the way you have invoked them in the
+ past will either not work at all, or produce surprising results. 
+
+ In your fresh branch checkout, read ./docker/README.md carefully and follow its instructions for that given release. These
+ instructions are expected to change with each release as we improve the new image models and move our source tree into
+ github.
 
 
-   Note that the new shell in the virtual machine is started in your home directory. 
-
- * Change directory (cd) to your checked-out copy of the Datatracker source.
-   ```
-       (virtual) $ cd <wherever you checked out your working copy to>
-   ```
-
- * Ensure your LANG environment variable is sane. If it is empty, tests will fail. One possible value: en_GB.UTF-8
-   ```
-      (virtual) $ echo $LANG
-   ```
-
- * Ensure that you have fresh and current copies of the dependencies: 
-   ```
-       (virtual) $ pip install --upgrade pip      # This is needed to get rid of missing rust compiler errors
-       (virtual) $ pip install --upgrade -r requirements.txt
-   ```
-
-
- * Make sure check doesn't report any critical errors. If it does, and it's not obvious how to fix it, ask for help:
-   ```
-       (virtual) $ ./ietf/manage.py check
-   ``` 
-
- * (Optional) **If you just ran setupdb as above at a codesprint, skip this step.**
-   Between codesprints, or later when you return to the docker image, you may want
-   to update to the latest database dump.  The `docker/setupdb` step gives you a
-   basic copy of the database, but that copy isn't updated as often as the daily
-   snapshots.  During Sprint Saturdays that copy is usually fresh enough, but
-   otherwise you should consider updating it.  To download and load the
-   latest daily snapshot, run:
-   ```
-       (virtual) $ ./docker/updatedb; # DON'T just paste this without reading above and below - you may cost yourself an hour that you didn't need to lose.
-   ```
-   **This command will take at least 40 minutes to run**; it will first download the latest available
-   daily snapshot (around 420Mb gzipped), and then load that into the database. The load part
-   is currently _very_ slow. A good sprint project might be to help figure out why.
-   
- * Make sure the migrations have all been run against the database:
-   ```
-       (virtual) $ ./ietf/manage.py migrate
-   ```
-
+** TODO: The remainder of these instructions have not yet been updated to reflect the changes to the containerization - proceed with caution until they are **
 
 ## **RUN THE TESTS** 
 
