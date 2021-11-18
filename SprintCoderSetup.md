@@ -14,13 +14,15 @@ Note that, although the Docker setup makes this process go more quickly, you sho
 dependencies in lightweight containers, and run it in isolated virtual environments. This is really helpful for Code Sprint participants because they don't have to chase down all the dependencies in order to get started working on the Datatracker. 
 
  * Set up Docker on your preferred platform.  Official installers
-   exist for many Linux flavours, OS X, Windows and Cloud services, and can be found at the [Docker Store](https://store.docker.com/search?offering=community&type=edition). The free version (CE, Community Edition) is fine.
+   exist for many Linux flavours, macOS, Windows and Cloud services, and can be found at the [Docker Store](https://store.docker.com/search?offering=community&type=edition). The free version (CE, Community Edition) is fine.
    
 
 
    Please follow the Docker installation all the way through to 
    successfully running the `hello-world` example in a terminal
    window ( `$ docker run hello-world`).
+
+* On Linux, you must also install [Docker Compose](https://docs.docker.com/compose/install/). Docker Desktop for Mac and Windows already include Docker Compose.
 
 
 ## Check Out Your Code Branch
@@ -56,24 +58,22 @@ Datatracker code is kept in a Subversion repository. If you need a primer on Sub
    a `data/` directory at the top level. 
 
 
-## Set Up the Docker Image
+## Set Up the Docker Environment
 
  The way we do development using docker was completely revised in late 2021. If you were familiar with the previous system
  know that most of the commands you are familiar with have changed significantly, and the way you have invoked them in the
  past will either not work at all, or produce surprising results. 
 
- In your fresh branch checkout, read ./docker/README.md carefully and follow its instructions for that given release. These
+ ** In your fresh branch checkout, read `./docker/README.md` carefully and follow its instructions for that given release. These
  instructions are expected to change with each release as we improve the new image models and move our source tree into
- github.
+ github. **
 
-
-** TODO: The remainder of these instructions have not yet been updated to reflect the changes to the containerization - proceed with caution until they are **
 
 ## **RUN THE TESTS** 
 
  * First, run the built-in checks:
    ```
-      (virtual) $ ./ietf/manage.py check
+      (virtual) $ ./ietf/manage.py check --settings=settings_local
    ```
    This will 
 
@@ -83,9 +83,9 @@ Datatracker code is kept in a Subversion repository. If you need a primer on Sub
 
  * You are now ready to run the tests. Make sure that one of the following commands runs to completion without errors:
    ```
-      (virtual) $ ./ietf/manage.py test --settings=settings_sqlitetest
+      (virtual) $ ./ietf/manage.py test --settings=settings_local_sqlitetest
       or
-      (virtual) $ ./ietf/manage.py test --settings=settings_sqlitetest -v 3   # for more verbose output
+      (virtual) $ ./ietf/manage.py test --settings=settings_local_sqlitetest -v 3   # for more verbose output
    ```
    If you see any errors or failures, you probably have a configuration problem or are missing a required python module.
    If it's not obvious what to do to correct the problem, please ask for help. The [Troubleshooting](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintCoderSetupTroubleshooting#) page may provide some hints. Once you resolve the problem, consider adding a new hint on that page. For help with running the tests, type:
@@ -94,7 +94,7 @@ Datatracker code is kept in a Subversion repository. If you need a primer on Sub
    ```
    A specific subset of test cases containing a failure can be re-run without re-running all of the test cases using (for example):
    ```
-     (virtual) $ ./ietf/manage.py test --settings=settings_sqlitetest -v 3 ietf.submit.tests.SubmitTests
+     (virtual) $ ./ietf/manage.py test --settings=settings_local_sqlitetest -v 3 ietf.submit.tests.SubmitTests
    ```
 
 
@@ -102,32 +102,25 @@ Datatracker code is kept in a Subversion repository. If you need a primer on Sub
 
  * Then start the dev server:
    ```
-      (virtual) $ ./ietf/manage.py runserver 0.0.0.0:8000
+      (virtual) $ ./ietf/manage.py runserver 0.0.0.0:8000 --settings=settings_local
    ```
-   or you can run this in a separate terminal window:
-   ```
-      ~/src/dt/7.22.1.dev0/ $ ./docker/devserver
-   ```
-   '''This, and the mailserver command have an issue - if you use ctrl-C to stop the server, it only disconnects 
-   from the virtual machine - the command it has run is still running, and you need to go into a shell in the 
-   virtual machine to stop it.'''
    Note the IP address `0.0.0.0` used to make the dev server bind
    to all addresses.  The internal port 8000 has been mapped to port
    8000 externally, too.  If you are using a recent native Docker for
    Mac or Docker for Windows install, you will find the datatracker
    on localhost:8000:
    ```
-      ~/src/dt/7.22.1.dev0/ $ open http://localhost:8000/
+      ~/src/dt/7.22.1.dev0 $ open http://localhost:8000/
    ```
    If you are running an older install of Docker,
    you may have to find the IP address of the VirtualBox which provides
    the virtual environment.  If so, run `'$ docker-machine ip'` *outside*
    the virtual environment:
    ```
-      ~/src/dt/7.22.1.dev0/ $ docker-machine ip
+      ~/src/dt/7.22.1.dev0 $ docker-machine ip
       192.168.59.103
 
-      ~/src/dt/7.22.1.dev0/ $ open http://192.168.59.103:8000/
+      ~/src/dt/7.22.1.dev0 $ open http://192.168.59.103:8000/
    ```
 
  * You can sign into the Datatracker with any valid username using the 
@@ -136,16 +129,11 @@ Datatracker code is kept in a Subversion repository. If you need a primer on Sub
    roles will help find issues early.
 
 
-## (Optional) Run the mailserver
+## Notes on the Mailserver
 
- * (Optional) Your local version of Datatracker does not actually send 
-   email messages. If you are testing email functionality, you can see what
-   would have been sent by running the following in a separate terminal 
-   window:
-   ```
-      ~/src/dt/7.22.1.dev0/ $ ./docker/mailserver
-   ```
-   Any emails generated will print to the terminal window. 
+ * Your local version of Datatracker does not actually send 
+   email messages. A debugging mailserver is automatically started in the
+   docker environment and any emails generated will print to the terminal window. 
 
 
 ## Manually Edit or rsync Datatracker Data Directories 
@@ -161,7 +149,7 @@ The container has empty directories to hold the files the Datatracker uses. You'
    takes about 3 Gb:
    ```
        # only if you have the space and time:
-       (virtual) $ rsync -avz rsync.ietf.org::developers/ data/developers/
+       (virtual) $ ./docker/scripts/app-rsync-extras.sh
    ```
    Note that the settings_local.py provided by this container forces the draft repository and draft archive to be the same directory. Feel free to separate them if you are already keeping a full copy of the draft archive separately (or want to mirror it into data from rsync.ietf.org::id-archive (about 6Gb)).
   
@@ -195,12 +183,12 @@ You can now start working on Datatracker code.
 
  * **Run the test suite** to make sure that it still passes.
    ```
-       (virtual) $ ./ietf/manage.py test --settings=settings_sqlitetest
+       (virtual) $ ./ietf/manage.py test --settings=settings_local_sqlitetest
    ```
 
 * **You can run individual tests too** while you develop by adding the path to the Class and test case as an argument.
    ```
-       (virtual) $./ietf/manage.py test ietf.meeting.tests_views.IphoneAppJsonTests.test_iphone_app_json --settings=settings_sqlitetest
+       (virtual) $./ietf/manage.py test ietf.meeting.tests_views.IphoneAppJsonTests.test_iphone_app_json --settings=settings_local_sqlitetest
    ```
 
  * Commit your code to your branch.  Provide a commit message which can be used in the changelog and
