@@ -8,6 +8,7 @@ If you don't see an *Edit this page* button below, log into the wiki by clicking
 | --- | --- | --- |
 |Robert Sparks   |rjsparks@nostrum.com       |  |
 |Jim Fenton      |fenton@bluepopcorn.net     | Unsure if onsite or remote |
+|Tero Kivinen    |kivinen@iki.fi             | Onsite    |
 
 
 
