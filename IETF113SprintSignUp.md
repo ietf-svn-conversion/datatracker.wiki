@@ -9,7 +9,7 @@ If you don't see an *Edit this page* button below, log into the wiki by clicking
 |Robert Sparks   |rjsparks@nostrum.com       |  |
 |Jim Fenton      |fenton@bluepopcorn.net     | Unsure if onsite or remote |
 |Tero Kivinen    |kivinen@iki.fi             | Onsite    |
-|Ryan Cross.     |rcross@amsl.com            | Onsite    |
+|Ryan Cross      |rcross@amsl.com            | Onsite    |
 
 
 Please subscribe to the mailing list "codesprints@ietf.org" before the Code Sprint starts. This mailing list is for help with coordination and for use during the Code Sprint. More info on the list is available at
