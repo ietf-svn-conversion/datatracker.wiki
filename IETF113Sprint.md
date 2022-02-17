@@ -7,7 +7,7 @@
 
 
 ## Location
-Park Suite 7 : 1000-1630 CET (UTC+1)
+19 March (Saturday) 2022 : Park Suite 7 : 1000-1630 CET (UTC+1)
 Remote participation link: TBD
 
 ## Code Sprint Goals
