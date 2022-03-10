@@ -1,5 +1,9 @@
 # Sprint Coder Setup
 
+## WARNING
+
+**Everything on this page is obsolete - read it with caution. An update to reflect working with the github repository and the updated development containers is underway**
+
 ## Introduction
 
 ** This page provides instructions for setting up a development environment using the container platform, [Docker](https://docker.io/), which allows a quicker and easier way of getting started for the Code Sprint.  If you need to set the environment locally (for bigger, longer-term projects regarding Datatracker), check out [NativeSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/NativeSetup). Native setup is NOT recommended for Sprint setups. **
