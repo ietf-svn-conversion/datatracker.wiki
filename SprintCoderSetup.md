@@ -2,7 +2,7 @@
 
 ## WARNING
 
-**Everything on this page is obsolete - read it with caution. An update to reflect working with the github repository and the updated development containers is underway**
+**Many things on this page are outdated, svn/trac is no longer used, and the development containers work differently - read it with caution. An update to reflect working with the github repository and the updated development containers is underway**
 
 ## Introduction
 
