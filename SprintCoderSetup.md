@@ -2,7 +2,7 @@
 
 ## WARNING
 
-**Many things on this page are outdated, svn/trac is no longer used, and the development containers work differently - read it with caution. An update to reflect working with the github repository and the updated development containers is underway. In the meantime, see https://github.com/ietf-tools/datatracker/blob/main/docker/README.md **
+**Many things on this page have changed since the repository moved to GitHub. See https://github.com/ietf-tools/datatracker/blob/main/docker/README.md **
 
 ## Introduction
 
