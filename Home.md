@@ -15,7 +15,7 @@ The datatracker code is available at [GitHub](https://www.github.com/ietf-tools/
 
 ## Code Sprints
 
-The first codesprint was held in [Vancouver](https://github.com/ietf-tools/datatracker/wiki/VancouverSprint) was held on the Saturday before [IETF 70](http://www.ietf.org/PASTMEETINGS/70b-IETF.html)
+The first codesprint was held in [Vancouver](https://github.com/ietf-tools/datatracker/wiki/VancouverSprint) on the Saturday before [IETF 70](http://www.ietf.org/PASTMEETINGS/70b-IETF.html)
 
 Sprints have been held just before each IETF meeting since, with Sprints between IETF 109 and IETF 113 happening online, sometimes as interim meetings.
 
