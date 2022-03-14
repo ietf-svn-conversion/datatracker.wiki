@@ -1,10 +1,4 @@
-[[TOC]]
-
 # Instructions for IETF Contractors (Software Development)
-
-*Last modified: [[LastModified]]*
-
-
 
 ## Reporting
 
@@ -15,64 +9,42 @@
 
  * The repository for development shall be specified by the IETF's Project
    Manager (or equivalent). New projects will be set up in GitHub (see
-   https://github.com/ietf-tools). Under certain circumstances, such
-   as a new project that is very closely related to an existing project
-   that is already established in subversion, a new project might be set
-   up in subversion. Existing subversion projects are currently expected
-   to remain in subversion. However, we expect to provide github access
-   to those projects over time.
+   https://github.com/ietf-tools).
 
-## Repository Commits
+## Repository Commits and PRs
 
- * Best Current Practice for repository commits should be followed, which
-   means that commits should be done for each completed functional change and
-   bugfix, with commit messages indicating what has been fixed.  If a bug
-   has been fixed, that should be indicated as 'Fixes bug #42' or similar.
-   For projects using svn/trac, see [SvnTracHooks](https://github.com/ietf-svn-conversion/datatracker/wiki/SvnTracHooks).
+ * See https://github.com/ietf-tools/.github/blob/main/CONTRIBUTING.md
 
- * Progress will be monitored through this repository. Commits should be
-   frequent and regular. Commits and merges must not introduce artifacts
-   specific to local toolchains.
+ * Work is expected to be in a fork of a project that the designated project
+   manager has access to. Unless otherwise specified, these forks must be public.
 
- * The full test suite must pass on a commit that is ready for merge into
-   trunk, with no exceptions. The full test suite SHOULD pass with the
-   completion of each functional change or bugfix committed while working
-   towards a commit that is ready for merge. If you find yourself making
+ * Progress will be monitored through activity in the fork. Commits should be
+   frequent and regular. Commits must not introduce artifacts specific to local 
+   toolchains.
+
+ * The full test suite must pass on any PR, with no exceptions. The full test
+   suite SHOULD pass with thencompletion of each functional change or bugfix 
+   committed while working towards that PR. If you find yourself making
    a series of several interim commits where there are failing tests, please
    stop and focus on bringing things back to a passing state.
 
  * For projects with multiple contributors (particularly the datatracker)
-   When there's a new release, please merge your current development
-   branch to a new branch copied off the new release.  Doing this ensures
-   that you get the chance to make sure your changes are merged correctly
-   to the current codebase, and also makes life easier for the guy who is
-   eventually going to merge your project into trunk.  (If don't do this,
-   and trunk and your development branch diverges too much, it's quite
-   likely that some of your beautiful code will be lost or mangled in the
-   final merge to trunk).
+   When there's a new release, please bring your fork up to date, and move
+   your development branch(es) up to be based on at least the release.
 
 ## Issue Tracking
 
- * An appropriate issue tracker will be established for each project
-   by the IETF's Project Manager (or equivalent).
-
- * The project documentation (and web pages, if the project creates such)
-   should provide a URL / Link to the issue tracker to make it easy to
-   report issues there.
-
- * Users should be expected to report issues in the issue tracker.
-
- * Developers should close issues when handled. (For projects using
-   svn/trac this is most easily done using the [SvnTracHooks](https://github.com/ietf-svn-conversion/datatracker/wiki/SvnTracHooks) when committing 
-   a fix).
+ * Unless otherwise specified, issue tracking will occur in the GitHub
+   repository for each project.
 
 ## Required Files
 
- * *INSTALL*: Installation instructions for end users
+ New Projects will include the following:
 
- * *BUILD*: How to build a release, for developers
-
- * *README*: Description of the project, like 'Introduction' in a draft
+ * A top-level *README.md* calling out (using links to separate files as appropriate)
+   ** How to Contribute
+   ** Documentation for installation
+   ** Documentation for building a development environment
 
  * *LICENCE*: The license prescribed by the IETF Trustees in the latest
    Trust Legal Provisions document at http://trustee.ietf.org/license-info.
@@ -82,26 +54,14 @@
    with the removal of the words 'and the persons identified as authors of
    the code' when the code has been produced as Work for Hire.
 
- * *changelog*: A file at the top of the code tree for each separately
-   distributable part of the project.  Normally there are only one, but if
-   the project contains for instance separate CLI and GUI parts, they would
-   have separate *changelog* files.  This file should be in the
-   [debian changelog format](http://www.debian.org/doc/debian-policy/ch-source.html#s-dpkgchangelog).
-   It should contain descriptions of all major functional
-   changes and additions for each release.  For an example, see
-   [trunk/changelog](https://github.com/ietf-svn-conversion/datatracker/blob/main/changelog)
-
- * A debian *control* file is desired, also in cases where the package is not
-   directly intended for debian packaging.  Content from this file is used
-   to automatically build some of the tools description pages at tools.ietf.org.
-   See the [debian control file description](http://www.debian.org/doc/debian-policy/ap-pkg-controlfields.html)
-
 ## Coding Practices
 
-Even for new projecgs, assume multiple contractors and a bunch of individuals
-will be working concurrently on the code.
-To make things go smoothly, there are some practices which are common in team
-coding efforts that must be followed:
+(It is anticipated that this section will be replaced by an ietf-tools wide Contributing document. In the meantime, please review https://github.com/ietf-tools/.github/blob/main/CONTRIBUTING.md adapting it to all projects, and talk with the project manager if you think those instructions and these conflict in any way.)
+
+
+Even for new projects, assume multiple contractors and a bunch of individuals
+will be working concurrently on the code. To make things go smoothly, there are 
+some practices which are common in team coding efforts that must be followed:
 
  * `>>> import this`
 (Run this in your python interpreter!)
@@ -148,20 +108,12 @@ coding efforts that must be followed:
  * Other projects should use the best practice for the respective code
    environment for testing.
 
- * As of release 5.12.0, the Django test suite for the datatracker
-   includes tests which measure the test suite's code, template, and URL 
-   coverage and fails if it drops below that of the latest release.  When
-   merged in, your code should not make the test coverage drop below the
-   latest release.  Please run the full test suite regularly, to keep an
-   eye on your coverage numbers.
+ * Testing should be configured to include coverage, and PRs should not make the 
+   test coverage drop below the latest release.  Please run the full test suite 
+   regularly, to keep an eye on your coverage numbers.
 
- * Please shoot for a test suite with at least 80% code coverage for new code,
-   as measured by the built-in coverage tests for the datatracker or standalone
-   use of [coverage.py](http://nedbatchelder.com/code/coverage/) for other Python
-   projects.  For non-Python projects, use the most appropriate test coverage
-   measurement tool.
-
- * For the datatracker, aim for 100% test suite template coverage for new templates.
+ * Please work towards a test suite with nearly-complete code coverage for new code and
+   and other artifacts like django templates.
 
  * When a reported functional bug is being addressed, a test must be written
    or updated to fail while the bug is present and succeed when it has been
@@ -182,7 +134,7 @@ for pip, in a file named "requirements.txt".  This file should be made part of
 the deliverable, in the revision control repository.  It should be placed at
 top level in the delivered repository branch.
 
-### PHP
+### PHP (No new php code will be accepted)
 
 If the code has dependencies on PHP modules, these modules should be
 described in a Composer-compatible "`composer.json`" file.  The
