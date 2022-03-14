@@ -1,4 +1,4 @@
-[Home](https://github.com/ietf-tools/datatracker/wiki/Home) | [GettingStarted](https://github.com/ietf-tools/datatracker/blob/docker/README.md) | [SprintCoderSetup](https://github.com/ietf-tools/datatracker/wiki/SprintCoderSetup) | [ProjectSetup](https://github.com/ietf-tools/datatracker/wiki/ProjectSetup) |[SprintDatabase](https://github.com/ietf-tools/datatracker/wiki/SprintDatabase) | [AuthenticationAuthorization](https://github.com/ietf-tools/datatracker/wiki/AuthenticationAuthorization)  
+[Home](https://github.com/ietf-tools/datatracker/wiki/Home) | [GettingStarted](https://github.com/ietf-tools/datatracker/blob/main/docker/README.md) | [SprintCoderSetup](https://github.com/ietf-tools/datatracker/wiki/SprintCoderSetup)  
 
 # The Datatracker Development Project
 
