@@ -42,9 +42,9 @@
  New Projects will include the following:
 
  * A top-level *README.md* calling out (using links to separate files as appropriate)
-   ** How to Contribute
-   ** Documentation for installation
-   ** Documentation for building a development environment
+   *  How to Contribute
+   *  Documentation for installation
+   *  Documentation for building a development environment
 
  * *LICENCE*: The license prescribed by the IETF Trustees in the latest
    Trust Legal Provisions document at http://trustee.ietf.org/license-info.
@@ -53,46 +53,6 @@
    license to be used is at all times that prescribed by the IETF Trust,
    with the removal of the words 'and the persons identified as authors of
    the code' when the code has been produced as Work for Hire.
-
-## Coding Practices
-
-(It is anticipated that this section will be replaced by an ietf-tools wide Contributing document. In the meantime, please review https://github.com/ietf-tools/.github/blob/main/CONTRIBUTING.md adapting it to all projects, and talk with the project manager if you think those instructions and these conflict in any way.)
-
-
-Even for new projects, assume multiple contractors and a bunch of individuals
-will be working concurrently on the code. To make things go smoothly, there are 
-some practices which are common in team coding efforts that must be followed:
-
- * `>>> import this`
-(Run this in your python interpreter!)
-
- * Follow the coding style in the piece of code you are working on.  Don't
-   re-format code you're not working on to fit your preferred style.  As a
-   whole, the piece of code you're working on will be more readable if the
-   style is consistent, even if it's not your style.
-
- * For Python code, PEP 8 is the style guide.  Please adhere to it, except
-   when in conflict with the bullet above.
-
- * Don't change whitespace in files you are working on, (except for in the
-   code you're actually adding/changing, of course); and don't let your
-   editor do end-of-line space stripping on saving.  Gratuitous whitespace
-   changes may give commit logs and diffs an appearance of there being a
-   lot of changes, and your actual code change can be buried in all the
-   whitespace-change noise.
-
- * Now and then, code clean-up projects are run.  During those, it can be
-   the right thing to do whitespace clean-up, coding style alignment,
-   moving code around in order to have it live in a more appropriate place,
-   etc.  The point in *those* cases is that when you do that kind of work,
-   it is labelled as such, and actual code changes are not to be inserted
-   in style and whitespace-change commits.  If you are not in a clean-up
-   project, don't move code around if you're not actually doing work on it.
-
- * If you are modifying existing code, consider whether you're bending it
-   out of shape in order to support your needs.  If you're bending it too
-   much out of shape, consider refactoring.  Always try to leave code you
-   change in a better shape than you found it.
 
 ## Testing
 
