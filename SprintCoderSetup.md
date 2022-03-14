@@ -2,7 +2,7 @@
 
 ## WARNING
 
-**Many things on this page have changed since the repository moved to GitHub. See https://github.com/ietf-tools/datatracker/blob/main/docker/README.md **
+*Many things on this page have changed since the repository moved to GitHub. See https://github.com/ietf-tools/datatracker/blob/main/docker/README.md*
 
 ## Introduction
 
