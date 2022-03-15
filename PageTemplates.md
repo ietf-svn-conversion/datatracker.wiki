@@ -15,4 +15,4 @@ Available templates:
 [[TitleIndex(PageTemplates/)]]
 
 ----
-See also: [TracWiki](https://github.com/ietf-svn-conversion/datatracker/wiki/TracWiki)
+See also: [TracWiki](https://github.com/ietf-tools/datatracker/wiki/TracWiki)

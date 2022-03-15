@@ -4,11 +4,11 @@
 
 **Where**: IETF Hotel in Vancouver - Marine room at the Westin Hotel
 
-**What**: A bunch of hackers get together to work on code for the IETF web site.  Some may be porting of existing functionality to the new framework; some may be exciting new functionality that you've always wished for!  See [VancouverSprintBrainstorm](https://github.com/ietf-svn-conversion/datatracker/wiki/VancouverSprintBrainstorm) for a list of possibilities.  All code will become part of the open source IETF tools (see [#Licensing licensing], below).
+**What**: A bunch of hackers get together to work on code for the IETF web site.  Some may be porting of existing functionality to the new framework; some may be exciting new functionality that you've always wished for!  See [VancouverSprintBrainstorm](https://github.com/ietf-tools/datatracker/wiki/VancouverSprintBrainstorm) for a list of possibilities.  All code will become part of the open source IETF tools (see [#Licensing licensing], below).
 
-**Who**: You, maybe?  See [VancouverSprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/VancouverSprintSignUp).
+**Who**: You, maybe?  See [VancouverSprintSignUp](https://github.com/ietf-tools/datatracker/wiki/VancouverSprintSignUp).
 
-See also [PhillySprint](https://github.com/ietf-svn-conversion/datatracker/wiki/PhillySprint), the event we will organize for the Philadelphia IETF.
+See also [PhillySprint](https://github.com/ietf-tools/datatracker/wiki/PhillySprint), the event we will organize for the Philadelphia IETF.
 
 ## Projects started
 
@@ -33,7 +33,7 @@ Notes: Cullen Jennings and Eric Rescorla worked on this.
  * Brainstorm about what projects to work on (most of this should happen before the event).
    The brainstorming discussions should take place on the [mailto:tools-discuss@ietf.org]
    mailing list -- feel free to open discussion items at any time between now and Vancouver.
-   The [VancouverSprintBrainstorm](https://github.com/ietf-svn-conversion/datatracker/wiki/VancouverSprintBrainstorm) wiki page is also available for editing.
+   The [VancouverSprintBrainstorm](https://github.com/ietf-tools/datatracker/wiki/VancouverSprintBrainstorm) wiki page is also available for editing.
 
  * Learn about the existing infrastructure (models, email sending, etc.) and the django way of writing code, with models, view and templates.  This will be a half hour presentation in the morning.
 
@@ -47,7 +47,7 @@ The copyright to the current set of tools is owned by the IETF Trust, and they a
 
 During the sprint, work on the datatracker Django framework will be done on the
 sprint-2007-vancouver SVN branch.  Checkout instructions are available on the
-[VancouverSprintSvnCheckout](https://github.com/ietf-svn-conversion/datatracker/wiki/VancouverSprintSvnCheckout) page.
+[VancouverSprintSvnCheckout](https://github.com/ietf-tools/datatracker/wiki/VancouverSprintSvnCheckout) page.
 
 ### Proposed and rejected licensing documents
 

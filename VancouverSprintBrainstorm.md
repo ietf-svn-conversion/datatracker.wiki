@@ -2,7 +2,7 @@
 
 # Brainstorming for the Vancouver Sprint
 
-Here are some possible topics for the [Vancouver Code Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/VancouverSprint#):
+Here are some possible topics for the [Vancouver Code Sprint](https://github.com/ietf-tools/datatracker/wiki/VancouverSprint#):
 
 ## Conversion of Password-Protected Tools
 

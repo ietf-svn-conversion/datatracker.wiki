@@ -3,9 +3,9 @@
 The IETF 86 Code Sprint in Orlando will focus on enhancements to the
 new tracker.
 
-The Sprint will be run according to the [IETFSprintHowto](https://github.com/ietf-svn-conversion/datatracker/wiki/IETFSprintHowto#).
+The Sprint will be run according to the [IETFSprintHowto](https://github.com/ietf-tools/datatracker/wiki/IETFSprintHowto#).
 
-If you plan to participate, please sign up on the [IETF86SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF86SprintSignUp#) page.
+If you plan to participate, please sign up on the [IETF86SprintSignUp](https://github.com/ietf-tools/datatracker/wiki/IETF86SprintSignUp#) page.
 
 This sprint will take place from 9:30 to 18:00 in room Grand Sierra A.
 The coding will end 18:00 on the dot, with dinner and follow-up afterwards.
@@ -18,7 +18,7 @@ starts. More info on the list is available at
 There is also a jabber room at codesprint@conference.resiprocate.org.
 
 For information on setting up your environment, code checkout and commit, etc.,
-see the [SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintCoderSetup) and [SprintDatabase](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintDatabase) pages.
+see the [SprintCoderSetup](https://github.com/ietf-tools/datatracker/wiki/SprintCoderSetup) and [SprintDatabase](https://github.com/ietf-tools/datatracker/wiki/SprintDatabase) pages.
 
 During the sprint, please update the two tables below; this helps both with
 coordination and with getting the code merged, released, and deployed :-)
@@ -42,7 +42,7 @@ Some areas that could use attention:
 Please fill in the following table when you've picked a task for the sprint.
 It's quite all right to pick and complete multiple tasks :-)
 
-| **Who** | **Short Description** | **Link to [EnhancementIdeas](https://github.com/ietf-svn-conversion/datatracker/wiki/EnhancementIdeas) item** |
+| **Who** | **Short Description** | **Link to [EnhancementIdeas](https://github.com/ietf-tools/datatracker/wiki/EnhancementIdeas) item** |
 | --- | --- | --- |
 | Joel Halpern | upper case error report - already fixed | #748 |
 | Bill Fenner | draft dependency infrastructure | #536 |
@@ -92,7 +92,7 @@ Other work completed:
 
 ## Wishlist (for this sprint or future sprints)
 
-  See (and add to) the list started at [EnhancementIdeas](https://github.com/ietf-svn-conversion/datatracker/wiki/EnhancementIdeas) -- current method of adding items is to [open a new trac ticket](http://trac.tools.ietf.org/tools/ietfdb/newticket?keywords=sprint&type=enhancement&priority=n/a&version=&component=Other).
+  See (and add to) the list started at [EnhancementIdeas](https://github.com/ietf-tools/datatracker/wiki/EnhancementIdeas) -- current method of adding items is to [open a new trac ticket](http://trac.tools.ietf.org/tools/ietfdb/newticket?keywords=sprint&type=enhancement&priority=n/a&version=&component=Other).
 
 ### Prerequisites
 
@@ -102,7 +102,7 @@ Other work completed:
 
  * Review the new database schema and models (see [http://merlot.tools.ietf.org/src/db/new/redesign](http://merlot.tools.ietf.org/src/db/new/redesign))
 
- * Bring a laptop with Python (2.5/2.6), Subversion and (optionally) Mysql (4.x is ok, 5.x is better) installed, and be ready to check out a branch of the IETF web site from the tools svn server. (Some hints on preparing mac laptops are at [MacSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/MacSetup))
+ * Bring a laptop with Python (2.5/2.6), Subversion and (optionally) Mysql (4.x is ok, 5.x is better) installed, and be ready to check out a branch of the IETF web site from the tools svn server. (Some hints on preparing mac laptops are at [MacSetup](https://github.com/ietf-tools/datatracker/wiki/MacSetup))
 
 ## Patch for 4.42
 ```

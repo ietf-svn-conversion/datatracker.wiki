@@ -3,9 +3,9 @@
 The IETF 88 Code Sprint in Vancouver will focus on enhancements to the
 new tracker.
 
-The Sprint will be run according to the [IETFSprintHowto](https://github.com/ietf-svn-conversion/datatracker/wiki/IETFSprintHowto#).
+The Sprint will be run according to the [IETFSprintHowto](https://github.com/ietf-tools/datatracker/wiki/IETFSprintHowto#).
 
-If you plan to participate, please sign up on the [IETF88SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF88SprintSignUp#) page.
+If you plan to participate, please sign up on the [IETF88SprintSignUp](https://github.com/ietf-tools/datatracker/wiki/IETF88SprintSignUp#) page.
 
 This sprint will take place from 9:30 to 18:00 in the Tennyson room. This is on the 4th floor ([http://www.ietf.org/meeting/88/floor-plans.pdf](http://www.ietf.org/meeting/88/floor-plans.pdf)). The coding will end 18:00 on the dot, with dinner and follow-up afterwards.
 
@@ -17,7 +17,7 @@ starts. More info on the list is available at
 There is also a jabber room at codesprint@conference.resiprocate.org.
 
 For information on setting up your environment, code checkout and commit, etc.,
-see the [SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintCoderSetup) and [SprintDatabase](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintDatabase) pages.
+see the [SprintCoderSetup](https://github.com/ietf-tools/datatracker/wiki/SprintCoderSetup) and [SprintDatabase](https://github.com/ietf-tools/datatracker/wiki/SprintDatabase) pages.
 
 During the sprint, please update the two tables below; this helps both with
 coordination and with getting the code merged, released, and deployed :-)
@@ -36,7 +36,7 @@ Please consider the higher priority items first. If you're looking for a short t
 Please fill in the following table when you've picked a task for the sprint.
 It's quite all right to pick and complete multiple tasks :-)
 
-| **Who** | **Short Description** | **Link to [EnhancementIdeas](https://github.com/ietf-svn-conversion/datatracker/wiki/EnhancementIdeas) item** |
+| **Who** | **Short Description** | **Link to [EnhancementIdeas](https://github.com/ietf-tools/datatracker/wiki/EnhancementIdeas) item** |
 | --- | --- | --- |
 | Adam | Fix IPR Disclosure Count | #1153 |
 | Suresh | Handle annotation tag change confusion | #1127 |
@@ -86,7 +86,7 @@ Other work completed:
 
 ## Wishlist (for this sprint or future sprints)
 
-  See (and add to) the list started at [EnhancementIdeas](https://github.com/ietf-svn-conversion/datatracker/wiki/EnhancementIdeas) -- current method of adding items is to [open a new trac ticket](http://trac.tools.ietf.org/tools/ietfdb/newticket?keywords=sprint&type=enhancement&priority=n/a&version=&component=Other).
+  See (and add to) the list started at [EnhancementIdeas](https://github.com/ietf-tools/datatracker/wiki/EnhancementIdeas) -- current method of adding items is to [open a new trac ticket](http://trac.tools.ietf.org/tools/ietfdb/newticket?keywords=sprint&type=enhancement&priority=n/a&version=&component=Other).
 
 ## Special notes for setup for _this_ sprint
 
@@ -101,4 +101,4 @@ however you install modules. For many folks that means some variant of 'sudo pip
 
  * Review the new database schema and models (see [http://merlot.tools.ietf.org/src/db/new/redesign](http://merlot.tools.ietf.org/src/db/new/redesign))
 
- * Bring a laptop with Python (2.6/2.7), Subversion and (optionally) Mysql (4.x is ok, 5.x is better) installed, and be ready to check out a branch of the IETF web site from the tools svn server. (Some hints on preparing mac laptops are at [MacSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/MacSetup), hints for Debian 7 at [DebianWheezySetup](https://github.com/ietf-svn-conversion/datatracker/wiki/DebianWheezySetup))
+ * Bring a laptop with Python (2.6/2.7), Subversion and (optionally) Mysql (4.x is ok, 5.x is better) installed, and be ready to check out a branch of the IETF web site from the tools svn server. (Some hints on preparing mac laptops are at [MacSetup](https://github.com/ietf-tools/datatracker/wiki/MacSetup), hints for Debian 7 at [DebianWheezySetup](https://github.com/ietf-tools/datatracker/wiki/DebianWheezySetup))

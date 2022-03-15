@@ -3,11 +3,11 @@
 The IETF 83 Code Sprint in Paris will focus on enhancements to the
 current tracker, and on starting to use parts of the new
 [database scheme](http://merlot.tools.ietf.org/src/db/new/redesign/models.png).
-The Sprint will be [run in the same way](https://github.com/ietf-svn-conversion/datatracker/wiki/IETFSprintHowto#) as the
-successful [IETF77Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF77Sprint#) and [IETF78Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF78Sprint#) where we
+The Sprint will be [run in the same way](https://github.com/ietf-tools/datatracker/wiki/IETFSprintHowto#) as the
+successful [IETF77Sprint](https://github.com/ietf-tools/datatracker/wiki/IETF77Sprint#) and [IETF78Sprint](https://github.com/ietf-tools/datatracker/wiki/IETF78Sprint#) where we
 completed and released a good number of individual enhancements.
 
-If you plan to participate, please sign up on the [IETF83SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF83SprintSignUp#) page.
+If you plan to participate, please sign up on the [IETF83SprintSignUp](https://github.com/ietf-tools/datatracker/wiki/IETF83SprintSignUp#) page.
 
 This sprint will take place from 9:30 to 18:00 in room Hall Maillot A.
 The coding will end 18:00 on the dot, with dinner and follow-up afterwards.
@@ -20,7 +20,7 @@ starts. More info on the list is available at
 There is also a jabber room at codesprint@conference.resiprocate.org.
 
 For information on setting up your environment, code checkout and commit, etc.,
-see the [SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintCoderSetup) and [SprintDatabase](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintDatabase) pages.
+see the [SprintCoderSetup](https://github.com/ietf-tools/datatracker/wiki/SprintCoderSetup) and [SprintDatabase](https://github.com/ietf-tools/datatracker/wiki/SprintDatabase) pages.
 
 During the sprint, please update the two tables below; this helps both with
 coordination and with getting the code merged, released, and deployed :-)
@@ -38,7 +38,7 @@ See you in Paris!
 Please fill in the following table when you've picked a task for the sprint.
 It's quite all right to pick and complete multiple tasks :-)
 
-| **Who** | **Short Description** | **Link to [EnhancementIdeas](https://github.com/ietf-svn-conversion/datatracker/wiki/EnhancementIdeas) item** |
+| **Who** | **Short Description** | **Link to [EnhancementIdeas](https://github.com/ietf-tools/datatracker/wiki/EnhancementIdeas) item** |
 | --- | --- | --- |
 | Suresh | Show writeup for normal users | http://trac.tools.ietf.org/tools/ietfdb/ticket/679 |
 | Tony | looking at bibxml generation | |
@@ -80,7 +80,7 @@ Other work completed:
 
 ## Wishlist (for this sprint or future sprints)
 
-  See (and add to) the list started at [EnhancementIdeas](https://github.com/ietf-svn-conversion/datatracker/wiki/EnhancementIdeas) -- current method of adding items is to [open a new trac ticket](http://trac.tools.ietf.org/tools/ietfdb/newticket?keywords=sprint&type=enhancement&priority=n/a&version=&component=Other).
+  See (and add to) the list started at [EnhancementIdeas](https://github.com/ietf-tools/datatracker/wiki/EnhancementIdeas) -- current method of adding items is to [open a new trac ticket](http://trac.tools.ietf.org/tools/ietfdb/newticket?keywords=sprint&type=enhancement&priority=n/a&version=&component=Other).
 
 ### Prerequisites
 

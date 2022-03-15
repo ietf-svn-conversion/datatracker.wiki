@@ -2,7 +2,7 @@
 
 ** This page provides instructions for setting up a development environment directly on your
 hardware. If you are interested in getting up and running quickly, consider following the
-instructions at [SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintCoderSetup#) instead. [SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintCoderSetup#) is now the recommended 
+instructions at [SprintCoderSetup](https://github.com/ietf-tools/datatracker/wiki/SprintCoderSetup#) instead. [SprintCoderSetup](https://github.com/ietf-tools/datatracker/wiki/SprintCoderSetup#) is now the recommended 
 way to set up.**
 
 ## Prerequisites
@@ -50,7 +50,7 @@ The workflow is roughly as follows:
  * Pick something to work on.  This could be any of the following:
     - something you miss in the datatracker, and would like to add
     - fixing a bug that irks you in particular
-    - fixing a bug or implementing an idea from the curated list of [EnhancementIdeas](https://github.com/ietf-svn-conversion/datatracker/wiki/EnhancementIdeas)
+    - fixing a bug or implementing an idea from the curated list of [EnhancementIdeas](https://github.com/ietf-tools/datatracker/wiki/EnhancementIdeas)
 
  * Do the coding. Ask for advice as needed. Whenever possible,
    please add tests to cover the code you've added.
@@ -63,9 +63,9 @@ The workflow is roughly as follows:
 
  * Commit your code to your branch.  Provide a commit message which can be used in the changelog and
    announcement of what's gone into a release.  Indicate which bug your code fixes, using the syntax
-   described in [SvnTracHooks](https://github.com/ietf-svn-conversion/datatracker/wiki/SvnTracHooks) -- typically *Fixes issue !#1234*.  Also, if your commit is ready to
+   described in [SvnTracHooks](https://github.com/ietf-tools/datatracker/wiki/SvnTracHooks) -- typically *Fixes issue !#1234*.  Also, if your commit is ready to
    merge, indicate this with the phrase *Commit ready for merge*.  The merge request phrases are
-   also described in [[CodeRepository](https://github.com/ietf-svn-conversion/datatracker/wiki/CodeRepository#requestingamergetotrunk)(https://github.com/ietf-svn-conversion/datatracker/wiki/CodeRepository)].  Some examples:
+   also described in [[CodeRepository](https://github.com/ietf-tools/datatracker/wiki/CodeRepository#requestingamergetotrunk)(https://github.com/ietf-tools/datatracker/wiki/CodeRepository)].  Some examples:
 
    ```
       svn commit ietf/foo/bar.py -m "Changed to use the right fozboz function instead of frooboz.\
@@ -167,7 +167,7 @@ development when using a remote database backend.)
 
 ## Setting up a local database
 
-See the [SprintDatabase](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintDatabase) page. Remember to update your DATABASES dictionary in 
+See the [SprintDatabase](https://github.com/ietf-tools/datatracker/wiki/SprintDatabase) page. Remember to update your DATABASES dictionary in 
 settings_local.py
 
 ## Getting a copy of the files the Datatracker uses
@@ -241,7 +241,7 @@ Before doing anything else, while your current directory is the one above the ie
 ```
 runs to completion and reports no errors.
 If you see any errors or failures, you probably have a configuration problem or are missing a required python module.
-If it's not obvious what to do to correct the problem, please ask for help. The [Troubleshooting](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintCoderSetupTroubleshooting#) page may provide some hints. Once you resolve the problem, consider adding a new hint on that page.
+If it's not obvious what to do to correct the problem, please ask for help. The [Troubleshooting](https://github.com/ietf-tools/datatracker/wiki/SprintCoderSetupTroubleshooting#) page may provide some hints. Once you resolve the problem, consider adding a new hint on that page.
 
 A specific subset of test cases containing a failure can be re-run without re-running all of the test cases using (for example):
 ```

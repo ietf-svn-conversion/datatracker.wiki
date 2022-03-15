@@ -1,1 +1,1 @@
-Sorry, this was a typo for [Model](https://github.com/ietf-svn-conversion/datatracker/wiki/Model#)!
+Sorry, this was a typo for [Model](https://github.com/ietf-tools/datatracker/wiki/Model#)!

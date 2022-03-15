@@ -9,9 +9,9 @@ do something about.
 
 ## Sprint Participation
 
-The Sprint will be run according to the [IETFSprintHowto](https://github.com/ietf-svn-conversion/datatracker/wiki/IETFSprintHowto#).
+The Sprint will be run according to the [IETFSprintHowto](https://github.com/ietf-tools/datatracker/wiki/IETFSprintHowto#).
 
-If you plan to participate, please sign up on the [IETF98SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF98SprintSignUp#) page.
+If you plan to participate, please sign up on the [IETF98SprintSignUp](https://github.com/ietf-tools/datatracker/wiki/IETF98SprintSignUp#) page.
 
 This sprint will take place from 9:30 to 18:00 in meeting room Vevey 3.
 
@@ -27,7 +27,7 @@ starts. More info on the list is available at
 There is also a jabber room at codesprint@jabber.ietf.org.
 
 For information on setting up your environment, code checkout and commit, etc.,
-see the [[SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/Docker#)(https://github.com/ietf-svn-conversion/datatracker/wiki/SprintCoderSetup) with Docker] page.
+see the [[SprintCoderSetup](https://github.com/ietf-tools/datatracker/wiki/Docker#)(https://github.com/ietf-tools/datatracker/wiki/SprintCoderSetup) with Docker] page.
 
 During the sprint, please update the two tables below; this helps both with
 coordination and with getting the code merged, released, and deployed :-)
@@ -39,7 +39,7 @@ See you in Chicago!
 
  * Address whatever is bothering you the most
  * Identify an area of code which lacks testing coverage, and write tests
- * Fix as many of the issues captured at [EnhancementIdeas](https://github.com/ietf-svn-conversion/datatracker/wiki/EnhancementIdeas) as we can.
+ * Fix as many of the issues captured at [EnhancementIdeas](https://github.com/ietf-tools/datatracker/wiki/EnhancementIdeas) as we can.
 
 
 Please consider the higher priority items first. If you're looking for a short task, look for rows marked ["easy"](http://trac.tools.ietf.org/tools/ietfdb/query?status=assigned&status=new&status=reopened&keywords=~sprint+easy&group=priority&max=0&col=id&col=summary&col=keywords&col=owner&col=component&desc=1&order=id) . If there's something you hope the sprint will address that's not on that list, please enter it as a new ticket using http://tools.ietf.org/tools/ietfdb/newticket
@@ -59,7 +59,7 @@ When you are ready to commit code which is ready form merge and release,
 please use the phrase `Commit ready for merge` in your commit message, if
 all related changes are contained in one commit, or `Branch ready for merge`
 if all your commits to your branch, up to the current, should be merged as
-one unit.  This is described more extensively in [CodeRepository](https://github.com/ietf-svn-conversion/datatracker/wiki/CodeRepository)#Requestingamergetotrunk
+one unit.  This is described more extensively in [CodeRepository](https://github.com/ietf-tools/datatracker/wiki/CodeRepository)#Requestingamergetotrunk
 
 For sprint work on other things than the datatracker, please fill in the following table:
 
@@ -69,7 +69,7 @@ For sprint work on other things than the datatracker, please fill in the followi
 
 ## Wishlist (for this sprint or future sprints)
 
-  See (and add to) the list started at [EnhancementIdeas](https://github.com/ietf-svn-conversion/datatracker/wiki/EnhancementIdeas) -- current method of adding items is to [open a new trac ticket](http://trac.tools.ietf.org/tools/ietfdb/newticket?keywords=sprint&type=enhancement&priority=n/a&version=&component=Other).
+  See (and add to) the list started at [EnhancementIdeas](https://github.com/ietf-tools/datatracker/wiki/EnhancementIdeas) -- current method of adding items is to [open a new trac ticket](http://trac.tools.ietf.org/tools/ietfdb/newticket?keywords=sprint&type=enhancement&priority=n/a&version=&component=Other).
 
 If you have time to take on larger tasks between sprints, look through the full set of open tickets at http://wiki.tools.ietf.org/tools/ietfdb/report/13 for those not marked sprint.
 
@@ -81,7 +81,7 @@ If you have time to take on larger tasks between sprints, look through the full 
 
  * Learn the basic concepts of Django 1.7, e.g., work through [the excellent tutorial](https://docs.djangoproject.com/en/1.7/intro/).
 
- * Bring a laptop with Python 2.7, Subversion and (optionally) Mysql (5.x) installed, and be ready to check out a branch of the IETF web site from the tools svn server. (Some hints on preparing mac laptops are at [MacSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/MacSetup), hints for Debian 1.7 at [DebianWheezySetup](https://github.com/ietf-svn-conversion/datatracker/wiki/DebianWheezySetup))
+ * Bring a laptop with Python 2.7, Subversion and (optionally) Mysql (5.x) installed, and be ready to check out a branch of the IETF web site from the tools svn server. (Some hints on preparing mac laptops are at [MacSetup](https://github.com/ietf-tools/datatracker/wiki/MacSetup), hints for Debian 1.7 at [DebianWheezySetup](https://github.com/ietf-tools/datatracker/wiki/DebianWheezySetup))
 
 
 

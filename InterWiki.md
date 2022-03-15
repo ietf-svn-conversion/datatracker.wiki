@@ -1,15 +1,15 @@
-# Support for [InterWiki](https://github.com/ietf-svn-conversion/datatracker/wiki/InterWiki) links
+# Support for [InterWiki](https://github.com/ietf-tools/datatracker/wiki/InterWiki) links
 
 *(since [milestone:0.10])*
 
 ## Definition
 
-An [InterWiki](https://github.com/ietf-svn-conversion/datatracker/wiki/InterWiki) link can be used for referring to a Wiki page
+An [InterWiki](https://github.com/ietf-tools/datatracker/wiki/InterWiki) link can be used for referring to a Wiki page
 located in another Wiki system, and by extension, to any object
 located in any other Web application, provided a simple URL 
 mapping can be done.
 
-At the extreme, [InterWiki](https://github.com/ietf-svn-conversion/datatracker/wiki/InterWiki) prefixes can even be used to simply introduce
+At the extreme, [InterWiki](https://github.com/ietf-tools/datatracker/wiki/InterWiki) prefixes can even be used to simply introduce
 links to new protocols, such as `tsvn:` used by TortoiseSvn.
 
 ## Link Syntax
@@ -21,14 +21,14 @@ links to new protocols, such as `tsvn:` used by TortoiseSvn.
 The link is composed by the targeted Wiki (or system) name,
 followed by a colon (e.g. `MeatBall:`),
 followed by a page specification in the target.
-Note that, as for [InterTrac](https://github.com/ietf-svn-conversion/datatracker/wiki/InterTrac) prefixes, **InterWiki prefixes are case insensitive**.
+Note that, as for [InterTrac](https://github.com/ietf-tools/datatracker/wiki/InterTrac) prefixes, **InterWiki prefixes are case insensitive**.
 
-The target Wiki URL is looked up in the [InterMapTxt](https://github.com/ietf-svn-conversion/datatracker/wiki/InterMapTxt) wiki page, 
+The target Wiki URL is looked up in the [InterMapTxt](https://github.com/ietf-tools/datatracker/wiki/InterMapTxt) wiki page, 
 modelled after MeatBall:InterMapTxt.
 
-In addition to traditional [InterWiki](https://github.com/ietf-svn-conversion/datatracker/wiki/InterWiki) links, where the target
+In addition to traditional [InterWiki](https://github.com/ietf-tools/datatracker/wiki/InterWiki) links, where the target
 is simply *appended* to the URL, 
-Trac supports parametric [InterWiki](https://github.com/ietf-svn-conversion/datatracker/wiki/InterWiki) URLs:
+Trac supports parametric [InterWiki](https://github.com/ietf-tools/datatracker/wiki/InterWiki) URLs:
 identifiers `$1`, `$2`, ... in the URL
 will be replaced by corresponding arguments.
 The argument list is formed by splitting the page identifier
@@ -36,11 +36,11 @@ using the ":" separator.
 
 ## Examples
 
-If the following is an excerpt of the [InterMapTxt](https://github.com/ietf-svn-conversion/datatracker/wiki/InterMapTxt) page:
+If the following is an excerpt of the [InterMapTxt](https://github.com/ietf-tools/datatracker/wiki/InterMapTxt) page:
 
 ```
-# [InterMapTxt](https://github.com/ietf-svn-conversion/datatracker/wiki/InterMapTxt)
-## This is the place for defining [InterWiki](https://github.com/ietf-svn-conversion/datatracker/wiki/InterWiki) prefixes
+# [InterMapTxt](https://github.com/ietf-tools/datatracker/wiki/InterMapTxt)
+## This is the place for defining [InterWiki](https://github.com/ietf-tools/datatracker/wiki/InterWiki) prefixes
 
 Currently active prefixes: [[InterWiki]]
 
@@ -68,4 +68,4 @@ Then,
    and the *title* for that link would be "Message 4346 in Trac Mailing List"
 
 ----
-See also: [InterTrac](https://github.com/ietf-svn-conversion/datatracker/wiki/InterTrac), [InterMapTxt](https://github.com/ietf-svn-conversion/datatracker/wiki/InterMapTxt)
+See also: [InterTrac](https://github.com/ietf-tools/datatracker/wiki/InterTrac), [InterMapTxt](https://github.com/ietf-tools/datatracker/wiki/InterMapTxt)

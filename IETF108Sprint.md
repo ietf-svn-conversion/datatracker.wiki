@@ -6,7 +6,7 @@
 ```
 
 <!--
-The sprint that follows this is at [IETF108.1Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF108.1Sprint#).
+The sprint that follows this is at [IETF108.1Sprint](https://github.com/ietf-tools/datatracker/wiki/IETF108.1Sprint#).
 
 -->
 
@@ -18,7 +18,7 @@ The sprint that follows this is at [IETF108.1Sprint](https://github.com/ietf-svn
 
 See [this page at timeanddate.com](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=25&hour=16&min=0&sec=0&p1=256&p2=70&p3=43&p4=239&p5=101) for a translation of that into a few timezones.
 
-Here are the [webex coordinates](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF108SprintWebex#). These are also available on the [codesprints@ietf.org email list](https://mailarchive.ietf.org/arch/msg/codesprints/p-8YCAvo9QiZlQcnw6uq1b2Yhi4/).
+Here are the [webex coordinates](https://github.com/ietf-tools/datatracker/wiki/IETF108SprintWebex#). These are also available on the [codesprints@ietf.org email list](https://mailarchive.ietf.org/arch/msg/codesprints/p-8YCAvo9QiZlQcnw6uq1b2Yhi4/).
 
 
 ## Code Sprint Goals
@@ -32,15 +32,15 @@ urgently desire to fix.
 
 Do you have:
 
- * A desire to fix Datatracker [bugs](https://trac.tools.ietf.org/tools/ietfdb/query?status=assigned&status=new&status=reopened&status=accepted&keywords=~sprint+easy&group=priority&max=0&col=id&col=summary&col=keywords&col=owner&col=component&desc=1&order=id), implement Datatracker [EnhancementIdeas](https://github.com/ietf-svn-conversion/datatracker/wiki/EnhancementIdeas), and/or identify areas of code that lack testing coverage and write tests for those areas?
+ * A desire to fix Datatracker [bugs](https://trac.tools.ietf.org/tools/ietfdb/query?status=assigned&status=new&status=reopened&status=accepted&keywords=~sprint+easy&group=priority&max=0&col=id&col=summary&col=keywords&col=owner&col=component&desc=1&order=id), implement Datatracker [EnhancementIdeas](https://github.com/ietf-tools/datatracker/wiki/EnhancementIdeas), and/or identify areas of code that lack testing coverage and write tests for those areas?
 
  * A working knowledge of python and/or web design?
 
  * Understanding of the basic concepts of Django 2.2? Here is an [excellent tutorial](https://docs.djangoproject.com/en/2.2/intro/) if not.
 
- * A laptop ready to be set up (or better, already setup) with a development environment? See [SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintCoderSetup) for information on setting up your environment, checking out and committing code, etc.
+ * A laptop ready to be set up (or better, already setup) with a development environment? See [SprintCoderSetup](https://github.com/ietf-tools/datatracker/wiki/SprintCoderSetup) for information on setting up your environment, checking out and committing code, etc.
 
-If so, please sign up on the [IETF108SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF108SprintSignUp#) page.
+If so, please sign up on the [IETF108SprintSignUp](https://github.com/ietf-tools/datatracker/wiki/IETF108SprintSignUp#) page.
 
 
 
@@ -88,7 +88,7 @@ please use one of the following phrases in your commit message:
 
  * If all your commits to your branch, up to the current, should be merged as one unit: `Branch ready for merge`
 
-Committing code is described more extensively in [CodeRepository](https://github.com/ietf-svn-conversion/datatracker/wiki/CodeRepository)#Requestingamergetotrunk
+Committing code is described more extensively in [CodeRepository](https://github.com/ietf-tools/datatracker/wiki/CodeRepository)#Requestingamergetotrunk
 
 For sprint work on other things than the datatracker, please fill in the following table:
 
@@ -100,14 +100,14 @@ For sprint work on other things than the datatracker, please fill in the followi
 
 ## Wishlist (for This Sprint or Future Sprints)
 
-See (and add to) the [EnhancementIdeas](https://github.com/ietf-svn-conversion/datatracker/wiki/EnhancementIdeas) list. To add to the list, [open a new trac ticket](http://trac.tools.ietf.org/tools/ietfdb/newticket?keywords=sprint&type=enhancement&priority=n/a&version=&component=Other).
+See (and add to) the [EnhancementIdeas](https://github.com/ietf-tools/datatracker/wiki/EnhancementIdeas) list. To add to the list, [open a new trac ticket](http://trac.tools.ietf.org/tools/ietfdb/newticket?keywords=sprint&type=enhancement&priority=n/a&version=&component=Other).
 
 If you have time to take on larger tasks between sprints, look through the full set of open tickets at http://wiki.tools.ietf.org/tools/ietfdb/report/13 for those not marked sprint.
 
 
 ## Special Notes for Setup for _This_ Sprint
 
-The Sprint will be run according to the [IETFSprintHowto](https://github.com/ietf-svn-conversion/datatracker/wiki/IETFSprintHowto#).
+The Sprint will be run according to the [IETFSprintHowto](https://github.com/ietf-tools/datatracker/wiki/IETFSprintHowto#).
 
 
 

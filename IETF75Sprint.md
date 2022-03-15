@@ -2,7 +2,7 @@
 
 There will be a code sprint in Stockholm on July 25 (the Saturday before IETF 75).
 
-If you plan to participate, please sign up on the [IETF75SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF75SprintSignUp#) page.
+If you plan to participate, please sign up on the [IETF75SprintSignUp](https://github.com/ietf-tools/datatracker/wiki/IETF75SprintSignUp#) page.
 
 There is a jabber room at codesprint@conference.resiprocate.org.
 
@@ -16,7 +16,7 @@ See you in Stockholm!
 
 ## This sprint's plan
 
-  * Replace any remaining perl/mysql using scripts run by cron with django based equivalents. (See [IETF73SprintLegacyScriptsDocumentation](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF73SprintLegacyScriptsDocumentation#)).
+  * Replace any remaining perl/mysql using scripts run by cron with django based equivalents. (See [IETF73SprintLegacyScriptsDocumentation](https://github.com/ietf-tools/datatracker/wiki/IETF73SprintLegacyScriptsDocumentation#)).
 
   * Once all legacy perl scripts are made superfluous, start refactoring and new
     coding against the new database schema

@@ -1,6 +1,6 @@
 # IETF 99 Code Sprint Signup
 
-Please add yourself to this list if you will be coming to the [code sprint before IETF 99 ](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF99Sprint#). 
+Please add yourself to this list if you will be coming to the [code sprint before IETF 99 ](https://github.com/ietf-tools/datatracker/wiki/IETF99Sprint#). 
 
 (You need to log in first in order to edit this page, in case you don't see any *Edit* button below.  Do that by clicking the "Login" link in the upper-right corner of this page.)
 

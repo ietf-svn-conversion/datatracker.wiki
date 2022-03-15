@@ -37,7 +37,7 @@ applications]), with two different types of test cases:
    (see [/browser/trunk/ietf/doc/tests.py doc/tests.py] for how to tell Django
    about them).
 
-To run all test suite tests (except the [Selenium Tests](https://github.com/ietf-svn-conversion/datatracker/wiki/SeleniumTesting#) which does
+To run all test suite tests (except the [Selenium Tests](https://github.com/ietf-tools/datatracker/wiki/SeleniumTesting#) which does
 javascript testing), just do:
 
 ```
@@ -125,8 +125,8 @@ each URL visited.
 
 ## BuildBot
 
-As of March 14th, 2015, we again have [[BuildBot](http://buildbot.net/)(https://github.com/ietf-svn-conversion/datatracker/wiki/BuildBot)]
-suport: see the [/buildbot/waterfall [BuildBot](https://github.com/ietf-svn-conversion/datatracker/wiki/BuildBot) Waterfall] display.
+As of March 14th, 2015, we again have [[BuildBot](http://buildbot.net/)(https://github.com/ietf-tools/datatracker/wiki/BuildBot)]
+suport: see the [/buildbot/waterfall [BuildBot](https://github.com/ietf-tools/datatracker/wiki/BuildBot) Waterfall] display.
 
 The BuildBot runs the 3 tests described earlier, triggered by repository
 commits:
@@ -141,9 +141,9 @@ commits:
 The buildbot is also available on its own standalone site:
 https://trac.tools.ietf.org:8010/ .  
 
-[[BuildBot](http://buildbot.net/)(https://github.com/ietf-svn-conversion/datatracker/wiki/BuildBot)] is a continuous integration tool written in
+[[BuildBot](http://buildbot.net/)(https://github.com/ietf-tools/datatracker/wiki/BuildBot)] is a continuous integration tool written in
 Python which is very configurable and extensible, and is in use by many
-software projects: [[BuildBot](http://trac.buildbot.net/wiki/SuccessStories)(https://github.com/ietf-svn-conversion/datatracker/wiki/BuildBot) showcases].
+software projects: [[BuildBot](http://trac.buildbot.net/wiki/SuccessStories)(https://github.com/ietf-tools/datatracker/wiki/BuildBot) showcases].
 
 (The datatracker project has also used buildbot earlier, during the intensive
 skunkworks project to rewrite the public datatracker from Perl to Python/Django,

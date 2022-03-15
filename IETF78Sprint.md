@@ -2,10 +2,10 @@
 
 The IETF 78 Code Sprint in Maastricht will focus on enhancements to the current
 tracker, and on starting to use parts of the new [database scheme](http://merlot.tools.ietf.org/src/db/new/redesign/models.png).  The Sprint will be
-[run in the same way](https://github.com/ietf-svn-conversion/datatracker/wiki/IETFSprintHowto#) as the successful [IETF77Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF77Sprint#)
-where we [completed and released a good number of individual enhancements](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF77Sprint#completedcodereadyformergeandrelease).
+[run in the same way](https://github.com/ietf-tools/datatracker/wiki/IETFSprintHowto#) as the successful [IETF77Sprint](https://github.com/ietf-tools/datatracker/wiki/IETF77Sprint#)
+where we [completed and released a good number of individual enhancements](https://github.com/ietf-tools/datatracker/wiki/IETF77Sprint#completedcodereadyformergeandrelease).
 
-If you plan to participate, please sign up on the [IETF78SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF78SprintSignUp#) page.
+If you plan to participate, please sign up on the [IETF78SprintSignUp](https://github.com/ietf-tools/datatracker/wiki/IETF78SprintSignUp#) page.
 
 This sprint will take place from 9:30 to 18:00 in the table area outside the
 MECCcafé, where the terminal room will be.  The coding
@@ -16,7 +16,7 @@ We have the mailing list "codesprints@ietf.org" to help with coordination and fo
 There is also a jabber room at codesprint@conference.resiprocate.org.
 
 For information on setting up your environment, code checkout and commit, etc.,
-see the [SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintCoderSetup) and [SprintDatabase](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintDatabase) pages.
+see the [SprintCoderSetup](https://github.com/ietf-tools/datatracker/wiki/SprintCoderSetup) and [SprintDatabase](https://github.com/ietf-tools/datatracker/wiki/SprintDatabase) pages.
 
 During the sprint, please update the two tables below; this helps both with
 coordination and with getting the code merged, released, and deployed :-)
@@ -32,7 +32,7 @@ See you in Maastricht!
 Please fill in the following table when you've picked a task for the sprint.
 It's quite all right to pick and complete multiple tasks :-)
 
-| **Who** | **Short Description** | **Link to [EnhancementIdeas](https://github.com/ietf-svn-conversion/datatracker/wiki/EnhancementIdeas) item** |
+| **Who** | **Short Description** | **Link to [EnhancementIdeas](https://github.com/ietf-tools/datatracker/wiki/EnhancementIdeas) item** |
 | --- | --- | --- |
 | Peter M | Add related drafts to WG docs | Per WG Migration |
 | Peter M | Add Agenda to WG page | Per WG Migration |
@@ -53,7 +53,7 @@ henrik@levkowetz.com.
 
 ## Wishlist (for this sprint or future sprints)
 
-  See (and add to) the list started at [EnhancementIdeas](https://github.com/ietf-svn-conversion/datatracker/wiki/EnhancementIdeas)
+  See (and add to) the list started at [EnhancementIdeas](https://github.com/ietf-tools/datatracker/wiki/EnhancementIdeas)
 
 ### Prerequisites
 

@@ -1,6 +1,6 @@
 # IETF73 Sprint Signup
 
-Please add yourself to this list if you will be coming to the [code sprint before IETF73 ](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF73Sprint#). 
+Please add yourself to this list if you will be coming to the [code sprint before IETF73 ](https://github.com/ietf-tools/datatracker/wiki/IETF73Sprint#). 
 
 (You need to sign in first in order to edit this page, in case you don't see any *Edit* button below.)
 

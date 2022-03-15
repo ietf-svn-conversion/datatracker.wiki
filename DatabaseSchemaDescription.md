@@ -1,6 +1,6 @@
 # Overview of the database schema
 
-What's described here is a new database schema which is set out to replace an older schema inherited from an old Perl code base. Before the whole IETF system is migrated, you will need to go through the [DatabaseSchemaConversion](https://github.com/ietf-svn-conversion/datatracker/wiki/DatabaseSchemaConversion) to import data into these models.
+What's described here is a new database schema which is set out to replace an older schema inherited from an old Perl code base. Before the whole IETF system is migrated, you will need to go through the [DatabaseSchemaConversion](https://github.com/ietf-tools/datatracker/wiki/DatabaseSchemaConversion) to import data into these models.
 
 The base of the new schema is in three parts, document, person and group models. Note that in Django terms, a model is a table in the database.
 

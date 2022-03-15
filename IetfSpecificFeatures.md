@@ -91,4 +91,4 @@ hybi/ $
 
 The IETF Trac instances use a variation of the Trac SVN hook script which is provided
 with Trac.  This script updates Track Issue Tickets based on keywords in the SVN
-commit messages; the keywords and their use is described in [SvnTracHooks](https://github.com/ietf-svn-conversion/datatracker/wiki/SvnTracHooks).
+commit messages; the keywords and their use is described in [SvnTracHooks](https://github.com/ietf-tools/datatracker/wiki/SvnTracHooks).

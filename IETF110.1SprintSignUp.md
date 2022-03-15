@@ -1,6 +1,6 @@
 # IETF 110.1 Code Sprint Signup
 
-Please add yourself to this list if you will be coming to the [IETF 110.1 Code Sprint](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF110.1Sprint#). 
+Please add yourself to this list if you will be coming to the [IETF 110.1 Code Sprint](https://github.com/ietf-tools/datatracker/wiki/IETF110.1Sprint#). 
 
 If you don't see an *Edit this page* button below, log into the wiki by clicking the "Login" link in the upper-right corner of this page.
 

@@ -2,7 +2,7 @@
 
 There will be a code sprint in San Francisco on March 21 (the Saturday before IETF 74).
 
-If you plan to participate, please sign up on the [IETF74SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF74SprintSignUp#) page.
+If you plan to participate, please sign up on the [IETF74SprintSignUp](https://github.com/ietf-tools/datatracker/wiki/IETF74SprintSignUp#) page.
 
 This sprint will be the California room at the Hilton from 9:30am to 5:00pm.
 
@@ -15,7 +15,7 @@ See you in San Francisco!
 
   * Finish testing and deployment of Bill Fenner's django-based password self-service system. (Subject to additional list discussion)
 
-  * Replace any remaining perl/mysql using scripts run by cron with django based equivalents. (See [IETF73SprintLegacyScriptsDocumentation](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF73SprintLegacyScriptsDocumentation#)).
+  * Replace any remaining perl/mysql using scripts run by cron with django based equivalents. (See [IETF73SprintLegacyScriptsDocumentation](https://github.com/ietf-tools/datatracker/wiki/IETF73SprintLegacyScriptsDocumentation#)).
 
   * Begin the migration to from Django 0.96 to Django 1.0
 

@@ -4,7 +4,7 @@ The IETF 76 Code Sprint in Hiroshima will focus on a transition to Django 1.1,
 and starting to create new functionality against the new database schema.  We've
 all got things we'd like to see the datatracker being able to provide...
 
-If you plan to participate, please sign up on the [IETF76SprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/IETF76SprintSignUp#) page.
+If you plan to participate, please sign up on the [IETF76SprintSignUp](https://github.com/ietf-tools/datatracker/wiki/IETF76SprintSignUp#) page.
 
 This sprint will take place from 9:30 to 18:00 in the Camellia room.  The coding
 will end 18:00 on the dot, with dinner and follow-up afterwards.
@@ -14,7 +14,7 @@ We have the mailing list "codesprints@ietf.org" to help with coordination and fo
 There is also a jabber room at codesprint@conference.resiprocate.org.
 
 For information on setting up your environment, code checkout and commit, etc.,
-see the [SprintCoderSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/SprintCoderSetup) page.
+see the [SprintCoderSetup](https://github.com/ietf-tools/datatracker/wiki/SprintCoderSetup) page.
 
 See you in Hiroshima!
 
@@ -22,8 +22,8 @@ See you in Hiroshima!
 ## This sprint's plan
 
   * Complete the migration to from Django 0.96 to Django 1.1
-    To set up your environment to run Django against 1.1, see the [DjangoOne](https://github.com/ietf-svn-conversion/datatracker/wiki/DjangoOne)
-    page.  Once that's done, the items on [DjangoOneTesting](https://github.com/ietf-svn-conversion/datatracker/wiki/DjangoOneTesting) needs to be
+    To set up your environment to run Django against 1.1, see the [DjangoOne](https://github.com/ietf-tools/datatracker/wiki/DjangoOne)
+    page.  Once that's done, the items on [DjangoOneTesting](https://github.com/ietf-tools/datatracker/wiki/DjangoOneTesting) needs to be
     completed.
 
   * Once the migration to Django 1.1 is done, start new 

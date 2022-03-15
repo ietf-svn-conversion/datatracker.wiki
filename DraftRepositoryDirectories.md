@@ -16,7 +16,7 @@ Internet-Drafts are stored on the ietf server in several directories.
   The one exception is documented below with unknown-ids.
   Files are moved into this directory by 4 different mechanisms:
    * A cron job moves drafts into this directory from the repository above as they expire.
-     (by the [expire-ids](https://github.com/ietf-svn-conversion/datatracker/blob/main/ietf/bin/expire-ids) script)
+     (by the [expire-ids](https://github.com/ietf-tools/datatracker/blob/main/ietf/bin/expire-ids) script)
    * When an active draft is marked as replaced by another draft by the secretariat toolset, it is moved
      into this directory as part of the replacement update.
    * When a new revision of an active draft is added with the secretariat toolset, the previous version is
@@ -29,7 +29,7 @@ Internet-Drafts are stored on the ietf server in several directories.
    * When a new revision of an active draft is submitted, the previous version should be moved into this
      directory as part of the submission process.
    * When a draft is marked as replaced by another draft through the draft's document view, in
-     [doc.views_draft.replaces()](https://github.com/ietf-svn-conversion/datatracker/blob/ec1db884fa523d39bd52e11d144681deba80df2d/ietf/doc/views_draft.py#L341), the replaced draft
+     [doc.views_draft.replaces()](https://github.com/ietf-tools/datatracker/blob/ec1db884fa523d39bd52e11d144681deba80df2d/ietf/doc/views_draft.py#L341), the replaced draft
      should be moved to this directory.
   
 

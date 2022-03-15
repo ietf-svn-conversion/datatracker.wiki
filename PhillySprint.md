@@ -34,12 +34,12 @@ Please support the tools development effort,
    Russ
 ```
 
-You can sign up on the [PhillySprintSignUp](https://github.com/ietf-svn-conversion/datatracker/wiki/PhillySprintSignUp) page.
+You can sign up on the [PhillySprintSignUp](https://github.com/ietf-tools/datatracker/wiki/PhillySprintSignUp) page.
 
 ## Sprint Project Proposals
 
  * Refined IETF Search:  Replace the search done from the search form at the top of
-   http://www.ietf.org with a more refined version: [RefinedIetfSearch](https://github.com/ietf-svn-conversion/datatracker/wiki/RefinedIetfSearch)
+   http://www.ietf.org with a more refined version: [RefinedIetfSearch](https://github.com/ietf-tools/datatracker/wiki/RefinedIetfSearch)
 
  * Event trail: Catch all commits to the database, and emit them in a well-defined
    (XML? JSON? AVPs?) format through a pub-sub interface such as for instance XMPP,
@@ -52,7 +52,7 @@ You can sign up on the [PhillySprintSignUp](https://github.com/ietf-svn-conversi
    on the content.  Serve links to the document itself first and documents which refer
    to it if the search term contains !draft-xxxx or rfcNNNN; for free-text search try
    with authors, titles, abstract, and eventually fall back to a full document content
-   search.  This is similar to [RefinedIetfSearch](https://github.com/ietf-svn-conversion/datatracker/wiki/RefinedIetfSearch), but implemented completely in Django
+   search.  This is similar to [RefinedIetfSearch](https://github.com/ietf-tools/datatracker/wiki/RefinedIetfSearch), but implemented completely in Django
    on top of the database, except maybe for the full-text fallback which could be
    handed out to google.
 
@@ -62,4 +62,4 @@ You can sign up on the [PhillySprintSignUp](https://github.com/ietf-svn-conversi
 
   * Refactoring some of the code in getauthors (which is a horrible hack) and testing to make sure it still works right. -- Jari (Done and tested)
 
-For more ideas, see [VancouverSprintBrainstorm](https://github.com/ietf-svn-conversion/datatracker/wiki/VancouverSprintBrainstorm) and [VancouverSprint](https://github.com/ietf-svn-conversion/datatracker/wiki/VancouverSprint).
+For more ideas, see [VancouverSprintBrainstorm](https://github.com/ietf-tools/datatracker/wiki/VancouverSprintBrainstorm) and [VancouverSprint](https://github.com/ietf-tools/datatracker/wiki/VancouverSprint).

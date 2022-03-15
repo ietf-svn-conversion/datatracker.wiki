@@ -3,7 +3,7 @@
 # Replacing IETF web pages with django
 
 For information about checking out code, running a local server,
-keeping track of work status etc., see [ProjectSetup](https://github.com/ietf-svn-conversion/datatracker/wiki/ProjectSetup).
+keeping track of work status etc., see [ProjectSetup](https://github.com/ietf-tools/datatracker/wiki/ProjectSetup).
 
 ## Phase 1
 
@@ -11,33 +11,33 @@ Replace all no-authentication-required tools.  This is the set of tools in the P
 
    | **Wiki Page**          | **Milestone**                   |
 | --- | --- |
-   | [InternetDraftDatabase](https://github.com/ietf-svn-conversion/datatracker/wiki/InternetDraftDatabase)    | [milestone:InternetDraftDatabase] |
-   | [PublicDraftTracker](https://github.com/ietf-svn-conversion/datatracker/wiki/PublicDraftTracker)       | [milestone:PublicDraftTracker]    |
-   | [LiaisonTool](https://github.com/ietf-svn-conversion/datatracker/wiki/LiaisonTool)              | [milestone:LiaisonTool]           |
-   | [PublicMisc](https://github.com/ietf-svn-conversion/datatracker/wiki/PublicMisc)               | [milestone:PublicMisc]            |
-   | [MeetingAgenda](https://github.com/ietf-svn-conversion/datatracker/wiki/MeetingAgenda)            | [milestone:MeetingAgenda]         |
-   | [PublicProceedings](https://github.com/ietf-svn-conversion/datatracker/wiki/PublicProceedings)        | [milestone:PublicProceedings]     |
-   | [IPRTool](https://github.com/ietf-svn-conversion/datatracker/wiki/IPRTool#)           | [milestone:IPRTool]               |
-   | [IESGAnnouncements](https://github.com/ietf-svn-conversion/datatracker/wiki/IESGAnnouncements#) | [milestone:IESGAnnouncements]     |
-   | [MailingListManagement](https://github.com/ietf-svn-conversion/datatracker/wiki/MailingListManagement)    | [milestone:MailingListManagement] |
-   | [Redirects](https://github.com/ietf-svn-conversion/datatracker/wiki/Redirects#)         | [Redirects](https://github.com/ietf-svn-conversion/datatracker/wiki/Redirects#)                  |
+   | [InternetDraftDatabase](https://github.com/ietf-tools/datatracker/wiki/InternetDraftDatabase)    | [milestone:InternetDraftDatabase] |
+   | [PublicDraftTracker](https://github.com/ietf-tools/datatracker/wiki/PublicDraftTracker)       | [milestone:PublicDraftTracker]    |
+   | [LiaisonTool](https://github.com/ietf-tools/datatracker/wiki/LiaisonTool)              | [milestone:LiaisonTool]           |
+   | [PublicMisc](https://github.com/ietf-tools/datatracker/wiki/PublicMisc)               | [milestone:PublicMisc]            |
+   | [MeetingAgenda](https://github.com/ietf-tools/datatracker/wiki/MeetingAgenda)            | [milestone:MeetingAgenda]         |
+   | [PublicProceedings](https://github.com/ietf-tools/datatracker/wiki/PublicProceedings)        | [milestone:PublicProceedings]     |
+   | [IPRTool](https://github.com/ietf-tools/datatracker/wiki/IPRTool#)           | [milestone:IPRTool]               |
+   | [IESGAnnouncements](https://github.com/ietf-tools/datatracker/wiki/IESGAnnouncements#) | [milestone:IESGAnnouncements]     |
+   | [MailingListManagement](https://github.com/ietf-tools/datatracker/wiki/MailingListManagement)    | [milestone:MailingListManagement] |
+   | [Redirects](https://github.com/ietf-tools/datatracker/wiki/Redirects#)         | [Redirects](https://github.com/ietf-tools/datatracker/wiki/Redirects#)                  |
 
 Django infrastructure:
- * [Filters](https://github.com/ietf-svn-conversion/datatracker/wiki/Filters#)
- * [Model](https://github.com/ietf-svn-conversion/datatracker/wiki/Model#)
+ * [Filters](https://github.com/ietf-tools/datatracker/wiki/Filters#)
+ * [Model](https://github.com/ietf-tools/datatracker/wiki/Model#)
 
 Python infrastructure:
- * [Logging](https://github.com/ietf-svn-conversion/datatracker/wiki/Logging#)
+ * [Logging](https://github.com/ietf-tools/datatracker/wiki/Logging#)
 
 ### Testing
 
 Various testing support mechanisms are available, such as support for
-Python unit-tests, automatic [UrlTest](https://github.com/ietf-svn-conversion/datatracker/wiki/UrlTest) support, [BuildBot](https://github.com/ietf-svn-conversion/datatracker/wiki/BuildBot) support, and
-more.  See the [Testing](https://github.com/ietf-svn-conversion/datatracker/wiki/Testing#) page.
+Python unit-tests, automatic [UrlTest](https://github.com/ietf-tools/datatracker/wiki/UrlTest) support, [BuildBot](https://github.com/ietf-tools/datatracker/wiki/BuildBot) support, and
+more.  See the [Testing](https://github.com/ietf-tools/datatracker/wiki/Testing#) page.
 
 ### Status
 
-  See the [../roadmap Roadmap page] and the [TaskSummary](https://github.com/ietf-svn-conversion/datatracker/wiki/TaskSummary).
+  See the [../roadmap Roadmap page] and the [TaskSummary](https://github.com/ietf-tools/datatracker/wiki/TaskSummary).
 
 ### Live Development Sites
 
@@ -51,7 +51,7 @@ NeuStar Server: [natasha](http://ietfdev.neustarlab.biz/)
 
  * The tool will send email to test-place when it's in testing/development and real-place when it's real
 
-See [Email](https://github.com/ietf-svn-conversion/datatracker/wiki/Email#).
+See [Email](https://github.com/ietf-tools/datatracker/wiki/Email#).
 
 Public tools that send email:
 
@@ -76,9 +76,9 @@ django divides a project into "applications".  In general, an application has a 
 One challenge is to divide the database model up into applications.  It's not crucial to get this right since applications can import models from each other using the normal python "import" syntax.
 
 What we should try to get right from the beginning, is the URL design.  Even if we
-provide [Redirects](https://github.com/ietf-svn-conversion/datatracker/wiki/Redirects#) for the old URLs to the new ones, and can do that also for new
+provide [Redirects](https://github.com/ietf-tools/datatracker/wiki/Redirects#) for the old URLs to the new ones, and can do that also for new
 ones which we would like to change, it would be best if the new URLs are good and
-stable from the start.  More thoughts on URL design are collected on the [UrlDesign](https://github.com/ietf-svn-conversion/datatracker/wiki/UrlDesign)
+stable from the start.  More thoughts on URL design are collected on the [UrlDesign](https://github.com/ietf-tools/datatracker/wiki/UrlDesign)
 page.
 
 ## Steps for each project

@@ -1,6 +1,6 @@
-# [InterMapTxt](https://github.com/ietf-svn-conversion/datatracker/wiki/InterMapTxt)
+# [InterMapTxt](https://github.com/ietf-tools/datatracker/wiki/InterMapTxt)
 
-## This is the place for defining [InterWiki](https://github.com/ietf-svn-conversion/datatracker/wiki/InterWiki) prefixes
+## This is the place for defining [InterWiki](https://github.com/ietf-tools/datatracker/wiki/InterWiki) prefixes
 
 This page was modelled after the MeatBall:InterMapTxt page.
 In addition, an optional comment is allowed after the mapping.
@@ -16,7 +16,7 @@ prefix <space> URL [<space> # comment]
 ```
 
 By using `$1`, `$2`, etc. within the URL, it is possible to create 
-[InterWiki](https://github.com/ietf-svn-conversion/datatracker/wiki/InterWiki) links which support multiple arguments, e.g. Trac:#40.
+[InterWiki](https://github.com/ietf-tools/datatracker/wiki/InterWiki) links which support multiple arguments, e.g. Trac:#40.
 The URL itself can be optionally followed by a comment, 
 which will subsequently be used for decorating the links 
 using that prefix.
@@ -55,14 +55,14 @@ Mercurial http://www.selenic.com/mercurial/wiki/index.cgi/ # the wiki for the Me
 RFC       http://tools.ietf.org/html/rfc$1 # IETF's RFC $1
 
 #
-# A arbitrary pick of [InterWiki](https://github.com/ietf-svn-conversion/datatracker/wiki/InterWiki) prefixes...
+# A arbitrary pick of [InterWiki](https://github.com/ietf-tools/datatracker/wiki/InterWiki) prefixes...
 #
 Acronym          http://www.acronymfinder.com/af-query.asp?String=exact&Acronym=
 C2find           http://c2.com/cgi/wiki?FindPage&value=
 Cache            http://www.google.com/search?q=cache:
 CPAN             http://search.cpan.org/perldoc?
 DebianBug        http://bugs.debian.org/
-[DebianPackage](https://github.com/ietf-svn-conversion/datatracker/wiki/DebianPackage)    http://packages.debian.org/
+[DebianPackage](https://github.com/ietf-tools/datatracker/wiki/DebianPackage)    http://packages.debian.org/
 Dictionary       http://www.dict.org/bin/Dict?Database=*&Form=Dict1&Strategy=*&Query=
 Google           http://www.google.com/search?q=
 GoogleGroups     http://groups.google.com/group/$1/msg/$2        # Message $2 in $1 Google Group
