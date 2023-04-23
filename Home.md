@@ -17,5 +17,5 @@ The datatracker code is available at [GitHub](https://www.github.com/ietf-tools/
 
 The first codesprint was held in [Vancouver](https://github.com/ietf-tools/datatracker/wiki/VancouverSprint) on the Saturday before [IETF 70](http://www.ietf.org/PASTMEETINGS/70b-IETF.html)
 
-[Sprints](https://github.com/ietf-tools/datatracker/search?q=is%3Awiki+%22Code+Sprint%22+NOT+%22Signup%22&type=wikis) have been held just before each IETF meeting since, with Sprints between IETF 109 and IETF 113 happening online, sometimes as interim meetings. Some of the online sprints have kept their records at notes.ietf.org instead of in this wiki.
+[Sprints](https://github.com/ietf-tools/datatracker/search?q=is%3Awiki+%22Code+Sprint%22+NOT+%22Signup%22&type=wikis) have been held just before each IETF meeting since, with Sprints between IETF 109 and IETF 113 happening online, sometimes as interim meetings. Modern sprints have been held as tools team meetings and have their records linked from the meeting proceedings.
 
