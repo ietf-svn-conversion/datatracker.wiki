@@ -4,7 +4,7 @@
 
 These are the project pages of the Datatracker Development Project.
 
-The IETF Datatracker is to a large extent a community effort -- while
+The IETF Datatracker is a community effort -- while
 a number of feature sets have been written on contract, major effort
 have been put in over the years by the members of the community, and
 has resulted in pushing the coverage and refinement of the datatracker
