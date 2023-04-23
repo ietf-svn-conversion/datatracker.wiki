@@ -1,4 +1,4 @@
-[Home](https://github.com/ietf-tools/datatracker/wiki/Home) | [GettingStarted](https://github.com/ietf-tools/datatracker/blob/main/docker/README.md) | [SprintCoderSetup](https://github.com/ietf-tools/datatracker/wiki/SprintCoderSetup)  
+[Home](https://github.com/ietf-tools/datatracker/wiki/Home) | [GettingStarted](https://github.com/ietf-tools/datatracker/blob/main/docker/README.md) | [SprintCoderSetup](https://github.com/ietf-tools/datatracker/docker/README.md)  
 
 # The Datatracker Development Project
 
