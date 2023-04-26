@@ -1,1 +1,0 @@
-This page fell out of maintenance in 2008 an is no longer relevant.
