@@ -1,1 +1,0 @@
-This page fell out of maintenance in 2015 and is no longer needed. See the main [README.md](https://github.com/ietf-tools/datatracker/blob/main/README.md) for information on the database.
