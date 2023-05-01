@@ -1,5 +1,7 @@
 # Datatracker Project Merge Plan
 
+** This page was used to communicate datatracker planning roughtly through the 2010-2020 decade - it is kept for the history it captured **
+
 This is the planned merge times for upcoming new functionality, including deliverables from the [ProjectList](https://github.com/ietf-tools/datatracker/wiki/ProjectList).
 
 For recent releases see http://datatracker.ietf.org/release/
