@@ -1,5 +1,3 @@
-[{
-#!rst
 
 *This page is out-of-date; the database schema conversion was completed in January 2012*
 
