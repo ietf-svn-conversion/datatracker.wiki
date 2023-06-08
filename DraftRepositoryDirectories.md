@@ -64,8 +64,11 @@ Internet-Drafts are stored on the ietf server in several directories.
 ### Files that have been out of our official process control
 
  /a/ietfdata/doc/draft/collection/tool-id-archive::
-  This is a static snapshot of the archive from the volunteer maintained tools server with files ranging from Sep 10, 1992
-  to Jan 9, 2012. There are more than drafts here - files like all_id2.txt appear as well.
+  This is a static snapshot of the archive from the volunteer maintained tools server (primarily curated by Henrik Levkowetz)
+  with files ranging from Sep 10, 1992 to Jan 9, 2012. There are more than drafts here - files like all_id2.txt appear as well.
+
+ /a/ietfdata/doc/draft/collection/lou-berger-archive::
+  A collection from Lou Berger accepted by the IESG with files ranging from May 5, 1997 to Aug 4, 2002.
 
   While confidence in the validity of these files is very high, files in this directory have **NOT** always been controlled through our official processes.
 
